@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "skyaccess",
+      "description": "SkyAccess private jet empty legs (hosted MCP server + skill). Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key.",
+      "category": "travel",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sky-access/skyaccess-mcp.git",
+        "sha": "65c42fc68ea3706dbaaa2ac688b06b4c451cd532",
+        "path": "plugins/skyaccess"
+      },
+      "homepage": "https://skyaccess.com",
+      "keywords": ["skyaccess", "skyaccess empty legs", "skyaccess private jet", "skyaccess mcp"],
+      "domains": ["skyaccess.com", "mcp.skyaccess.com"]
     }
   ]
 }
