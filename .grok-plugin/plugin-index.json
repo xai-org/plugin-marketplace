@@ -1301,8 +1301,8 @@
       }
     },
     "talaria": {
-      "sha": "1103195ab33821e082a1ce2ac81f72fb6045e9fc",
-      "version": "0.2.2",
+      "sha": "1a35fcc24e1844ba3672afcc6c3340a5956791fe",
+      "version": "0.3.0",
       "components": {
         "mcpServers": [
           {
@@ -1313,7 +1313,7 @@
         "skills": [
           {
             "name": "talaria-get-started",
-            "description": "Connect Talaria MCP, confirm the org and project, and run a first smoke read (docs or search_errors). Use when the user…"
+            "description": "Connect Talaria MCP, confirm the org and project, and run a first smoke read (docs or search_issues). Use when the user…"
           },
           {
             "name": "talaria-instrument",
@@ -1325,7 +1325,7 @@
           },
           {
             "name": "talaria-triage-issue",
-            "description": "Investigate one Talaria production issue: search_errors → get_error pack → optional get_trace / get_replay / get_suspec…"
+            "description": "Investigate one Talaria production issue: search_issues → get_issue pack → optional get_trace / get_replay / list_suspe…"
           },
           {
             "name": "talaria-verify-fix",
