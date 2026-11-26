@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "databuddy",
+      "description": "Official Databuddy plugin (MCP server + skills) for web and product analytics: traffic, funnels, errors, Web Vitals, replays, and why a metric moved. Also helps add Databuddy tracking to an app.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/databuddy-analytics/skills.git",
+        "sha": "61dd90988601027a998634320209c285d9823527"
+      },
+      "homepage": "https://www.databuddy.cc/docs/api/mcp",
+      "keywords": ["databuddy", "databuddy analytics"],
+      "domains": ["databuddy.cc", "www.databuddy.cc", "app.databuddy.cc"]
     }
   ]
 }
