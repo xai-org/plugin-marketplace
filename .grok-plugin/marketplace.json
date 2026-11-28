@@ -487,6 +487,20 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "lode",
+      "description": "Lode's hosted MCP server and Integration Check skill: source-linked facts on apps that integrate with Cloudflare, Cursor, GitHub, HubSpot, LangChain, Linear, Lovable, n8n, Netlify, QuickBooks Online, Replit, Shopify, Stripe, Supabase, Vercel and Xero. What syncs and in which direction, prices, platform plans, regions and limits, each with its source and last-verified date. No sign-in or API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lode-hq/lode-mcp.git",
+        "sha": "771b425bedcb57fc6e336d42662a1b2c90ecfbfd",
+        "path": "grok"
+      },
+      "homepage": "https://trylode.io/agents/",
+      "keywords": ["lode", "trylode", "lode mcp", "lode integration check"],
+      "domains": ["trylode.io"]
     }
   ]
 }
