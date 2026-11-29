@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "hio",
+      "description": "HiO business integration (hosted MCP server). Read your business's customer conversations and HiO's draft replies, search what HiO knows about the business, review the growth opportunities HiO found, and ask HiO questions. Sign in with your HiO account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hioctave-ai/hio-plugin.git",
+        "sha": "675bfc99667e52b89e08a7809e7c85ebaf6cb772"
+      },
+      "homepage": "https://hio.ai",
+      "keywords": ["hio", "hio.ai"],
+      "domains": ["hio.ai", "app.hio.ai", "api.hio.ai"]
     }
   ]
 }
