@@ -1,6 +1,38 @@
 {
   "version": 1,
   "plugins": {
+    "astrodai": {
+      "sha": "cf40e9cd47ab182f81800a62a4fc59d66caeb912",
+      "version": "1.6.0",
+      "components": {
+        "commands": [
+          {
+            "name": "ask",
+            "description": "Ask a question about your life from your own Astrodai file (Complete File or Focused File)."
+          },
+          {
+            "name": "order",
+            "description": "Get your own Astrodai Complete File (every life chapter dated, all 23 divisional charts)."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "astrodai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "astrodai-astrology",
+            "description": "Free Vedic birth chart answers from the Astrodai calculation server: rising sign, Moon and Sun signs, the life chapter…"
+          },
+          {
+            "name": "astrodai-file-reader",
+            "description": "Answers questions from a person's own Astrodai file (Complete File or Focused File, a .pdf or .md they bought from astr…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "9810c02c4e959bad68982e22a8b67a15f8fd3def",
       "version": "1.2.1",

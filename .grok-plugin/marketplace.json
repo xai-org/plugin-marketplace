@@ -487,6 +487,25 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "astrodai",
+      "description": "Vedic astrology with real calculations: birth chart, life chapters (Vimshottari dasha), life areas, birth-time sensitivity and panchang from the Astrodai server (Swiss Ephemeris), plus a skill that answers from your own Astrodai file.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tanudai/astrodai-mcp.git",
+        "sha": "cf40e9cd47ab182f81800a62a4fc59d66caeb912",
+        "path": "plugins/astrodai"
+      },
+      "homepage": "https://astrodai.com/ai/",
+      "keywords": ["astrodai", "astrodai file", "astrodai complete file"],
+      "domains": ["astrodai.com"],
+      "author": {
+        "name": "Astrodai",
+        "email": "support@astrodai.in",
+        "url": "https://astrodai.com"
+      }
     }
   ]
 }
