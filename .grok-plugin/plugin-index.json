@@ -1,6 +1,32 @@
 {
   "version": 1,
   "plugins": {
+    "agent-analytics": {
+      "sha": "4b6dcd4e80d212831bb4072bd49b74c0ad2d7e80",
+      "version": "0.2.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agent-analytics",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agent-analytics",
+            "description": "Product analytics with your AI agent: set up consent-based tracking, read funnels, paths, retention, experiments, and c…"
+          },
+          {
+            "name": "agent-analytics-autoresearch",
+            "description": "Run an autoresearch-style growth loop for landing pages, onboarding, pricing, and experiment candidates. Collect or rea…"
+          },
+          {
+            "name": "agent-analytics-growth",
+            "description": "Find where a site loses signups and the next fix to test. Starts with a no-account audit of the Agent Analytics demo pr…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",

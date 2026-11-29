@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "agent-analytics",
+      "description": "agentanalytics.sh: ask your agent where your site loses signups and what to fix next (hosted MCP server + skills). Run a growth audit, read traffic, pages, funnels, retention and session paths, and create and read A/B experiments. Try it with no account on read-only demo data, or sign in with Google or GitHub; no API key needed.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Agent-Analytics/skills.git",
+        "sha": "4b6dcd4e80d212831bb4072bd49b74c0ad2d7e80"
+      },
+      "homepage": "https://agentanalytics.sh/?utm_source=grok-marketplace&utm_medium=listing",
+      "keywords": ["agentanalytics.sh", "agent analytics", "agent analytics mcp", "agent analytics growth audit"],
+      "domains": ["agentanalytics.sh", "mcp.agentanalytics.sh", "docs.agentanalytics.sh", "app.agentanalytics.sh"]
     }
   ]
 }
