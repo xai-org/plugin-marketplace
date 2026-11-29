@@ -487,6 +487,28 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "gomind",
+      "description": "Persistent knowledge graph for AI agents. Remember and recall facts, manage collections and files, and forget via the hosted GoMind MCP server.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/gomind"
+      },
+      "homepage": "https://gominddb.ai",
+      "keywords": [
+        "gomind",
+        "gominddb",
+        "gomind memory"
+      ],
+      "domains": [
+        "gominddb.ai",
+        "gominddb.com",
+        "app.gominddb.com",
+        "mcp.gominddb.com",
+        "api.gominddb.com"
+      ]
     }
   ]
 }
