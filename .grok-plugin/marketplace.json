@@ -487,6 +487,18 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "botvox",
+      "description": "BotVox phone calls, email, and conference lines for your agent (hosted MCP server). Place a call and get the transcript, send an email from your own BotVox inbox, and open meeting rooms. Sign in with a BotVox account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/botvox"
+      },
+      "homepage": "https://botvox.ai",
+      "keywords": ["botvox", "botvox mcp", "botvox call", "botvox phone"],
+      "domains": ["botvox.ai"]
     }
   ]
 }
