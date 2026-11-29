@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "linkbunny-exchange": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@linkbunny/mcp@0.1.11"]
+    }
+  }
+}

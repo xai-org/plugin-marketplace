@@ -487,6 +487,15 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "linkbunny-exchange",
+      "description": "Run contextual nofollow link exchanges for sites you control, one approved action at a time. Local MCP server; sign in with a LinkBunny account. A separate product from linkbunny-placement-checker.",
+      "category": "productivity",
+      "source": { "type": "local", "path": "./external_plugins/linkbunny-exchange" },
+      "homepage": "https://getlinkbunny.com/mcp#exchange",
+      "keywords": ["linkbunny", "linkbunny exchange", "linkbunny link exchange"],
+      "domains": ["getlinkbunny.com", "api.getlinkbunny.com"]
     }
   ]
 }
