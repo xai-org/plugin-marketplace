@@ -487,6 +487,24 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "olostep",
+      "description": "Search the live web, scrape any page into clean Markdown or structured JSON, get answers with sources, and map, crawl or batch-scrape whole sites (up to 100k URLs per batch) through Olostep's hosted MCP server. Sign in with your Olostep account; no API key to paste.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/olostep/olostep-grok-plugin.git",
+        "sha": "994c97e36ac7241f6ee8ce20b0d2f71c7f54b1f8"
+      },
+      "homepage": "https://www.olostep.com",
+      "keywords": ["olostep", "olostep search", "olostep scrape", "olostep api"],
+      "domains": ["olostep.com", "www.olostep.com", "docs.olostep.com", "use.olostep.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Olostep",
+        "url": "https://github.com/olostep"
+      }
     }
   ]
 }
