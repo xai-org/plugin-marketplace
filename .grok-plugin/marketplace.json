@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "kling-ai",
+      "description": "Official Kling AI plugin for creating and editing images, generating videos, reusing Elements, and checking tasks and credits with the Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "73359ace669585d7de1ff52f41d653fceb5bc4de"
+      },
+      "homepage": "https://kling.ai/app/mcp/guide",
+      "keywords": ["kling", "kling ai", "kling image generation", "kling video generation", "kling mcp"],
+      "domains": ["kling.ai"]
     }
   ]
 }
