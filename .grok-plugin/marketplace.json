@@ -487,6 +487,20 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "lobstr-io",
+      "description": "Web data API for your AI agents: one call, JSON back in seconds, the same fields every time. Ask for local businesses and their reviews, hotels, homes for sale, products, news or posts on X: lobstr.io's hosted MCP server finds the operation that fits and returns structured records a page at a time. Grok signs you in to lobstr.io (OAuth) when it connects; no API key to paste.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lobstrio/lobstr-mcp.git",
+        "sha": "cda6888f757499c5defb34c213036cf8997ccd03",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://docs.lobstr.io/agents",
+      "keywords": ["lobstr.io", "lobstr io"],
+      "domains": ["lobstr.io", "docs.lobstr.io", "api.lobstr.io"]
     }
   ]
 }
