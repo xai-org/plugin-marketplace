@@ -487,6 +487,33 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "knowz",
+      "description": "Knowz team knowledge vaults over a hosted MCP server. Search, ask, save, browse, and amend the decisions, conventions, and prior art your team has already written down, so Grok answers from your own history instead of guessing. Authorize once with a Knowz account — no API keys in the package. Install KnowzCode separately for the TDD workflow.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/knowz-io/cursor-knowz-plugin.git",
+        "sha": "f547f9383a3de2b833401932e2ff13a4a9930f62",
+        "path": "plugins/knowz"
+      },
+      "homepage": "https://knowz.io",
+      "keywords": ["knowz", "knowz vault", "knowz ai", "ask knowz", "save to knowz"],
+      "domains": ["knowz.io", "app.knowz.io", "mcp.knowz.io"]
+    },
+    {
+      "name": "knowzcode",
+      "description": "KnowzCode: structured TDD with quality gates, spec-driven phases, and local handoffs that survive a context clear. Optionally relays implementation to a Claude Code or Codex CLI you already have installed, while Grok plans, reviews, and finalizes. Ships no MCP server — install Knowz separately if you want team vaults.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/knowz-io/cursor-knowz-plugin.git",
+        "sha": "f547f9383a3de2b833401932e2ff13a4a9930f62",
+        "path": "plugins/knowzcode"
+      },
+      "homepage": "https://knowz.io",
+      "keywords": ["knowzcode", "knowz code", "knowzcode workflow", "knowzcode relay"]
     }
   ]
 }
