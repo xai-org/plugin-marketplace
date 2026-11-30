@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "peoples-court",
+      "description": "Online binding arbitration via the hosted People's Court MCP server at mcp.peoplescourt.ai. Inspect case status, dockets, Rules, fee quotes, Record manifests, and served Awards, prepare filings or Answers for personal review, and submit user-approved briefs or messages.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/epistemic-labs/peoples-court-plugin.git",
+        "sha": "dcb7a41d1543aae51e25cf5030d64af427c4523d"
+      },
+      "homepage": "https://peoplescourt.ai/docs/api/connectors",
+      "keywords": ["peoples-court", "peoples court", "peoplescourt", "peoples-court mcp", "peoplescourt.ai"],
+      "domains": ["peoplescourt.ai", "mcp.peoplescourt.ai"]
     }
   ]
 }
