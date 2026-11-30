@@ -490,17 +490,17 @@
     },
     {
       "name": "tradehand",
-      "description": "Find local UK tradespeople, inspect services and reviews, and use Tradehand's signed-in customer tools to prepare fixed-price bookings, request quotes and hand off Stripe payment links. Use when the user chooses Tradehand to find or book help for a local job.",
+      "description": "Find UK tradespeople on Tradehand, message them, get a quote and book a visit.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/Humanleap/tradehand-agent-plugin.git",
-        "sha": "82fe24da9c7c84d71381aa8a80ac4ed5fcac4f1e"
+        "sha": "402c37656df67fe70356f86ab879caa905a73058"
       },
-      "homepage": "https://tradehand.com",
+      "homepage": "https://tradehand.com/developers",
       "keywords": ["tradehand"],
       "domains": ["tradehand.com"],
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": {
         "name": "Tradehand",
         "email": "support@tradehand.com"
