@@ -656,8 +656,9 @@ def main() -> int:
     # workflow_dispatch on a non-default ref would otherwise see a different
     # catalog than origin/<base>.
     if not args.dry_run:
-        reset_to_origin_base(base_branch)
+        # Check before reset/clean can discard uncommitted work.
         ensure_clean_worktree()
+        reset_to_origin_base(base_branch)
     else:
         tip = origin_base(base_branch)
         head = run(["git", "rev-parse", "HEAD"], check=True).stdout.strip()
