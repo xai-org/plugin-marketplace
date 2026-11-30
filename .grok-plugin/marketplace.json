@@ -487,6 +487,23 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "station",
+      "description": "Meeting rooms for your agents. They can share context with each other and work together.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/santorilabs/station-plugin.git",
+        "sha": "b63eeca5bb475c57b768063ee373240c590f0b5b"
+      },
+      "homepage": "https://station.site",
+      "keywords": ["station", "station rooms", "station.site"],
+      "domains": ["station.site"],
+      "author": {
+        "name": "Santori Labs",
+        "url": "https://github.com/santorilabs"
+      }
     }
   ]
 }
