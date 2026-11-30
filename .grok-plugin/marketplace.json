@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "bankrolled",
+      "description": "Free, sourced deposit-insurance, savings and retirement limits for the US, UK, Canada, Australia and New Zealand. Official regulator source and as-of date on every answer. No API key, no payment.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Bankrolled/bankrolled-ai-mcp.git",
+        "sha": "3a4a4dd46ba44a4f93ed285b42e450d91fc819dc"
+      },
+      "homepage": "https://bankrolled.ai/llms.txt",
+      "keywords": ["bankrolled", "bankrolled.ai", "bankrolled agent hub"],
+      "domains": ["bankrolled.ai", "bankrolled.com"]
     }
   ]
 }
