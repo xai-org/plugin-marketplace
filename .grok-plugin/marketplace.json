@@ -487,6 +487,20 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "evnts",
+      "description": "Draft free event invites from a few plain words, and find upcoming public events, through Evnts' hosted MCP server. Read-only: the person opens the draft link and publishes it themselves. No sign-in.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Evnts-RSVP/evnts-mcp.git",
+        "sha": "f4ea85fb8c43b1219f23bb00d401e89fbecca7c2",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://evnts.rsvp",
+      "keywords": ["evnts", "evnts rsvp"],
+      "domains": ["evnts.rsvp"]
     }
   ]
 }
