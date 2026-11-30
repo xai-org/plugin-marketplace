@@ -688,6 +688,23 @@
         ]
       }
     },
+    "linkbunny-exchange": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "linkbunny-exchange",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "linkbunny-exchange",
+            "description": "Run contextual nofollow link exchanges through LinkBunny. Use when the user asks to register a site, check for link req…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
       "version": "1.0.3",
