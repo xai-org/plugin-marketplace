@@ -887,6 +887,36 @@
         ]
       }
     },
+    "nvoip": {
+      "sha": "b8b66b6aac826b1d3da1402cc564159bbeed4c80",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "nvoip",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "configurar-widget-nvoip",
+            "description": "Consulta um widget Nvoip e orienta a instalação. Alterações de widget são feitas no Painel."
+          },
+          {
+            "name": "diagnosticar-falhas-ligacoes",
+            "description": "Diagnostica por que ligações da própria conta Nvoip falharam e orienta a correção sem fazer chamadas."
+          },
+          {
+            "name": "primeiros-passos-nvoip",
+            "description": "Orienta os primeiros passos de uma conta Nvoip com recomendações transparentes e sem compras automáticas."
+          },
+          {
+            "name": "relatorio-mensal-atendimento",
+            "description": "Monta um relatório mensal de ligações e atendimentos da própria conta Nvoip com métricas e ressalvas verificáveis."
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
