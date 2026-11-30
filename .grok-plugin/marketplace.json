@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "nvoip",
+      "description": "Official Nvoip MCP for Grok (Brazilian cloud telephony and customer service). Query calls, attendance by channel, agents, numbers, extensions and payments; with confirmation, open support tickets and manage the calendar. OAuth sign-in with your Nvoip account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Nvoip/nvoip-grok-plugin.git",
+        "sha": "07e18c820b7930b179feebb2188eac520a55424c"
+      },
+      "homepage": "https://www.nvoip.com.br/mcp-server/",
+      "keywords": ["nvoip", "nvoip mcp", "nvoip telefonia", "nvoip atendimento"],
+      "domains": ["nvoip.com.br", "www.nvoip.com.br", "mcp.nvoip.com.br", "painel.nvoip.com.br", "suporte.nvoip.com.br"]
     }
   ]
 }
