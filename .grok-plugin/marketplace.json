@@ -487,6 +487,18 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "dvera",
+      "description": "Suresoft CT integration for C/C++ unit and integration testing in functional-safety projects (ISO 26262, DO-178C). Set up CT projects, generate tests from requirements, run tests and regressions, and read coverage and reports through Skills and an MCP server. Requires a licensed CT 2026.06 or later installation.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SuresoftTechnologies/dvera-plugin.git",
+        "sha": "128b9cd82c621a5a744fec5ccf9e05955658f406"
+      },
+      "homepage": "https://github.com/SuresoftTechnologies/dvera-plugin",
+      "keywords": ["dvera", "suresoft ct", "controller tester"]
     }
   ]
 }

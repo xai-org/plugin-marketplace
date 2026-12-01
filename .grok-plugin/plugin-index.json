@@ -362,6 +362,70 @@
         ]
       }
     },
+    "dvera": {
+      "sha": "128b9cd82c621a5a744fec5ccf9e05955658f406",
+      "version": "0.1.5",
+      "components": {
+        "skills": [
+          {
+            "name": "ct-analysis-loop",
+            "description": "Use this skill during the CT project analysis phase to classify errors, repeat conf or toolchain fixes, and continue un…"
+          },
+          {
+            "name": "ct-extract-macro",
+            "description": "Use this skill to extract the target compiler's compiler-default macros and build the shared environment analysis field…"
+          },
+          {
+            "name": "ct-init-project",
+            "description": "Use this skill to run the CT full pipeline from Phase 0 initial setup through macro extraction, conf and toolchain crea…"
+          },
+          {
+            "name": "ct-kb-update",
+            "description": "Use this skill to append single-change attempt results to `observations.jsonl`. It is called by `ct-init-project` or `c…"
+          },
+          {
+            "name": "ct-make-conf",
+            "description": "Use this skill to generate the conversion analysis `.conf` and toolchain metadata (`.ini`, `.info`) from extracted targ…"
+          },
+          {
+            "name": "ct-open",
+            "description": "Launch CT with the current workspace. Use when you need to inspect the project visually in CT IDE during agent work."
+          },
+          {
+            "name": "ct-orchestrator",
+            "description": "Use this skill to continue an existing `state.json` session and decide whether to resume `ct-init-project`, `ct-analysi…"
+          },
+          {
+            "name": "ct-regression",
+            "description": "Use after a code change to rerun existing tests and report regression status (new failures and coverage deltas)."
+          },
+          {
+            "name": "ct-report",
+            "description": "Use this skill to export the test results and coverage of a CT project that has already been executed into a PDF/HTML/X…"
+          },
+          {
+            "name": "ct-req-to-test",
+            "description": "Generate and execute a CT AI test for one analyzed C/C++ function from user-approved requirements, then review the resu…"
+          },
+          {
+            "name": "ct-run-gtest",
+            "description": "Re-run GoogleTest assets already registered in a CT project, then review their execution results and structural coverag…"
+          },
+          {
+            "name": "ct-self-healing",
+            "description": "Run CT regression evidence collection after a C/C++ change and identify when the deployed CT Self-Healing workflow shou…"
+          },
+          {
+            "name": "ct-setup-project",
+            "description": "Use this skill to create the CT toolchain and project for the host or conversion path, and to apply user include paths…"
+          },
+          {
+            "name": "ct-test-loop",
+            "description": "Use this skill to generate and run tests on an analyzed CT project and correct build failures through a feedback loop.…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
