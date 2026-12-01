@@ -1774,6 +1774,240 @@
         ]
       }
     },
+    "webz-io": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-blogs",
+            "description": "Search blog posts with the Webz.io search_webz_blogs MCP tool. Use when the user wants blogs, bloggers, or a company bl…"
+          },
+          {
+            "name": "webz-forums",
+            "description": "Search forum posts and replies with the Webz.io search_webz_discussions MCP tool. Use when the user wants Reddit thread…"
+          },
+          {
+            "name": "webz-news",
+            "description": "Search published news articles with the Webz.io search_webz_news MCP tool. Use when the user wants news filtered by out…"
+          },
+          {
+            "name": "webz-news-answers",
+            "description": "Answer one news question with the Webz.io answer_webz_news MCP tool. Use when the user wants a written, cited answer fr…"
+          },
+          {
+            "name": "webz-seg-blogs",
+            "description": "Count blog posts with the Webz.io aggregate_webz_blogs MCP tool. Use when the user wants which blogs, authors, or compa…"
+          },
+          {
+            "name": "webz-seg-forums",
+            "description": "Count forum posts with the Webz.io aggregate_webz_forums MCP tool. Use when the user wants which forums, boards, author…"
+          },
+          {
+            "name": "webz-seg-news",
+            "description": "Count mentions in news with the Webz.io aggregate_webz_news MCP tool. Use when the user wants who, which companies, whi…"
+          }
+        ]
+      }
+    },
+    "webz-io-blogs": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-blogs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-blogs",
+            "description": "Search blog posts with the Webz.io search_webz_blogs MCP tool. Use when the user wants blogs, bloggers, or a company bl…"
+          }
+        ]
+      }
+    },
+    "webz-io-blogs-segmentation": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-blogs-segmentation",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-seg-blogs",
+            "description": "Count blog posts with the Webz.io aggregate_webz_blogs MCP tool. Use when the user wants which blogs, authors, or compa…"
+          }
+        ]
+      }
+    },
+    "webz-io-breaches": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-breaches",
+            "description": "http"
+          }
+        ]
+      }
+    },
+    "webz-io-cookies": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-cookies",
+            "description": "http"
+          }
+        ]
+      }
+    },
+    "webz-io-dark-web-answers": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-dark-web-answers",
+            "description": "http"
+          }
+        ]
+      }
+    },
+    "webz-io-forums": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-forums",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-forums",
+            "description": "Search forum posts and replies with the Webz.io search_webz_discussions MCP tool. Use when the user wants Reddit thread…"
+          }
+        ]
+      }
+    },
+    "webz-io-forums-segmentation": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-forums-segmentation",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-seg-forums",
+            "description": "Count forum posts with the Webz.io aggregate_webz_forums MCP tool. Use when the user wants which forums, boards, author…"
+          }
+        ]
+      }
+    },
+    "webz-io-news": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-news",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-news",
+            "description": "Search published news articles with the Webz.io search_webz_news MCP tool. Use when the user wants news filtered by out…"
+          }
+        ]
+      }
+    },
+    "webz-io-news-answers": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-news-answers",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-news-answers",
+            "description": "Answer one news question with the Webz.io answer_webz_news MCP tool. Use when the user wants a written, cited answer fr…"
+          }
+        ]
+      }
+    },
+    "webz-io-news-search": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-news-search",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-news-search",
+            "description": "Search global news with the Webz.io news_search_by_webz MCP tool. Use for any question about news, current events, or r…"
+          }
+        ]
+      }
+    },
+    "webz-io-news-segmentation": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-news-segmentation",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "webz-seg-news",
+            "description": "Count mentions in news with the Webz.io aggregate_webz_news MCP tool. Use when the user wants who, which companies, whi…"
+          }
+        ]
+      }
+    },
+    "webz-io-nhi": {
+      "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webz-nhi",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b",
       "version": "1.41.11",
