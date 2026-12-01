@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "transcriptyt",
+      "description": "YouTube transcripts, summaries, video, channel and comment data, playlist listing and YouTube search through the hosted TranscriptYT MCP server.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aaditsshah25/transcriptyt-claude-plugin.git",
+        "sha": "8a786e5d9a7852fab944490028e486e6ed8d9508"
+      },
+      "homepage": "https://transcript-yt.com/mcp-guide",
+      "keywords": ["transcriptyt", "transcript-yt"],
+      "domains": ["transcript-yt.com"]
     }
   ]
 }
