@@ -1480,6 +1480,36 @@
         ]
       }
     },
+    "teammates": {
+      "sha": "cbdc73ccc878998dc07fede7364c02466400389c",
+      "version": "1.1.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "teammates",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "founder-approvals",
+            "description": "Inspect live Teammates.ai workspace status via the Teammates MCP server, including operating mode, plan, Credit balance…"
+          },
+          {
+            "name": "launch-ai-business",
+            "description": "Launch and customize an AI-Run Business website using Teammates.ai AI Engineer. Use when the user wants to start a new…"
+          },
+          {
+            "name": "operate-with-teammates",
+            "description": "Check live operations or delegate work to Teammates.ai autonomous teammates via the Teammates MCP server. Use whenever…"
+          },
+          {
+            "name": "teammates-best-practices",
+            "description": "Master routing and safety guide for Teammates.ai across both business modes (AI-Run Business and Existing Company). Rea…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
