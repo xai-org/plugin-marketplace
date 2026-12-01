@@ -487,6 +487,18 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "covera",
+      "description": "Suresoft COVER EE code coverage integration. Run instrumented coverage builds for C/C++, C# and Java projects, look up module coverage on the COVER server, and recover C/C++ files excluded by analysis errors. Requires a licensed COVER EE Local Agent.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SuresoftTechnologies/covera-plugin.git",
+        "sha": "c5e861450d974a776a3a292577fbb6cb5afa80c9"
+      },
+      "homepage": "https://github.com/SuresoftTechnologies/covera-plugin",
+      "keywords": ["covera", "suresoft cover", "cover ee"]
     }
   ]
 }
