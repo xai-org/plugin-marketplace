@@ -954,6 +954,28 @@
         ]
       }
     },
+    "postyard": {
+      "sha": "8825d92db0dbc0445a29b936989f3e64e74d90a6",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "postyard",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-started",
+            "description": "Connect Postyard email and check that it works. Use when the user wants to set up, connect or troubleshoot Postyard, as…"
+          },
+          {
+            "name": "triage-inbox",
+            "description": "Triage a Postyard mailbox without sending anything. Lists unread mail, drafts replies for a person to review, marks fin…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
       "version": "0.15.50",
