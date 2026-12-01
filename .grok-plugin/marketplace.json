@@ -487,6 +487,24 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "mcpgrid",
+      "description": "Seven hosted, read-only MCP servers from MCPGrid: search arXiv papers, look up SEC EDGAR company filings, search PubMed and OpenAlex, get weather forecasts for any place, read RSS/Atom feeds, and query your own Google Search Console data. The six public-data servers need no account or API key; Search Console connects per-user with Google OAuth and only ever returns the connected person's own sites.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/a-keshari/mcpgrid-servers.git",
+        "sha": "21259ffd31fcf614a3aea66e38b961d3a1652020"
+      },
+      "homepage": "https://mcpgrid.io",
+      "keywords": ["mcpgrid", "arxiv", "sec edgar", "pubmed", "openalex", "search console"],
+      "domains": ["mcpgrid.io"],
+      "version": "0.4.0",
+      "author": {
+        "name": "MCPGrid",
+        "url": "https://mcpgrid.io"
+      }
     }
   ]
 }
