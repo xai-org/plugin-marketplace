@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "truedy",
+      "description": "Official Truedy MCP for Grok Build. Review AI voice agents, calls and transcripts; manage contacts, campaigns, phone numbers, knowledge and bookings through Truedy's hosted OAuth MCP server. You choose the workspaces and access level when you sign in; calls, purchases and deletions need explicit confirmation.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/truedy/truedy-mcp.git",
+        "sha": "ca81bd9310657a9fad810521bc7ab9c99f1b2365"
+      },
+      "homepage": "https://github.com/truedy/truedy-mcp",
+      "keywords": ["truedy", "truedy voice agents", "truedy calls", "truedy campaigns"],
+      "domains": ["truedy.ai"]
     }
   ]
 }
