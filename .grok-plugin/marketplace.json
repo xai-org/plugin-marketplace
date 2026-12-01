@@ -489,6 +489,24 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "tableau",
+      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tableau/tableau-plugin.git",
+        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+        "path": "plugins/tableau"
+      },
+      "homepage": "https://github.com/tableau/tableau-plugin",
+      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
+      "domains": ["tableau.com", "online.tableau.com"],
+      "author": {
+        "name": "Salesforce, Inc.",
+        "url": "https://www.tableau.com"
+      }
+    },
+    {
       "name": "mobivate",
       "description": "Official Mobivate Bulk SMS integration. Send immediately or schedule individual or group/bulk SMS; manage contacts; review message history.",
       "category": "productivity",
@@ -496,9 +514,13 @@
         "type": "local",
         "path": "./external_plugins/mobivate"
       },
-      "homepage": "https://mobivate.com",
+       "author": {
+        "name": "Mobivate",
+        "url": "https://www.mobivate.com"
+      }
+      "homepage": "https://wiki.mobivatebulksms.com/",
       "keywords": ["mobivate", "mobivate sms", "mobivate bulk sms", "mobivate bulksms", "mobivate campaign"],
       "domains": ["mobivate.com", "hub.mobivate.com","vortex.mobivatebulksms.com"]
-    }
+    },
   ]
 }
