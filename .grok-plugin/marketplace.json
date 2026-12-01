@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "postyard",
+      "description": "Email on your own domains for people and AI agents. Read, search and draft replies in your Postyard mailboxes, and send when the connection is allowed to.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/postyard-mail/agent-plugin.git",
+        "sha": "8825d92db0dbc0445a29b936989f3e64e74d90a6"
+      },
+      "homepage": "https://postyard.dev",
+      "keywords": ["postyard", "postyard email", "postyard mailbox"],
+      "domains": ["postyard.dev"]
     }
   ]
 }
