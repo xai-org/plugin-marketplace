@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fade",
+      "description": "Official Fade by Wix plugin (Remote MCP Server + Skills). Make and remake video ads from your Brand folder, plan priced storyboards before spending credits, and manage Fade bots from Grok.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wix-incubator/fade.git",
+        "sha": "8e9f1cdcdbde8580a1f29db6b487f8496bafba6d",
+        "path": "plugins/fade"
+      },
+      "homepage": "https://www.tryfade.ai",
+      "keywords": ["fade", "tryfade", "fade by wix", "fade mcp", "fade bot"],
+      "domains": ["tryfade.ai", "www.tryfade.ai", "app.tryfade.ai", "mcp.tryfade.ai"]
     }
   ]
 }
