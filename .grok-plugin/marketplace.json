@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "setnforget",
+      "description": "Official SetNForget Tesla cabin scheduling integration (Remote MCP Server + Driver Skill). Schedule weather-adaptive Tesla preconditioning, extreme-cold defrost, geofenced places, and Quick Conditioning with zero-wake discipline.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/setnforgetapp/setnforget-plugin.git",
+        "sha": "756628d3dd8fd91997b1ec752690984fbb73f3ba"
+      },
+      "homepage": "https://getsetnforget.com/agents",
+      "keywords": ["setnforget", "setnforget tesla", "setnforget schedule", "setnforget climate", "tesla cabin preconditioning"],
+      "domains": ["getsetnforget.com"]
     }
   ]
 }
