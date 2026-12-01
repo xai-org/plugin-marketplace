@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "spherescout",
+      "description": "Find local businesses by trade and place, worldwide, see how many have an email, a phone number or a website, and export them with their public contact details to your SphereScout account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/spherescout/spherescout-plugin.git",
+        "sha": "cf720b75d6d5d9c5084a10bad8ba670da0629304"
+      },
+      "homepage": "https://www.spherescout.io/en/products/mcp/",
+      "keywords": ["spherescout", "spherescout leads", "spherescout export"],
+      "domains": ["spherescout.io"]
     }
   ]
 }
