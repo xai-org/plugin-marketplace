@@ -1254,6 +1254,84 @@
         ]
       }
     },
+    "simple-muscle": {
+      "sha": "bc23089d7064b2ee2705e305c870f24137cf94f9",
+      "version": "0.2.0",
+      "components": {
+        "agents": [
+          {
+            "name": "program-auditor",
+            "description": "Read-only critic for a drafted training plan. Use before writing a plan to check volume, frequency, recovery, movement…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "simple-muscle",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "create-plan",
+            "description": "Creates an approved Simple Muscle plan with one plan write. Use for new plan, routine, split, hypertrophy plan, or stre…"
+          },
+          {
+            "name": "program-design",
+            "description": "Applies training-program principles. Referenced by the other Simple Muscle skills. Use for plan, program, routine, spli…"
+          },
+          {
+            "name": "progress-workout",
+            "description": "Progresses an approved Simple Muscle workout. Use for increase weights, next week, double progression, update sets, or…"
+          },
+          {
+            "name": "review-progress",
+            "description": "Reviews recorded training without editing anything. Use for progress review, adherence, stalled lifts, volume drift, or…"
+          },
+          {
+            "name": "setup",
+            "description": "Verifies Simple Muscle OAuth and workout access. Use for setup, first run, sign in, authorization, or connection proble…"
+          },
+          {
+            "name": "swap-exercise",
+            "description": "Replaces an exercise with an approved pattern match. Use for swap exercise, substitute movement, equipment or preferenc…"
+          }
+        ]
+      }
+    },
+    "simple-photo-gallery": {
+      "sha": "42018788ec35f6e47eecd32086b13ef09c4651e9",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "simple-photo-gallery",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "simple-photo-gallery",
+            "description": "Organize photos and videos into draft galleries, curate captions and covers, and publish with the user's permission."
+          }
+        ]
+      }
+    },
+    "simplelisten": {
+      "sha": "299512bdbe36559252831a0a65da34c5dffe1e93",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "simplelisten",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "simplelisten",
+            "description": "Turn finished articles, notes, or AI answers into audio episodes in a user's private SimpleListen feed."
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
