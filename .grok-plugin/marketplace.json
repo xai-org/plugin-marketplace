@@ -489,13 +489,31 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "tableau",
+      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tableau/tableau-plugin.git",
+        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+        "path": "plugins/tableau"
+      },
+      "homepage": "https://github.com/tableau/tableau-plugin",
+      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
+      "domains": ["tableau.com", "online.tableau.com"],
+      "author": {
+        "name": "Salesforce, Inc.",
+        "url": "https://www.tableau.com"
+      }
+    },
+    {
       "name": "contentforge",
       "description": "Open-source long-form content pipeline: research, fact-check, draft, humanize, SEO and review in ten gated phases, delivered as a real .docx, with a run auditor that re-derives every gate and a published quality contract. 22 skills, 13 agents; no hooks, and no MCP server connects by default.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/indranilbanerjee/contentforge.git",
-        "sha": "fbafde5b3aa6e2f6dedabc2977fd8a9e5985d9ee"
+        "sha": "af1a3b24127cb5cc046da756d5a3e86d0d81c6e0"
       },
       "homepage": "https://github.com/indranilbanerjee/contentforge",
       "keywords": ["contentforge", "content forge"]
