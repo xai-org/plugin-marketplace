@@ -1254,6 +1254,83 @@
         ]
       }
     },
+    "skilder": {
+      "sha": "3dcea7b694d45e9b08fbc9d3e9c13c1cadb26633",
+      "version": "1.0.4",
+      "components": {
+        "commands": [
+          {
+            "name": "activity",
+            "description": "See what Skilder did in this conversation, or recently, with the plugins (roles), skills and tools used and how each ca…"
+          },
+          {
+            "name": "app",
+            "description": "List the Skilder Apps in your workspace and open one, or build your first App with the agent."
+          },
+          {
+            "name": "capture",
+            "description": "Turn this conversation, or a document you point at, into skills, a plugin or an App in your Skilder workspace, after yo…"
+          },
+          {
+            "name": "import",
+            "description": "Bring the skills, prompts and rules you already have on this machine or in this repo into your Skilder workspace."
+          },
+          {
+            "name": "skilder",
+            "description": "Start a task with Skilder. Summarises the task, asks the workspace which role fits, learns it, then works with that rol…"
+          },
+          {
+            "name": "start",
+            "description": "First steps with Skilder. Shows what your workspace holds and runs a first task, or helps you set up your first plugin."
+          }
+        ],
+        "hooks": [
+          {
+            "name": "PostToolUse",
+            "description": "mcp__.*__init_skilder"
+          },
+          {
+            "name": "SessionStart"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "skilder",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capture-work-in-skilder",
+            "description": "Use when the user wants to make something repeatable for their team in Skilder, such as \"turn this into a skill\", \"save…"
+          },
+          {
+            "name": "connect-to-skilder",
+            "description": "Connect this agent to the user's Skilder workspace over MCP with a browser OAuth sign-in. Checks whether Skilder is alr…"
+          },
+          {
+            "name": "get-started-with-skilder",
+            "description": "Use right after Skilder is connected, or when the user asks what Skilder can do, such as \"Hey Skilder, get me started\",…"
+          },
+          {
+            "name": "import-skills-to-skilder",
+            "description": "Use when the user has Agent Skills (SKILL.md folders) on this machine or in this repo and wants them in their Skilder w…"
+          },
+          {
+            "name": "list-or-build-skilder-apps",
+            "description": "Use when the user asks about Skilder Apps, the interactive cards a skill opens in the conversation, such as \"list my Sk…"
+          },
+          {
+            "name": "review-skilder-activity",
+            "description": "Use when the user asks what their agent did through Skilder, such as \"what did Skilder do\", \"which skills did that use\"…"
+          },
+          {
+            "name": "using-skilder",
+            "description": "Use when the Skilder MCP server is connected and the user asks for work a team plugin (role) or skill may cover, such a…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
