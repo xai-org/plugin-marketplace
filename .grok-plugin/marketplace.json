@@ -487,6 +487,28 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "owlx",
+      "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/owlxcorp/owlx-plugins.git",
+        "sha": "5be9d8fce59b22d224c797cb56e85eaab0572f47",
+        "path": "grok-build"
+      },
+      "homepage": "https://connect.owlx.com/mcp/index.html",
+      "keywords": [
+        "owlx",
+        "owlx mcp",
+        "owlx support"
+      ],
+      "domains": [
+        "owlx.com",
+        "api.owlx.com",
+        "connect.owlx.com"
+      ]
     }
   ]
 }
