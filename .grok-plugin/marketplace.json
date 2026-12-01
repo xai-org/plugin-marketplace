@@ -487,6 +487,29 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "devsense-php",
+      "description": "Semantic PHP workspace intelligence powered by DEVSENSE PHP Tools. Search symbols, find usages, explore call hierarchies, inspect diagnostics, and analyze Composer dependencies through a local MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DEVSENSE/devsense-php-mcp-plugins.git",
+        "sha": "17e5d867cef56b45ff10b4c794122c622f5ed128"
+      },
+      "homepage": "https://www.devsense.com/",
+      "keywords": [
+        "devsense",
+        "devsense php",
+        "devsense php tools",
+        "php tools",
+        "devsense php mcp",
+        "php language intelligence"
+      ],
+      "domains": [
+        "devsense.com",
+        "docs.devsense.com"
+      ]
     }
   ]
 }

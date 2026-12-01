@@ -362,6 +362,24 @@
         ]
       }
     },
+    "devsense-php": {
+      "sha": "17e5d867cef56b45ff10b4c794122c622f5ed128",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "devsense-php",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "php-workspace-intelligence",
+            "description": "Use DEVSENSE PHP Tools MCP to understand, navigate, analyze, and modify PHP workspaces. Trigger for PHP symbol lookup,…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
