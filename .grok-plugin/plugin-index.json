@@ -646,6 +646,32 @@
         ]
       }
     },
+    "formaloo-oi": {
+      "sha": "85e7c9f69697cae33b2f9314cb22859dee376c87",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "formaloo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "formaloo-forms",
+            "description": "Create and edit Formaloo forms, fields, logic, and themes through the Formaloo MCP server. Use when asked to build a fo…"
+          },
+          {
+            "name": "formaloo-integrations",
+            "description": "Connect a Formaloo form to another service — HubSpot, Mailchimp, Notion, Brevo, NetSuite, webhooks, email and PDF templ…"
+          },
+          {
+            "name": "formaloo-results",
+            "description": "Read, filter, and visualize Formaloo submissions, and build Formaloo apps, pages, and dashboard blocks over a form. Use…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",

@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "formaloo-oi",
+      "description": "Official Formaloo integration (hosted MCP server + skills). Build and edit Formaloo forms, fields, conditional logic and themes; read and filter submissions; build results dashboards and apps; and connect forms to HubSpot, Mailchimp, Notion, webhooks and more. Signs in with Formaloo OAuth in the browser; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/formaloo/formaloo-cursor-plugin.git",
+        "sha": "85e7c9f69697cae33b2f9314cb22859dee376c87"
+      },
+      "homepage": "https://www.formaloo.com/",
+      "keywords": ["formaloo", "formaloo oi", "formaloo forms", "formaloo mcp", "formaloo form", "formaloo submissions"],
+      "domains": ["formaloo.com", "www.formaloo.com", "docs.formaloo.com", "mcp.formaloo.com"]
     }
   ]
 }
