@@ -124,4 +124,3 @@ CI runs `python3 scripts/generate-plugin-index.py --check` and fails if the comm
 5. Open a PR. CI runs the validator and code-owner review is required.
 
 To roll out a plugin update, bump its `sha` (remote) or commit the changes (local).
-
