@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "edgegap",
+      "description": "Official Edgegap plugin: skills and the hosted Edgegap MCP server to take a multiplayer game online on Edgegap, with dedicated game servers, matchmaking, deployments and troubleshooting, for Unity, Unreal Engine, Godot, Colyseus, Nakama and browser games, including games made in Grok chat.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/edgegap/llm-agent-skills.git",
+        "sha": "1855a6a69b95e70cecd0b624a1572223aa362340"
+      },
+      "homepage": "https://github.com/edgegap/llm-agent-skills",
+      "keywords": ["edgegap", "edgegap mcp", "edgegap matchmaker", "edgegap deployment", "edgegap game server", "edgegap relays"],
+      "domains": ["edgegap.com", "docs.edgegap.com", "app.edgegap.com", "mcp.edgegap.com"]
     }
   ]
 }

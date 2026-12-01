@@ -362,6 +362,152 @@
         ]
       }
     },
+    "edgegap": {
+      "sha": "1855a6a69b95e70cecd0b624a1572223aa362340",
+      "version": "0.50.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "edgegap",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "edgegap",
+            "description": "Start here for hosting a game on Edgegap (dedicated servers + matchmaking) when the engine is not Unity, Unreal or Godo…"
+          },
+          {
+            "name": "edgegap-browser-wasm",
+            "description": "Browser / WebAssembly game multiplayer on Edgegap: a three.js (or other web) game with WASM physics (Rapier, Box2D, Jol…"
+          },
+          {
+            "name": "edgegap-chat-canvas",
+            "description": "Chat canvases + Edgegap: make a browser game written in a chat app as one HTML file (a Claude artifact, a ChatGPT file…"
+          },
+          {
+            "name": "edgegap-cocos",
+            "description": "Cocos Creator + Edgegap without Colyseus: host the authoritative server of a Cocos Creator 3.8 game (usually Node.js wi…"
+          },
+          {
+            "name": "edgegap-colyseus",
+            "description": "Colyseus + Edgegap: host a Colyseus (Node.js) multiplayer game on Edgegap with one dedicated server per match, near its…"
+          },
+          {
+            "name": "edgegap-containerize",
+            "description": "Package any game server (Unreal, Godot, Node, Go, Rust, C++, a Unity build) into a Docker image that runs correctly on…"
+          },
+          {
+            "name": "edgegap-deployments-api",
+            "description": "Write backend code that starts, tracks and stops Edgegap game servers through the HTTP API: POST /v2/deployments with p…"
+          },
+          {
+            "name": "edgegap-eos-voice",
+            "description": "Add in-game voice chat with EOS Voice (Epic Online Services) to an Unreal Engine game that runs on Edgegap dedicated se…"
+          },
+          {
+            "name": "edgegap-fal",
+            "description": "fal.ai + Edgegap: make a browser game built with fal.ai online multiplayer on Edgegap (matchmaker, one authoritative se…"
+          },
+          {
+            "name": "edgegap-fishnet",
+            "description": "FishNet (Fish-Networking) + Edgegap: take a Unity game built on FishNet to dedicated servers and matchmaking, end to en…"
+          },
+          {
+            "name": "edgegap-fusion",
+            "description": "Photon Fusion 2 + Edgegap: run a Unity game built on Photon Fusion as a dedicated server on Edgegap, verified end to en…"
+          },
+          {
+            "name": "edgegap-fusion-simplefps",
+            "description": "Photon''s Simple FPS (Fusion 2) sample + Edgegap: run it as a dedicated server on Edgegap and join through its Party me…"
+          },
+          {
+            "name": "edgegap-godot",
+            "description": "Godot 4 + Edgegap: take a Godot multiplayer game (MultiplayerAPI, @rpc, ENetMultiplayerPeer, WebSocketMultiplayerPeer,…"
+          },
+          {
+            "name": "edgegap-grok",
+            "description": "Grok + Edgegap: make a browser game that Grok (grok.com, xAI) wrote as one HTML file online multiplayer, one authoritat…"
+          },
+          {
+            "name": "edgegap-html5",
+            "description": "HTML5 multiplayer games on Edgegap: a 2D browser game (Phaser, plain canvas 2D, PixiJS, Kaplay) with an authoritative N…"
+          },
+          {
+            "name": "edgegap-launch",
+            "description": "Take an Edgegap-hosted game from \"the test deployment works\" to live players: the launch checklist (token hygiene, app…"
+          },
+          {
+            "name": "edgegap-local-testing",
+            "description": "Prove a game server container behaves on a laptop exactly as it will on Edgegap before spending money: the parity docke…"
+          },
+          {
+            "name": "edgegap-manus",
+            "description": "Manus + Edgegap: take a game built with Manus (manus.im, Manus Game Dev, a Manus web app or its code on GitHub) online…"
+          },
+          {
+            "name": "edgegap-matchmaking",
+            "description": "Design matchmaking for a game hosted on Edgegap, any engine: choose between Edgegap''s hosted matchmaker, your own allo…"
+          },
+          {
+            "name": "edgegap-nakama",
+            "description": "Nakama + Edgegap: keep Nakama for accounts, matchmaking and leaderboards, and run every match on its own Edgegap dedica…"
+          },
+          {
+            "name": "edgegap-ngo",
+            "description": "Netcode for GameObjects (NGO) + Edgegap: take a Unity game built on NGO to dedicated servers and matchmaking, end to en…"
+          },
+          {
+            "name": "edgegap-playfab",
+            "description": "PlayFab + Edgegap: keep PlayFab for players, login and Matchmaking, and run each match on its own Edgegap dedicated ser…"
+          },
+          {
+            "name": "edgegap-purrnet",
+            "description": "PurrNet + Edgegap: take a Unity game built on PurrNet to dedicated servers and matchmaking, end to end. Load this befor…"
+          },
+          {
+            "name": "edgegap-relays",
+            "description": "Edgegap Relays (Smart Relays, Distributed Relay) for host/client games: one player hosts, friends join with a code, and…"
+          },
+          {
+            "name": "edgegap-samples",
+            "description": "Find the right public Edgegap sample project, SDK or build tool to learn from or copy: a game already running on Edgega…"
+          },
+          {
+            "name": "edgegap-server-design",
+            "description": "Design an authoritative dedicated game server that fits per-match hosting on Edgegap: who owns the game state, the depl…"
+          },
+          {
+            "name": "edgegap-supabase",
+            "description": "Supabase + Edgegap: use Supabase as the backend of a multiplayer game (sign-in, player profiles, leaderboards, match hi…"
+          },
+          {
+            "name": "edgegap-threejs",
+            "description": "Three.js / browser game + Edgegap: make a JavaScript web game multiplayer with an authoritative Node.js WebSocket serve…"
+          },
+          {
+            "name": "edgegap-troubleshoot",
+            "description": "Diagnose why a game server on Edgegap will not start, keeps restarting, stops early, or cannot be reached, for any engi…"
+          },
+          {
+            "name": "edgegap-ugs-matchmaker",
+            "description": "Unity Gaming Services (UGS) Matchmaker + Edgegap: keep Unity Matchmaker queues and pools and have each match start its…"
+          },
+          {
+            "name": "edgegap-unity",
+            "description": "Unity + Edgegap: get a Unity multiplayer game online with dedicated servers and matchmaking, end to end. Load this befo…"
+          },
+          {
+            "name": "edgegap-unreal",
+            "description": "Unreal Engine + Edgegap: get an Unreal multiplayer game online with dedicated servers and matchmaking, end to end. Load…"
+          },
+          {
+            "name": "edgegap-vibe-coded",
+            "description": "Make a vibe-coded game online multiplayer on Edgegap: a single-player browser game made with an AI tool (Claude, Cursor…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
