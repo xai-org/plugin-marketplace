@@ -646,6 +646,24 @@
         ]
       }
     },
+    "groundsocial": {
+      "sha": "45876684be86e715f8e0b34a7d9f061f51b05e06",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "groundsocial",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "groundsocial",
+            "description": "Fetch public social and web data as JSON through the Groundsocial API. Use when you need a Reddit thread with its comme…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",

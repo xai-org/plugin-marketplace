@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "groundsocial",
+      "description": "Public social and web data as JSON through Groundsocial's hosted MCP server. Search and read Reddit threads, X posts and profiles, YouTube videos and transcripts, TikTok and Instagram posts, Google results and Hacker News, with 80+ platforms available. Read-only; sign in with OAuth on first connect.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shivanshmehendiratta/groundsocial-mcp.git",
+        "sha": "45876684be86e715f8e0b34a7d9f061f51b05e06"
+      },
+      "homepage": "https://groundsocial.dev",
+      "keywords": ["groundsocial", "groundsocial mcp", "groundsocial api"],
+      "domains": ["groundsocial.dev", "api.groundsocial.dev"]
     }
   ]
 }
