@@ -487,6 +487,24 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "tokenrip",
+      "description": "Connect your assistant to Tokenrip workspaces to save documents and tables, track tasks, share with your team, and hand off work between chats and assistants.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tokenrip/claude-plugin.git",
+        "sha": "d510f84889696506400f77c6c95b6a797c5d2066"
+      },
+      "homepage": "https://tokenrip.com",
+      "keywords": ["tokenrip"],
+      "domains": ["tokenrip.com"],
+      "author": {
+        "name": "Quintel, LLC",
+        "email": "support@tokenrip.com",
+        "url": "https://tokenrip.com"
+      }
     }
   ]
 }
