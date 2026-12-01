@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "keyword-research",
+      "description": "Google search volume, CPC and 12-month trend for keyword lists in any country, plus related keywords and long-tail questions. Runs on Apify under the user's own account, pay per keyword.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aitorsm/keyword-research-skill.git",
+        "sha": "b558b8564693defde42d0e10df8cc53baaf3c0bb",
+        "path": "plugin"
+      },
+      "homepage": "https://github.com/aitorsm/keyword-research-skill",
+      "keywords": ["keyword search volume", "keyword cpc", "long-tail keywords"]
     }
   ]
 }
