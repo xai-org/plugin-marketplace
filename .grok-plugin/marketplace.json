@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "techjobs",
+      "description": "Search open tech jobs in Vietnam on techjobs.vn, score each job description against your CV, track applications, prepare interviews and convert offers Gross to Net. Remote MCP server, no key needed to search; sign in only for your own CV and tracker.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/techjobs-vn/skills.git",
+        "sha": "164f7cb7f47b220970be50ea0e8270cc59c767a2",
+        "path": "plugins/techjobs"
+      },
+      "homepage": "https://techjobs.vn/mcp/setup",
+      "keywords": ["techjobs", "techjobs.vn", "techjobs vietnam"],
+      "domains": ["techjobs.vn"]
     }
   ]
 }
