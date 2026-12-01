@@ -387,8 +387,8 @@
       }
     },
     "expo": {
-      "sha": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
-      "version": "1.17.0",
+      "sha": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+      "version": "1.17.3",
       "components": {
         "mcpServers": [
           {
@@ -493,8 +493,8 @@
       }
     },
     "figma": {
-      "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0",
-      "version": "2.2.239",
+      "sha": "b87e166152958ad0cac17c709db63c7cf0e40e56",
+      "version": "2.2.246",
       "components": {
         "mcpServers": [
           {
@@ -561,7 +561,7 @@
           },
           {
             "name": "figma-use-figjam",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…"
           },
           {
             "name": "figma-use-motion",
@@ -569,7 +569,7 @@
           },
           {
             "name": "figma-use-slides",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
           },
           {
             "name": "figma-weave-workflows",
@@ -972,8 +972,8 @@
       }
     },
     "pstack": {
-      "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
-      "version": "0.15.46",
+      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
+      "version": "0.15.50",
       "components": {
         "agents": [
           {
@@ -1175,16 +1175,16 @@
             "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the u…"
           },
           {
+            "name": "reframe",
+            "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same pro…"
+          },
+          {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
           },
           {
             "name": "sharpen",
             "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-          },
-          {
-            "name": "show-me-your-work",
-            "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, e…"
           }
         ]
       }
@@ -1202,8 +1202,8 @@
       }
     },
     "railway": {
-      "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
-      "version": "1.7.1",
+      "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
+      "version": "1.8.0",
       "components": {
         "hooks": [
           {
@@ -1220,7 +1220,7 @@
         "skills": [
           {
             "name": "use-railway",
-            "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, datab…"
+            "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
           }
         ]
       }
