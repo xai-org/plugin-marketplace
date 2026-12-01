@@ -487,6 +487,24 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "socialmediascraper-request-planner",
+      "description": "Plan a SocialMediaScraper request with offline discovery, schema inspection and preview; no paid data retrieval. Requires the separately configured local MCP adapter.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aistudio12/socialmediascraper-request-planner-plugin.git",
+        "sha": "2b0c29709448a284a2b9f8ba7a384b6439c735a4"
+      },
+      "homepage": "https://socialmediascraper.org/",
+      "keywords": [
+        "socialmediascraper",
+        "socialmediascraper request planner"
+      ],
+      "domains": [
+        "socialmediascraper.org"
+      ]
     }
   ]
 }
