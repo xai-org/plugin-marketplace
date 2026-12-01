@@ -487,6 +487,20 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "freckle",
+      "description": "Freckle lead enrichment through Freckle's hosted MCP server. Build company and people lists, fill work emails, phone numbers and company details, run Workflows, import HubSpot and Salesforce records, monitor Signals and sync LinkedIn, Meta and Google Ads audiences.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/freckle-io/agent-plugins-mcp.git",
+        "sha": "8bdeac91ae0060ba0c458cc97f9b848610b1a0a6",
+        "path": "freckle-mcp"
+      },
+      "homepage": "https://freckle.io",
+      "keywords": ["freckle", "freckle.io", "freckle workbook", "freckle workflow", "freckle signals", "freckle enrichment"],
+      "domains": ["freckle.io"]
     }
   ]
 }
