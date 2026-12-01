@@ -487,6 +487,19 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "kanonik",
+      "description": "Security compliance software for your AI. Kanonik makes your AI a compliance expert for policies, controls, risks, vendors, evidence and security questionnaires, and checks every draft before you see it. A named person approves each draft before it goes on a Record anyone can verify offline. SOC 2, ISO/IEC 27001, HIPAA, GDPR, NIST CSF 2.0 and 12 more frameworks.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Kanonik-LLC/kanonik-plugin.git",
+        "sha": "f6fcd266ad4e4c351ad7e6016454006ee09dda6a"
+      },
+      "homepage": "https://kanonik.ai",
+      "keywords": ["kanonik", "kanonik compliance", "kanonik record", "kanonik audit package"],
+      "domains": ["kanonik.ai"]
     }
   ]
 }
