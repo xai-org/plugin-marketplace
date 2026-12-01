@@ -1272,6 +1272,77 @@
         ]
       }
     },
+    "statica": {
+      "sha": "6806ac3bfccea0354118d8e250e38e2813ab4bab",
+      "version": "0.1.1",
+      "components": {
+        "hooks": [
+          {
+            "name": "Stop"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "statica-mcp",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analyze-off",
+            "description": "Turns off automatic analysis."
+          },
+          {
+            "name": "analyze-on",
+            "description": "Turns automatic analysis back on."
+          },
+          {
+            "name": "metric",
+            "description": "Turns individual code metrics on or off for measurement."
+          },
+          {
+            "name": "pre-analyze",
+            "description": "Analyzes only the changed sources with STATIC and shows a summary of the results."
+          },
+          {
+            "name": "report",
+            "description": "Generates a new report and downloads it."
+          },
+          {
+            "name": "report-generator",
+            "description": "Sets whether a report is generated automatically when an analysis finishes."
+          },
+          {
+            "name": "ruleset",
+            "description": "Changes the ruleset applied to the project and the language used to display rules."
+          },
+          {
+            "name": "scope",
+            "description": "Permanently excludes files, directories, or build modules from analysis."
+          },
+          {
+            "name": "statica-analyze-bootstrap",
+            "description": "Read this when pre-analyze returns `code: NEEDS_BOOTSTRAP`, when `reason: BOOTSTRAP_IN_PROGRESS` says the bootstrap has…"
+          },
+          {
+            "name": "statica-analyze-overview",
+            "description": "Read this before working on STATIC static analysis. Use it when you are about to use this plugin''s commands such as /s…"
+          },
+          {
+            "name": "statica-toolchain-recovery",
+            "description": "When asked for a STATIC C/C++ recovery or when an analysis error is found, verifies parser.conf recovery candidates wit…"
+          },
+          {
+            "name": "status",
+            "description": "Shows this project''s STATIC status at a glance."
+          },
+          {
+            "name": "upload",
+            "description": "Analyzes the whole project and uploads it to the STATIC server."
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
       "version": "0.13.5",
