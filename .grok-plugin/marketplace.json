@@ -487,6 +487,18 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "voucher-magpie",
+      "description": "Voucher Magpie discount codes and deals (hosted MCP server + skill). Live, checked codes and deals from 23,000+ shops in the UK, the USA and 40 more countries, each with its terms and end date; 50% of the commission can go to a charity, club or school the user picks. No account or API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/voucher-magpie"
+      },
+      "homepage": "https://vouchermagpie.co.uk/ai-assistant",
+      "keywords": ["voucher magpie", "vouchermagpie", "promo magpie", "promomagpie", "voucher magpie codes"],
+      "domains": ["vouchermagpie.co.uk", "mcp.vouchermagpie.co.uk", "promomagpie.com", "mcp.promomagpie.com"]
     }
   ]
 }
