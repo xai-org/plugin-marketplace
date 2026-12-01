@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "atlas-legal": {
+      "sha": "b7aece9bd648506dbe920f3a4373cbf0321bae15",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "atlas",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "atlas-legal-practice",
+            "description": "European law firm practice governance connector for ATLAS Legal (atlas-legal.lu): litigation readiness, procedural dead…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
@@ -71,6 +89,24 @@
           {
             "name": "base44-troubleshooter",
             "description": "Troubleshoot production issues using backend function logs. Use when investigating app errors, debugging function calls…"
+          }
+        ]
+      }
+    },
+    "baticontrol-engineering": {
+      "sha": "565236821573e810e12280d18b34ed6d3a8bb7ed",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "baticontrol",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "baticontrol-construction-engineering",
+            "description": "Construction engineering, quantity surveying, and site compliance connector for BatiControl (mcp.crh.fr): DPGF quote &…"
           }
         ]
       }
@@ -246,6 +282,24 @@
           {
             "name": "clerk-webhooks",
             "description": "Clerk webhooks for real-time events and data syncing. Verify with verifyWebhook"
+          }
+        ]
+      }
+    },
+    "clinichall": {
+      "sha": "041337108ac48fe7b29ef838015a1669e01e46ff",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "clinichall",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "clinichall-longevity-research",
+            "description": "Scientific longevity and exercise physiology evidence connector for ClinicHall (clinichall.com): LOINC biomarker benchm…"
           }
         ]
       }
@@ -646,6 +700,24 @@
         ]
       }
     },
+    "harlington-formations": {
+      "sha": "9932b53079a5917e9804916471decdbef5956b24",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "formations",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "harlington-accredited-education",
+            "description": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
@@ -684,6 +756,24 @@
           {
             "name": "hcti-website-recordings",
             "description": "Record scrolling website walkthroughs and visually review public pages with HCTI video recordings and screenshots. Use…"
+          }
+        ]
+      }
+    },
+    "korpus-legal": {
+      "sha": "cb89f3b3f5018251128bd89afed904c133e98c64",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "korpus",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "korpus-legal-research",
+            "description": "European and Francophone legal, tax, case law, and Akoma Ntoso 3.0 / ELI statutory certification (FR, EU, LU, MC, AD) w…"
           }
         ]
       }
@@ -912,6 +1002,24 @@
           {
             "name": "omneky",
             "description": "http"
+          }
+        ]
+      }
+    },
+    "orion-finance": {
+      "sha": "a174fbb1e04e8754980cf6b43a94b53842987857",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "orion",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "orion-wealth-engineering",
+            "description": "Deterministic B2A wealth engineering, corporate holding & trust (fiducie) governance, tax simulations, and sealed GED a…"
           }
         ]
       }
@@ -1204,6 +1312,24 @@
           {
             "name": "use-railway",
             "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
+          }
+        ]
+      }
+    },
+    "reaper-corporate-registry": {
+      "sha": "0224b9b8c0e0a9529472464854f792b87e701ade",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "reaper",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "reaper-corporate-formalities",
+            "description": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero…"
           }
         ]
       }
@@ -1812,6 +1938,24 @@
           {
             "name": "videogen",
             "description": "Create, edit, caption, and export videos or generate media through the VideoGen MCP connector when the user asks to use…"
+          }
+        ]
+      }
+    },
+    "vigil-compliance": {
+      "sha": "05a3144d22e50c5cba1494933f66d65cec6d4fd3",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vigil",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vigil-eu-compliance",
+            "description": "European regulatory compliance engine for Vigil Compliance (vigil-compliance.com): EU AI Act Annex III classification,…"
           }
         ]
       }
