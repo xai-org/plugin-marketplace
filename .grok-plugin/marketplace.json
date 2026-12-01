@@ -487,6 +487,187 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "webz-io",
+      "description": "Webz.io Dark Web exposure monitoring and threat intelligence answers, and Open Web search of news, blogs and forums, with your Webz.io account.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io", "webz mcp"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-breaches",
+      "description": "Exposure monitoring for your domains in data breaches and infostealer logs. With your Webz.io account.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-breaches"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io breaches", "webz breaches"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-cookies",
+      "description": "Session cookies of your domains stolen by infostealer malware, so the sessions can be revoked. With your Webz.io account.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-cookies"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io cookies", "webz cookies"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-nhi",
+      "description": "API keys, tokens and other machine secrets of your domains stolen by infostealer malware, so they can be rotated. With your Webz.io account.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-nhi"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io nhi", "webz nhi"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-dark-web-answers",
+      "description": "A direct answer to a threat intelligence question, with citations from dark web content. With your Webz.io account.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-dark-web-answers"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io dark web", "webz dark web answers"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-news",
+      "description": "Search news articles from around the world. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-news"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io news", "webz news"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-blogs",
+      "description": "Search blog posts. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-blogs"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io blogs", "webz blogs"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-forums",
+      "description": "Search forum and discussion posts. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-forums"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io forums", "webz forums"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-news-segmentation",
+      "description": "Count and compare news mentions by person, organization and other fields. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-news-segmentation"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io news segmentation", "webz news segmentation"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-blogs-segmentation",
+      "description": "Count blog coverage by source, author, organization and other fields. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-blogs-segmentation"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io blogs segmentation", "webz blogs segmentation"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-forums-segmentation",
+      "description": "Count forum activity by forum, board, author and other fields. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-forums-segmentation"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io forums segmentation", "webz forums segmentation"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-news-answers",
+      "description": "A written answer to one free-text question, cited from news. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-news-answers"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io news answers", "webz news answers"],
+      "domains": ["webz.io", "mcp.webz.io"]
+    },
+    {
+      "name": "webz-io-news-search",
+      "description": "Search global news in natural language. With your Webz.io account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Webhose/webz-mcp-plugin.git",
+        "sha": "dca06e9d25d0e678d482759758e6c8865e9d6315",
+        "path": "plugins/webz-io-news-search"
+      },
+      "homepage": "https://mcp.webz.io",
+      "keywords": ["webz.io news search", "webz news search"],
+      "domains": ["webz.io", "mcp.webz.io"]
     }
   ]
 }
