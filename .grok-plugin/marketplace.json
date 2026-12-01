@@ -487,6 +487,25 @@
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "easygerber",
+      "description": "AI PCB design, layout, and routing",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EasyGerber/easygerber-agent-plugin.git",
+        "sha": "dd9228941986f1fe8d16b514845b8bf99071ca2d",
+        "path": "claude"
+      },
+      "homepage": "https://easygerber.com/agents",
+      "keywords": [
+        "easygerber"
+      ],
+      "domains": [
+        "easygerber.com",
+        "www.easygerber.com"
+      ]
     }
   ]
 }
