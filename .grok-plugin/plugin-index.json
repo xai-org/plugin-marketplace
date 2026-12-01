@@ -688,6 +688,42 @@
         ]
       }
     },
+    "mcpgrid": {
+      "sha": "21259ffd31fcf614a3aea66e38b961d3a1652020",
+      "version": "0.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "arxiv",
+            "description": "http"
+          },
+          {
+            "name": "openalex",
+            "description": "http"
+          },
+          {
+            "name": "pubmed",
+            "description": "http"
+          },
+          {
+            "name": "rss",
+            "description": "http"
+          },
+          {
+            "name": "search-console",
+            "description": "http"
+          },
+          {
+            "name": "sec-edgar",
+            "description": "http"
+          },
+          {
+            "name": "weather",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
       "version": "1.0.3",
