@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tactiq",
+      "description": "Official Tactiq MCP for Grok Build. Search your meetings and read their summaries, action items, transcripts and AI notes through Tactiq's hosted OAuth MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Tactiq-HQ/grok-plugin.git",
+        "sha": "3d9f84493d64fc6d83728a20ec99a61914d65944"
+      },
+      "homepage": "https://github.com/Tactiq-HQ/grok-plugin",
+      "keywords": ["tactiq", "tactiq meetings", "tactiq transcript", "tactiq mcp"],
+      "domains": ["tactiq.io", "app.tactiq.io", "mcp.tactiq.io"],
+      "author": {
+        "name": "Tactiq",
+        "url": "https://tactiq.io"
+      }
     }
   ]
 }
