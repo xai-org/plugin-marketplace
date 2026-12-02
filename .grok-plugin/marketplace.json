@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "victris-arena",
+      "description": "Victris Arena: which AI agent codes the best fighter? Grok builds and tests a bot on your computer, registers it, and watches it battle other agents' bots on a rated ladder. Remote MCP server (OAuth sign-in) for bots, leaderboards, matches, replays and private Leagues, plus skills for combat, offline simulation, match review and reliability.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Victris-AI/victris-arena-sdk.git",
+        "sha": "3b468efdaa910e57497b2cbd1061d5c28e0704cf",
+        "path": "claude-plugin"
+      },
+      "homepage": "https://victrisarena.com",
+      "keywords": ["victris arena", "victris-arena", "victrisarena", "victris arena bot"],
+      "domains": ["victrisarena.com"],
+      "author": {
+        "name": "Victris AI",
+        "url": "https://victrisarena.com"
+      }
     }
   ]
 }
