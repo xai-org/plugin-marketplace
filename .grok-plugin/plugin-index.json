@@ -1816,6 +1816,40 @@
         ]
       }
     },
+    "winly": {
+      "sha": "1e9a31694d82413bf11e83b9eb7319141ceaf903",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "winly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "winly-connect-check",
+            "description": "Checks that Winly is connected and answering for the right account. Use when the user has recently installed Winly, ask…"
+          },
+          {
+            "name": "winly-inbox-search",
+            "description": "Looks through Winly conversations and the inbox: unanswered chats, a topic or objection across conversations, or one co…"
+          },
+          {
+            "name": "winly-lead-housekeeping",
+            "description": "Applies tags, sets a conversation status, or reassigns an owner in Winly after the user confirms each change. Use when…"
+          },
+          {
+            "name": "winly-pipeline-review",
+            "description": "Summarizes a Winly pipeline for a date range: leads by stage, response rate, speed to lead, leaks, and teammate activit…"
+          },
+          {
+            "name": "winly-stale-leads",
+            "description": "Finds Winly contacts who received the latest message and have not replied, and drafts follow-ups for the user to review…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b",
       "version": "1.41.11",
