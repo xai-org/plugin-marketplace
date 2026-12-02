@@ -405,8 +405,8 @@
       }
     },
     "expo": {
-      "sha": "c5e536273b6b4a7a3ad5dd9d74b6098c15138b21",
-      "version": "1.16.0",
+      "sha": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+      "version": "1.17.3",
       "components": {
         "mcpServers": [
           {
@@ -425,7 +425,7 @@
           },
           {
             "name": "eas-observe",
-            "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, mar…"
+            "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInt…"
           },
           {
             "name": "eas-simulator",
@@ -511,8 +511,8 @@
       }
     },
     "figma": {
-      "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0",
-      "version": "2.2.239",
+      "sha": "b87e166152958ad0cac17c709db63c7cf0e40e56",
+      "version": "2.2.246",
       "components": {
         "mcpServers": [
           {
@@ -579,7 +579,7 @@
           },
           {
             "name": "figma-use-figjam",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…"
           },
           {
             "name": "figma-use-motion",
@@ -587,7 +587,7 @@
           },
           {
             "name": "figma-use-slides",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
           },
           {
             "name": "figma-weave-workflows",
@@ -707,8 +707,8 @@
       }
     },
     "modern-web-guidance": {
-      "sha": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "version": "1.0.2",
+      "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "version": "1.0.3",
       "components": {
         "skills": [
           {
@@ -973,8 +973,8 @@
       }
     },
     "pstack": {
-      "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
-      "version": "0.15.46",
+      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
+      "version": "0.15.50",
       "components": {
         "agents": [
           {
@@ -1176,16 +1176,16 @@
             "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the u…"
           },
           {
+            "name": "reframe",
+            "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same pro…"
+          },
+          {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
           },
           {
             "name": "sharpen",
             "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-          },
-          {
-            "name": "show-me-your-work",
-            "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, e…"
           }
         ]
       }
@@ -1203,8 +1203,8 @@
       }
     },
     "railway": {
-      "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
-      "version": "1.7.1",
+      "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
+      "version": "1.8.0",
       "components": {
         "hooks": [
           {
@@ -1221,7 +1221,7 @@
         "skills": [
           {
             "name": "use-railway",
-            "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, datab…"
+            "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
           }
         ]
       }
@@ -1460,6 +1460,48 @@
         ]
       }
     },
+    "tableau": {
+      "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "Tableau",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tableau-about",
+            "description": "Explain what the Tableau plugin is for and how it helps users work with existing or new Tableau content. Use when someo…"
+          },
+          {
+            "name": "tableau-content-viewer",
+            "description": "Show, open, or render an existing Tableau view, dashboard, or workbook as a link plus a static image (get-view-image),…"
+          },
+          {
+            "name": "tableau-dashboard-advisor",
+            "description": "Advise users on how to design and build effective Tableau dashboards from business questions, audience needs, and an av…"
+          },
+          {
+            "name": "tableau-data-app-authoring",
+            "description": "Build and publish a Tableau data app, a custom viz-extension web app that queries a published datasource live, or a dat…"
+          },
+          {
+            "name": "tableau-data-quality-sentinel",
+            "description": "Profile published Tableau datasource metadata for schema hygiene, field naming, likely type or role mismatches, calcula…"
+          },
+          {
+            "name": "tableau-viz-critique",
+            "description": "Review and score Tableau dashboards or views from a render plus available Tableau metadata, using an evidence-based sev…"
+          },
+          {
+            "name": "tableau-workbook-authoring",
+            "description": "Create, edit, copy, or republish a Tableau workbook by editing TWB XML and publishing it through Tableau MCP. Requires…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "ec39437f3b4abe9b3ae52604f2c95cb852927ce6",
       "version": "2.4.2",
@@ -1553,8 +1595,8 @@
       }
     },
     "vercel": {
-      "sha": "5e43a50cf5d4d10a02f1c20aaf634a202d3d0753",
-      "version": "0.57.0",
+      "sha": "49939fcb8bf48f36c1228c46e4ed8131451cd2f5",
+      "version": "0.57.2",
       "components": {
         "agents": [
           {
