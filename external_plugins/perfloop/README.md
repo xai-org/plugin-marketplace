@@ -1,7 +1,7 @@
 # Perfloop plugin for Grok Build
 
-Perfloop finds performance problems, bugs and security flaws in your code.
-Each change comes with proof: a measurement or a tested assertion.
+Perfloop is always-on, self-improving software: deep performance and bug
+fixes, plus security fixes where enabled, each one proven.
 
 This plugin connects Grok Build to the Perfloop MCP server at
 `https://app.perfloop.ai/mcp`. With it, Grok can submit a branch or a pull
