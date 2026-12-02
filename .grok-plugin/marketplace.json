@@ -489,13 +489,31 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "tableau",
+      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tableau/tableau-plugin.git",
+        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+        "path": "plugins/tableau"
+      },
+      "homepage": "https://github.com/tableau/tableau-plugin",
+      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
+      "domains": ["tableau.com", "online.tableau.com"],
+      "author": {
+        "name": "Salesforce, Inc.",
+        "url": "https://www.tableau.com"
+      }
+    },
+    {
       "name": "socialforge",
       "description": "Open-source social media production: a monthly content calendar in, on-brand copy, images, carousels and video out, with every paid generation quoted before it runs, human approval at every creative stage, sourced per-platform limits and a delivery audit. 21 skills, 5 agents; no hooks, and no MCP server connects by default.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/indranilbanerjee/socialforge.git",
-        "sha": "c6349d0696af347be75836bb2fe7d03e1812bbec"
+        "sha": "a4d5a82fe1fa56f969be2bb48630b572f87131f9"
       },
       "homepage": "https://github.com/indranilbanerjee/socialforge",
       "keywords": ["socialforge", "social forge"]
