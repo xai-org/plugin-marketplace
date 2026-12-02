@@ -341,13 +341,13 @@
       }
     },
     "costory": {
-      "sha": "69e60af88e17f942c7932fb608701f626771446d",
-      "version": "0.12.11",
+      "sha": "2189aabf157479232fa27b93c41b4a574fadb19c",
+      "version": "0.13.0",
       "components": {
         "mcpServers": [
           {
             "name": "costory",
-            "description": "http"
+            "description": "streamable-http"
           }
         ],
         "skills": [
@@ -374,6 +374,14 @@
           {
             "name": "reports",
             "description": "Use when creating, previewing, updating, scheduling, or exploring Costory reports. Route by intent: scheduled Slack/Tea…"
+          },
+          {
+            "name": "scout-explanation",
+            "description": "Scout explanation skill. Use when writing the follow-up that explains a frozen Costory report or alert. Call get_skill…"
+          },
+          {
+            "name": "scout-explanation-critique",
+            "description": "Scout explanation review. Use when reviewing a draft follow-up under a frozen Costory report or alert. Tool-free check…"
           },
           {
             "name": "virtual-dimensions",
