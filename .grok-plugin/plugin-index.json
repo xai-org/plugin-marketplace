@@ -110,6 +110,24 @@
         ]
       }
     },
+    "chime-scheduler": {
+      "sha": "e8ccd9c5b3dc7d4cbf857d676ffe3e4237dcc734",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "chime-scheduler",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "chime-scheduler",
+            "description": "Schedule, publish, list, edit or cancel social media posts on the user's own profiles and channels with Chime Scheduler…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "8dd516e3de26ee159a51dae2f3ed58db92ced72a",
       "version": "1.14.0",
