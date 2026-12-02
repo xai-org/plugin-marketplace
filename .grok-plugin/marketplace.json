@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "odin",
+      "description": "Odin SPV and fund administration (hosted MCP server). See where every deal and syndicate stands, follow investors from invitation through KYC, signing and payment, draft and send investor invitations and messages, and manage invite links. Sign in with your Odin account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/odin"
+      },
+      "homepage": "https://www.joinodin.com",
+      "keywords": ["joinodin", "odin spv", "odin syndicate", "odin fund administration", "odin mcp"],
+      "domains": ["joinodin.com", "app.joinodin.com", "api.joinodin.com"],
+      "author": {
+        "name": "Odin",
+        "url": "https://www.joinodin.com"
+      }
     }
   ]
 }
