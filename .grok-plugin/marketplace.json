@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tabularia",
+      "description": "Official Tabularia integration. Read and revise your novel, nonfiction book, article, or screenplay in Tabularia, the writing studio: developmental reads, continuity checks, line edits, synopses, and script coverage through the hosted Tabularia MCP server, with changes in drafts you review and merge when you choose.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/allenmackley/tabularia-grok-plugin.git",
+        "sha": "3f11d976a4768cf374becd15808470d0c89e883b"
+      },
+      "homepage": "https://tabularia.app",
+      "keywords": ["tabularia", "tabularia manuscript", "tabularia book", "tabularia draft", "tabularia studio", "tabularia mcp"],
+      "domains": ["tabularia.app", "mcp.tabularia.app"],
+      "author": {
+        "name": "Mackley Studios",
+        "url": "https://tabularia.app"
+      }
     }
   ]
 }
