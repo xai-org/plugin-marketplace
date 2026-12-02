@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fieldform-sports",
+      "description": "Read Fieldform schedules, confirmed final scores, available match context and pregame estimates in English and Spanish.",
+      "category": "utilities",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/infocubatv/fieldform-sports.git",
+        "sha": "17ffeac2fefcceb0d98b518b3f1b8b8129c04c76"
+      },
+      "homepage": "https://fieldform.top/",
+      "keywords": [
+        "fieldform",
+        "fieldform sports"
+      ],
+      "domains": [
+        "fieldform.top"
+      ]
     }
   ]
 }
