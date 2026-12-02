@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "computesdk",
+      "description": "ComputeSDK hosted MCP server and skills. Create cloud sandboxes across providers, run commands, manage files and processes, preview exposed ports, dispatch and inspect ComputeSDK Actions CI runs, check provider key status, and read benchmark results. Sign in with your ComputeSDK account; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/computesdk/computesdk.git",
+        "sha": "8577efd407a6627fbfa5bcc8078d2f4f3a98e46c",
+        "path": "plugins/computesdk-router"
+      },
+      "homepage": "https://www.computesdk.com",
+      "keywords": ["computesdk", "computesdk sandbox", "computesdk actions", "computesdk mcp"],
+      "domains": ["computesdk.com", "platform.computesdk.com"]
     }
   ]
 }
