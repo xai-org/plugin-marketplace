@@ -1522,6 +1522,60 @@
         ]
       }
     },
+    "termalin": {
+      "sha": "b5b6098706973b7eabd947f50e072384fed561a0",
+      "version": "1.3.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "termalin",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "backups",
+            "description": "Check, set up and run encrypted backups of the user's servers through Termalin — folders and Postgres/MySQL databases,…"
+          },
+          {
+            "name": "database-access",
+            "description": "Explore and query databases on the user's servers (Postgres, MySQL/MariaDB, Redis, MongoDB, SQLite) through Termalin wi…"
+          },
+          {
+            "name": "deploy-check",
+            "description": "Verify a server after a deployment, update or restart — services up, ports listening, logs clean, site answering, certi…"
+          },
+          {
+            "name": "incident-triage",
+            "description": "Work through a server alert or outage step by step — disk full, high load, service down, OOM, certificate expiring, ser…"
+          },
+          {
+            "name": "internal-sites",
+            "description": "Open a web app that runs only inside a server — Grafana, Portainer, an admin panel, a dev server on localhost:3000, a r…"
+          },
+          {
+            "name": "remote-desktop",
+            "description": "Work on the user's Windows (RDP) or Linux and Mac (VNC) desktops through Termalin — look at the screen, click, type and…"
+          },
+          {
+            "name": "run-commands",
+            "description": "Run shell commands and edit files on the user's servers through Termalin safely. Use whenever a task needs ssh_exec, ss…"
+          },
+          {
+            "name": "security-updates",
+            "description": "Find and install pending updates and fix known vulnerabilities (CVEs) on the user's servers through Termalin. Use when…"
+          },
+          {
+            "name": "server-health",
+            "description": "Answer \"how are my servers doing\", \"is everything up\", \"anything wrong with prod\" from Termalin's monitoring data. Use…"
+          },
+          {
+            "name": "server-setup",
+            "description": "Set up a fresh Linux server or VPS through Termalin — updates, a sudo user, SSH settings, firewall, swap, time zone, Do…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
