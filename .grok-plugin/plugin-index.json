@@ -1522,6 +1522,56 @@
         ]
       }
     },
+    "timesheet": {
+      "sha": "19035dc12db3be54a9efaae7a08f0405311edcc0",
+      "version": "1.6.3",
+      "components": {
+        "agents": [
+          {
+            "name": "reporter",
+            "description": "Builds a time report from Timesheet for a period, such as last week or last month, with hours by project and client, bi…"
+          },
+          {
+            "name": "reviewer",
+            "description": "Checks Timesheet entries for a period for problems, such as workdays without entries, overlapping entries, missing desc…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "log",
+            "description": "Add a finished time entry to Timesheet"
+          },
+          {
+            "name": "start",
+            "description": "Start the Timesheet timer for a project"
+          },
+          {
+            "name": "status",
+            "description": "Show the Timesheet timer and today's hours"
+          },
+          {
+            "name": "stop",
+            "description": "Stop the running Timesheet timer and save the entry"
+          },
+          {
+            "name": "week",
+            "description": "Show this week's hours in Timesheet by project"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "timesheet",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "timesheet",
+            "description": "Track time and manage projects, tasks, absences, contracts, expenses, todos, and team data in timesheet.io, with the Ti…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
