@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "adanos": {
+      "sha": "738ed8d77f34a6c31cbbaade8588f21304520a16",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "adanos",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adanos",
+            "description": "Answer questions about how stocks and ETFs are discussed on Reddit, X, News and Polymarket with the Adanos MCP tools. U…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
