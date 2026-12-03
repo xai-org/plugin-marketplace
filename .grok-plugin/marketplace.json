@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "algomo",
+      "description": "Set up and run Algomo's AI customer service and sales agent from Grok Build. Sign in with your Algomo account, then configure the agent's knowledge, greetings, workflows, integrations and website messenger. You can also test replies and publish changes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/algomo/mcp.git",
+        "sha": "bb7d93c41a9f27e8ce4d0b496f5e1230b4afd2c3"
+      },
+      "homepage": "https://www.algomo.com/docs/mcp/connect",
+      "keywords": ["algomo", "algomo agent"],
+      "domains": ["algomo.com"],
+      "author": {
+        "name": "Algomo",
+        "url": "https://www.algomo.com"
+      }
     }
   ]
 }
