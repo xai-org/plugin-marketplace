@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "ace": {
+      "sha": "ee9ed11b76c28739f2fe28a06e01d9e8865b92a8",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ace",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ace",
+            "description": "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, al…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
