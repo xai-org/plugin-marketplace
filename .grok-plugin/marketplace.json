@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/vercel/vercel-plugin.git",
-        "sha": "8b2c4a6491fd388f63f5ec84e8a9e78def592e4f"
+        "sha": "cd52717804e50083ab9060d63ae1cb09312f6d9d"
       },
       "homepage": "https://github.com/vercel/vercel-plugin",
       "keywords": ["vercel", "vercel deploy", "deploy to vercel"],
@@ -25,7 +25,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/getsentry/plugin-grok.git",
-        "sha": "3b4ec482aa94a964b210d004c817bdce15cda8f7"
+        "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d"
       },
       "homepage": "https://github.com/getsentry/sentry-for-ai",
       "keywords": ["sentry"],
@@ -38,7 +38,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-        "sha": "8dd516e3de26ee159a51dae2f3ed58db92ced72a"
+        "sha": "7f09037d5878efae23335bea813661ca95cb210e"
       },
       "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "keywords": ["chrome devtools", "chrome-devtools", "devtools mcp"]
@@ -141,7 +141,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/wix/skills.git",
-        "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b"
+        "sha": "bd19f147ec20c916d39814e9349cd705b61ef818"
       },
       "homepage": "https://dev.wix.com/docs/api-reference/articles/ai-tools/about-wix-skills",
       "keywords": ["wix", "wix cli", "wix mcp", "wix apps", "wix headless"],
@@ -180,7 +180,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/figma/mcp-server-guide.git",
-        "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0"
+        "sha": "b87e166152958ad0cac17c709db63c7cf0e40e56"
       },
       "homepage": "https://github.com/figma/mcp-server-guide",
       "keywords": ["figma", "figma mcp"],
@@ -232,7 +232,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/railwayapp/railway-skills.git",
-        "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
+        "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
         "path": "plugins/railway"
       },
       "homepage": "https://github.com/railwayapp/railway-skills",
@@ -246,7 +246,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/stripe/ai.git",
-        "sha": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
+        "sha": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
         "path": "providers/grok/plugin"
       },
       "homepage": "https://github.com/stripe/ai",
@@ -287,7 +287,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cursor/plugins.git",
-        "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
+        "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
         "path": "pstack"
       },
       "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
@@ -352,7 +352,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
-        "sha": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f"
+        "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6"
       },
       "homepage": "https://github.com/GoogleChrome/modern-web-guidance",
       "keywords": ["modern web", "web best practices", "web guidance"]
@@ -481,12 +481,30 @@
       "source": {
         "source": "url",
         "url": "https://github.com/expo/skills.git",
-        "sha": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+        "sha": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
         "path": "plugins/expo"
       },
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "tableau",
+      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tableau/tableau-plugin.git",
+        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+        "path": "plugins/tableau"
+      },
+      "homepage": "https://github.com/tableau/tableau-plugin",
+      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
+      "domains": ["tableau.com", "online.tableau.com"],
+      "author": {
+        "name": "Salesforce, Inc.",
+        "url": "https://www.tableau.com"
+      }
     },
     {
       "name": "osmo-ai-receptionist",
