@@ -1272,6 +1272,52 @@
         ]
       }
     },
+    "stealads": {
+      "sha": "194a4bb3818b18930e5e073265b1b79a2a4e1b12",
+      "version": "1.3.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "stealads",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adapting-a-proven-ad",
+            "description": "Turns a long-running Meta ad found in StealAds into a new ad for the user's own brand by adapting its structure, hook a…"
+          },
+          {
+            "name": "checking-new-rival-ads",
+            "description": "Reads the new ads your tracked competitors started running in StealAds, over the last week or since a date you give, an…"
+          },
+          {
+            "name": "finding-long-running-ads-in-a-category",
+            "description": "Pulls a sample of long-running Meta (Facebook and Instagram) ads in a product category or niche using StealAds and read…"
+          },
+          {
+            "name": "finding-longest-running-ads",
+            "description": "Finds the Meta (Facebook and Instagram) ads that have run the longest for a specific brand (or, with a run-time floor,…"
+          },
+          {
+            "name": "reading-a-brands-playbook",
+            "description": "Reads one competitor's Playbook in StealAds: which ad formats and opening lines they keep running, which they tested an…"
+          },
+          {
+            "name": "reading-what-a-category-keeps-and-drops",
+            "description": "Builds a category read from public ads in StealAds: which ad formats and opening lines brands in a category keep runnin…"
+          },
+          {
+            "name": "researching-competitor-ads",
+            "description": "Finds and analyzes the ads a competitor or brand is running on Meta (Facebook and Instagram) using StealAds. Shows whic…"
+          },
+          {
+            "name": "running-my-monday-drop",
+            "description": "Reads the user's weekly StealAds drop, the small set of fresh ad concepts Autopilot builds each week from their rivals,…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "01bd54e0b118857b88bc6815c636f9e2198d3a06",
       "version": "0.13.10",
