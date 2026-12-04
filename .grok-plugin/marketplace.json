@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "firedrill",
-      "description": "Firedrill is a free simulation platform for AI agents. Coding agents can prepare scenarios, manage synthetic dependencies, and inspect saved evidence on the user's behalf through remote MCP. Actual agent execution uses a separately authorized customer-owned runner.",
+      "description": "Simulation platform for AI agents. Run the agent you are building in a simulated world of apps, data and people, and see what it did, what went wrong and why. Grok sets up and runs simulations through Firedrill's remote MCP server; your agent keeps running on your machine.",
       "category": "development",
       "source": {
         "source": "url",
@@ -15,7 +15,7 @@
         "sha": "90ebadd8353b2edf58003993b15ef2c49e053792"
       },
       "homepage": "https://firedrill.run/agents",
-      "keywords": ["firedrill", "firedrill simulations", "firedrill reports"],
+      "keywords": ["firedrill", "ai agent simulation", "agent testing", "simulation environment"],
       "domains": ["firedrill.run", "mcp.firedrill.run", "docs.firedrill.run"],
       "version": "1.0.0",
       "author": { "name": "Firedrill" }
