@@ -340,6 +340,36 @@
         ]
       }
     },
+    "context-dev": {
+      "sha": "9d35228706f10cd79a021668b1fc467b88654501",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "context",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "context-dev",
+            "description": "Use Context.dev for document parsing, brand data, website monitoring, and the user's Context.dev account. Use when the…"
+          },
+          {
+            "name": "context-leads",
+            "description": "Find and enrich companies and people with Context.dev for lead generation, prospect lists, and account research. Use wh…"
+          },
+          {
+            "name": "context-scrape",
+            "description": "Read web pages with Context.dev as clean Markdown, structured JSON, or a screenshot, and map or crawl websites. Use whe…"
+          },
+          {
+            "name": "context-search",
+            "description": "Search the live web, news, or research papers with Context.dev and answer with cited sources. Use whenever the user ask…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
