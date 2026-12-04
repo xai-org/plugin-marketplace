@@ -1564,6 +1564,28 @@
         ]
       }
     },
+    "transcribe-so": {
+      "sha": "ea8ac20c75bd992f46cb928aa89f884377b43d93",
+      "version": "1.9.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "transcribe-so",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-transcript",
+            "description": "Retrieve a finished transcription from transcribe.so: chapters, sections, cited Q&A, speaker-labelled timestamped segme…"
+          },
+          {
+            "name": "transcribe-audio",
+            "description": "Transcribe audio or video from a YouTube URL, platform URL (Apple Podcasts, SoundCloud, Vimeo, Twitch, Loom, public Tik…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
       "version": "0.1.10-beta",
