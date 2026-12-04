@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "airops": {
+      "sha": "4d7ef52617828d5af960a6a0f84e5af572c09bdd",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "airops",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
