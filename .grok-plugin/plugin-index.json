@@ -1565,8 +1565,8 @@
       }
     },
     "transcribe-so": {
-      "sha": "b4644db075169eb9b88d61edf87ba144f3659b07",
-      "version": "1.8.5",
+      "sha": "71fe87c37797c9638f29a7d4184a7b6d02738634",
+      "version": "1.9.1",
       "components": {
         "commands": [
           {
@@ -1588,6 +1588,10 @@
           {
             "name": "transcribe-audio",
             "description": "Transcribe audio or video from a YouTube URL, platform URL (Apple Podcasts, SoundCloud, Vimeo, Twitch, Loom, public Tik…"
+          },
+          {
+            "name": "video-edit",
+            "description": "Edit video and audio from transcribe.so word timings: rough-cut a long talking-head take (remove dead air and false sta…"
           }
         ]
       }
