@@ -688,6 +688,68 @@
         ]
       }
     },
+    "luch": {
+      "sha": "e3d494aa780691db5a7abf08aac3749dba1eb79a",
+      "version": "0.1.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "luch",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "luch-browser",
+            "description": "Navigate, read and safely operate an isolated LUCH server-browser session. RU: автономный браузер, сайты, формы, ссылки…"
+          },
+          {
+            "name": "luch-capabilities",
+            "description": "Find what LUCH can actually do now across authorized browsers, tabs, screenshots, local computers, terminal, files and…"
+          },
+          {
+            "name": "luch-computer",
+            "description": "Operate a connected, permitted user computer: screen, pointing/click, keyboard and native apps only when the particular…"
+          },
+          {
+            "name": "luch-control",
+            "description": "Choose and operate authorized LUCH tools based on actual availability and user permissions. RU: подключение устройств,…"
+          },
+          {
+            "name": "luch-files",
+            "description": "Find, inspect and edit user-authorized files and folders through LUCH-connected devices, with safe backups and precise…"
+          },
+          {
+            "name": "luch-local-browser",
+            "description": "Work in the user-authorized, paired local browser tab or profile when local login/session/files are essential; support…"
+          },
+          {
+            "name": "luch-safety",
+            "description": "Apply least privilege and accurate capability claims when LUCH operates an external system. RU: безопасность, явное сог…"
+          },
+          {
+            "name": "luch-server",
+            "description": "Inspect an authorized server and execute bounded low-risk diagnostic commands through LUCH. RU: команды сервера, SSH и…"
+          },
+          {
+            "name": "luch-services",
+            "description": "Operate an explicitly linked and supported user service only through verified available MCP APIs or authorized browser…"
+          },
+          {
+            "name": "luch-tabs",
+            "description": "Control user-authorized browser tabs and window state: list, open, activate and close only session-owned tabs with veri…"
+          },
+          {
+            "name": "luch-troubleshooting",
+            "description": "Diagnose LUCH authorization, connection, device routing and host-surface failures without bypassing security. RU: диагн…"
+          },
+          {
+            "name": "luch-workflows",
+            "description": "Coordinate a multi-step authorized workflow across browser, server, files and computer with live evidence, rollback and…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
       "version": "1.0.3",

@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "luch",
+      "description": "Connect Grok Build to the LUCH account you authorize. Inspect permitted pages, files and paired devices through LUCH's hosted OAuth MCP. Installing it does not grant access to anyone else's devices.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lenar2/luch-grok.git",
+        "sha": "e3d494aa780691db5a7abf08aac3749dba1eb79a"
+      },
+      "homepage": "https://luchone.com/",
+      "keywords": ["luch", "luch mcp", "luch device"],
+      "domains": ["luch.lenarsalimov.ru", "luchone.com", "api.lenarsalimov.ru"],
+      "version": "0.1.8"
     }
   ]
 }
