@@ -1346,6 +1346,32 @@
         ]
       }
     },
+    "sulihuli": {
+      "sha": "d68145c5e737cfc659f5feb48a9d6d016560ff07",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "sulihuli",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "build-on-sulihuli-api",
+            "description": "Build an app, script or agent on the SuliHuli electric vehicle API, MCP server or Markdown pages - which door to pick,…"
+          },
+          {
+            "name": "choose-an-ev",
+            "description": "Which electric car to buy - load this before naming any car, because prices, range and incentives change and must come…"
+          },
+          {
+            "name": "sulihuli",
+            "description": "Look up electric vehicles in the SuliHuli catalog - specs, range by test cycle, charging, prices, rankings and side-by-…"
+          }
+        ]
+      }
+    },
     "supabase": {
       "sha": "016bf5b36670f7ad189ca90223513bd10406392d",
       "version": "0.1.17",
