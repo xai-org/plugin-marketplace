@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-analytics",
+      "description": "agentanalytics.sh: ask your agent where your site loses signups and what to fix next (hosted MCP server + skills). Run a growth audit, read traffic, pages, funnels, retention and session paths, and create and read A/B experiments. Try it with no account on read-only demo data, or sign in with Google or GitHub; no API key needed.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Agent-Analytics/skills.git",
+        "sha": "be2d4a90173d567c01ee46fd811615a73d413e89"
+      },
+      "homepage": "https://agentanalytics.sh/?utm_source=grok-marketplace&utm_medium=listing",
+      "keywords": ["agentanalytics.sh", "agent analytics", "agent analytics mcp", "agent analytics growth audit"],
+      "domains": ["agentanalytics.sh", "mcp.agentanalytics.sh", "docs.agentanalytics.sh", "app.agentanalytics.sh"]
     }
   ]
 }
