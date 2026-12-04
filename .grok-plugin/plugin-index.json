@@ -954,6 +954,24 @@
         ]
       }
     },
+    "plori": {
+      "sha": "78ea96a80dd36b697cfc91a57dc15dc28c57e7b3",
+      "version": "0.2.21",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "plori",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "plori",
+            "description": "Runs tasks on Plori cloud agents that continue after the chat ends, such as background or parallel builds, programs for…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
       "version": "0.15.50",
