@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kreatix",
+      "description": "Kreatix social video scheduling (hosted MCP server + 3 skills). Schedule one video or post to Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest, plan a week of videos, and report views and followers. Sign in with your Kreatix account on first use; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/abrahimceylan/kreatix-mcp.git",
+        "sha": "44c7e484da861134b4231191de8d58d3b1ad0013"
+      },
+      "homepage": "https://kreatix.cc/ai-agents/",
+      "keywords": ["kreatix", "kreatix mcp", "kreatix scheduler", "kreatix social media", "kreatix video posting"],
+      "domains": ["kreatix.cc", "api.kreatix.cc"],
+      "author": {
+        "name": "Kreatix",
+        "url": "https://kreatix.cc"
+      }
     }
   ]
 }
