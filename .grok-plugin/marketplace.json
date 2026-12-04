@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
-    }
+    },
+    {
+      "name": "mobivate",
+      "description": "Official Mobivate Bulk SMS integration. Send immediately or schedule individual or group/bulk SMS; manage contacts; review message history.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/mobivate"
+      },
+       "author": {
+        "name": "Mobivate",
+        "url": "https://www.mobivate.com"
+      }
+      "homepage": "https://wiki.mobivatebulksms.com/",
+      "keywords": ["mobivate", "mobivate sms", "mobivate bulk sms", "mobivate bulksms", "mobivate campaign"],
+      "domains": ["mobivate.com", "hub.mobivate.com","vortex.mobivatebulksms.com"]
+    },
   ]
 }
