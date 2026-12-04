@@ -111,8 +111,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "8dd516e3de26ee159a51dae2f3ed58db92ced72a",
-      "version": "1.14.0",
+      "sha": "7f09037d5878efae23335bea813661ca95cb210e",
+      "version": "1.15.0",
       "components": {
         "mcpServers": [
           {
@@ -387,8 +387,8 @@
       }
     },
     "expo": {
-      "sha": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
-      "version": "1.17.0",
+      "sha": "77918e4745d1064f32b9a821cd09be122287ae1a",
+      "version": "1.17.4",
       "components": {
         "mcpServers": [
           {
@@ -493,8 +493,8 @@
       }
     },
     "figma": {
-      "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0",
-      "version": "2.2.239",
+      "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
+      "version": "2.2.257",
       "components": {
         "mcpServers": [
           {
@@ -513,7 +513,7 @@
           },
           {
             "name": "figma-code-workflows",
-            "description": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub upda…"
+            "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers,…"
           },
           {
             "name": "figma-create-new-file",
@@ -561,7 +561,7 @@
           },
           {
             "name": "figma-use-figjam",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…"
           },
           {
             "name": "figma-use-motion",
@@ -569,7 +569,7 @@
           },
           {
             "name": "figma-use-slides",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
           },
           {
             "name": "figma-weave-workflows",
@@ -647,8 +647,8 @@
       }
     },
     "getmattered": {
-      "sha": "871894b44cde6bd4b442096726bee5ce90898bdf",
-      "version": "1.21.7",
+      "sha": "afb49df076df2a612e0e070cba403abfbfb4d971",
+      "version": "1.21.8",
       "components": {
         "mcpServers": [
           {
@@ -759,8 +759,8 @@
       }
     },
     "modern-web-guidance": {
-      "sha": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "version": "1.0.2",
+      "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "version": "1.0.3",
       "components": {
         "skills": [
           {
@@ -1025,8 +1025,8 @@
       }
     },
     "pstack": {
-      "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
-      "version": "0.15.46",
+      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
+      "version": "0.15.50",
       "components": {
         "agents": [
           {
@@ -1228,16 +1228,16 @@
             "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the u…"
           },
           {
+            "name": "reframe",
+            "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same pro…"
+          },
+          {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
           },
           {
             "name": "sharpen",
             "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-          },
-          {
-            "name": "show-me-your-work",
-            "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, e…"
           }
         ]
       }
@@ -1255,8 +1255,8 @@
       }
     },
     "railway": {
-      "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
-      "version": "1.7.1",
+      "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
+      "version": "1.8.0",
       "components": {
         "hooks": [
           {
@@ -1273,14 +1273,14 @@
         "skills": [
           {
             "name": "use-railway",
-            "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, datab…"
+            "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
           }
         ]
       }
     },
     "sentry": {
-      "sha": "3b4ec482aa94a964b210d004c817bdce15cda8f7",
-      "version": "1.4.6",
+      "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
+      "version": "1.4.8",
       "components": {
         "mcpServers": [
           {
@@ -1343,8 +1343,8 @@
       }
     },
     "stripe": {
-      "sha": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
-      "version": "0.13.5",
+      "sha": "01bd54e0b118857b88bc6815c636f9e2198d3a06",
+      "version": "0.13.10",
       "components": {
         "agents": [
           {
@@ -1512,6 +1512,48 @@
         ]
       }
     },
+    "tableau": {
+      "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "Tableau",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tableau-about",
+            "description": "Explain what the Tableau plugin is for and how it helps users work with existing or new Tableau content. Use when someo…"
+          },
+          {
+            "name": "tableau-content-viewer",
+            "description": "Show, open, or render an existing Tableau view, dashboard, or workbook as a link plus a static image (get-view-image),…"
+          },
+          {
+            "name": "tableau-dashboard-advisor",
+            "description": "Advise users on how to design and build effective Tableau dashboards from business questions, audience needs, and an av…"
+          },
+          {
+            "name": "tableau-data-app-authoring",
+            "description": "Build and publish a Tableau data app, a custom viz-extension web app that queries a published datasource live, or a dat…"
+          },
+          {
+            "name": "tableau-data-quality-sentinel",
+            "description": "Profile published Tableau datasource metadata for schema hygiene, field naming, likely type or role mismatches, calcula…"
+          },
+          {
+            "name": "tableau-viz-critique",
+            "description": "Review and score Tableau dashboards or views from a render plus available Tableau metadata, using an evidence-based sev…"
+          },
+          {
+            "name": "tableau-workbook-authoring",
+            "description": "Create, edit, copy, or republish a Tableau workbook by editing TWB XML and publishing it through Tableau MCP. Requires…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "ec39437f3b4abe9b3ae52604f2c95cb852927ce6",
       "version": "2.4.2",
@@ -1605,8 +1647,8 @@
       }
     },
     "vercel": {
-      "sha": "8b2c4a6491fd388f63f5ec84e8a9e78def592e4f",
-      "version": "0.57.1",
+      "sha": "cd52717804e50083ab9060d63ae1cb09312f6d9d",
+      "version": "0.57.3",
       "components": {
         "agents": [
           {
@@ -1845,8 +1887,8 @@
       }
     },
     "wix": {
-      "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b",
-      "version": "1.41.11",
+      "sha": "bd19f147ec20c916d39814e9349cd705b61ef818",
+      "version": "1.42.1",
       "components": {
         "mcpServers": [
           {
