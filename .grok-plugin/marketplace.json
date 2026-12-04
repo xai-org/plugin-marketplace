@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "quantum-shield",
+      "description": "Official PROJECT486 Quantum Shield integration (MCP Server + Skill). Check public websites for hybrid post-quantum TLS key exchange (X25519MLKEM768), look up package versions on OSV.dev, and get an algorithm's quantum status and NIST replacement, with a scan, fix, verify workflow.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/project486-labs/quantum-shield-plugin.git",
+        "sha": "d378e1eb0915f176812fa3c7e3321c320832658a"
+      },
+      "homepage": "https://project486.org/shield",
+      "keywords": ["quantum shield", "quantum-shield", "project486", "project486 quantum shield"],
+      "domains": ["project486.org"],
+      "author": {
+        "name": "PROJECT486 Labs",
+        "url": "https://project486.org"
+      }
     }
   ]
 }
