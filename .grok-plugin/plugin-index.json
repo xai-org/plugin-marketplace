@@ -688,6 +688,36 @@
         ]
       }
     },
+    "maps-agent": {
+      "sha": "f7c0b61f559707549f7ffce37ada4bcd54d72976",
+      "version": "1.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "maps-agent",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "maps-agent",
+            "description": "Google Business Profile and Google Maps knowledge from Maps Agent - answers, guides, glossary, research and Google's da…"
+          },
+          {
+            "name": "profile-owner-week",
+            "description": "A Google Business Profile owner's week - what to check and do in the profile in the next seven days, in what order, wit…"
+          },
+          {
+            "name": "profile-self-audit",
+            "description": "Walk a business owner through checking their own Google Business Profile against a checklist, item by item, and end wit…"
+          },
+          {
+            "name": "profile-suspended",
+            "description": "Step by step help with a suspended or disabled Google Business Profile - find which restriction it is, prepare, appeal…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
       "version": "1.0.3",
