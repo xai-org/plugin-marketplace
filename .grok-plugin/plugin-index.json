@@ -1272,6 +1272,24 @@
         ]
       }
     },
+    "socialbu": {
+      "sha": "f1ce692c17f938ce5311ec67b851556e66e0b497",
+      "version": "1.0.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "socialbu",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "socialbu",
+            "description": "Use SocialBu through its MCP server when the user wants to inspect connected social accounts, create or schedule posts,…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "eef60419cb8b99eeef7e2cc3dce4d8bd05ae053c",
       "version": "0.13.12",
