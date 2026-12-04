@@ -489,6 +489,19 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "idemcore",
+      "description": "Idemcore verifiable AI integration (MCP server + skills). Chat with open models on Idemcore and get a signed receipt for every answer, then verify receipts and audit bundles locally. Verifying needs no account; chat needs an Idemcore API key.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/idemcore/idemcore-grok-plugin.git",
+        "sha": "712b698e608ba0635af01b7e1363f1166d5b9e9f"
+      },
+      "homepage": "https://idemcore.net",
+      "keywords": ["idemcore", "idemcore receipt", "idemcore verify", "idemcore mcp"],
+      "domains": ["idemcore.net", "api.idemcore.net", "console.idemcore.net"]
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
