@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "callmemcp",
+      "description": "Your agent rings your phone, reads its text aloud, and returns your spoken answer as text; it can also text you and wait for a reply. Hosted MCP server at callmemcp.com: no OAuth, no API key, nothing installed locally. Needs the /call-me app (iPhone or Android) and a paid subscription.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/radres/call-me.git",
+        "sha": "f191e80ff93f66e29ad812e61a174b6b4a319413",
+        "path": "grok"
+      },
+      "homepage": "https://callmemcp.com",
+      "keywords": ["callmemcp", "call me mcp", "/call-me"],
+      "domains": ["callmemcp.com"]
     }
   ]
 }
