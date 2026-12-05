@@ -1208,6 +1208,27 @@
         ]
       }
     },
+    "seltz": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "seltz",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "seltz-fetch",
+            "description": "Read the full content of web pages as clean markdown with Seltz. Use when the user shares a URL or a Seltz search resul…"
+          },
+          {
+            "name": "seltz-web-search",
+            "description": "Search the live web with Seltz. Use when the user mentions Seltz, or needs current information, news, company or people…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
