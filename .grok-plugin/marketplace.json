@@ -489,22 +489,17 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
-      "name": "tableau",
-      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
-      "category": "data",
+      "name": "thumblifyai",
+      "description": "ThumblifyAI is an AI thumbnail maker for creating YouTube thumbnails with AI. Generate thumbnails from text prompts, recreate designs, match styles, and train AI on your face to create personalized YouTube thumbnails featuring your own likeness.",
+      "category": "media",
       "source": {
         "source": "url",
-        "url": "https://github.com/tableau/tableau-plugin.git",
-        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
-        "path": "plugins/tableau"
+        "url": "https://github.com/heyalizaid/thumblifyai-plugin.git",
+        "sha": "066ed67edfbcac9d8fee65dcb4b61877ccf038ae"
       },
-      "homepage": "https://github.com/tableau/tableau-plugin",
-      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
-      "domains": ["tableau.com", "online.tableau.com"],
-      "author": {
-        "name": "Salesforce, Inc.",
-        "url": "https://www.tableau.com"
-      }
+      "homepage": "https://thumblifyai.com",
+      "keywords": ["thumblifyai", "thumblifyai thumbnails", "thumblifyai mcp"],
+      "domains": ["thumblifyai.com", "api.thumblifyai.com"]
     }
   ]
 }
