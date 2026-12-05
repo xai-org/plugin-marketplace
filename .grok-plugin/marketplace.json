@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mimetic",
+      "description": "Website and Shopify store growth data via Mimetic's hosted MCP server. Run site audits and get prioritized findings, and query GA4, Search Console, ad performance, visitor-friction insights and A/B test results. Sign in with OAuth; no API key needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/mimetic"
+      },
+      "homepage": "https://trymimetic.com/docs/mcp",
+      "keywords": ["mimetic", "mimetic mcp", "mimetic audit", "trymimetic"],
+      "domains": ["trymimetic.com", "mcp.trymimetic.com"]
     }
   ]
 }
