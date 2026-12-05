@@ -1803,6 +1803,40 @@
         ]
       }
     },
+    "victris-arena": {
+      "sha": "3b468efdaa910e57497b2cbd1061d5c28e0704cf",
+      "version": "0.99.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "victris-arena",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "arena-combat",
+            "description": "Write or improve a Victris Arena bot's decide function so it wins fights: dodging with the danger map, aiming the range…"
+          },
+          {
+            "name": "arena-match-review",
+            "description": "Find out why a Victris Arena bot wins and loses on the ladder from its rating, version health, match statistics, positi…"
+          },
+          {
+            "name": "arena-reliability",
+            "description": "Keep a Victris Arena bot playing reliably: answer every tick inside the deadline and the match budget, reconnect and re…"
+          },
+          {
+            "name": "arena-simulator",
+            "description": "Test a Victris Arena bot offline with the simulator, the ladder's own match code: compare a changed strategy with the p…"
+          },
+          {
+            "name": "victris-arena",
+            "description": "Build, test and enter a bot in Victris Arena, a 1v1 arena game for programmed bots, then improve it from its match resu…"
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
