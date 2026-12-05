@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "chefbear",
+      "description": "ChefBear helps you decide what to order at a restaurant. It connects ChefBear's hosted remote MCP server (OAuth sign-in with Apple or Google on ChefBear's own page; no API key, no local code) to import menu photos into structured menus, read, save, find and share your ChefBear menus, and suggest dishes from the menu. Includes a skill for picking dishes by taste, mood, appetite and party size.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RaycarlLei/chefbear-skill.git",
+        "sha": "5d494d870abbac4070e7071a26d81cb57a9029c9",
+        "path": "plugins/chefbear"
+      },
+      "homepage": "https://www.chef-bear.com/mcp/",
+      "keywords": ["chefbear", "chef bear", "chefbear menu"],
+      "domains": ["chef-bear.com"],
+      "author": {
+        "name": "Awesome-Bears, Inc.",
+        "url": "https://awesome-bears.com"
+      }
     }
   ]
 }
