@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "alynki",
+      "description": "Your organisation's business context layer: Grok Build loads the context you are granted and works workflows whose every step is checked. Requires an Alynki account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alynki/plugin.git",
+        "sha": "c75db354356dd3ae72a81cc2821cec94b86811c6"
+      },
+      "homepage": "https://alynki.com",
+      "keywords": [
+        "alynki"
+      ],
+      "domains": [
+        "alynki.com",
+        "app.alynki.com",
+        "mcp.alynki.com"
+      ],
+      "author": {
+        "name": "Alynki",
+        "url": "https://github.com/alynki"
+      }
     }
   ]
 }
