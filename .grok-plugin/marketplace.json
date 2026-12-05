@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "minimo",
+      "description": "Official Minimo plugin: run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of your Minimo workspace through Minimo's hosted MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thebareminimo/minimo-mcp.git",
+        "sha": "cbdb00318e2bb73d8039b34e45d77ae38a3227d5"
+      },
+      "homepage": "https://www.minimo.it/mcp",
+      "keywords": ["minimo", "minimo email", "minimo whatsapp", "minimo campaign", "minimo automation"],
+      "domains": ["minimo.it", "app.minimo.it"],
+      "author": {
+        "name": "Minimo (The Bare OÜ)",
+        "url": "https://www.minimo.it"
+      }
     }
   ]
 }
