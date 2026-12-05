@@ -75,6 +75,24 @@
         ]
       }
     },
+    "botsai": {
+      "sha": "61307ab1a91d379b38bf51e39054fd66adb8cfe7",
+      "version": "1.3.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "botsai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "botsai",
+            "description": "Build, test, install and manage an AI customer-service chatbot for a business with BotsAI. Use this skill when a user a…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
