@@ -916,6 +916,35 @@
         ]
       }
     },
+    "open-artifact": {
+      "sha": "547bab54855809a2a891dd2a077a9830a33426bb",
+      "version": "0.21.1",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostToolUse"
+          },
+          {
+            "name": "SessionStart"
+          },
+          {
+            "name": "Stop"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "open-artifact",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "open-artifact",
+            "description": "Make an Open Artifact (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion pi…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
