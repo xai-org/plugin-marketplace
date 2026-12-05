@@ -340,6 +340,28 @@
         ]
       }
     },
+    "cue": {
+      "sha": "a6a52de0d2acec0f295f9a4e621764bfbdf3e915",
+      "version": "2.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cue",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "account-profile",
+            "description": "Check the Cue account, plan, and entitlement connected to the current user."
+          },
+          {
+            "name": "improve-prompt",
+            "description": "Score and improve a draft AI prompt with Cue before it is sent."
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
