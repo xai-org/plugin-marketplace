@@ -1522,6 +1522,36 @@
         ]
       }
     },
+    "techjobs": {
+      "sha": "164f7cb7f47b220970be50ea0e8270cc59c767a2",
+      "version": "0.3.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "techjobs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "techjobs",
+            "description": "Search open tech jobs and companies hiring in Vietnam on techjobs.vn (refreshed hourly), through its MCP server or REST…"
+          },
+          {
+            "name": "vn-interview",
+            "description": "Prepare, practise and debrief tech job interviews in Vietnam with techjobs.vn data — a plan per round from the JD and t…"
+          },
+          {
+            "name": "vn-job-search",
+            "description": "Run a disciplined tech job search in Vietnam on techjobs.vn data — save the user's search targets and dealbreakers, sho…"
+          },
+          {
+            "name": "vn-offer-check",
+            "description": "Review a job offer or salary in Vietnam — convert Gross ⇄ Net with current tax and social insurance (BHXH, BHYT, BHTN),…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
