@@ -1172,6 +1172,24 @@
         ]
       }
     },
+    "quantum-shield": {
+      "sha": "d378e1eb0915f176812fa3c7e3321c320832658a",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "quantum-shield",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "quantum-shield",
+            "description": "Check public websites and package versions for cryptography that quantum computers can break (RSA, ECC, classical TLS k…"
+          }
+        ]
+      }
+    },
     "quo": {
       "sha": "04abd6ef9cd98ffba2105bb7437c13623c26a675",
       "version": "1.0.0",
