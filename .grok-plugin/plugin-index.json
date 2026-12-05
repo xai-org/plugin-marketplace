@@ -1820,6 +1820,24 @@
         ]
       }
     },
+    "windsock": {
+      "sha": "b4253c2962155099d00c57ff17c76e0d1761c317",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "windsock",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aircraft-prebuy",
+            "description": "Evaluate a specific aircraft (US N-number or international registration) the way a careful buyer, broker or lender woul…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "bd19f147ec20c916d39814e9349cd705b61ef818",
       "version": "1.42.1",
