@@ -1577,8 +1577,8 @@
       }
     },
     "vercel": {
-      "sha": "cd52717804e50083ab9060d63ae1cb09312f6d9d",
-      "version": "0.57.3",
+      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
+      "version": "0.58.0",
       "components": {
         "agents": [
           {
@@ -1747,6 +1747,10 @@
           {
             "name": "vercel-agent",
             "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved acti…"
+          },
+          {
+            "name": "vercel-ci",
+            "description": "Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task s…"
           },
           {
             "name": "vercel-cli",
