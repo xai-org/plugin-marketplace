@@ -505,6 +505,34 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "seamless-shopper",
+      "description": "Search and compare Checkers Sixty60, Woolworths, and Pick n Pay asap! groceries in South Africa, manage baskets with dietary preferences, review checkout quotes, and view order status via Seamless Shopper's hosted OAuth 2.1 MCP server.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/seamless-shopper"
+      },
+      "homepage": "https://shopper.goseamless.co.za",
+      "keywords": [
+        "seamless shopper",
+        "goseamless",
+        "checkers sixty60",
+        "woolworths",
+        "pick n pay",
+        "south africa groceries"
+      ],
+      "domains": [
+        "shopper.goseamless.co.za",
+        "accounts.goseamless.co.za"
+      ],
+      "version": "0.4.0",
+      "author": {
+        "name": "GoSeamless",
+        "email": "support@goseamless.co.za",
+        "url": "https://shopper.goseamless.co.za"
+      }
     }
   ]
 }
