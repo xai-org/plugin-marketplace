@@ -916,6 +916,24 @@
         ]
       }
     },
+    "page2ai": {
+      "sha": "ee3a301a560bcf64d171a0121e3cecd27571fd4d",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "page2ai-hosted",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "page2ai",
+            "description": "Convert a public web page to clean Markdown with Page2AI's page_to_markdown tool. Use when you need a page's full text…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
