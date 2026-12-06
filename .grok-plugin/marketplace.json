@@ -508,12 +508,12 @@
     },
     {
       "name": "gainflow",
-      "description": "Live web data for agents through Gainflow's hosted MCP server: current prices, stock and listings from marketplaces and bot-protected or JavaScript pages, live web search, site maps and crawls, local businesses with phone and email, official company registry records and financials, any domain's logos, colors, fonts and a DESIGN.md styleguide, KYB/MCC checks, and page monitors managed by name. Sign in with your Gainflow account on first connection; no API key to paste.",
+      "description": "Live web data for agents through Gainflow's hosted MCP server: current prices, stock and listings read from store and marketplace pages, JavaScript pages and PDFs, live web search, site maps and crawls, local businesses with phone and email, official company registry records and financials, any domain's logos, colors, fonts and a DESIGN.md styleguide, KYB/MCC checks, and page monitors managed by name. Sign in with your Gainflow account on first connection; no API key to paste.",
       "category": "development",
       "source": {
         "source": "url",
         "url": "https://github.com/JJJLabs/gainflow-plugin.git",
-        "sha": "1b055184e241f50de4ac2fcd0f09b0d83b5649ec"
+        "sha": "9ce1690f1f7ec331b5ac55a1dfc798be24abe163"
       },
       "homepage": "https://gainflow.ai",
       "keywords": ["gainflow", "gainflow mcp"],
