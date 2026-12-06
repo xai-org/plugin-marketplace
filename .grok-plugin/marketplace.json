@@ -505,6 +505,42 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-global",
+      "description": "Official Kling AI Global plugin for image and video generation, including Kling Image 4.0. Connect with OAuth; generation uses credits from the connected Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "6c6348076b03f5e713399b1bd7e1d8b770115bc1"
+      },
+      "homepage": "https://kling.ai/app/mcp/guide",
+      "keywords": ["kling", "kling ai", "image generation", "video generation", "mcp"],
+      "domains": ["kling.ai"],
+      "version": "1.4.0",
+      "author": {
+        "name": "KLING AI Pte Ltd",
+        "url": "https://kling.ai"
+      }
+    },
+    {
+      "name": "kling-ai-china",
+      "description": "Official Kling AI China plugin for image and video generation. Connect with OAuth; generation uses credits from the connected China Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "acc7791f4fc6ce5c7462e1a9989bc424f8cfd8aa"
+      },
+      "homepage": "https://klingai.com/mcp/plugin",
+      "keywords": ["kling", "kling ai", "可灵", "image generation", "video generation", "mcp"],
+      "domains": ["klingai.com"],
+      "version": "1.3.3",
+      "author": {
+        "name": "KLING AI Pte Ltd",
+        "url": "https://klingai.com"
+      }
     }
   ]
 }
