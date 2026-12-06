@@ -646,6 +646,24 @@
         ]
       }
     },
+    "granite-manager": {
+      "sha": "b14cd520e8cb988d07b1c2efa31812bf541d56d2",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "granite-manager",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "granite-manager",
+            "description": "Use when the user asks about their Granite Manager CRM data (deals, leads, customers, quotes, schedule, invoices, sales…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
