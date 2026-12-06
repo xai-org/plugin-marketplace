@@ -363,8 +363,8 @@
       }
     },
     "desearch": {
-      "sha": "16ace11fc4ad8b64f716134086a11c11f0afcbf9",
-      "version": "0.4.0",
+      "sha": "b5a2cf489efef2796241992534df3e0d2e2622dc",
+      "version": "0.7.0",
       "components": {
         "mcpServers": [
           {
@@ -380,6 +380,10 @@
           {
             "name": "desearch-company-search",
             "description": "Find companies that match a plain-language description, or enrich domains the user already has, with their public email…"
+          },
+          {
+            "name": "desearch-monitors",
+            "description": "Watch a topic, brand, account, hashtag, or advertiser over time with the Desearch Monitors MCP tools. A monitor reruns…"
           },
           {
             "name": "desearch-people-search",
