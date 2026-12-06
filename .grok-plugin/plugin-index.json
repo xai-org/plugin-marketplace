@@ -1273,8 +1273,8 @@
       }
     },
     "stripe": {
-      "sha": "eef60419cb8b99eeef7e2cc3dce4d8bd05ae053c",
-      "version": "0.13.12",
+      "sha": "6a71a48307fbae89b1b8dc414c2e040a9e633606",
+      "version": "0.14.0",
       "components": {
         "agents": [
           {
@@ -1341,7 +1341,7 @@
           },
           {
             "name": "stripe-projects",
-            "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a…"
+            "description": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Trigg…"
           }
         ]
       }
@@ -1588,8 +1588,8 @@
       }
     },
     "vercel": {
-      "sha": "cd52717804e50083ab9060d63ae1cb09312f6d9d",
-      "version": "0.57.3",
+      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
+      "version": "0.58.0",
       "components": {
         "agents": [
           {
@@ -1758,6 +1758,10 @@
           {
             "name": "vercel-agent",
             "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved acti…"
+          },
+          {
+            "name": "vercel-ci",
+            "description": "Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task s…"
           },
           {
             "name": "vercel-cli",
