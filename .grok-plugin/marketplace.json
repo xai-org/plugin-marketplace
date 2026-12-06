@@ -508,27 +508,39 @@
     },
     {
       "name": "kling-ai-global-plugin",
-      "description": "Official Kling AI Global plugin for image and video creation. Connects to the Kling MCP service over OAuth and includes skills for image generation, video generation, motion control, and task management.",
+      "description": "Official Kling AI Global plugin for Grok Build. Provides image creation and editing, video creation, and Element workflows through the Global OAuth MCP; uses credits from a Global Kling account.",
+      "category": "media",
       "source": {
         "source": "url",
-        "url": "https://github.com/klingai-tech/claude-plugin.git",
-        "sha": "6c6348076b03f5e713399b1bd7e1d8b770115bc1"
+        "url": "https://github.com/klingai-tech/cursor-plugin.git",
+        "sha": "eb7423ae7d27b98c4205ceb29506e5ff5e2b49e5"
       },
-      "homepage": "https://kling.ai/",
-      "keywords": ["kling", "kling ai", "kling mcp", "kling ai plugin", "kling image generation", "kling video generation"],
-      "domains": ["kling.ai"]
+      "homepage": "https://kling.ai/app/mcp/guide",
+      "keywords": ["kling", "kling ai", "kling global", "kling ai global", "kling mcp", "kling image 4.0", "kling ai video"],
+      "domains": ["kling.ai"],
+      "version": "1.4.2",
+      "author": {
+        "name": "Kling AI",
+        "url": "https://kling.ai"
+      }
     },
     {
       "name": "kling-ai-china-plugin",
-      "description": "Official Kling AI China plugin for image and video creation. Connects to the Kling China MCP service over OAuth and includes skills for image generation, video generation, motion control, and task management.",
+      "description": "Official Kling AI China plugin for Grok Build. Provides image creation and editing, video creation, and Element workflows through the China OAuth MCP; uses credits from a China Kling account.",
+      "category": "media",
       "source": {
         "source": "url",
-        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
-        "sha": "acc7791f4fc6ce5c7462e1a9989bc424f8cfd8aa"
+        "url": "https://github.com/klingai-tech/cursor-plugin.git",
+        "sha": "fc8d1d7991fbc11e062accdea1782fe385fd2f4c"
       },
-      "homepage": "https://klingai.com/app",
-      "keywords": ["kling", "kling ai", "kling mcp", "kling ai plugin", "kling china", "kling ai china"],
-      "domains": ["klingai.com"]
+      "homepage": "https://klingai.com/app/mcp/guide",
+      "keywords": ["kling", "kling ai", "kling china", "kling ai china", "kling mcp cn", "kling ai video china"],
+      "domains": ["klingai.com"],
+      "version": "1.4.2",
+      "author": {
+        "name": "Kling AI",
+        "url": "https://klingai.com"
+      }
     }
   ]
 }

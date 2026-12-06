@@ -689,8 +689,8 @@
       }
     },
     "kling-ai-china-plugin": {
-      "sha": "acc7791f4fc6ce5c7462e1a9989bc424f8cfd8aa",
-      "version": "1.3.3",
+      "sha": "fc8d1d7991fbc11e062accdea1782fe385fd2f4c",
+      "version": "1.4.2",
       "components": {
         "mcpServers": [
           {
@@ -701,22 +701,22 @@
         "skills": [
           {
             "name": "kling-ai",
-            "description": "Handle Kling AI / 可灵 requests, including prompt-only planning, missing-asset next steps, generation preparation and app…"
+            "description": "Handle Kling AI and 可灵 requests in Cursor, from writing prompts and storyboards to preparing and submitting approved im…"
           },
           {
             "name": "kling-ai-generate-image",
-            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling A…"
+            "description": "Write or refine Kling AI image prompts, or generate and edit images through the Kling AI MCP in Cursor. Use for Kling I…"
           },
           {
             "name": "kling-ai-generate-video",
-            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit author…"
+            "description": "Write Kling AI and 可灵 video prompts or storyboards, prepare final settings or resolve a missing reference, and submit a…"
           }
         ]
       }
     },
     "kling-ai-global-plugin": {
-      "sha": "6c6348076b03f5e713399b1bd7e1d8b770115bc1",
-      "version": "1.4.0",
+      "sha": "eb7423ae7d27b98c4205ceb29506e5ff5e2b49e5",
+      "version": "1.4.2",
       "components": {
         "mcpServers": [
           {
@@ -727,15 +727,15 @@
         "skills": [
           {
             "name": "kling-ai",
-            "description": "Handle Kling AI / 可灵 requests in Claude Code, discover and use official creative workflow Skills through skill_catalog,…"
+            "description": "Coordinate Kling AI creation requests and manage reusable subjects (Elements), the motion library, uploads, credits, ta…"
           },
           {
             "name": "kling-ai-generate-image",
-            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling A…"
+            "description": "Write or refine Kling AI image prompts, or generate and edit images through the Kling AI MCP in Cursor. Use for Kling I…"
           },
           {
             "name": "kling-ai-generate-video",
-            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit author…"
+            "description": "Write or refine Kling AI video prompts and storyboards, or generate videos through the Kling AI MCP in Cursor. Use for…"
           }
         ]
       }
