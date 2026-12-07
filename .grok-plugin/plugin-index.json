@@ -1254,6 +1254,46 @@
         ]
       }
     },
+    "skarn-guard": {
+      "sha": "f19cf6692fd18cd22b4ad14f4ab9d50c8f5a26bf",
+      "version": "0.32.0",
+      "components": {
+        "hooks": [
+          {
+            "name": "PermissionRequest",
+            "description": "Bash|WebFetch|WebSearch|Write|Edit|MultiEdit|NotebookEdit|mcp__.*"
+          },
+          {
+            "name": "PreToolUse",
+            "description": "Bash|WebFetch|WebSearch|Write|Edit|MultiEdit|NotebookEdit|mcp__.*"
+          },
+          {
+            "name": "Stop"
+          },
+          {
+            "name": "TaskCreated"
+          },
+          {
+            "name": "UserPromptExpansion"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "skarn",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "skarn-audit",
+            "description": "Audit this machine's AI coding sessions and assistant configs with skarn. Use when the user says scan this with skarn,…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
