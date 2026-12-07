@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "search-fragments",
+      "description": "Know if it can be found before Grok answers a half-remembered question or one about a paper. Grok passes its own guess and Search Fragments confirms it with a quoted source, finds something different, or says it cannot tell. Full searches name films, songs, books, papers and events with cited sources, and decline rather than guess. Free, no account needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Searchfragments/search-fragments-plugin.git",
+        "sha": "9792ff6ef986a347bd8b3f06310523f07f791264"
+      },
+      "homepage": "https://searchfragments.com",
+      "keywords": ["search fragments", "searchfragments"],
+      "domains": ["searchfragments.com"]
     }
   ]
 }
