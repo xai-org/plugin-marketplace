@@ -505,6 +505,33 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "context-dev",
+      "description": "Live web data from Context.dev through its hosted MCP server: search the web, news, and research papers; read any page as clean Markdown or structured JSON; map and crawl sites; find and enrich companies and people; parse documents; and pull brand data. Skills route Grok's web search, page reading, and lead enrichment to Context.dev. Sign in with your Context.dev account on first connection; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/context-dot-dev/claude-plugin.git",
+        "sha": "9d35228706f10cd79a021668b1fc467b88654501",
+        "path": "grok"
+      },
+      "homepage": "https://context.dev",
+      "keywords": [
+        "context.dev",
+        "context dev",
+        "contextdev"
+      ],
+      "domains": [
+        "context.dev",
+        "www.context.dev",
+        "docs.context.dev",
+        "mcp.context.dev"
+      ],
+      "author": {
+        "name": "Context.dev",
+        "url": "https://context.dev"
+      }
     }
   ]
 }
