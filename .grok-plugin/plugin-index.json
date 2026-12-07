@@ -492,6 +492,44 @@
         ]
       }
     },
+    "fade": {
+      "sha": "1663db8dec058b59a2e27cb10e18fc6447989b1c",
+      "version": "1.0.12",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fade",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ad",
+            "description": "Plan a video ad from your workspace's Brand folder, then approve its price before generation."
+          },
+          {
+            "name": "brand",
+            "description": "Show the active workspace's Brand facts, assets and files that still need reading."
+          },
+          {
+            "name": "onboarding",
+            "description": "Set up your brand in Fade: its workspace, Brand folder, labels and brand kit, then how to start a first ad."
+          },
+          {
+            "name": "projects",
+            "description": "List cloud projects in the active workspace and open the project you choose."
+          },
+          {
+            "name": "remake",
+            "description": "Adapt a reference video's hook, pacing and structure to your brand through Fade."
+          },
+          {
+            "name": "status",
+            "description": "Check the Fade connection, active workspace and progress of your current ad."
+          }
+        ]
+      }
+    },
     "figma": {
       "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
       "version": "2.2.257",
