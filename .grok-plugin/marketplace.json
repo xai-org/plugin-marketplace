@@ -506,5 +506,58 @@
         "url": "https://www.tableau.com"
       }
     }
+,
+    {
+      "name": "kling-ai",
+      "description": "Official Kling AI Global plugin for generating and editing images and videos from Grok Build through Kling's OAuth MCP plugin. Connect a Kling Global account; generation uses its credits, and available models depend on the account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/app/mcp/guide",
+      "keywords": [
+        "kling",
+        "kling ai",
+        "kling image generation",
+        "kling video generation",
+        "kling plugin"
+      ],
+      "domains": [
+        "kling.ai"
+      ],
+      "version": "1.4.0",
+      "author": {
+        "name": "KLING AI Pte Ltd",
+        "url": "https://github.com/klingai-tech"
+      }
+    },
+    {
+      "name": "kling-ai-cn",
+      "description": "Official Kling AI China plugin for generating and editing images and videos from Grok Build through Kling's OAuth MCP plugin. Connect a Kling China account; generation uses its credits, and available models depend on the account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "301ee60742a1836770aa07cc22b27a349c41afa8"
+      },
+      "homepage": "https://klingai.com/app/mcp/guide",
+      "keywords": [
+        "kling",
+        "kling ai china",
+        "kling image generation",
+        "kling video generation",
+        "kling plugin"
+      ],
+      "domains": [
+        "klingai.com"
+      ],
+      "version": "1.3.3",
+      "author": {
+        "name": "KLING AI Pte Ltd",
+        "url": "https://github.com/klingai-tech"
+      }
+    }
   ]
 }
