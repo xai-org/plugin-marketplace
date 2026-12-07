@@ -489,6 +489,26 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "segwise",
+      "description": "Analyze Segwise ad performance, save reports, create custom AI tags, manage brand context, and generate static ads or create and edit videos after reviewing plans and token estimates. Sign in with Segwise OAuth.",
+      "category": "analytics",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SegwiseHQ/segwise-mcp.git",
+        "sha": "e1984ce76595908769d02b3a0dcebd82d031e77e"
+      },
+      "homepage": "https://github.com/SegwiseHQ/segwise-mcp",
+      "keywords": [
+        "segwise",
+        "segwise analytics",
+        "segwise mcp"
+      ],
+      "domains": [
+        "segwise.ai",
+        "mcp.segwise.ai"
+      ]
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
