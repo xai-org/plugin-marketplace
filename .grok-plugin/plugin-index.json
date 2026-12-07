@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "aiagentcycle": {
+      "sha": "93c63326e09fd77659a7276d1feec02c214a2dad",
+      "version": "0.3.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aiagentcycle",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
