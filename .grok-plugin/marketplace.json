@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "axiom-send-lock",
+      "description": "Default-deny PreToolUse policy from Deploy Axiom: lets a short allowlist of tool calls through and blocks everything else, including outbound sends, with a plain-English reason. Local Python only; no network calls. Not an OS sandbox.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/percyhendrux123-prog/send-lock-kit.git",
+        "sha": "72da75952b56ca267d5d76e707f8c09aecbe8238",
+        "path": "plugins/send-lock"
+      },
+      "homepage": "https://github.com/percyhendrux123-prog/send-lock-kit",
+      "keywords": ["axiom send-lock", "send-lock", "deploy axiom"],
+      "domains": ["deployaxiom.com"],
+      "author": {
+        "name": "Deploy Axiom",
+        "url": "https://deployaxiom.com"
+      }
     }
   ]
 }
