@@ -954,6 +954,40 @@
         ]
       }
     },
+    "proxiima": {
+      "sha": "541eddcda5d06328466e6228032139aa85c50148",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "proxiima",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "consolidate",
+            "description": "Store this session's work in Proxiima. Decide what it established, remember the observations no Fact holds yet, then de…"
+          },
+          {
+            "name": "forget",
+            "description": "Forget a subject in Proxiima. Find every version of every memory that holds it and everything made from them, forget ea…"
+          },
+          {
+            "name": "goals",
+            "description": "Work with Goals in Proxiima. Frame a goal so its end can be checked, record why it matters and what supports it as Pers…"
+          },
+          {
+            "name": "recall",
+            "description": "Recall what Proxiima already holds before you act. Find the spaces to read, choose the cheapest read that answers the q…"
+          },
+          {
+            "name": "sky-manage",
+            "description": "Manage the people of a Proxiima home through its five sky tools - teams, invitations, connected agents, grants and the…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
       "version": "0.15.50",
