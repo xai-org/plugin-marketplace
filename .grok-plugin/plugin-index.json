@@ -1,6 +1,40 @@
 {
   "version": 1,
   "plugins": {
+    "agentavow": {
+      "sha": "08d2c8137b4ce01f22a1ab590f604c710c47a157",
+      "version": "0.1.56",
+      "components": {
+        "commands": [
+          {
+            "name": "scan",
+            "description": "Scan a tool, MCP server, package, or repo with AgentAvow before you trust it"
+          }
+        ],
+        "hooks": [
+          {
+            "name": "PreToolUse",
+            "description": "mcp__.*, Bash|Write|Edit|MultiEdit, Skill"
+          },
+          {
+            "name": "SessionStart",
+            "description": "startup|resume|clear"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "agentavow",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "scan-before-connect",
+            "description": "Scan an MCP server, a package (npm, PyPI, crates, Docker, Hugging Face), or a GitHub repo with AgentAvow before it is a…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
