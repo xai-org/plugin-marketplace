@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "suppicker",
+      "description": "Open US dietary supplement label lookup (1,700+ structured NIH DSLD v9 labels), adult NIH ODS + EU EFSA Tolerable Upper Intake Level (UL/CDRR) stack auditor, third-party certification registry links, and neutral dose-normalized US cart optimizer via Suppicker's keyless read-only MCP server and skill.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/felipeperezlamana-sketch/suppicker-mcp.git",
+        "sha": "62d7d794c03133be1791f7142496904bf818db16"
+      },
+      "homepage": "https://suppicker.com",
+      "keywords": ["suppicker", "suppicker mcp", "suppicker supplements", "suppicker stack audit"],
+      "domains": ["suppicker.com", "mcp.suppicker.com"],
+      "author": {
+        "name": "Suppicker",
+        "url": "https://suppicker.com"
+      }
     }
   ]
 }
