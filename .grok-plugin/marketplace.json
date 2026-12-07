@@ -7,19 +7,19 @@
   "plugins": [
     {
       "name": "platic",
-      "description": "Connect your Platica account to manage WhatsApp and social conversations, clients, approved templates, campaigns and AI agents in your authorized workspaces through OAuth.",
+      "description": "Connect Grok Build to Platic with OAuth to find conversations, manage customer support and campaigns, and work with agent versions.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/platicamx/platica-ai-plugins.git",
-        "sha": "8a0ff3887937c7372413a71e617d8cb12e71061a",
+        "sha": "854ea5abecb8173432e99234b17161affdd63ade",
         "path": "grok"
       },
-      "homepage": "https://platica.mx",
-      "keywords": ["platic", "platica", "platica whatsapp", "platica crm", "platica agents"],
-      "domains": ["platica.mx", "api.platica.mx", "docs.platica.mx"],
-      "version": "1.1.9",
-      "author": { "name": "Platica", "url": "https://platica.mx" }
+      "homepage": "https://platic.ai/",
+      "keywords": ["platic", "platic crm", "platic agents", "platic campaigns"],
+      "domains": ["platic.ai", "api.platic.ai", "docs.platic.ai"],
+      "version": "1.2.0",
+      "author": { "name": "Platic", "url": "https://platic.ai/" }
     },
     {
       "name": "vercel",
@@ -28,7 +28,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/vercel/vercel-plugin.git",
-        "sha": "82fa491886796702df4727fd0845f0c7c1d3d16e"
+        "sha": "6364ee41088f127fc88e96b130869d8e0247c659"
       },
       "homepage": "https://github.com/vercel/vercel-plugin",
       "keywords": ["vercel", "vercel deploy", "deploy to vercel"],
@@ -41,7 +41,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/getsentry/plugin-grok.git",
-        "sha": "3b4ec482aa94a964b210d004c817bdce15cda8f7"
+        "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d"
       },
       "homepage": "https://github.com/getsentry/sentry-for-ai",
       "keywords": ["sentry"],
@@ -54,7 +54,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-        "sha": "af2834411a564d366f9cab63efb046d9084f4dba"
+        "sha": "7f09037d5878efae23335bea813661ca95cb210e"
       },
       "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "keywords": ["chrome devtools", "chrome-devtools", "devtools mcp"]
@@ -132,7 +132,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/axiomhq/skills.git",
-        "sha": "9810c02c4e959bad68982e22a8b67a15f8fd3def"
+        "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad"
       },
       "homepage": "https://github.com/axiomhq/skills",
       "keywords": ["axiom"],
@@ -157,7 +157,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/wix/skills.git",
-        "sha": "960f5be381b282de7ab6f02c67859ac6ead03e9b"
+        "sha": "366c58ef1067a1c356c200ce8a98ce688d597b2a"
       },
       "homepage": "https://dev.wix.com/docs/api-reference/articles/ai-tools/about-wix-skills",
       "keywords": ["wix", "wix cli", "wix mcp", "wix apps", "wix headless"],
@@ -170,7 +170,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/netlify/context-and-tools.git",
-        "sha": "dfe1eb06b1ebbc4a17c66ed904ddc683168d5cd1"
+        "sha": "759b1c8d0745e2ef4cccc347bb487bdd75e3cf6f"
       },
       "homepage": "https://github.com/netlify/context-and-tools",
       "keywords": ["netlify", "netlify deploy", "deploy to netlify"],
@@ -196,7 +196,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/figma/mcp-server-guide.git",
-        "sha": "f3f264d9cbae059d9b96289ee33ce444b5c8e7e6"
+        "sha": "32148902b8b40873145127839ed5bd8df8d48e4f"
       },
       "homepage": "https://github.com/figma/mcp-server-guide",
       "keywords": ["figma", "figma mcp"],
@@ -222,7 +222,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/tavily-ai/skills.git",
-        "sha": "3a136b5b2e2fb232234ad3aa7073d7735ee7ff11"
+        "sha": "7805c202e844e1542d54a2458dbcec8e08245eef"
       },
       "homepage": "https://www.tavily.com",
       "keywords": ["tavily", "tavily search", "tavily ai"],
@@ -235,7 +235,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Octen-Team/octen-grok-plugin.git",
-        "sha": "5310f0d1225f37e98cc49f14d3caaa1b4dfb96c3"
+        "sha": "6210e412232ac96c59872d37711d23015e5f5358"
       },
       "homepage": "https://octen.ai",
       "keywords": ["octen", "octen search", "octen ai"],
@@ -248,7 +248,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/railwayapp/railway-skills.git",
-        "sha": "526e95524e964ed326689cbac4464d97a58ab81c",
+        "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
         "path": "plugins/railway"
       },
       "homepage": "https://github.com/railwayapp/railway-skills",
@@ -262,7 +262,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/stripe/ai.git",
-        "sha": "43d4af6847eebf4987576e074d7052d750e8750d",
+        "sha": "6a71a48307fbae89b1b8dc414c2e040a9e633606",
         "path": "providers/grok/plugin"
       },
       "homepage": "https://github.com/stripe/ai",
@@ -303,7 +303,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cursor/plugins.git",
-        "sha": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+        "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
         "path": "pstack"
       },
       "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
@@ -368,7 +368,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
-        "sha": "341268561baaff256927c931ec8215dbd30e3cee"
+        "sha": "583b65a74d801452949eee62242c1e432b804b1e"
       },
       "homepage": "https://github.com/GoogleChrome/modern-web-guidance",
       "keywords": ["modern web", "web best practices", "web guidance"]
@@ -393,7 +393,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Unity-Technologies/unity-agent-plugin.git",
-        "sha": "81b6079e465246dbca42987469e80b71c2cca9d2"
+        "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af"
       },
       "homepage": "https://github.com/Unity-Technologies/unity-agent-plugin",
       "keywords": ["unity", "unity engine", "unity editor", "unity 6", "unity cli", "unity plugin", "unity game development", "ui toolkit", "shader graph", "unity iap", "levelplay"],
@@ -431,7 +431,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/htmlcsstoimage/agent-plugins.git",
-        "sha": "73eb09e39e26cf7029800533ef180bbe0286fd73"
+        "sha": "031616b48d603559038cbe042f73351b8b063df4"
       },
       "homepage": "https://htmlcsstoimage.com",
       "keywords": ["html/css to image", "html css to image", "html-to-image", "html to image api", "hcti", "url screenshot", "image templates", "open graph image", "social preview"],
@@ -497,12 +497,30 @@
       "source": {
         "source": "url",
         "url": "https://github.com/expo/skills.git",
-        "sha": "a9e5bd3fa00b4e61f632e43f85da73aee1942582",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
         "path": "plugins/expo"
       },
       "homepage": "https://docs.expo.dev/agents/",
       "keywords": ["expo"],
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
+    },
+    {
+      "name": "tableau",
+      "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tableau/tableau-plugin.git",
+        "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+        "path": "plugins/tableau"
+      },
+      "homepage": "https://github.com/tableau/tableau-plugin",
+      "keywords": ["tableau", "tableau cloud", "tableau server", "tableau workbook", "tableau dashboard"],
+      "domains": ["tableau.com", "online.tableau.com"],
+      "author": {
+        "name": "Salesforce, Inc.",
+        "url": "https://www.tableau.com"
+      }
     }
   ]
 }
