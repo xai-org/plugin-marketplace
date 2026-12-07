@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "aso-skill": {
+      "sha": "c25656d1e2ae6a9ab5a5eb576372c2476748a037",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aso-skill",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aso-skill",
+            "description": "Query ASO Skill for current Apple App Store search rankings, keyword difficulty and popularity, app metadata, credit ba…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
