@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fluxmail",
+      "description": "Search, read, draft, send and organize Gmail, Outlook and IMAP mail through the hosted Fluxmail Cloud MCP server.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/fluxmail"
+      },
+      "homepage": "https://fluxmail.ai/cloud",
+      "keywords": ["fluxmail", "fluxmail cloud", "fluxmail mcp"],
+      "domains": ["fluxmail.ai"]
     }
   ]
 }
