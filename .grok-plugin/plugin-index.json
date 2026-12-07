@@ -1893,6 +1893,32 @@
           }
         ]
       }
+    },
+    "kling-ai-global-plugin": {
+      "sha": "6c6348076b03f5e713399b1bd7e1d8b770115bc1",
+      "version": "1.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kling-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kling-ai",
+            "description": "Handle Kling AI / 可灵 requests in Claude Code, discover and use official creative workflow Skills through skill_catalog,…"
+          },
+          {
+            "name": "kling-ai-generate-image",
+            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling A…"
+          },
+          {
+            "name": "kling-ai-generate-video",
+            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit author…"
+          }
+        ]
+      }
     }
   }
 }
