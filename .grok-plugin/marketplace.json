@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "msg91",
+      "description": "MSG91 cloud communication integration (hosted MCP server). Search MSG91 docs and call MSG91 APIs for SMS, WhatsApp, email, voice and OTP verification from Grok. Sign in with your MSG91 account through OAuth; no API key needed.",
+      "category": "communication",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/walkover-mcp/msg91.git",
+        "sha": "3ffebb3ee5671b96e98f6e62aeed33cc66334bcc"
+      },
+      "homepage": "https://msg91.com",
+      "keywords": ["msg91", "msg91 mcp", "msg91 sms", "msg91 otp", "msg91 whatsapp"],
+      "domains": ["msg91.com", "mcp.msg91.com"],
+      "author": {
+        "name": "Walkover",
+        "url": "https://github.com/walkover-mcp"
+      }
     }
   ]
 }
