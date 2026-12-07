@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rizamo",
+      "description": "Rizamo social media publishing. Publish and schedule posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube and Google Business Profile, see how they did, and answer comments and messages, through Rizamo's hosted MCP server. Sign in to Rizamo with OAuth, no API key to paste.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rizamohq/rizamo-mcp.git",
+        "sha": "05a9c64d3b74589b7d6a83db3848555b4c1f982d",
+        "path": "claude"
+      },
+      "homepage": "https://rizamo.com/agents/",
+      "keywords": ["rizamo", "rizamo mcp", "rizamo post", "rizamo schedule"],
+      "domains": ["rizamo.com", "app.rizamo.com", "docs.rizamo.com", "mcp.rizamo.com"],
+      "author": {
+        "name": "Rizamo",
+        "url": "https://rizamo.com"
+      }
     }
   ]
 }
