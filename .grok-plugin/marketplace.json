@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "adaption",
+      "description": "Adaption datasets and fine-tuning in Grok Build. Import, adapt, augment and translate datasets, generate synthetic datasets, and launch and monitor AutoScientist fine-tuning runs through the Adaption MCP server and skills.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/adaptionlabs/adaption-grok-plugin.git",
+        "sha": "9d3c1b39ff871b62abcf2d0d0934bd74951f605b"
+      },
+      "homepage": "https://adaptionlabs.ai",
+      "keywords": ["adaption", "adaption ai", "adaption mcp", "autoscientist"],
+      "domains": ["adaptionlabs.ai"]
     }
   ]
 }

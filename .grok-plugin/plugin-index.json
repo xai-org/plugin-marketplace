@@ -1,6 +1,32 @@
 {
   "version": 1,
   "plugins": {
+    "adaption": {
+      "sha": "9d3c1b39ff871b62abcf2d0d0934bd74951f605b",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "adaption",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adaption-dataset",
+            "description": "Import, process, and transform datasets using Adaption MCP. Use when importing"
+          },
+          {
+            "name": "adaption-invent",
+            "description": "Generate synthetic datasets using Adaption's Invent-a-Dataset. Use when"
+          },
+          {
+            "name": "adaption-training",
+            "description": "Launch and monitor AutoScientist training runs using Adaption MCP. Use when"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
