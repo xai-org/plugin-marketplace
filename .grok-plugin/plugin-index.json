@@ -1484,6 +1484,96 @@
         ]
       }
     },
+    "tabularia": {
+      "sha": "f4ab630352c93cb9961bd58b38b838d28b3d8970",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tabularia",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "add-translation",
+            "description": "Add a translation to a book the Writer already has in Tabularia — a volume of a translated work, Book by Book, with its…"
+          },
+          {
+            "name": "article-edit",
+            "description": "Edit an article, essay, blog post or newsletter in Tabularia — its headline, opening, structure, length and ending — fo…"
+          },
+          {
+            "name": "continuity-check",
+            "description": "Find contradictions across a Tabularia Manuscript — a character's eye color that changes, a wound that heals too fast,…"
+          },
+          {
+            "name": "finish-the-book",
+            "description": "Give a Tabularia Book a finished look — its title, byline and copyright details, its Matter pages, how its chapters ope…"
+          },
+          {
+            "name": "line-edit",
+            "description": "Line-edit a passage of a Tabularia Manuscript, putting each change in a Draft the Writer merges a difference at a time,…"
+          },
+          {
+            "name": "natural-voice",
+            "description": "Write in the Writer's voice and a person's, not a model's — for any words you put into a Tabularia Draft or a proposed…"
+          },
+          {
+            "name": "navigation",
+            "description": "Find the exact published page or working Studio source, start a new manuscript for a Writer who has none, connect an op…"
+          },
+          {
+            "name": "nonfiction-read",
+            "description": "Read a nonfiction book or book proposal in Tabularia — memoir, history, self-help, business, science, how-to — for whet…"
+          },
+          {
+            "name": "opening-pages",
+            "description": "Read the opening pages of a Tabularia Manuscript the way an agent or acquiring editor reads a submission, and say wheth…"
+          },
+          {
+            "name": "prose-read",
+            "description": "Read a Tabularia chapter's prose at the sentence level — rhythm, repetition, adverbs, dialogue balance, readability — f…"
+          },
+          {
+            "name": "review-triage",
+            "description": "Tell a Tabularia Writer what is waiting for a decision — Review Changes from an editor, comments, edit proposals — and…"
+          },
+          {
+            "name": "screenplay-read",
+            "description": "Read a screenplay or teleplay in Tabularia the way a studio reader writes coverage — premise, structure, character, dia…"
+          },
+          {
+            "name": "story-shape",
+            "description": "Help a Writer choose, record or read against the story shape their book follows — Save the Cat, Hero's Journey, three-a…"
+          },
+          {
+            "name": "story-sheets",
+            "description": "Build or bring up to date a Tabularia Project's Sheets — its people, places, items and concepts — from what the Manuscr…"
+          },
+          {
+            "name": "story-structure-beats",
+            "description": "Place a story structure's beats — Save the Cat, Hero's Journey, three-act, or the Writer's own — where the Manuscript a…"
+          },
+          {
+            "name": "story-thread-draft",
+            "description": "Build a Timeline or select filtered Outline rows, then revise the passages they cover in an inactive Draft the Writer c…"
+          },
+          {
+            "name": "structural-read",
+            "description": "Read a Tabularia Manuscript against the shape it was built on — the story structure's own part notes — and report where…"
+          },
+          {
+            "name": "synopsis-and-query",
+            "description": "Write a synopsis, a query letter, a pitch or back-cover copy for a Tabularia Manuscript from the book itself. Use when…"
+          },
+          {
+            "name": "workflow-recovery",
+            "description": "Plan mutation identities, recover interrupted tool workflows, and distinguish a retry from a new edit without duplicati…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
       "version": "2.4.3",
