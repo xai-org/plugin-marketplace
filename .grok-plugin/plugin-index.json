@@ -688,6 +688,24 @@
         ]
       }
     },
+    "mailveri": {
+      "sha": "9921176649b52c4ea6d166b6d05d3b0091ed8c5e",
+      "version": "2.1.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mailveri",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "mailveri-email-verification",
+            "description": "Verify email deliverability, scrub B2B/SMB prospect lists, and block disposable signups via MailVeri MCP or REST API. U…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
