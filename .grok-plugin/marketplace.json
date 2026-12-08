@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "levels-fyi",
+      "description": "Salaries, jobs and career insights from 1M+ salaries shared on Levels.fyi, across 100+ roles: benchmark your pay, evaluate and compare offers and counteroffers, check a raise, promotion or merit cycle, compare company levels and locations, search open jobs and add your own salary.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Levels-fyi/levels-fyi-plugin.git",
+        "sha": "5d474226bc45d1112c17ba54136bcb5322b6c138",
+        "path": "plugin"
+      },
+      "homepage": "https://www.levels.fyi/?from=grok_plugin",
+      "keywords": ["levels.fyi", "levels fyi", "salaries", "salary comparison", "job search", "jobs", "careers", "compensation", "job offer", "tech salaries"],
+      "domains": ["levels.fyi", "www.levels.fyi", "mcp.levels.fyi"]
     }
   ]
 }

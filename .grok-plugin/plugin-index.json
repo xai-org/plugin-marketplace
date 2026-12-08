@@ -688,6 +688,44 @@
         ]
       }
     },
+    "levels-fyi": {
+      "sha": "5d474226bc45d1112c17ba54136bcb5322b6c138",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "levels-fyi",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "benchmark-my-pay",
+            "description": "Benchmark the user's current pay with Levels.fyi data. Use for 'am I underpaid', raise or promotion talks, merit-cycle…"
+          },
+          {
+            "name": "compare-offers",
+            "description": "Compare job offers side by side with Levels.fyi pay data. Use when the user has two or more offers, a counteroffer, or…"
+          },
+          {
+            "name": "contribute-salary",
+            "description": "Add the user's own salary or offer to Levels.fyi. Use when the user wants to share, submit or add their pay, including…"
+          },
+          {
+            "name": "evaluate-offer",
+            "description": "Evaluate a job offer, counteroffer or retention offer against Levels.fyi pay. Use when the user shares or uploads an of…"
+          },
+          {
+            "name": "get-started",
+            "description": "Show what Levels.fyi can do and suggest first questions. Use right after the plugin is installed, or when the user asks…"
+          },
+          {
+            "name": "levels-fyi",
+            "description": "Answer pay and job questions with Levels.fyi data, or report wrong or missing data. Use for any salary or pay question,…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
