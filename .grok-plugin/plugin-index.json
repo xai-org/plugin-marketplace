@@ -810,8 +810,8 @@
       }
     },
     "netlify": {
-      "sha": "759b1c8d0745e2ef4cccc347bb487bdd75e3cf6f",
-      "version": "1.9.1",
+      "sha": "c309949e4178a6de0c5746d45f55be710fbdbbf6",
+      "version": "1.9.2",
       "components": {
         "mcpServers": [
           {
@@ -834,7 +834,7 @@
           },
           {
             "name": "netlify-blobs",
-            "description": "Store and retrieve unstructured objects, files, and cache-like state on Netlify with the @netlify/blobs module. Use whe…"
+            "description": "Store and serve unstructured objects with Netlify Blobs (the @netlify/blobs key/value store) from Netlify Functions, Ed…"
           },
           {
             "name": "netlify-caching",
