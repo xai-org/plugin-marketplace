@@ -688,6 +688,24 @@
         ]
       }
     },
+    "jobspipe": {
+      "sha": "a8fd67d06fde3750fa0c3a1b5c29e3238f2fe08b",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "jobspipe",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "jobspipe",
+            "description": "Answer questions about who is hiring with live job postings from the JobsPipe MCP server. Use when the user wants open…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
