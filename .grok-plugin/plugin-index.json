@@ -1803,6 +1803,60 @@
         ]
       }
     },
+    "vergabemeister": {
+      "sha": "35fc1bd088f9763088022c6a1128661d5a87f832",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vergabemeister",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "deadline-pulse",
+            "description": "Give the user's daily VergabeMeister pulse: deadlines in the next days, blocked cases, tasks due and new tenders worth…"
+          },
+          {
+            "name": "draft-bid-outline",
+            "description": "Draft the outline of a bid (Angebotsgliederung) from a case's requirements, award criteria and evidence, with the gaps…"
+          },
+          {
+            "name": "extract-requirements",
+            "description": "Read a bid case's tender documents and record every requirement and deadline in VergabeMeister with verbatim citations.…"
+          },
+          {
+            "name": "fetch-vergabeunterlagen",
+            "description": "Get a bid case's Vergabeunterlagen (tender documents) into the case from the tender's own document links, or with the u…"
+          },
+          {
+            "name": "fill-forms",
+            "description": "Fill a bid case's forms — the EEE (European self-declaration, ESPD) and the buyer's PDF Formblätter — from the company'…"
+          },
+          {
+            "name": "find-partners",
+            "description": "Find where a bid needs a partner (Eignungsleihe, subcontractor, consortium) and describe the partner to look for. Use w…"
+          },
+          {
+            "name": "profile-from-website",
+            "description": "Draft the user's VergabeMeister company profile from their website and save it after they agree. Use when the profile i…"
+          },
+          {
+            "name": "qualify-tender",
+            "description": "Check whether a public tender fits the user's company and recommend bid, watch or skip. Use when the user asks if a ten…"
+          },
+          {
+            "name": "submission-check",
+            "description": "Check everything that still stands between a bid case and its submission. Use before a submission deadline, when the us…"
+          },
+          {
+            "name": "track-procedure",
+            "description": "Work through what changed in a bid case's procedure — new or answered Bieterfragen, replaced tender documents, portal c…"
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
