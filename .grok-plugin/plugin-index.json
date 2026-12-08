@@ -688,6 +688,28 @@
         ]
       }
     },
+    "itsha-workspace": {
+      "sha": "cc1dd63050b6065a74ad0d04d04550a946890613",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "itsha",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "itsha-documents",
+            "description": "Create and edit documents and flowcharts in Itsha. Use when the user asks Itsha for an invoice, resume, cover letter, m…"
+          },
+          {
+            "name": "itsha-lists",
+            "description": "Read and update the person's Itsha lists, reminders, planners, trackers and notes. Use when the user asks what is on an…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",

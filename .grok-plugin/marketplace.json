@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "itsha-workspace",
+      "description": "Itsha Workspace: read and update your Itsha lists, notes, reminders, planners, trackers, documents and flowcharts through Itsha's hosted MCP server with OAuth.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vishnuc/itsha-claude-plugin.git",
+        "sha": "cc1dd63050b6065a74ad0d04d04550a946890613"
+      },
+      "homepage": "https://itsha.com/mcp/docs",
+      "keywords": ["itsha", "itsha workspace", "itsha list", "itsha space"],
+      "domains": ["itsha.com"],
+      "author": {
+        "name": "VWEB TECHNOLOGIES LLP",
+        "url": "https://itsha.com"
+      }
     }
   ]
 }
