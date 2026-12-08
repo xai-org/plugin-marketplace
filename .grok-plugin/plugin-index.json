@@ -688,6 +688,26 @@
         ]
       }
     },
+    "leftoff": {
+      "sha": "aba0e86bc4b5eed53627ad410b27057bceba3446",
+      "version": "0.2.0",
+      "components": {
+        "skills": [
+          {
+            "name": "handoff",
+            "description": "Save a short Leftoff handoff so the next session, teammate or agent tool can continue without a recap. Use when the use…"
+          },
+          {
+            "name": "init",
+            "description": "Set up Leftoff shared project memory in the current repo. Use when the user asks to install or set up Leftoff, or wants…"
+          },
+          {
+            "name": "status",
+            "description": "Show how fresh the Leftoff project memory is for this repo. Use when the user asks whether the handoff notes are curren…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
