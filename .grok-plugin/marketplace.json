@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "automo-build",
+      "description": "Automo Build, the AI app builder with hosting (hosted MCP server + skills). Hand a build to a cloud builder, ask its CTO, Doctor, Security and QA agents, and publish; or host the app you write here, with a live preview, a database, sign-in and server functions. Sign in with your Automo Build account on first connection; no API key needed.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Desygner/automo-build-mcp.git",
+        "sha": "2c87c6cbb88457ccf9f3c98f88bcd89a34e7b03f",
+        "path": "plugins/grok"
+      },
+      "homepage": "https://automo.build",
+      "keywords": ["automo", "automo build", "automo-build"],
+      "domains": ["automo.build", "app.automo.build", "mcp.automo.build"],
+      "author": {
+        "name": "Automo",
+        "url": "https://automo.build"
+      }
     }
   ]
 }

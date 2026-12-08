@@ -1,6 +1,28 @@
 {
   "version": 1,
   "plugins": {
+    "automo-build": {
+      "sha": "2c87c6cbb88457ccf9f3c98f88bcd89a34e7b03f",
+      "version": "0.2.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "automo-build",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "automo-build-host",
+            "description": "Put an app you are writing online with Automo Build, which gives it hosting, a database with sign-in, server functions…"
+          },
+          {
+            "name": "automo-build-operator",
+            "description": "Operate Automo Build (the AI app builder) through its MCP server as the signed-in person. Use whenever a task touches a…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
