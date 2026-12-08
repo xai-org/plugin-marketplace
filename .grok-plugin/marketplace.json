@@ -505,6 +505,52 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai",
+      "description": "Official Kling AI plugin for Grok Build. Create and edit images, generate videos with available Kling models, apply motion control, reuse Elements, and track tasks through Kling AI MCP and bundled skills.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://github.com/klingai-tech/claude-plugin",
+      "keywords": [
+        "kling",
+        "kling ai",
+        "kling 4.0",
+        "kling ai video",
+        "kling ai image",
+        "kling image generation",
+        "kling video generation"
+      ],
+      "domains": [
+        "kling.ai"
+      ]
+    },
+    {
+      "name": "kling-ai-cn",
+      "description": "Official Kling AI China plugin for Grok Build. Create and edit images, generate videos with available Kling models, apply motion control, reuse Elements, and track tasks through Kling AI China MCP and bundled skills.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "444e64eea84c6c01247d8c3383990657c9afee4c"
+      },
+      "homepage": "https://github.com/klingai-tech/claude-plugin-cn",
+      "keywords": [
+        "kling",
+        "可灵",
+        "kling ai china",
+        "kling ai cn",
+        "可灵 ai",
+        "可灵图片",
+        "可灵视频"
+      ],
+      "domains": [
+        "klingai.com"
+      ]
     }
   ]
 }

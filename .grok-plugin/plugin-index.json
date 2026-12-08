@@ -688,6 +688,62 @@
         ]
       }
     },
+    "kling-ai": {
+      "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2",
+      "version": "1.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kling-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kling-ai",
+            "description": "Handle Kling AI / 可灵 requests in Claude Code, discover and use official creative workflow Skills through skill_catalog,…"
+          },
+          {
+            "name": "kling-ai-generate-image",
+            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling A…"
+          },
+          {
+            "name": "kling-ai-generate-video",
+            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit author…"
+          }
+        ]
+      }
+    },
+    "kling-ai-cn": {
+      "sha": "444e64eea84c6c01247d8c3383990657c9afee4c",
+      "version": "1.3.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kling-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kling-ai",
+            "description": "Handle Kling AI / 可灵 requests, including prompt-only planning, missing-asset next steps, generation preparation and app…"
+          },
+          {
+            "name": "kling-ai-generate-audio",
+            "description": "用可灵 Audio 1.0 为对白、旁白、音效、环境音或音乐编写提示词，准备快速或专业模式的生成设置，绑定音色，并按授权生成音频、编辑专业作品或下载 MP3、WAV 和分轨文件。"
+          },
+          {
+            "name": "kling-ai-generate-image",
+            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling A…"
+          },
+          {
+            "name": "kling-ai-generate-video",
+            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit author…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
