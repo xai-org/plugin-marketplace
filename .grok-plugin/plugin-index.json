@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "aranx": {
+      "sha": "a6f4a1e6296817ca6e6f1bbb35eb2f67a696b874",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aranx",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aranx",
+            "description": "Plan, steer, and edit the SEO blog articles that Aranx writes and publishes for the user's websites, through the Aranx…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",

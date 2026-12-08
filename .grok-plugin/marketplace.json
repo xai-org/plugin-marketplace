@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "aranx",
+      "description": "Aranx writes and publishes SEO blog articles for your websites. Read your content plan, find article ideas with search volume and difficulty, plan a keyword with instructions, links, and Shopify products, change the publication schedule, and edit Aranx articles. You choose read only or read and write, and which websites, when you connect.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aranx-ai/aranx-plugins.git",
+        "sha": "a6f4a1e6296817ca6e6f1bbb35eb2f67a696b874",
+        "path": "plugins/aranx"
+      },
+      "homepage": "https://docs.aranx.com/api-reference/v1/connect-an-ai-agent",
+      "keywords": ["aranx", "aranx seo", "aranx articles", "aranx content plan"],
+      "domains": ["aranx.com", "app.aranx.com", "docs.aranx.com"],
+      "author": {
+        "name": "Aranx",
+        "url": "https://aranx.com"
+      }
     }
   ]
 }
