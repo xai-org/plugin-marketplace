@@ -110,6 +110,84 @@
         ]
       }
     },
+    "carsxe": {
+      "sha": "e70e5c98a20967d64760192310a82980cab08600",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "carsxe",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "international-vin",
+            "description": "Decode an international VIN via the CarsXE MCP tool decode_international_vin. Use for non-US or European/Asian VINs whe…"
+          },
+          {
+            "name": "lien-theft",
+            "description": "Check lien and theft records by VIN via the CarsXE MCP tool check_lien_and_theft. Use when buying a used car and the us…"
+          },
+          {
+            "name": "market-value",
+            "description": "Get estimated market value by VIN via the CarsXE MCP tool get_market_value. Use for retail, trade-in, or fair-price que…"
+          },
+          {
+            "name": "mcp-apps-ui",
+            "description": "Render CarsXE vehicle, market-value, or recalls cards in ChatGPT / MCP Apps hosts. Use after fetching data with get_veh…"
+          },
+          {
+            "name": "obd-decoder",
+            "description": "Decode an OBD-II diagnostic trouble code via the CarsXE MCP tool decode_obd_code. Use for check-engine or dashboard cod…"
+          },
+          {
+            "name": "plate-decoder",
+            "description": "Decode a license plate to VIN and basic vehicle info via the CarsXE MCP tool decode_license_plate. Use when the user ha…"
+          },
+          {
+            "name": "plate-image-recognition",
+            "description": "Extract license plate text from a vehicle image URL via the CarsXE MCP tool read_license_plate_from_image. Use when the…"
+          },
+          {
+            "name": "recalls-batch",
+            "description": "Submit and retrieve async bulk recall checks (up to 10,000 VINs) via submit_recalls_batch, get_recalls_batch_status, ge…"
+          },
+          {
+            "name": "recalls-ymm",
+            "description": "Get safety recall information by year, make, and model via the CarsXE MCP tool get_recalls_by_ymm. Use when the user as…"
+          },
+          {
+            "name": "vehicle-history",
+            "description": "Get a comprehensive vehicle history report by VIN via the CarsXE MCP tool get_vehicle_history. Use for accidents, owner…"
+          },
+          {
+            "name": "vehicle-images",
+            "description": "Get vehicle photos by make and model via the CarsXE MCP tool get_vehicle_images. Use when the user wants pictures of a…"
+          },
+          {
+            "name": "vehicle-recalls",
+            "description": "Get safety recall information by VIN via the CarsXE MCP tool get_vehicle_recalls. Use when the user asks about open rec…"
+          },
+          {
+            "name": "vehicle-specs",
+            "description": "Get comprehensive vehicle specifications by VIN via the CarsXE MCP tool get_vehicle_specs. Use when the user asks for s…"
+          },
+          {
+            "name": "vin-ocr",
+            "description": "Extract a VIN from a vehicle image URL via the CarsXE MCP tool extract_vin_from_image. Use when the user provides a dir…"
+          },
+          {
+            "name": "year-make-model",
+            "description": "Look up vehicle info by year, make, model, and optional trim via the CarsXE MCP tool get_year_make_model. Use when the…"
+          },
+          {
+            "name": "ymm-options",
+            "description": "List cascading year, make, model, trim, or variant options via the CarsXE MCP tool get_ymm_options. Use to populate dro…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "7f09037d5878efae23335bea813661ca95cb210e",
       "version": "1.15.0",
