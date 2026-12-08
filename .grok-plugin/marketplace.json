@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-global-plugin",
+      "description": "Official Kling AI Global Plugin for image and video creation in Grok Build. Connects to the Global Kling MCP with OAuth; generation uses credits from the connected Global account, separate from China.",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/cursor-plugin.git",
+        "sha": "14133bbf8609d191cb16081f58330d8fabe2c6be"
+      },
+      "homepage": "https://github.com/klingai-tech/cursor-plugin",
+      "keywords": ["kling", "kling ai", "kling ai global", "kling image", "kling video", "kling ai plugin"],
+      "domains": ["kling.ai"],
+      "version": "1.5.0",
+      "author": {
+        "name": "Kling AI",
+        "url": "https://kling.ai"
+      },
+      "tags": ["official", "image-generation", "video-generation", "mcp", "oauth"]
     }
   ]
 }

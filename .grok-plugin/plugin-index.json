@@ -688,6 +688,36 @@
         ]
       }
     },
+    "kling-ai-global-plugin": {
+      "sha": "14133bbf8609d191cb16081f58330d8fabe2c6be",
+      "version": "1.5.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kling-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kling-ai",
+            "description": "Coordinate Kling AI image, video and audio requests in Cursor. Manage Elements, motion and voice libraries, uploads, cr…"
+          },
+          {
+            "name": "kling-ai-generate-audio",
+            "description": "Write Kling AI / 可灵 audio prompts for speech, dialogue, sound effects, ambience, and music, prepare fast or professiona…"
+          },
+          {
+            "name": "kling-ai-generate-image",
+            "description": "Write or refine Kling AI image prompts, or generate and edit images through the Kling AI MCP in Cursor. Use for Kling I…"
+          },
+          {
+            "name": "kling-ai-generate-video",
+            "description": "Write or refine Kling AI video prompts and storyboards, or generate videos through the Kling AI MCP in Cursor. Use for…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
