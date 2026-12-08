@@ -508,7 +508,7 @@
     },
     {
       "name": "inth",
-      "description": "Inth consent management. Check how your cookie consent banner performs, find trackers that load before consent, review Website and Code Audit results, approve detected vendors and triage Inbox findings from Grok.",
+      "description": "Inth consent management platform (CMP) for GDPR and CCPA. Check how your cookie banner performs, find trackers that fire before consent, review Website and Code Audit results, approve vendors and triage Inbox findings from Grok.",
       "category": "security",
       "source": {
         "source": "url",
@@ -520,7 +520,9 @@
         "inth",
         "inth consent",
         "inth website audit",
-        "inth code audit"
+        "inth code audit",
+        "inth cmp",
+        "inth cookie banner"
       ],
       "domains": [
         "inth.com"
