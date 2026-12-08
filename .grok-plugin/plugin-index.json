@@ -1821,7 +1821,7 @@
       }
     },
     "wildcrane": {
-      "sha": "272c7853c965cf00d8c3723da2f360fb544b9ae9",
+      "sha": "aab5cfaeb75b6240f43c6306966e316e9a94e780",
       "components": {
         "mcpServers": [
           {
@@ -1832,11 +1832,11 @@
         "skills": [
           {
             "name": "card-chat",
-            "description": "Use when the user asks about, discusses, or acts on an existing WildCrane task card."
+            "description": "Use for an existing WildCrane task card when WildCrane task instructions are not already in this session."
           },
           {
             "name": "discuss-goal",
-            "description": "Use to discuss new work and prepare a WildCrane goal the user can start on the web."
+            "description": "Use to discuss new work and prepare a WildCrane goal when WildCrane goal instructions are not already in this session."
           },
           {
             "name": "wildcrane",
