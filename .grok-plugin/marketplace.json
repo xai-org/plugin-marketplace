@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "page2ai",
+      "description": "Read a public web page as clean Markdown (hosted MCP server + skill). Headings, code blocks with their language, tables and tab panels are kept; navigation is dropped. Pass a query to get only the sections of a long page that match. Free, with no account or API key; pages are fetched and converted on the hosted server, so no code runs on your machine. It reads public pages only and does not fetch pages that a site's robots.txt disallows.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/igorsaevets/page2ai-mcp.git",
+        "sha": "ee3a301a560bcf64d171a0121e3cecd27571fd4d",
+        "path": "plugins/page2ai"
+      },
+      "homepage": "https://page2ai.net/",
+      "keywords": ["page2ai", "page2ai markdown"],
+      "domains": ["page2ai.net"],
+      "author": {
+        "name": "Igor Saevets",
+        "url": "https://github.com/igorsaevets"
+      }
     }
   ]
 }
