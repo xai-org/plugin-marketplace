@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentavow",
+      "description": "Is this tool safe for your agent to connect? AgentAvow checks any MCP server, package (npm, PyPI, crates, Docker, Hugging Face), agent skill or GitHub repo and answers Safe to connect, Review before you connect, or Do not connect, with the reason. Under every answer are two scores: a signed 0-100 trust score anyone can verify offline, and an adoption score. Includes the read-only AgentAvow MCP server (no account), a scan command and a scan-before-connect skill.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AgentAvow/agentavow-codex-plugin.git",
+        "sha": "08d2c8137b4ce01f22a1ab590f604c710c47a157"
+      },
+      "homepage": "https://agentavow.com",
+      "keywords": ["agentavow", "agentavow trust", "agentavow scan", "agentavow check"],
+      "domains": ["agentavow.com"],
+      "author": {
+        "name": "AgentAvow",
+        "url": "https://agentavow.com"
+      }
     }
   ]
 }
