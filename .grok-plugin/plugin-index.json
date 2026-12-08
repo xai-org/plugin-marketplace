@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "autoadify": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "autoadify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "autoadify",
+            "description": "Plan, write, schedule and publish social media posts through the Autoadify MCP server: Instagram, Facebook, TikTok, Lin…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
