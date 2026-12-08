@@ -527,6 +527,19 @@
       "domains": [
         "klingai.com"
       ]
+    },
+    {
+      "name": "kling-ai-global",
+      "description": "Official Kling AI Global plugin for image and video generation using a Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/",
+      "keywords": ["kling", "kling ai", "kling image generation", "kling video generation", "kling 4.0", "global"],
+      "domains": ["kling.ai"]
     }
   ]
 }
