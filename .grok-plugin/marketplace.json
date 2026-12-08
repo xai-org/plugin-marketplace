@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hooklistener",
+      "description": "Hooklistener webhook testing (hosted MCP server + skills). Create a public webhook URL, wait for a request, read its headers and body, verify its signature and replay it to localhost. Also test inboxes for emails your app sends and hosted WebSocket, Socket.IO, MQTT and SSE endpoints. Sign in with your Hooklistener account; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hooklistener/skills.git",
+        "sha": "094d08471065e792c56c9a66fd8b7466407ceaed"
+      },
+      "homepage": "https://www.hooklistener.com/mcp",
+      "keywords": ["hooklistener", "hooklistener mcp", "hooklistener webhook", "hooklistener cli"],
+      "domains": ["hooklistener.com", "www.hooklistener.com", "app.hooklistener.com"]
     }
   ]
 }

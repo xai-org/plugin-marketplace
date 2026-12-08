@@ -658,6 +658,32 @@
         ]
       }
     },
+    "hooklistener": {
+      "sha": "094d08471065e792c56c9a66fd8b7466407ceaed",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "hooklistener",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "hooklistener",
+            "description": "Receive and inspect what other systems send to a public URL with the Hooklistener MCP server. Use when testing or debug…"
+          },
+          {
+            "name": "hooklistener-cli",
+            "description": "Use when an agent needs to operate the installed Hooklistener CLI or teach a user how to use it: discover `hooklistener…"
+          },
+          {
+            "name": "setup",
+            "description": "Set Hooklistener up for this project. Signs in, finds where the app receives webhooks or sends emails, proves one works…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
