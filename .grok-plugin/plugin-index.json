@@ -688,6 +688,32 @@
         ]
       }
     },
+    "kling-ai-china": {
+      "sha": "301ee60742a1836770aa07cc22b27a349c41afa8",
+      "version": "1.3.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kling-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kling-ai",
+            "description": "Handle Kling AI / 可灵 requests, including prompt-only planning, missing-asset next steps, generation preparation and approved image/video creation. Route creative work to the dedicated Skills; manage Elements, motion library, uploads, credits, existing tasks and account switching through the remote MCP."
+          },
+          {
+            "name": "kling-ai-generate-image",
+            "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling AI MCP. Use for Kling Image 4.0 / 可灵图片 4.0, 8K images, continuous image series, posters, product photography, portraits, covers, advertising stills, visual concepts, and controlled variants."
+          },
+          {
+            "name": "kling-ai-generate-video",
+            "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit authorized text-to-video, image-to-video, omni reference, keyframe, or motion-control requests through the Kling AI MCP."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
