@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "agorantis": {
+      "sha": "2eeaefaf275cbdb57b074c69a7c6bfede0a49bec",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agorantis",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agorantis",
+            "description": "Look up product prices and stock at shops through Agorantis. Use when a person asks what a product costs, where it is c…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
