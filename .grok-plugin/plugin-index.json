@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "alynki": {
+      "sha": "c75db354356dd3ae72a81cc2821cec94b86811c6",
+      "version": "0.34.2",
+      "components": {
+        "hooks": [
+          {
+            "name": "PreToolUse",
+            "description": "^(alynki__grant_principal|alynki__revoke_principal|alynki__invite_principal|alynki__revoke_principal_invite|alynki__cre…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "alynki",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
