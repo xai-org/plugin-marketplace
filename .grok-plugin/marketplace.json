@@ -505,6 +505,21 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-cn",
+      "description": "Official Kling AI China plugin combining Kling's hosted MCP tools and image/video creation skills for compatible Grok Build workflows. Uses the China Kling account, endpoint, and credits.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "301ee60742a1836770aa07cc22b27a349c41afa8"
+      },
+      "homepage": "https://klingai.com/app",
+      "keywords": ["kling", "kling ai china", "kling image", "kling video"],
+      "domains": ["klingai.com"],
+      "version": "1.3.3",
+      "author": "KLING AI Pte Ltd"
     }
   ]
 }
