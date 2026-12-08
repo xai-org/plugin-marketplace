@@ -535,12 +535,12 @@
     },
     {
       "name": "kling-ai-cn-plugin",
-      "description": "Official Kling AI China plugin for generating and editing images and videos from Grok Build through Kling's OAuth MCP plugin. Connect a Kling China account; generation uses its credits, and available models depend on the account.",
+      "description": "Official Kling AI China plugin for generating and editing images, videos, and audio from Grok Build through Kling's OAuth MCP plugin. Connect a Kling China account; generation uses its credits, and available models depend on the account.",
       "category": "media",
       "source": {
         "source": "url",
         "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
-        "sha": "301ee60742a1836770aa07cc22b27a349c41afa8"
+        "sha": "444e64eea84c6c01247d8c3383990657c9afee4c"
       },
       "homepage": "https://klingai.com/app/mcp/guide",
       "keywords": [
@@ -548,6 +548,7 @@
         "kling ai china",
         "kling image generation",
         "kling video generation",
+        "kling audio generation",
         "kling plugin"
       ],
       "domains": [
