@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "algomo": {
+      "sha": "c34dfe4ef348e1de741a56659113789fcbfd839d",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "algomo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "algomo",
+            "description": "Set up and run Algomo's AI customer service and sales agent through the Algomo MCP server. Use when the user wants to c…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
