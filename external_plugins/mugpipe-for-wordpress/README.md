@@ -6,7 +6,7 @@ Hosted MCP server that lets Grok Build read and change a WordPress site you conn
 
 In Grok Build, open `/plugin`, search for **Mugpipe for WordPress**, and install.
 
-On first connect you sign in to Mugpipe. No API keys are stored in the plugin, and nothing should be pasted into chat. Connecting a site uses a WordPress application password entered on a Mugpipe page, not in the chat.
+On first connect you sign in to Mugpipe. No API keys are stored in the plugin, and nothing is typed into the chat. To connect a site, Mugpipe gives you a one-time secure link; you open it and approve the connection on your own WordPress admin screen.
 
 ## What you get
 
@@ -27,7 +27,7 @@ Network endpoints:
 - `https://auth.mugpipe.com` — sign-in and OAuth for that MCP host. Scopes are `wordpress:read` and `wordpress:write`.
 - `https://mugpipe.com` — product, documentation, and legal pages.
 
-Credentials: a Mugpipe account. The access token stays with the MCP host. No API key is stored in the plugin. A WordPress application password is entered on the Mugpipe connection page returned by the connect tool, never in the chat. High-impact writes need a confirmation token from the matching plan tool.
+Credentials: a Mugpipe account. The access token stays with the MCP host. No API key is stored in the plugin. A site is connected by approving the request on the site's own WordPress admin screen through the one-time link from the connect tool; nothing is typed into the chat or on a Mugpipe page. The connector acts only with that WordPress user's own permissions. High-impact writes need a confirmation token from the matching plan tool.
 
 Privacy: https://mugpipe.com/legal/wordpress/privacy · Terms: https://mugpipe.com/legal/wordpress/terms
 
