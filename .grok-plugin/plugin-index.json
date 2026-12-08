@@ -1,6 +1,28 @@
 {
   "version": 1,
   "plugins": {
+    "aide": {
+      "sha": "038b612a8a0ad3ec3746bda3d21624daa75da0f4",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aide",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "set-up-aide",
+            "description": "Set up Aide until its AI agent answers the user's customers. Use when the user asks to set up, configure, test or launc…"
+          },
+          {
+            "name": "support-queue",
+            "description": "Work through the Aide support queue. Use when the user wants to find conversations that need a person, read them with t…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
       "version": "1.3.0",
