@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "proofscene",
+      "description": "Turn a company's logo into a 3D logo animation, a spinning GIF for an email signature or a logo intro: the skill picks the right Proofscene tool, export settings and embed code, and covers GLB and USDZ for AR and STL or 3MF for 3D printing. Also finds a company's official logo as SVG or PNG and turns print proof PDFs into 3D proof links, with the hosted Proofscene MCP server.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/proofscene/skills.git",
+        "sha": "e61bb1e015a45419f5d7bf38d7f233be6433edc1"
+      },
+      "homepage": "https://proofscene.com/apps/",
+      "keywords": ["proofscene", "proofscene 3d logo", "proofscene logo finder", "proofscene 3d proof"],
+      "domains": ["proofscene.com"],
+      "author": {
+        "name": "Proofscene",
+        "url": "https://proofscene.com/"
+      }
     }
   ]
 }
