@@ -1522,6 +1522,23 @@
         ]
       }
     },
+    "tellfix": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tellfix",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tellfix",
+            "description": "Work with Tellfix bug reports through the Tellfix MCP server: see what users reported, read one report in full (page, b…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
