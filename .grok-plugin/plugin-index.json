@@ -1820,6 +1820,31 @@
         ]
       }
     },
+    "wildcrane": {
+      "sha": "aab5cfaeb75b6240f43c6306966e316e9a94e780",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "wildcrane",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "card-chat",
+            "description": "Use for an existing WildCrane task card when WildCrane task instructions are not already in this session."
+          },
+          {
+            "name": "discuss-goal",
+            "description": "Use to discuss new work and prepare a WildCrane goal when WildCrane goal instructions are not already in this session."
+          },
+          {
+            "name": "wildcrane",
+            "description": "Open WildCrane settings on this computer — sign in, project folders and AI tools."
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "366c58ef1067a1c356c200ce8a98ce688d597b2a",
       "version": "1.43.0",
