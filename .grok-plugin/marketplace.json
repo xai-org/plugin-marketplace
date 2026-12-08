@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "variafy",
+      "description": "Ask about your Meta Ads, Google Ads and Amazon Ads results and the CRM payments behind them through the hosted Variafy MCP connector. Meta ad changes come back as a preview and run only after you confirm.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DenysVolynskyi/variafy-plugins.git",
+        "sha": "9cbcac56f71db058e151015152e0db5905a68a41",
+        "path": "variafy"
+      },
+      "homepage": "https://www.variafy.com",
+      "keywords": ["variafy", "variafy ads", "variafy connector"],
+      "domains": ["variafy.com"],
+      "author": {
+        "name": "Variafy",
+        "url": "https://www.variafy.com"
+      }
     }
   ]
 }
