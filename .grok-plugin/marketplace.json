@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "downbad",
+      "description": "DownBad uptime monitoring (MCP server + skills). Read monitors and incidents, diagnose an incident from its evidence, recheck after a fix, wrap a deploy in maintenance, and import monitors from another service.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/downbadapp/downbad-plugin.git",
+        "sha": "bb75503ead5642f850a8b635c79285e4cf5b98e0"
+      },
+      "homepage": "https://downbad.app/docs/assistants/grok-build/",
+      "keywords": ["downbad", "downbad uptime", "downbad incident"],
+      "domains": ["downbad.app", "mcp.downbad.app"],
+      "author": {
+        "name": "DownBad",
+        "url": "https://downbad.app"
+      }
     }
   ]
 }
