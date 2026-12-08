@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "jobspipe",
+      "description": "Live job postings from 30+ job boards, ATS feeds and company career sites, plus hiring signals, layoffs and company tech stacks, through the hosted JobsPipe MCP server. Sign in with your JobsPipe account (OAuth).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jobspipe/rakazo-plugin.git",
+        "sha": "a8fd67d06fde3750fa0c3a1b5c29e3238f2fe08b",
+        "path": "jobspipe"
+      },
+      "homepage": "https://jobspipe.dev",
+      "keywords": ["jobspipe", "jobspipe jobs", "jobspipe hiring signals", "jobspipe mcp"],
+      "domains": ["jobspipe.dev", "mcp.jobspipe.dev"]
     }
   ]
 }
