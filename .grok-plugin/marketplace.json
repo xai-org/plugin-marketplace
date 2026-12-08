@@ -508,16 +508,15 @@
     },
     {
       "name": "qencode",
-      "description": "Video pipeline for AI agents: analyze with AI, transcode to MP4/HLS/DASH, edit, protect and deliver.",
-      "category": "development",
+      "description": "Video pipeline for AI agents: analyze, transcode, edit, protect, store, deliver and stream live. Hosted Qencode MCP server plus a skill; sign in with your Qencode account, no API key needed.",
+      "category": "media",
       "source": {
-        "source": "url",
-        "url": "https://github.com/Qencode-Corp/mcp.git",
-        "sha": "e32dffb8ebb5b5d3e3c254315bdeb7e02d7a3e1f"
+        "type": "local",
+        "path": "./external_plugins/qencode"
       },
-      "homepage": "https://qencode.com",
-      "keywords": ["qencode", "qencode transcoding", "qencode mcp"],
-      "domains": ["qencode.com", "mcp.qencode.com", "docs.qencode.com"]
+      "homepage": "https://docs.qencode.com/tutorials/mcp/set-up-guide/",
+      "keywords": ["qencode", "qencode transcoding", "qencode mcp", "qencode media storage", "qencode live streaming"],
+      "domains": ["qencode.com", "mcp.qencode.com", "auth.qencode.com", "portal.qencode.com", "docs.qencode.com"]
     }
   ]
 }
