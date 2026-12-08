@@ -508,12 +508,12 @@
     },
     {
       "name": "adlicio",
-      "description": "Customer-voice research for marketing and ad work. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 25+ more sources, search Reddit and YouTube, pull top-performing TikTok and Instagram videos with their on-screen hooks, find competitor ads in the Meta Ad Library, and build brand and voice-of-customer reports. Hosted MCP server over OAuth, no API key to paste.",
+      "description": "Scrape public comments and reviews from Reddit, YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Amazon, Trustpilot, G2, Google Maps, the App Store and 30+ platforms as quoted text with source links. Find competitor ads (Meta, Google, LinkedIn), pull video transcripts and hooks, and fetch SEO keywords and backlinks via hosted MCP with OAuth.",
       "category": "research",
       "source": {
         "source": "url",
         "url": "https://github.com/daniel-ddtech/adlicio-plugin.git",
-        "sha": "6e1cdb0b88fa4e67ff3beeec13371e681278fe9d"
+        "sha": "d25b88b174448c5828524dcd27873afece81c073"
       },
       "homepage": "https://tryadlicio.com/",
       "keywords": ["adlicio", "adlicio research", "tryadlicio"],
