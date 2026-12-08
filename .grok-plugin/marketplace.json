@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "inth",
+      "description": "Inth consent management. Check how your cookie consent banner performs, find trackers that load before consent, review Website and Code Audit results, approve detected vendors and triage Inbox findings from Grok.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/inthhq/inth-plugin.git",
+        "sha": "3516ace384ae00201e0203ea9b969d5b5c3afed5"
+      },
+      "homepage": "https://inth.com/docs/mcp",
+      "keywords": [
+        "inth",
+        "inth consent",
+        "inth website audit",
+        "inth code audit"
+      ],
+      "domains": [
+        "inth.com"
+      ]
     }
   ]
 }
