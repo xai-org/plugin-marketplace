@@ -688,6 +688,36 @@
         ]
       }
     },
+    "karybase": {
+      "sha": "1a5cc762439f5fd6c283fb65b1927a2f3c727b2e",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "karybase",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "inventory-replenishment",
+            "description": "Check Karybase low-stock items and existing purchase supply when the user asks what may need replenishment or whether a…"
+          },
+          {
+            "name": "karybase",
+            "description": "Explain what Karybase ERP does, help users connect their organization, and route Karybase requests to the relevant modu…"
+          },
+          {
+            "name": "project-materials-and-sources",
+            "description": "Explain and navigate Karybase Projects, including work breakdown, linked work, milestones, Pages, costs, presales, sale…"
+          },
+          {
+            "name": "purchase-coverage",
+            "description": "Find Karybase purchase orders, supplier details, or outstanding supply for a specific inventory item."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",

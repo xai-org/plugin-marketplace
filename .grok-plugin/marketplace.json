@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "karybase",
+      "description": "Official Karybase plugin: read your Karybase ERP organization (inventory and stock levels, suppliers, purchase orders, projects and Pages, product sales) and update its projects, Pages and linked work, with undo, through the hosted Karybase MCP server. Sign in with your Karybase account on first connect.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/karybase/karybase-grok-plugin.git",
+        "sha": "1a5cc762439f5fd6c283fb65b1927a2f3c727b2e"
+      },
+      "homepage": "https://www.karybase.com",
+      "keywords": ["karybase", "karybase erp", "karybase inventory", "karybase mcp"],
+      "domains": ["karybase.com"],
+      "author": {
+        "name": "Karybase",
+        "url": "https://www.karybase.com"
+      }
     }
   ]
 }
