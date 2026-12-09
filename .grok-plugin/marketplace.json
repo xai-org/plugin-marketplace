@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "staticbox",
+      "description": "Check staging pages in persistent Chrome, capture screenshots, and hand the same live tab to its operator.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/staticbox-co/staticbox.git",
+        "sha": "7be99463d5b584d7cd88daaf9541ab98d76a49bc"
+      },
+      "homepage": "https://staticbox.co/claude-code?ref=grok_build_marketplace",
+      "keywords": ["staticbox", "staging check", "browser screenshot"],
+      "domains": ["staticbox.co"],
+      "author": {
+        "name": "StaticBox",
+        "url": "https://staticbox.co"
+      }
     }
   ]
 }
