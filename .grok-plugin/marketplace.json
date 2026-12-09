@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taptax",
+      "description": "UK tax and Making Tax Digital for sole traders and landlords: tax estimates, PAYE tax code checks, MTD deadlines and 37 calculators with no account; transactions, mileage, invoices and quarterly HMRC updates after sign-in, through TapTax's hosted MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/udohsolomon/taptax-mcp.git",
+        "sha": "452196185a86b012ac3b17e7256028ea2b08b335"
+      },
+      "homepage": "https://taptax.co.uk/integrations/claude",
+      "keywords": ["taptax", "taptax tax", "taptax mtd"],
+      "domains": ["taptax.co.uk", "api.taptax.co.uk"],
+      "author": {
+        "name": "TapTax",
+        "url": "https://taptax.co.uk"
+      }
     }
   ]
 }
