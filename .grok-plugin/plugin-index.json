@@ -2,8 +2,8 @@
   "version": 1,
   "plugins": {
     "axiom": {
-      "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
-      "version": "1.3.0",
+      "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
+      "version": "1.4.0",
       "components": {
         "mcpServers": [
           {
@@ -14,11 +14,11 @@
         "skills": [
           {
             "name": "axiom-alerting",
-            "description": "Create and manage Axiom monitors and notifiers via the v2 public API. Use when building alerting, routing notifications…"
+            "description": "Configure Axiom monitors and notifiers through MCP. Use when creating alerts, changing notification routing, or investi…"
           },
           {
             "name": "axiom-build-dashboard",
-            "description": "Designs and builds Axiom dashboards via API. Covers chart types, APL and metrics/MPL query patterns, SmartFilters, layo…"
+            "description": "Design, create, edit, and migrate Axiom dashboards. Use when selecting measurements, charts, filters, or investigation…"
           },
           {
             "name": "axiom-control-costs",
@@ -26,15 +26,11 @@
           },
           {
             "name": "axiom-create-org",
-            "description": "Provision a temporary Axiom organization with one unauthenticated API call, store its one-time token securely, and hand…"
+            "description": "Create a temporary Axiom organization through the CLI. Use when the user needs an organization before account setup or…"
           },
           {
             "name": "axiom-ingest",
-            "description": "Send data to Axiom. Picks an org from ~/.axiom.toml, or provisions a temporary one when none is configured, creates the…"
-          },
-          {
-            "name": "axiom-metrics-chart",
-            "description": "Render saved Axiom metrics v2 or v3 JSON as line charts in a terminal or transcript. Uses Unicode/ASCII by default and…"
+            "description": "Send non-OpenTelemetry logs and events to Axiom. Use when importing event files or configuring ongoing event delivery."
           },
           {
             "name": "axiom-spl-to-apl",
@@ -43,6 +39,14 @@
           {
             "name": "axiom-sre",
             "description": "Expert SRE investigator for incidents and debugging. Uses hypothesis-driven methodology and systematic triage. Can quer…"
+          },
+          {
+            "name": "otel-instrumentation",
+            "description": "Implement OpenTelemetry traces, metrics, and logs for Axiom. Use when selecting signals, configuring SDKs, or changing…"
+          },
+          {
+            "name": "otel-semantic-conventions",
+            "description": "Choose or review OpenTelemetry attribute names, types, placement and convention versions for Axiom."
           }
         ]
       }
