@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "aicommander",
+      "description": "AI Commander remote machine access. Run shell commands, start and follow background jobs that outlive the session, capture screenshots, and transfer files on your own Mac, Windows and Linux machines directly from Grok.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AICommander-dev/aicommander-claude-plugin.git",
+        "sha": "6eb54ffefe6d878a43d6e5d3b8ea8b326a3d1dec"
+      },
+      "homepage": "https://aicommander.dev/",
+      "keywords": ["aicommander", "ai commander", "aicommander agent"],
+      "domains": ["aicommander.dev"]
     }
   ]
 }
