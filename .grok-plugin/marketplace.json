@@ -294,6 +294,19 @@
       "keywords": ["pstack", "poteto-mode", "poteto"]
     },
     {
+      "name": "hydrafetch",
+      "description": "Turn any URL into clean, LLM-ready Markdown and structured data. Scrape a page, map and crawl a site, search the web and the news, pull typed JSON by schema, find jobs, companies and investors, watch pages for changes, and resolve a company's brand, logo, screenshot or design system from its domain, via the hosted Hydrafetch MCP server. Connects over OAuth with no API key to paste, and new workspaces get free credits with no card.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Hydrafetch/grok-plugin.git",
+        "sha": "64f345bc2e7b2a7abf0790b462aac827f7590d1f"
+      },
+      "homepage": "https://hydrafetch.com",
+      "keywords": ["hydrafetch", "hydrafetch scrape", "hydrafetch extract"],
+      "domains": ["hydrafetch.com", "app.hydrafetch.com", "docs.hydrafetch.com", "api.hydrafetch.com"]
+    },
+    {
       "name": "browser-use",
       "description": "Give Grok a real browser — the user's own Chrome, with their logins, or an isolated Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows. Runs locally via uvx; no API key needed for local Chrome.",
       "category": "development",
