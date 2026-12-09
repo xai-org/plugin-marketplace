@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sync-socials",
+      "description": "Create social drafts and template videos, manage media, schedule approved posts, and check publishing results in your Sync Socials workspace.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DamianoTobasco/sync-socials-agent.git",
+        "sha": "b33b2f3e0a719d23d6fc529c731d824a6f9784a6",
+        "path": "plugins/grok-sync-socials"
+      },
+      "homepage": "https://sync-socials.com/ai-social-media-agent.html",
+      "keywords": ["sync-socials", "sync socials"],
+      "domains": ["sync-socials.com", "app.sync-socials.com"],
+      "author": {
+        "name": "Evolve AI LLC",
+        "url": "https://sync-socials.com"
+      }
     }
   ]
 }
