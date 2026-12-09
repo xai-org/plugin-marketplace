@@ -505,6 +505,15 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "webrouter",
+      "description": "Search the web and read pages through the WebRouter MCP server, one interface over many search, extraction and browser backends. Runs locally via uvx; search and page extraction need no API key, and any provider key you add unlocks more backends.",
+      "category": "development",
+      "source": { "type": "local", "path": "./external_plugins/webrouter" },
+      "homepage": "https://docs.webrouter.net",
+      "keywords": ["webrouter", "web router", "webrouter mcp"],
+      "domains": ["webrouter.net", "docs.webrouter.net"]
     }
   ]
 }
