@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "telnyx",
+      "description": "Official Telnyx developer kit: six build skills (quickstart, product navigator, architecture, debugging, guardrails, Twilio switch), a builder agent, and the hosted Telnyx MCP server with OAuth for API docs search, account reads and approval-gated writes.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/team-telnyx/ai.git",
+        "sha": "86f713153a4d5b3cd629f92ac48db724af44f523",
+        "path": "providers/claude/plugins/telnyx-developer-kit"
+      },
+      "homepage": "https://developers.telnyx.com",
+      "keywords": ["telnyx", "telnyx sms", "telnyx voice", "telnyx call control", "telnyx mcp", "telnyx twilio migration"],
+      "domains": ["telnyx.com", "developers.telnyx.com", "portal.telnyx.com"],
+      "author": {
+        "name": "Telnyx",
+        "url": "https://telnyx.com"
+      }
     }
   ]
 }
