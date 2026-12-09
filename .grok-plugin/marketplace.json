@@ -6,6 +6,21 @@
   },
   "plugins": [
     {
+      "name": "firedrill",
+      "description": "Simulation platform for AI agents. Run the agent you are building in a simulated world of apps, data and people, and see what it did, what went wrong and why. Grok sets up and runs simulations through Firedrill's remote MCP server; your agent keeps running on your machine.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/firedrill-tools/firedrill-plugin.git",
+        "sha": "22b31cd49f283c0f8a602c39d3a037a755cb4535"
+      },
+      "homepage": "https://firedrill.run/agents",
+      "keywords": ["firedrill", "ai agent simulation", "agent testing", "simulation environment"],
+      "domains": ["firedrill.run", "mcp.firedrill.run", "docs.firedrill.run"],
+      "version": "1.0.2",
+      "author": { "name": "Firedrill" }
+    },
+    {
       "name": "vercel",
       "description": "Vercel deployment platform integration. Manage deployments, check build status, access logs, configure domains, and control your frontend infrastructure directly from Grok.",
       "category": "deployment",
