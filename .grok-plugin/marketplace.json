@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "maxcv",
+      "description": "Official MaxCV plugin: assess a CV against a job posting (covered and missing requirement phrases) and tailor it to the offer while keeping to the candidate's real experience, through the hosted MaxCV MCP server. No account needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CoderAI-dev/maxcv-claude-plugin.git",
+        "sha": "62a9bdcb751bdfc9cc8e3ed0d767820723dec877"
+      },
+      "homepage": "https://maxcv.ai/resume-mcp",
+      "keywords": ["maxcv", "maxcv.ai"],
+      "domains": ["maxcv.ai"],
+      "author": {
+        "name": "MaxCV",
+        "email": "support@coderai.dev",
+        "url": "https://maxcv.ai/"
+      }
     }
   ]
 }
