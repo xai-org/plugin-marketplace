@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cred",
+      "description": "CRED Data: B2B company and people data from your CRED workspace (hosted MCP server). Search and filter companies and people, read company profiles, metrics, sponsorship deals, technology stack and web traffic, and build lists. Sign in with your CRED account, or create a free one; no API key needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/cred"
+      },
+      "homepage": "https://www.credplatform.com/connectors/mcp",
+      "keywords": ["credplatform", "cred data", "cred platform", "cred mcp"],
+      "domains": ["credplatform.com", "www.credplatform.com", "commercial.credplatform.com", "mcp.credplatform.com"],
+      "author": {
+        "name": "CRED",
+        "url": "https://www.credplatform.com"
+      }
     }
   ]
 }
