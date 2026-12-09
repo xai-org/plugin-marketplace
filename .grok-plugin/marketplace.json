@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cnvs",
+      "description": "Create, read and edit live cnvs.app whiteboards and kanban boards that people see in their browsers at the same time, through the hosted cnvs.app MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CoderAI-dev/cnvs-claude-plugin.git",
+        "sha": "86bd36e632dc44956b8ef0b8534a61ed50ff27b4"
+      },
+      "homepage": "https://cnvs.app/developers/",
+      "keywords": ["cnvs", "cnvs.app", "cnvs whiteboard", "cnvs kanban"],
+      "domains": ["cnvs.app"],
+      "author": {
+        "name": "Coder AI",
+        "url": "https://cnvs.app/"
+      }
     }
   ]
 }
