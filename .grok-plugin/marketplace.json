@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "carsxe",
+      "description": "CarsXE vehicle data integration. Decode VINs and license plates, pull vehicle history, recalls (by VIN, year/make/model, or batch), market value, lien and theft checks, images, and OBD-II codes through the official hosted CarsXE MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/carsxe/carsxe-mcp-server.git",
+        "sha": "e70e5c98a20967d64760192310a82980cab08600"
+      },
+      "homepage": "https://docs.carsxe.com/docs/integrations/mcp",
+      "keywords": ["carsxe", "carsxe api", "carsxe mcp", "carsxe vin decoder", "carsxe vehicle data"],
+      "domains": ["carsxe.com"],
+      "author": {
+        "name": "CarsXE",
+        "url": "https://carsxe.com"
+      }
     }
   ]
 }
