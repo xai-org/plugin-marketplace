@@ -1,6 +1,86 @@
 {
   "version": 1,
   "plugins": {
+    "antwork": {
+      "sha": "0ee135d81118ea3ecc2f99ec249eb69560e0fbbf",
+      "version": "1.7.1",
+      "components": {
+        "agents": [
+          {
+            "name": "antwork-cadence",
+            "description": "Read-only analysis agent for the Antwork audit. Owns the Cadence & Timing dimension — posting frequency, gaps and clust…"
+          },
+          {
+            "name": "antwork-content",
+            "description": "Read-only analysis agent for the Antwork audit. Owns the Content Quality dimension — hook strength, CTA presence, hasht…"
+          },
+          {
+            "name": "antwork-growth",
+            "description": "Read-only analysis agent for the Antwork audit. Owns the Platform Coverage & Growth dimension — which platforms are con…"
+          },
+          {
+            "name": "antwork-performance",
+            "description": "Read-only analysis agent for the Antwork audit. Owns the Performance dimension — engagement totals, trends over time, t…"
+          },
+          {
+            "name": "antwork-voice-analyst",
+            "description": "Read-only analysis agent for the Antwork audit. Owns the Voice Consistency dimension — whether each account's posts rea…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "antwork",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "antwork",
+            "description": "Router for the Antwork social-media toolkit. Use when the user wants a multi-step Antwork workflow through its MCP conn…"
+          },
+          {
+            "name": "antwork-analytics",
+            "description": "Use when the user wants to understand how their social content is performing through Antwork — pulling engagement metri…"
+          },
+          {
+            "name": "antwork-audit",
+            "description": "Use when the user wants a full audit, health check, or scorecard of their social-media presence managed through Antwork…"
+          },
+          {
+            "name": "antwork-calendar",
+            "description": "Use when the user wants to plan and batch-schedule a content calendar through Antwork — filling a week or month with po…"
+          },
+          {
+            "name": "antwork-campaign",
+            "description": "Use when the user wants to run a multi-post campaign or launch week through Antwork — a sequence of posts spread over d…"
+          },
+          {
+            "name": "antwork-clip",
+            "description": "Use when the user wants to turn one long video (an episode, stream, podcast, webinar or their own footage) into several…"
+          },
+          {
+            "name": "antwork-ideas",
+            "description": "Use when the user wants content ideas, hooks, or angles for their social posts grounded in what has actually worked for…"
+          },
+          {
+            "name": "antwork-repurpose",
+            "description": "Use when the user wants to turn ONE piece of source content into platform-native posts through Antwork — a blog post, n…"
+          },
+          {
+            "name": "antwork-ship",
+            "description": "Use when the user wants to post about what they shipped — turning the current git repo's recent commits, merged PRs, ta…"
+          },
+          {
+            "name": "antwork-viral",
+            "description": "Use when the user wants to learn from posts that went viral in their niche or from a creator they admire, and turn the…"
+          },
+          {
+            "name": "antwork-voice",
+            "description": "Use when the user wants Antwork drafts to sound like them — reading an account's voice from its real posts, capturing a…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
