@@ -646,6 +646,18 @@
         ]
       }
     },
+    "grok-bot-hardening-pack": {
+      "sha": "78e8a6a9093244531284e5e7981106a6cd26e28b",
+      "version": "1.0.0",
+      "components": {
+        "skills": [
+          {
+            "name": "grok-bot-hardening",
+            "description": "Harden Grok Bot settings.json, emit <4 KB static context pointers, and audit prompts for polling, chatter, and leaks."
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
