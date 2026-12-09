@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "autoadify",
+      "description": "Autoadify social media scheduling (hosted MCP server + skill). Schedule and publish posts to Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads and Bluesky, write posts from synced store products, manage the media library, and generate AI images and videos. Sign in with your Autoadify account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/autoadify"
+      },
+      "homepage": "https://autoadify.com/mcp",
+      "keywords": ["autoadify", "autoadify mcp", "autoadify social media"],
+      "domains": ["autoadify.com", "mcp.autoadify.com", "app.autoadify.com"]
     }
   ]
 }
