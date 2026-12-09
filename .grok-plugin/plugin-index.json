@@ -1,6 +1,32 @@
 {
   "version": 1,
   "plugins": {
+    "agent-analytics": {
+      "sha": "be2d4a90173d567c01ee46fd811615a73d413e89",
+      "version": "0.2.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agent-analytics",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agent-analytics",
+            "description": "Use when a user wants their agent to find where a site loses signups or to install Agent Analytics, read funnels, paths…"
+          },
+          {
+            "name": "agent-analytics-autoresearch",
+            "description": "Run an autoresearch-style growth loop for landing pages, onboarding, pricing, and experiment candidates. Collect or rea…"
+          },
+          {
+            "name": "agent-analytics-growth",
+            "description": "Find where a site loses signups and the next fix to test. Starts with a no-account audit of the Agent Analytics demo pr…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
