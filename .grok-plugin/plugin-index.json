@@ -646,6 +646,32 @@
         ]
       }
     },
+    "foundrole": {
+      "sha": "156f46d9f127f461a09fa3f04e30fbc4089f4ab3",
+      "version": "1.2.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "foundrole",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "foundrole-job-search",
+            "description": "Use when a user wants FoundRole job search, personalized recommendations, job or resume-fit analysis, salary or H-1B si…"
+          },
+          {
+            "name": "foundrole-resume-check",
+            "description": "Check how hiring software (an ATS parser) reads a resume with the FoundRole MCP app, and report what the parser extract…"
+          },
+          {
+            "name": "foundrole-resume-workflows",
+            "description": "Use FoundRole to review a saved profile or resume, preview tailoring for a job, check evidence of job fit, explain a re…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
