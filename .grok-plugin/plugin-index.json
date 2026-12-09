@@ -2,7 +2,7 @@
   "version": 1,
   "plugins": {
     "agentisend": {
-      "sha": "024d99dfb37114d5f2cfec695d921b4e172ec4f9",
+      "sha": "612dc7d62c511cba64b13324b7590947221c777c",
       "version": "0.1.0",
       "components": {
         "mcpServers": [
@@ -20,8 +20,8 @@
       }
     },
     "axiom": {
-      "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
-      "version": "1.3.0",
+      "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
+      "version": "1.4.0",
       "components": {
         "mcpServers": [
           {
@@ -32,11 +32,11 @@
         "skills": [
           {
             "name": "axiom-alerting",
-            "description": "Create and manage Axiom monitors and notifiers via the v2 public API. Use when building alerting, routing notifications…"
+            "description": "Configure Axiom monitors and notifiers through MCP. Use when creating alerts, changing notification routing, or investi…"
           },
           {
             "name": "axiom-build-dashboard",
-            "description": "Designs and builds Axiom dashboards via API. Covers chart types, APL and metrics/MPL query patterns, SmartFilters, layo…"
+            "description": "Design, create, edit, and migrate Axiom dashboards. Use when selecting measurements, charts, filters, or investigation…"
           },
           {
             "name": "axiom-control-costs",
@@ -44,15 +44,11 @@
           },
           {
             "name": "axiom-create-org",
-            "description": "Provision a temporary Axiom organization with one unauthenticated API call, store its one-time token securely, and hand…"
+            "description": "Create a temporary Axiom organization through the CLI. Use when the user needs an organization before account setup or…"
           },
           {
             "name": "axiom-ingest",
-            "description": "Send data to Axiom. Picks an org from ~/.axiom.toml, or provisions a temporary one when none is configured, creates the…"
-          },
-          {
-            "name": "axiom-metrics-chart",
-            "description": "Render saved Axiom metrics v2 or v3 JSON as line charts in a terminal or transcript. Uses Unicode/ASCII by default and…"
+            "description": "Send non-OpenTelemetry logs and events to Axiom. Use when importing event files or configuring ongoing event delivery."
           },
           {
             "name": "axiom-spl-to-apl",
@@ -61,6 +57,14 @@
           {
             "name": "axiom-sre",
             "description": "Expert SRE investigator for incidents and debugging. Uses hypothesis-driven methodology and systematic triage. Can quer…"
+          },
+          {
+            "name": "otel-instrumentation",
+            "description": "Implement OpenTelemetry traces, metrics, and logs for Axiom. Use when selecting signals, configuring SDKs, or changing…"
+          },
+          {
+            "name": "otel-semantic-conventions",
+            "description": "Choose or review OpenTelemetry attribute names, types, placement and convention versions for Axiom."
           }
         ]
       }
@@ -129,8 +133,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "8dd516e3de26ee159a51dae2f3ed58db92ced72a",
-      "version": "1.14.0",
+      "sha": "0193452ff4dbc8c8334c2d18e58bb4d3464b467f",
+      "version": "1.16.0",
       "components": {
         "mcpServers": [
           {
@@ -405,8 +409,8 @@
       }
     },
     "expo": {
-      "sha": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
-      "version": "1.17.0",
+      "sha": "d7589dd9875ad491421babcd1cc530a330cee9d4",
+      "version": "1.17.8",
       "components": {
         "mcpServers": [
           {
@@ -511,8 +515,8 @@
       }
     },
     "figma": {
-      "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0",
-      "version": "2.2.239",
+      "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
+      "version": "2.2.257",
       "components": {
         "mcpServers": [
           {
@@ -531,7 +535,7 @@
           },
           {
             "name": "figma-code-workflows",
-            "description": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub upda…"
+            "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers,…"
           },
           {
             "name": "figma-create-new-file",
@@ -579,7 +583,7 @@
           },
           {
             "name": "figma-use-figjam",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…"
           },
           {
             "name": "figma-use-motion",
@@ -587,7 +591,7 @@
           },
           {
             "name": "figma-use-slides",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
           },
           {
             "name": "figma-weave-workflows",
@@ -707,8 +711,8 @@
       }
     },
     "modern-web-guidance": {
-      "sha": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "version": "1.0.2",
+      "sha": "583b65a74d801452949eee62242c1e432b804b1e",
+      "version": "1.0.4",
       "components": {
         "skills": [
           {
@@ -828,8 +832,8 @@
       }
     },
     "netlify": {
-      "sha": "759b1c8d0745e2ef4cccc347bb487bdd75e3cf6f",
-      "version": "1.9.1",
+      "sha": "3df2a66e88e4220c02c6b5dff3763aa68099e639",
+      "version": "1.10.0",
       "components": {
         "mcpServers": [
           {
@@ -852,7 +856,7 @@
           },
           {
             "name": "netlify-blobs",
-            "description": "Store and retrieve unstructured objects, files, and cache-like state on Netlify with the @netlify/blobs module. Use whe…"
+            "description": "Store and serve unstructured objects with Netlify Blobs (the @netlify/blobs key/value store) from Netlify Functions, Ed…"
           },
           {
             "name": "netlify-caching",
@@ -973,8 +977,8 @@
       }
     },
     "pstack": {
-      "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
-      "version": "0.15.46",
+      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
+      "version": "0.15.50",
       "components": {
         "agents": [
           {
@@ -1176,16 +1180,16 @@
             "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the u…"
           },
           {
+            "name": "reframe",
+            "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same pro…"
+          },
+          {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
           },
           {
             "name": "sharpen",
             "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-          },
-          {
-            "name": "show-me-your-work",
-            "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, e…"
           }
         ]
       }
@@ -1203,8 +1207,8 @@
       }
     },
     "railway": {
-      "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
-      "version": "1.7.1",
+      "sha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
+      "version": "1.8.1",
       "components": {
         "hooks": [
           {
@@ -1221,14 +1225,14 @@
         "skills": [
           {
             "name": "use-railway",
-            "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, datab…"
+            "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
           }
         ]
       }
     },
     "sentry": {
-      "sha": "3b4ec482aa94a964b210d004c817bdce15cda8f7",
-      "version": "1.4.6",
+      "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
+      "version": "1.4.8",
       "components": {
         "mcpServers": [
           {
@@ -1291,8 +1295,8 @@
       }
     },
     "stripe": {
-      "sha": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
-      "version": "0.13.5",
+      "sha": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
+      "version": "0.14.2",
       "components": {
         "agents": [
           {
@@ -1359,7 +1363,7 @@
           },
           {
             "name": "stripe-projects",
-            "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a…"
+            "description": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Trigg…"
           }
         ]
       }
@@ -1460,9 +1464,51 @@
         ]
       }
     },
+    "tableau": {
+      "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "Tableau",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tableau-about",
+            "description": "Explain what the Tableau plugin is for and how it helps users work with existing or new Tableau content. Use when someo…"
+          },
+          {
+            "name": "tableau-content-viewer",
+            "description": "Show, open, or render an existing Tableau view, dashboard, or workbook as a link plus a static image (get-view-image),…"
+          },
+          {
+            "name": "tableau-dashboard-advisor",
+            "description": "Advise users on how to design and build effective Tableau dashboards from business questions, audience needs, and an av…"
+          },
+          {
+            "name": "tableau-data-app-authoring",
+            "description": "Build and publish a Tableau data app, a custom viz-extension web app that queries a published datasource live, or a dat…"
+          },
+          {
+            "name": "tableau-data-quality-sentinel",
+            "description": "Profile published Tableau datasource metadata for schema hygiene, field naming, likely type or role mismatches, calcula…"
+          },
+          {
+            "name": "tableau-viz-critique",
+            "description": "Review and score Tableau dashboards or views from a render plus available Tableau metadata, using an evidence-based sev…"
+          },
+          {
+            "name": "tableau-workbook-authoring",
+            "description": "Create, edit, copy, or republish a Tableau workbook by editing TWB XML and publishing it through Tableau MCP. Requires…"
+          }
+        ]
+      }
+    },
     "tavily": {
-      "sha": "ec39437f3b4abe9b3ae52604f2c95cb852927ce6",
-      "version": "2.4.2",
+      "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
+      "version": "2.4.3",
       "components": {
         "mcpServers": [
           {
@@ -1553,8 +1599,8 @@
       }
     },
     "vercel": {
-      "sha": "8b2c4a6491fd388f63f5ec84e8a9e78def592e4f",
-      "version": "0.57.1",
+      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
+      "version": "0.58.0",
       "components": {
         "agents": [
           {
@@ -1725,6 +1771,10 @@
             "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved acti…"
           },
           {
+            "name": "vercel-ci",
+            "description": "Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task s…"
+          },
+          {
             "name": "vercel-cli",
             "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, queryin…"
           },
@@ -1793,8 +1843,8 @@
       }
     },
     "wix": {
-      "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b",
-      "version": "1.41.11",
+      "sha": "366c58ef1067a1c356c200ce8a98ce688d597b2a",
+      "version": "1.43.0",
       "components": {
         "mcpServers": [
           {
