@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rostertrac",
+      "description": "Official RosterTrac plugin: check fantasy football lineups and start/sit calls, review dynasty trades with league-scored values, and see fantasy contracts, cap room, rankings, and player news for MFL, Sleeper, ESPN, and Fantrax leagues through the hosted RosterTrac MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mijiaco/rostertrac-plugin.git",
+        "sha": "12ad7b380ea63a1d661e4171d0f41296d9e4d25c"
+      },
+      "homepage": "https://www.rostertrac.com/ai",
+      "keywords": ["rostertrac", "rostertrac fantasy football", "rostertrac dynasty", "rostertrac trade value"],
+      "domains": ["rostertrac.com"],
+      "author": { "name": "Mijiaco LLC", "url": "https://www.rostertrac.com" }
     }
   ]
 }
