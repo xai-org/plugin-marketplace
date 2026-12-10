@@ -2,8 +2,8 @@
   "version": 1,
   "plugins": {
     "axiom": {
-      "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
-      "version": "1.3.0",
+      "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
+      "version": "1.4.0",
       "components": {
         "mcpServers": [
           {
@@ -14,11 +14,11 @@
         "skills": [
           {
             "name": "axiom-alerting",
-            "description": "Create and manage Axiom monitors and notifiers via the v2 public API. Use when building alerting, routing notifications…"
+            "description": "Configure Axiom monitors and notifiers through MCP. Use when creating alerts, changing notification routing, or investi…"
           },
           {
             "name": "axiom-build-dashboard",
-            "description": "Designs and builds Axiom dashboards via API. Covers chart types, APL and metrics/MPL query patterns, SmartFilters, layo…"
+            "description": "Design, create, edit, and migrate Axiom dashboards. Use when selecting measurements, charts, filters, or investigation…"
           },
           {
             "name": "axiom-control-costs",
@@ -26,15 +26,11 @@
           },
           {
             "name": "axiom-create-org",
-            "description": "Provision a temporary Axiom organization with one unauthenticated API call, store its one-time token securely, and hand…"
+            "description": "Create a temporary Axiom organization through the CLI. Use when the user needs an organization before account setup or…"
           },
           {
             "name": "axiom-ingest",
-            "description": "Send data to Axiom. Picks an org from ~/.axiom.toml, or provisions a temporary one when none is configured, creates the…"
-          },
-          {
-            "name": "axiom-metrics-chart",
-            "description": "Render saved Axiom metrics v2 or v3 JSON as line charts in a terminal or transcript. Uses Unicode/ASCII by default and…"
+            "description": "Send non-OpenTelemetry logs and events to Axiom. Use when importing event files or configuring ongoing event delivery."
           },
           {
             "name": "axiom-spl-to-apl",
@@ -43,6 +39,14 @@
           {
             "name": "axiom-sre",
             "description": "Expert SRE investigator for incidents and debugging. Uses hypothesis-driven methodology and systematic triage. Can quer…"
+          },
+          {
+            "name": "otel-instrumentation",
+            "description": "Implement OpenTelemetry traces, metrics, and logs for Axiom. Use when selecting signals, configuring SDKs, or changing…"
+          },
+          {
+            "name": "otel-semantic-conventions",
+            "description": "Choose or review OpenTelemetry attribute names, types, placement and convention versions for Axiom."
           }
         ]
       }
@@ -111,8 +115,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "7f09037d5878efae23335bea813661ca95cb210e",
-      "version": "1.15.0",
+      "sha": "0193452ff4dbc8c8334c2d18e58bb4d3464b467f",
+      "version": "1.16.0",
       "components": {
         "mcpServers": [
           {
@@ -387,8 +391,8 @@
       }
     },
     "expo": {
-      "sha": "aa82c0ccbb8525fd8d96bedb40ac3094720082cd",
-      "version": "1.17.7",
+      "sha": "d7589dd9875ad491421babcd1cc530a330cee9d4",
+      "version": "1.17.8",
       "components": {
         "mcpServers": [
           {
@@ -828,8 +832,8 @@
       }
     },
     "netlify": {
-      "sha": "c309949e4178a6de0c5746d45f55be710fbdbbf6",
-      "version": "1.9.2",
+      "sha": "3df2a66e88e4220c02c6b5dff3763aa68099e639",
+      "version": "1.10.0",
       "components": {
         "mcpServers": [
           {
@@ -1203,8 +1207,8 @@
       }
     },
     "railway": {
-      "sha": "daefbb79897835a2c3cd49be9599e340210c632d",
-      "version": "1.8.0",
+      "sha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
+      "version": "1.8.1",
       "components": {
         "hooks": [
           {
@@ -1291,8 +1295,8 @@
       }
     },
     "stripe": {
-      "sha": "2946882adfee307ac5f3ab9954595df375d630a7",
-      "version": "0.14.1",
+      "sha": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
+      "version": "0.14.2",
       "components": {
         "agents": [
           {
