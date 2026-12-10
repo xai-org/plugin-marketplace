@@ -650,6 +650,40 @@
         ]
       }
     },
+    "foreverlm": {
+      "sha": "e8f173251fc0e63c60241a18488f73b09a461637",
+      "version": "1.0.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "foreverlm",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "foreverlm-ai-cost-review",
+            "description": "Analyze what the learner spends on AI in ForeverLM from the app's own usage ledger, find the tasks and models that domi…"
+          },
+          {
+            "name": "foreverlm-chat-export",
+            "description": "Export an AI conversation into ForeverLM as a chat while preserving its turns and making associated Markdown documents…"
+          },
+          {
+            "name": "foreverlm-figure-coverage",
+            "description": "Go through the learner's ForeverLM papers and find which ones refer to Extended Data or Supplementary figures, which al…"
+          },
+          {
+            "name": "foreverlm-paper-library-migration",
+            "description": "Move a Zotero or Paperpile paper library into ForeverLM once — read the reference manager's records and PDFs on the use…"
+          },
+          {
+            "name": "foreverlm-walkthrough",
+            "description": "Write a walkthrough of a paper, book chapter or article in ForeverLM that explains it the way a good textbook does — si…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
