@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taly",
+      "description": "Official Taly plugin for trade businesses: view and manage projects, job cards, schedules, quotes, invoices, expenses, timesheets, contacts, notes, and tasks through the hosted Taly MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/talyup/cursor-plugin.git",
+        "sha": "c7b323674d9dee712dc6d3f8ced781157a39b7c7"
+      },
+      "homepage": "https://talyup.io",
+      "keywords": ["taly", "taly mcp", "talyup"],
+      "domains": ["talyup.io", "app.talyup.io"],
+      "author": {
+        "name": "Taly Pty Ltd",
+        "url": "https://talyup.io"
+      }
     }
   ]
 }
