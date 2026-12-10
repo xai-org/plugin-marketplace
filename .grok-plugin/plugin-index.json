@@ -1212,6 +1212,48 @@
         ]
       }
     },
+    "redocly": {
+      "sha": "dcce7eb4edba0eff4999a946c71badd2f36dde93",
+      "version": "0.1.18",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "redocly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "recheck-config",
+            "description": "Use when you create or tune the recheck block and recheck/* presets in redocly.yaml for a project — choose presets, set…"
+          },
+          {
+            "name": "recheck-lint",
+            "description": "Use when you write or edit Markdown in a project whose redocly.yaml has a recheck block or a recheck/* preset in extend…"
+          },
+          {
+            "name": "redocly",
+            "description": "Set up, write, preview, and publish documentation with Redocly, and work on existing Redocly projects. Use when the use…"
+          },
+          {
+            "name": "redocly-api-docs",
+            "description": "Use when adding or changing API reference docs in a Redocly project: rendering an OpenAPI, AsyncAPI, GraphQL, or SOAP (…"
+          },
+          {
+            "name": "redocly-authoring",
+            "description": "Use when writing or changing content in a Redocly project: adding, moving, or renaming pages, choosing file names and U…"
+          },
+          {
+            "name": "redocly-cli",
+            "description": "Redocly CLI for OpenAPI, AsyncAPI, Arazzo, and Overlay descriptions, and for Markdown docs. Use when the user wants to…"
+          },
+          {
+            "name": "redocly-lint-rules",
+            "description": "Implement a Redocly CLI lint rule in a user's redocly.yaml or custom plugin for an OpenAPI, AsyncAPI, or Arazzo descrip…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
