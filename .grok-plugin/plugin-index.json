@@ -650,6 +650,24 @@
         ]
       }
     },
+    "freesign": {
+      "sha": "7aed85d3a129862a8309673fa1992f54d21387ee",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "freesign",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "freesign-signing",
+            "description": "Sign a PDF or check a signed PDF with FreeSign (free-sign.com), using the FreeSign tools create_signing_envelope, verif…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
