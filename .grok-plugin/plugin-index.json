@@ -958,6 +958,28 @@
         ]
       }
     },
+    "posterly": {
+      "sha": "c37b9a7c2679dc9805d3e68a379a31aef6a20eea",
+      "version": "1.3.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "posterly",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "posterly",
+            "description": "Use posterly MCP to schedule and publish social posts across connected platforms (Instagram, TikTok, LinkedIn, YouTube,…"
+          },
+          {
+            "name": "setup",
+            "description": "First-time posterly connect. Probe for an existing key, then onboard with agent signup, CLI login, or human pages. Neve…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
