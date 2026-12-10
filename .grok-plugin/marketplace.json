@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "synter",
+      "description": "Synter read-only MCP connector and skills for reviewing ad performance, audiences, attribution and campaign plans across 43+ ad platforms. Sign in with a Synter account over OAuth. No create, update, launch or spend tools.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Synter-Media-AI/plugin.git",
+        "sha": "510096400b349928cec5d6c2b63aa8350315c899"
+      },
+      "homepage": "https://synterai.com",
+      "keywords": ["synter", "synter ads", "synter mcp", "synterai"],
+      "domains": ["synterai.com", "mcp.synterai.com"],
+      "author": {
+        "name": "Synter",
+        "url": "https://synterai.com"
+      }
     }
   ]
 }
