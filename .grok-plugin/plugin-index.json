@@ -1446,6 +1446,23 @@
         ]
       }
     },
+    "swif": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "swif",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "swif",
+            "description": "Answer questions about the user's Swif (swif.ai) organization through the swif MCP server: teams, devices, employees an…"
+          }
+        ]
+      }
+    },
     "tableau": {
       "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
       "version": "1.3.0",
