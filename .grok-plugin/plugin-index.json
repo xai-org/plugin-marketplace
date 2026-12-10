@@ -692,6 +692,64 @@
         ]
       }
     },
+    "limrun": {
+      "sha": "e4a643f8426135943c47219442fc5779b8b52c81",
+      "version": "0.4.34",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "limrun",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "limrun-access-tokens",
+            "description": "Create and revoke Limrun access tokens through the CLI or TypeScript SDK. Use when delegating temporary instance contro…"
+          },
+          {
+            "name": "limrun-android-emulator",
+            "description": "Drive an app on a Limrun cloud Android emulator: install an APK, launch and terminate apps with crash reports, tap, typ…"
+          },
+          {
+            "name": "limrun-bazel",
+            "description": "The default way to build any Bazel workspace on Limrun: build its iOS and Android targets on Limrun's shared build plan…"
+          },
+          {
+            "name": "limrun-detox-testing",
+            "description": "Configure, run, or debug Detox on Limrun iOS simulators. Use when attaching the Limrun Detox runtime to an app, wiring…"
+          },
+          {
+            "name": "limrun-expo-development",
+            "description": "Prepare and run Expo / React Native apps on Limrun with Expo dev-client iteration. Use when the user wants an Expo dev…"
+          },
+          {
+            "name": "limrun-gradle",
+            "description": "Build an Android app on a remote Gradle sandbox with `lim gradle build` instead of local Gradle or Android Studio, from…"
+          },
+          {
+            "name": "limrun-ios-simulator",
+            "description": "Drive an app on a Limrun cloud iOS simulator: launch, tap, type, read the accessibility tree, screenshot, record video,…"
+          },
+          {
+            "name": "limrun-macos",
+            "description": "Create and drive Limrun macOS instances (full macOS virtual machines in the cloud) with `lim macos` or the SDKs: run sh…"
+          },
+          {
+            "name": "limrun-maestro-testing",
+            "description": "Run Maestro YAML flows against a Limrun cloud iOS simulator with `lim ios maestro`, from any environment (Linux, Window…"
+          },
+          {
+            "name": "limrun-xcode",
+            "description": "Build an iOS / Apple app on remote Xcode with `lim xcode build` instead of local xcodebuild, run project commands with…"
+          },
+          {
+            "name": "limrun-xcode-bazel",
+            "description": "Legacy: build a Bazel iOS app with `lim xcode rbe` on a dedicated Xcode sandbox and install it on a remote iOS simulato…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
