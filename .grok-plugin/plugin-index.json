@@ -692,6 +692,28 @@
         ]
       }
     },
+    "idemcore": {
+      "sha": "d21b23e8896c6ad5a5206aa8c3f21b54b695c60e",
+      "version": "0.1.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "idemcore",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "idemcore-verifiable-chat",
+            "description": "Ask an open model on Idemcore and keep the signed receipt for the answer. Use when the user asks to use Idemcore, wants…"
+          },
+          {
+            "name": "idemcore-verify-receipt",
+            "description": "Verify an Idemcore receipt or audit bundle locally, without an account. Use when the user gives you an Idemcore receipt…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
