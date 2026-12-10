@@ -1276,6 +1276,23 @@
         ]
       }
     },
+    "specproof": {
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "specproof",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "standards-research",
+            "description": "Search indexed 3GPP, IETF, or MPEG specifications, retrieve source passages, inspect normative requirements, compare in…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
       "version": "0.14.5",
