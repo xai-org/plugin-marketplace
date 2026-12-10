@@ -97,6 +97,28 @@
         ]
       }
     },
+    "cactus": {
+      "sha": "c05c851a85c6662136791cac647fbd7edaf1d76d",
+      "version": "1.0.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cactus",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "setup-cactus",
+            "description": "Set up Cactus for a team's repository from an MCP client. Use it when someone wants to create a product, connect GitHub…"
+          },
+          {
+            "name": "what-shipped",
+            "description": "How to answer what shipped, what changed, or what is new in the product over a period, from its dated record of release…"
+          }
+        ]
+      }
+    },
     "calcom": {
       "version": "1.0.0",
       "components": {
