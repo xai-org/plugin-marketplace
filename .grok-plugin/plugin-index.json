@@ -344,6 +344,24 @@
         ]
       }
     },
+    "cnvs": {
+      "sha": "86bd36e632dc44956b8ef0b8534a61ed50ff27b4",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cnvs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "cnvs-boards",
+            "description": "Work on cnvs.app whiteboards and kanban boards through the cnvs MCP tools (create_board, open_board, get_board, get_pre…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
