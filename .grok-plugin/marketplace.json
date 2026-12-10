@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "shelfxray",
+      "description": "A free, read-only Model Context Protocol server over public shelf data from Blinkit, Zepto and Swiggy Instamart in Bengaluru and Delhi NCR: which brands lead a search, how many stores showed an ad, and who owns the sponsored slots. No account, no API key. The data is a cached snapshot, not live.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/arbhu-marketing/shelfxray-mcp.git",
+        "sha": "18870ed467294f78be03c387f727711429dfca91",
+        "path": "plugins/shelfxray"
+      },
+      "homepage": "https://shelfxray.in/mcp",
+      "keywords": ["shelfxray", "shelfxray mcp", "shelfxray shelf data"],
+      "domains": ["shelfxray.in", "mcp.shelfxray.in"]
     }
   ]
 }
