@@ -1276,6 +1276,44 @@
         ]
       }
     },
+    "spryxa": {
+      "sha": "063d50a643913588adfefd3d7fbcc736063eb8d4",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "spryxa",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "calling-spryxa-tools",
+            "description": "Calls Spryxa MCP tools (spryxa_*) correctly and economically — session bootstrap, exact tool names, read-before-write,…"
+          },
+          {
+            "name": "connecting-spryxa-platforms",
+            "description": "Manages a client's social and third-party platform connections in Spryxa — audit what is connected, link new accounts v…"
+          },
+          {
+            "name": "driving-spryxa-outcomes",
+            "description": "Drives a business outcome end-to-end through Spryxa — create a mission from a goal, run the strategy sprint, review and…"
+          },
+          {
+            "name": "managing-spryxa-social",
+            "description": "Manages a client's social media through Spryxa — review the content queue, generate and edit posts, schedule single pos…"
+          },
+          {
+            "name": "running-spryxa-search",
+            "description": "Runs search work in Spryxa — keyword research, rank tracking, competitor and backlink analysis, page speed, and AI-assi…"
+          },
+          {
+            "name": "running-spryxa-unattended",
+            "description": "Runs Spryxa end to end as an unattended agent (Grok, Claude Cowork, Codex, any agent-key client) — reads the autonomy p…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
       "version": "0.14.5",
