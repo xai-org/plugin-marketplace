@@ -1212,6 +1212,68 @@
         ]
       }
     },
+    "senpi-agent": {
+      "sha": "f69655ad26b774ecbeff64086e93b85d3f82226f",
+      "version": "0.7.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "senpi-agent",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "senpi-account-status",
+            "description": "The user's own standing across Senpi, with the Senpi connector. Use for \"how many points do I have?\", \"what's my rank?\"…"
+          },
+          {
+            "name": "senpi-improve-trades",
+            "description": "Review the signed-in user's own closed Hyperliquid trades with the Senpi connector. Use for \"review my trades\", \"how di…"
+          },
+          {
+            "name": "senpi-market-pulse",
+            "description": "Read the Hyperliquid market as a whole with the Senpi connector. Use for \"what's moving the markets today?\", \"how are m…"
+          },
+          {
+            "name": "senpi-portfolio",
+            "description": "Show the signed-in user their own Senpi account with the Senpi connector. Use for \"my portfolio\", \"my balance\", \"my pos…"
+          },
+          {
+            "name": "senpi-quant-desk",
+            "description": "Quant Desk — read a Hyperliquid wallet like a quant with the Senpi connector: a 0-100 quant score with six explained di…"
+          },
+          {
+            "name": "senpi-signals",
+            "description": "Scan Hyperliquid markets for ranked anomalies with the Senpi connector. Use for \"scan the market for signals\", \"any ano…"
+          },
+          {
+            "name": "senpi-simulations",
+            "description": "Not for a live ask (\"take my simulation live\", \"put $300 in X\"): call no tool, offer no simulation; say to take it live…"
+          },
+          {
+            "name": "senpi-smart-money",
+            "description": "Read where top Hyperliquid traders sit with the Senpi connector. Use for \"what's smart money doing?\", \"are the whales l…"
+          },
+          {
+            "name": "senpi-strategy-author",
+            "description": "Write the user's own Senpi strategy as a package, upload it to their Senpi agent and run it as simulations: \"write me a…"
+          },
+          {
+            "name": "senpi-strategy-discover",
+            "description": "Help the user explore Senpi's public strategy catalog with the Senpi connector. Use for \"what strategies does Senpi hav…"
+          },
+          {
+            "name": "senpi-trader-research",
+            "description": "Research public Hyperliquid traders with the Senpi connector. Use for \"find top traders\", \"best traders this month\", \"w…"
+          },
+          {
+            "name": "senpi-why",
+            "description": "The positioning answer for \"why Senpi?\". Use for \"what makes Senpi different?\", \"why should I use Senpi?\", \"Senpi vs ot…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
