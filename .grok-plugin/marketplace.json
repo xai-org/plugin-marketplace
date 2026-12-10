@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "socialfaktory",
+      "description": "Official SocialFaktory plugin (hosted MCP server + skill): write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. Sign in with your SocialFaktory account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/socialfaktory/socialfaktory-mcp.git",
+        "sha": "42e195989d0bcddcc522fd211173af6cc5696755"
+      },
+      "homepage": "https://www.socialfaktory.com/docs/mcp",
+      "keywords": ["socialfaktory", "socialfaktory mcp", "socialfaktory posts"],
+      "domains": ["socialfaktory.com"],
+      "author": {
+        "name": "SocialFaktory",
+        "url": "https://www.socialfaktory.com"
+      }
     }
   ]
 }
