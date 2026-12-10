@@ -1526,6 +1526,55 @@
         ]
       }
     },
+    "the-seo-agent": {
+      "sha": "552db06ca33c5c80b51671c770bc37318f632865",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "the-seo-agent",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ai-overview-visibility",
+            "description": "Check whether Google's AI Overview (the AI answer at the top of Google) cites a website when buyers search the question…"
+          },
+          {
+            "name": "core-update-check",
+            "description": "Check a live website against what Google's core updates reward and punish, using only its public sitemap and fetched HT…"
+          },
+          {
+            "name": "seo-article-export",
+            "description": "Turn a finished Markdown article into paste-ready files for any CMS: clean Markdown with front matter (title, meta desc…"
+          },
+          {
+            "name": "seo-backlink-swaps",
+            "description": "Find relevant, non-competing websites to approach for a link swap or guest post: search for blogs, resource pages and '…"
+          },
+          {
+            "name": "seo-content-review",
+            "description": "Review a draft article before it ships: flag and rewrite common AI tells (em dashes, stock openers, 'not just X but Y',…"
+          },
+          {
+            "name": "seo-content-writing",
+            "description": "Write one finished, fact-checked SEO article (1,200 to 1,800 words) for a target keyword and title: search-intent-match…"
+          },
+          {
+            "name": "seo-keyword-research",
+            "description": "Free keyword research for a website: expand seed topics with Google Autocomplete and web search, classify search intent…"
+          },
+          {
+            "name": "seo-site-audit",
+            "description": "Run a free on-page SEO audit of a live website: list pages from the sitemap, then check title tags, meta descriptions,…"
+          },
+          {
+            "name": "seo-workflow",
+            "description": "Run one full free SEO pass for a website: an on-page site audit, buying-intent keyword research from Google Autocomplet…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
