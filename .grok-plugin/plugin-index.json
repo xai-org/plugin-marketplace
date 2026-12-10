@@ -650,6 +650,71 @@
         ]
       }
     },
+    "getstream": {
+      "sha": "5aec01a067fb34ca8b4fcd2a6abe22bae36f06af",
+      "version": "0.3.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "getstream",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "stream"
+          },
+          {
+            "name": "stream-android",
+            "description": "Build, integrate, and review Stream Chat, Video, and Feeds in Android apps. Use for Jetpack Compose, Android Studio, an…"
+          },
+          {
+            "name": "stream-backend",
+            "description": "Migrate a server-side (backend) Stream integration from a legacy hand-written SDK to the generated OpenAPI SDK. Covers…"
+          },
+          {
+            "name": "stream-builder",
+            "description": "Compatibility entrypoint for requests naming stream-builder. Routes app work to the appropriate platform skill."
+          },
+          {
+            "name": "stream-docs",
+            "description": "Compatibility entrypoint for requests naming stream-docs. Uses getstream docs for SDK documentation lookups."
+          },
+          {
+            "name": "stream-feeds-migration",
+            "description": "Generate the v2 -> v3 sync mapping for a Stream Activity Feeds app by sampling its live v2 activities and reactions and…"
+          },
+          {
+            "name": "stream-flutter",
+            "description": "Build, integrate, review, migrate to, and answer how-to questions for Stream Chat, Video, and Feeds in Flutter / Dart a…"
+          },
+          {
+            "name": "stream-react",
+            "description": "Build, integrate, audit, or upgrade Stream Chat, Video, Feeds, and Moderation in React / Next.js web apps - the default…"
+          },
+          {
+            "name": "stream-react-native",
+            "description": "Build, integrate, audit, or upgrade Stream Chat, Video, and Feeds in React Native CLI and Expo / Expo Router apps, and…"
+          },
+          {
+            "name": "stream-security-audit",
+            "description": "Security audit of an SDK, client library or package, on any platform and for any product: Stream's SDKs or any other (i…"
+          },
+          {
+            "name": "stream-swift",
+            "description": "Build, integrate, review, migrate to, and answer how-to questions for Stream Chat, Video, and Feeds in Swift / SwiftUI…"
+          },
+          {
+            "name": "stream-unity",
+            "description": "Build, integrate, and answer how-to questions for Stream Chat and Stream Video in Unity Engine games and apps. Use for…"
+          },
+          {
+            "name": "stream-unreal",
+            "description": "Build, integrate, and answer how-to questions for Stream Chat in Unreal Engine games and apps. Use for Unreal Engine /…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
