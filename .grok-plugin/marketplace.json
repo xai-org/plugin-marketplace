@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pokobot",
+      "description": "Pokobot Reminders (hosted MCP server + skill). Set, list and cancel reminders that arrive on your WhatsApp, once or on repeat. Sign in once with your WhatsApp number; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Radical-Labs-Dev/pokobot-grok-plugin.git",
+        "sha": "294d531f3b954cf74df97ee2bc085d930c4190e1"
+      },
+      "homepage": "https://www.pokobot.com",
+      "keywords": ["pokobot", "pokobot reminders", "pokobot whatsapp"],
+      "domains": ["pokobot.com", "www.pokobot.com", "mcp.pokobot.com"],
+      "author": {
+        "name": "Radical Labs",
+        "url": "https://www.pokobot.com"
+      }
     }
   ]
 }
