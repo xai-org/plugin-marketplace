@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fermium",
+      "description": "Publish reports, dashboards, Markdown documents and files from Grok to a stable share link on Fermium, then search, edit, comment on and control access to them.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/loji-gaming/fermium-plugin.git",
+        "sha": "aa4235f08e3d90e873e7509fae851e8ba2ed893d"
+      },
+      "homepage": "https://github.com/loji-gaming/fermium-plugin",
+      "keywords": ["fermium", "fermium mcp", "fermium.app"],
+      "domains": ["fermium.app", "fermiumusercontent.app"]
     }
   ]
 }
