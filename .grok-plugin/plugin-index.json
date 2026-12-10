@@ -692,6 +692,28 @@
         ]
       }
     },
+    "majir": {
+      "sha": "46565a42a0168b0b6d80d13c842920cfb46c1244",
+      "version": "1.1.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "majir",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "majir-saved-offers",
+            "description": "Review and use the offers Majir already found in the person's connected inbox, such as coupons, promo codes, store cred…"
+          },
+          {
+            "name": "majir-shopping",
+            "description": "Find what to buy and pay less for it, with one best pick and two alternatives from Majir. Use when the person wants to…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
