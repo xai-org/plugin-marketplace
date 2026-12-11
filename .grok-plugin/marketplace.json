@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "parallel-search",
+      "description": "Search the web and fetch pages through Parallel's hosted MCP server. No Parallel account or API key is required.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/parallel-search"
+      },
+      "homepage": "https://docs.parallel.ai/integrations/mcp/quickstart",
+      "keywords": ["parallel search", "parallel search mcp"],
+      "domains": ["mcp.parallel.ai"]
     }
   ]
 }
