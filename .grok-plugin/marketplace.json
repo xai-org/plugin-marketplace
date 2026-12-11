@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "alchemy",
+      "description": "Official Alchemy plugin: query blockchain data across 100+ chains (token balances and prices, NFTs, transfer history, transaction simulation, EVM traces, Solana RPC and digital assets) and manage your Alchemy apps, webhooks and usage through the hosted Alchemy MCP server. No tool signs or sends transactions.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alchemyplatform/alchemy-agent-plugins.git",
+        "sha": "8fc0cd0bdacbc4cec292224fea337c4887b1e64f",
+        "path": "plugins/alchemy-grok"
+      },
+      "homepage": "https://www.alchemy.com/docs/alchemy-mcp-server",
+      "keywords": ["alchemy", "alchemy mcp", "alchemy api", "alchemy rpc", "alchemy webhooks"],
+      "domains": ["alchemy.com", "dashboard.alchemy.com", "docs.alchemy.com", "mcp.alchemy.com"],
+      "author": {
+        "name": "Alchemy",
+        "url": "https://www.alchemy.com"
+      }
     }
   ]
 }
