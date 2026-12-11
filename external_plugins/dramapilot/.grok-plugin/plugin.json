@@ -1,0 +1,56 @@
+{
+  "name": "dramapilot",
+  "version": "1.0.0",
+  "description": "Create short dramas with DramaPilot, from outline and script to storyboard and finished video.",
+  "author": {
+    "name": "DramaPilot",
+    "email": "support@dramapilot.com",
+    "url": "https://dramapilot.com"
+  },
+  "homepage": "https://dramapilot.com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "dramapilot",
+    "dramapilot mcp",
+    "dramapilot short drama"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "DRAMAPILOT_API_KEY": {
+        "type": "string",
+        "title": "DramaPilot API key",
+        "description": "Your own DramaPilot API key (starts with dp_live_). Calls use your own DramaPilot credits."
+      }
+    },
+    "required": ["DRAMAPILOT_API_KEY"]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
