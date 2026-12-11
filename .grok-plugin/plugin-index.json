@@ -114,6 +114,24 @@
         ]
       }
     },
+    "callmemcp": {
+      "sha": "f191e80ff93f66e29ad812e61a174b6b4a319413",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "callmemcp",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "call-me",
+            "description": "Reach the user on their phone through Call Me when you need a decision or an answer and they may be away from the keybo…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "0193452ff4dbc8c8334c2d18e58bb4d3464b467f",
       "version": "1.16.0",
