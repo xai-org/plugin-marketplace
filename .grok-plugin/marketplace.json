@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sdm",
+      "description": "SDM (Social Digital Marketer), the AI social media manager: draft, review, schedule and publish social posts across your channels and read how they did. Nothing is published without your approval. Hosted MCP server and skill; sign in with your SDM account, no API key needed.",
+      "category": "productivity",
+      "source": { "type": "local", "path": "./external_plugins/sdm" },
+      "homepage": "https://socialdigitalmarketer.com",
+      "keywords": ["sdm", "social digital marketer", "sdm social", "sdm mcp", "socialdigitalmarketer"],
+      "domains": ["socialdigitalmarketer.com", "app.socialdigitalmarketer.com"],
+      "author": {
+        "name": "Phronesis AI Lab",
+        "url": "https://socialdigitalmarketer.com"
+      }
     }
   ]
 }
