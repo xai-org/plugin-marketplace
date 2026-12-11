@@ -505,6 +505,68 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "simple-muscle",
+      "description": "Save strength workout plans and review logged iPhone training with an authorized AI assistant.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin.git",
+        "sha": "bc23089d7064b2ee2705e305c870f24137cf94f9"
+      },
+      "homepage": "https://simplemuscle.ai/",
+      "keywords": [
+        "workout tracker",
+        "strength training",
+        "fitness",
+        "mcp"
+      ],
+      "domains": [
+        "simplemuscle.ai",
+        "api.simplemuscle.ai"
+      ]
+    },
+    {
+      "name": "simple-photo-gallery",
+      "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SimplePhotoGallery/mcp-plugin.git",
+        "sha": "42018788ec35f6e47eecd32086b13ef09c4651e9"
+      },
+      "homepage": "https://simple.photo/",
+      "keywords": [
+        "photo galleries",
+        "photography",
+        "media organization",
+        "mcp"
+      ],
+      "domains": [
+        "simple.photo",
+        "app.simple.photo"
+      ]
+    },
+    {
+      "name": "simplelisten",
+      "description": "Turn articles, newsletters, notes, and finished AI answers into episodes in a personal podcast feed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CreafexLab/simplelisten-mcp-plugin.git",
+        "sha": "299512bdbe36559252831a0a65da34c5dffe1e93"
+      },
+      "homepage": "https://simplelisten.com/",
+      "keywords": [
+        "text to speech",
+        "personal podcast",
+        "audio",
+        "mcp"
+      ],
+      "domains": [
+        "simplelisten.com"
+      ]
     }
   ]
 }
