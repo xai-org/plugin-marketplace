@@ -1258,6 +1258,28 @@
         ]
       }
     },
+    "shapers": {
+      "sha": "eaabb4eafc4a11abfd234ae1a5e1b9d7317508fb",
+      "version": "0.2.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "shapers",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "shapers-shortlist",
+            "description": "Use Shapers MCP to find engineers or researchers for a role brief and produce a shortlist with attributed public work,…"
+          },
+          {
+            "name": "shapers-x402",
+            "description": "Discover and verify engineers and scientists from public work (GitHub PRs, ORCID/OpenAlex papers, patents, SBIR/STTR) o…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
