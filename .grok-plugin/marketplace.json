@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "posteady",
+      "description": "Official Posteady plugin. Draft, schedule, and publish social media posts to Threads, Instagram, X, LinkedIn, TikTok, YouTube, and Facebook, and read post analytics, through Posteady's hosted OAuth MCP server and two skills. Sign in with your Posteady account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/posteady-com/grok-plugin.git",
+        "sha": "fb270a419edcd401616d671d22fa9ec4d3a0241a"
+      },
+      "homepage": "https://www.posteady.com/docs/en/mcp/grok-build",
+      "keywords": ["posteady", "posteady mcp", "posteady scheduler", "posteady social media"],
+      "domains": ["posteady.com", "www.posteady.com"]
     }
   ]
 }
