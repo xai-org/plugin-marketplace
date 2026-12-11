@@ -1580,6 +1580,76 @@
         ]
       }
     },
+    "upstash": {
+      "sha": "f4680ce47a1cf916f28e16d1233c7d9dab47094a",
+      "version": "1.2.12",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "upstash",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "redis-best-practices",
+            "description": "Redis best practices and performance rules for production, for any Redis deployment including open source Redis, Valkey…"
+          },
+          {
+            "name": "upstash",
+            "description": "Work with any Upstash product, SDK, or tool, including serverless Redis (caching, sessions, leaderboards, key-value sto…"
+          },
+          {
+            "name": "upstash-blob-js",
+            "description": "Work with the @upstash/blob TypeScript/JavaScript SDK for S3-compatible object storage with direct browser uploads, pre…"
+          },
+          {
+            "name": "upstash-box-cli",
+            "description": "Drive an Upstash Box (a remote sandboxed workspace) from the terminal with the `box` CLI. Use when asked to run command…"
+          },
+          {
+            "name": "upstash-box-js",
+            "description": "Work with the @upstash/box TypeScript/JavaScript SDK for sandboxed cloud containers with AI agents, shell, filesystem,…"
+          },
+          {
+            "name": "upstash-box-py",
+            "description": "Work with the upstash-box Python SDK for sandboxed cloud containers with AI agents, shell, filesystem, git, cron schedu…"
+          },
+          {
+            "name": "upstash-box-remote-work",
+            "description": "Do work in an Upstash Box, a sandboxed cloud container driven through the remote Upstash MCP server (mcp.upstash.com),…"
+          },
+          {
+            "name": "upstash-cli",
+            "description": "Run the Upstash CLI (`upstash`) from a terminal, shell script, or CI job when no Upstash MCP tools are in the session.…"
+          },
+          {
+            "name": "upstash-qstash-js",
+            "description": "Work with the @upstash/qstash TypeScript/JavaScript SDK, an HTTP-based message queue, task scheduler, and background jo…"
+          },
+          {
+            "name": "upstash-ratelimit-js",
+            "description": "Rate limiting for serverless and edge apps with the @upstash/ratelimit TypeScript/JavaScript SDK backed by Upstash Redi…"
+          },
+          {
+            "name": "upstash-redis-js",
+            "description": "Work with the @upstash/redis TypeScript/JavaScript SDK, a serverless HTTP-based Redis client for Next.js, Vercel, Cloud…"
+          },
+          {
+            "name": "upstash-search-js",
+            "description": "Work with the @upstash/search TypeScript/JavaScript SDK, a serverless full-text and semantic search database with built…"
+          },
+          {
+            "name": "upstash-vector-js",
+            "description": "Work with the @upstash/vector TypeScript/JavaScript SDK, a serverless vector database for embeddings, similarity search…"
+          },
+          {
+            "name": "upstash-workflow-js",
+            "description": "Work with the @upstash/workflow TypeScript/JavaScript SDK for durable, long-running workflows in serverless functions,…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
       "version": "0.58.1",
