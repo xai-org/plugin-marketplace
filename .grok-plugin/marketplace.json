@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "winly",
+      "description": "The Winly MCP server connects your Instagram and Facebook DM inbox to any MCP-compatible AI agent, like Claude, ChatGPT, Cursor or Claude Code. Your agent can read chats, search contacts, tag leads, set a stage and owner, add notes, reply to comments on your posts and pull reports like speed to lead and response rate. It can also send the replies you ask it to. One remote server URL with OAuth sign-in or an API key. Built on Meta's official API. MCP is on every Winly plan. The Free plan is $0 with 300 one-time credits, 1 Instagram account and 1 Facebook Page, and no card.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/getwinly/winly-mcp.git",
+        "sha": "1e9a31694d82413bf11e83b9eb7319141ceaf903"
+      },
+      "homepage": "https://getwinly.ai/mcp/",
+      "keywords": ["winly", "winly mcp", "winly instagram dm"],
+      "domains": ["getwinly.ai"],
+      "author": {
+        "name": "Winly AI",
+        "url": "https://getwinly.ai"
+      }
     }
   ]
 }
