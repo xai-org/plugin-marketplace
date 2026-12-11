@@ -651,8 +651,8 @@
       }
     },
     "getmattered": {
-      "sha": "c2d479334e12c67b264bf64cf1d53c714e72ae4a",
-      "version": "1.23.0",
+      "sha": "16a9ba2c915a90db9c0e3aad239f9bde80d37036",
+      "version": "1.24.0",
       "components": {
         "mcpServers": [
           {
@@ -667,23 +667,15 @@
           },
           {
             "name": "build-resume-document",
-            "description": "Get the PDF of the user's resume on file, share it when asked, or create a private editable draft in the GetMattered re…"
+            "description": "Get the PDF of the user's resume on file, or point to the GetMattered resume builder for a formatted document. Use this…"
           },
           {
             "name": "find-matching-jobs",
             "description": "Find jobs that fit the user with GetMattered, save or skip them, and change what it looks for. Use this skill whenever…"
           },
           {
-            "name": "follow-up-on-applications",
-            "description": "Follow up with employers on applications that have gone quiet, using GetMattered. Use this skill whenever the user asks…"
-          },
-          {
             "name": "handle-recruiter-replies",
             "description": "Read the emails employers sent about the user's applications, explain what each employer wants, and send the user's rep…"
-          },
-          {
-            "name": "manage-saved-searches",
-            "description": "Save the user's current GetMattered job preferences as a named search and turn email alerts for its new matches on or o…"
           },
           {
             "name": "prepare-for-interview",
@@ -704,10 +696,6 @@
           {
             "name": "track-applications",
             "description": "Check where the user's job applications stand with GetMattered, which employers confirmed them, and how many applicatio…"
-          },
-          {
-            "name": "translate-resume",
-            "description": "Translate a saved GetMattered resume-builder document into another language. Use this skill whenever the user needs a r…"
           },
           {
             "name": "using-getmattered",
@@ -1029,8 +1017,8 @@
       }
     },
     "pstack": {
-      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
-      "version": "0.15.50",
+      "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
+      "version": "0.15.51",
       "components": {
         "agents": [
           {
@@ -1118,6 +1106,10 @@
           {
             "name": "no-comments",
             "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+          },
+          {
+            "name": "no-prose",
+            "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remainin…"
           },
           {
             "name": "poteto-help",
@@ -1238,10 +1230,6 @@
           {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
-          },
-          {
-            "name": "sharpen",
-            "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
           }
         ]
       }
@@ -1347,8 +1335,8 @@
       }
     },
     "stripe": {
-      "sha": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
-      "version": "0.14.2",
+      "sha": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
+      "version": "0.14.5",
       "components": {
         "agents": [
           {
@@ -1651,8 +1639,8 @@
       }
     },
     "vercel": {
-      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
-      "version": "0.58.0",
+      "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
+      "version": "0.58.1",
       "components": {
         "agents": [
           {
