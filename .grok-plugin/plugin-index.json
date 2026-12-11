@@ -662,6 +662,36 @@
         ]
       }
     },
+    "heymax": {
+      "sha": "fc103ff675be11af76acc53b7ae6dee75d6cfc0b",
+      "version": "2.4.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "heymax-user",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "card-maximiser",
+            "description": "Use the authenticated HeyMax User MCP to analyse a Singapore member's linked-card spending, rewards earned, bonus caps…"
+          },
+          {
+            "name": "plan-miles-funding",
+            "description": "Use the authenticated HeyMax User MCP to work out how a member can fund a mileage target or award from recorded bank, r…"
+          },
+          {
+            "name": "rewards",
+            "description": "Use the authenticated HeyMax User MCP for a member's Max Miles balance, transactions, redemptions, merchant earning rat…"
+          },
+          {
+            "name": "search-flights",
+            "description": "Use the authenticated HeyMax User MCP to search cash fares and award flights, compare them, and recommend one. Use when…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
