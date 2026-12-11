@@ -976,8 +976,8 @@
       }
     },
     "pstack": {
-      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
-      "version": "0.15.50",
+      "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
+      "version": "0.15.51",
       "components": {
         "agents": [
           {
@@ -1065,6 +1065,10 @@
           {
             "name": "no-comments",
             "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+          },
+          {
+            "name": "no-prose",
+            "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remainin…"
           },
           {
             "name": "poteto-help",
@@ -1185,10 +1189,6 @@
           {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
-          },
-          {
-            "name": "sharpen",
-            "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
           }
         ]
       }
@@ -1294,8 +1294,8 @@
       }
     },
     "stripe": {
-      "sha": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
-      "version": "0.14.2",
+      "sha": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
+      "version": "0.14.5",
       "components": {
         "agents": [
           {
@@ -1598,8 +1598,8 @@
       }
     },
     "vercel": {
-      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
-      "version": "0.58.0",
+      "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
+      "version": "0.58.1",
       "components": {
         "agents": [
           {
