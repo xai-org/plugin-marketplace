@@ -692,6 +692,44 @@
         ]
       }
     },
+    "mcpemails": {
+      "sha": "e636ad7311b50a4c57983071a4f5fe5e8dc948c8",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mcpemails",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "connect-help",
+            "description": "Help the user connect a mailbox to MCPEmails, or fix a failed connection. Use when the user asks how to connect Gmail,…"
+          },
+          {
+            "name": "daily-brief",
+            "description": "Produce a morning or end-of-day brief of new email across every mailbox connected to MCPEmails. Use when the user asks…"
+          },
+          {
+            "name": "follow-ups",
+            "description": "Find email threads waiting on a reply, both sent mail nobody answered and received mail the user still owes an answer t…"
+          },
+          {
+            "name": "inbox-cleanup",
+            "description": "Bulk archive, move or label email by sender, topic or age through MCPEmails, from a plan the user confirms first. Use w…"
+          },
+          {
+            "name": "inbox-triage",
+            "description": "Triage unread or recent email across every mailbox connected to MCPEmails. Use when the user asks to go through their i…"
+          },
+          {
+            "name": "reply-drafts",
+            "description": "Draft email replies and new messages in the user's own voice and save them as drafts in the mailbox through MCPEmails.…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
