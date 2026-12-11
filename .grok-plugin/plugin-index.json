@@ -1824,6 +1824,24 @@
         ]
       }
     },
+    "wearableevents": {
+      "sha": "d143a76077419b125bfc5d8c7644968ae0303901",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "wearableevents",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "event-wristband-planner",
+            "description": "Plans an order of custom engraved NFC event wristbands: the quantity for a guest count, the price per band, the total,…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "366c58ef1067a1c356c200ce8a98ce688d597b2a",
       "version": "1.43.0",
