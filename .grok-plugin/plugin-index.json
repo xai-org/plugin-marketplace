@@ -1276,6 +1276,58 @@
         ]
       }
     },
+    "slatemark": {
+      "sha": "2d17a481b69d32552e35c82198a0634b7f4c2f99",
+      "version": "2.2.6",
+      "components": {
+        "commands": [
+          {
+            "name": "catalyst-map",
+            "description": "Lists upcoming dated events for a ticker or the market over a chosen window: earnings, company events, economic release…"
+          },
+          {
+            "name": "earnings-setup",
+            "description": "Looks at a company's next earnings report: the date and whether it's confirmed, current option prices (the at-the-money…"
+          },
+          {
+            "name": "position-review",
+            "description": "Checks a position the user holds against why they entered it, their current plan, and their own trading rules in Slatem…"
+          },
+          {
+            "name": "post-mortem",
+            "description": "Reviews a trade the user has exited, fully or in part: what they planned, what happened, and what the record shows, kee…"
+          },
+          {
+            "name": "pre-trade-brief",
+            "description": "Reviews a trade the user is considering before they place it: trend and key price levels, the next catalyst, options co…"
+          },
+          {
+            "name": "regime-check",
+            "description": "Summarizes the overall market backdrop: rates, the dollar, credit, volatility, cross-asset correlations, and the rate p…"
+          },
+          {
+            "name": "relative-strength-read",
+            "description": "Compares a stock with a peer or benchmark the user names over a window: the gap in returns, how closely the two move to…"
+          },
+          {
+            "name": "trade-plan",
+            "description": "Puts a trade the user is planning on record before they place it: their entry, stop, size and reason, with the stop mea…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "slatemark",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analytical-framework",
+            "description": "Slatemark's research method for market and trading questions when the Slatemark tools are connected. Use it for price a…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
       "version": "0.14.6",
