@@ -1,6 +1,31 @@
 {
   "version": 1,
   "plugins": {
+    "aurea77": {
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aurea77",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aurea77-equipment-community",
+            "description": "Read, add or edit the linked athlete's equipment, read awarded badges, and read visible Aurea77 post text."
+          },
+          {
+            "name": "aurea77-event-journey",
+            "description": "Read or update the connected athlete's existing event registrations, BIB, preparation, travel, stays, pickup logistics…"
+          },
+          {
+            "name": "aurea77-setup",
+            "description": "Help an athlete connect their own Aurea77 account and choose a sporting-event task after installing Aurea77."
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
