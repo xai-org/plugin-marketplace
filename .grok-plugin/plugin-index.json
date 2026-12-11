@@ -958,6 +958,23 @@
         ]
       }
     },
+    "pretty-qr": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "pretty-qr",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "pretty-qr",
+            "description": "Create branded QR codes (PNG or SVG) through the Pretty QR MCP connector when the user asks to use Pretty QR."
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
