@@ -692,6 +692,30 @@
         ]
       }
     },
+    "linkly": {
+      "sha": "005245fc3604ede1f7eef0a79bb88ba5f353a503",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "shorten",
+            "description": "Shorten one or more URLs with Linkly, optionally naming the link"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "linkly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "link-hygiene",
+            "description": "Audit, shorten, and track the links in a document, README, or campaign — bulk-shorten with consistent UTM tags, check c…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
