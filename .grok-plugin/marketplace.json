@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "frasma",
+      "description": "Frasma Kanban as the source of truth. Remote MCP with OAuth so Grok Build shares the same backlog as the Frasma web app. Sign in with your Frasma account on first connect.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/francemazzi/frasma-plugin.git",
+        "sha": "6d8939649b9c53be43e3cb34106403d8912c98a0"
+      },
+      "homepage": "https://frasma.org",
+      "keywords": [
+        "frasma",
+        "frasma kanban",
+        "frasma mcp"
+      ],
+      "domains": [
+        "frasma.org",
+        "app.frasma.org",
+        "api.frasma.org"
+      ]
     }
   ]
 }
