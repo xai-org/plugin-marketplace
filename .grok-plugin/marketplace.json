@@ -505,6 +505,33 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "devguides",
+      "description": "Official DevGuides plugin (Hosted MCP Server + Skills + Commands). Search published software engineering field guides in clean GitHub Flavored Markdown, author and revise private drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and reader discussions, and publish reviewed revisions.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dev-guides-platform/grok-plugin.git",
+        "sha": "8704792f0310e3406fa3499dcc3dac6fc9a069b2"
+      },
+      "homepage": "https://www.devguides.com/docs/connect",
+      "keywords": [
+        "devguides",
+        "devguides studio",
+        "devguides mcp",
+        "devguides.com"
+      ],
+      "domains": [
+        "devguides.com",
+        "www.devguides.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "WellSpun LLC",
+        "email": "support@devguides.com",
+        "url": "https://www.devguides.com"
+      }
     }
   ]
 }
