@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "linkedcamp",
+      "description": "LinkedIn and email outreach from your AI assistant through LinkedCamp's hosted MCP server: build campaigns, triage replies in the unified inbox, manage leads and pull reports. Requires a LinkedCamp plan with API access (Pro or Agency).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/LinkedCamp/linkedcamp-mcp.git",
+        "sha": "72e2139d8399cad597df577ae03844763014a045"
+      },
+      "homepage": "https://www.linkedcamp.com/mcp",
+      "keywords": ["linkedcamp", "linkedcamp mcp", "linkedcamp campaigns", "linkedcamp inbox"],
+      "domains": ["linkedcamp.com"],
+      "author": {
+        "name": "LinkedCamp",
+        "url": "https://www.linkedcamp.com"
+      }
     }
   ]
 }
