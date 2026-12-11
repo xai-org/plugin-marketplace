@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cocoindex-code",
+      "description": "AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing. Bundles the ccc skill, the ccc MCP server and hooks that refresh the index in projects set up with ccc.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cocoindex-io/cocoindex-code.git",
+        "sha": "a552c3975b6fe611b96f275959cf255320980f99"
+      },
+      "homepage": "https://github.com/cocoindex-io/cocoindex-code",
+      "keywords": ["cocoindex-code", "cocoindex code", "ccc search", "ccc mcp"],
+      "author": {
+        "name": "CocoIndex",
+        "email": "hi@cocoindex.io",
+        "url": "https://cocoindex.io"
+      }
     }
   ]
 }
