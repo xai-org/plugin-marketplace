@@ -1276,6 +1276,62 @@
         ]
       }
     },
+    "socialtap": {
+      "sha": "67916730769814e9ebc57d959218af05015696c3",
+      "version": "1.2654.1",
+      "components": {
+        "commands": [
+          {
+            "name": "ad-monitoring",
+            "description": "See what competitors advertise on Meta, TikTok and Google: the offers they repeat, the creatives they keep running and…"
+          },
+          {
+            "name": "analytics-dashboard",
+            "description": "Track any public TikTok, Instagram or YouTube account in your own dashboard: follower growth, engagement rate and each…"
+          },
+          {
+            "name": "brand-monitoring",
+            "description": "Catch what people say about a brand across TikTok, Instagram, Threads, Reddit and Rumble: new mentions, their sentiment…"
+          },
+          {
+            "name": "clipper-payouts",
+            "description": "Pay clippers and creators on results: read the live view count of each submitted video on TikTok, Instagram, YouTube, F…"
+          },
+          {
+            "name": "creator-discovery",
+            "description": "Find creators in a niche across TikTok, Instagram and Threads, then enrich each one with their audience, engagement rat…"
+          },
+          {
+            "name": "creator-vetting",
+            "description": "Before a sponsorship or a collaboration, see who a creator is, what they post and how their audience responds on TikTok…"
+          },
+          {
+            "name": "link-in-bio",
+            "description": "Fill in a user's page at sign-up: paste a handle and get their picture, bio, links and latest posts from TikTok, Instag…"
+          },
+          {
+            "name": "reddit-monitoring",
+            "description": "Watch Reddit for a brand, a product or a problem people want solved: new posts and comments that mention it, the subred…"
+          },
+          {
+            "name": "video-intelligence",
+            "description": "Turn public YouTube, TikTok and Instagram videos into text your AI can use: timestamped transcripts, the comments and e…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "socialtap",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "socialtap",
+            "description": "Get live public social media data with the SocialTap API: posts, profiles, comments, transcripts, ads, hashtags, web re…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
       "version": "0.14.5",
