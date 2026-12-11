@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mamba-gtm-suite",
+      "description": "Mamba Labs GTM Suite: one MCP server with twenty one account-intelligence tools that run Apify actors: company identity resolution, firmographics, social presence, hiring signals, tech stack, funding and press, change feed, LinkedIn URL resolution, GTM signal aggregation, and ICP scoring. Needs your own Apify API token.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mambalabsdev/mcp-gtm-suite.git",
+        "sha": "c24948d5c1a2fcc092c63fee685c7cd7791faf21"
+      },
+      "homepage": "https://mambabuilt.com/servers/gtm-suite",
+      "keywords": ["mamba labs", "mamba gtm suite", "mambabuilt", "mamba labs gtm"],
+      "domains": ["mambabuilt.com"],
+      "author": {
+        "name": "Mamba Labs",
+        "url": "https://mambabuilt.com"
+      }
     }
   ]
 }
