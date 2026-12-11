@@ -692,6 +692,36 @@
         ]
       }
     },
+    "logbrew": {
+      "sha": "3354db889541974017d2e823b7afdbc1cc8f2037",
+      "version": "0.3.6",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "logbrew",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "debug-production",
+            "description": "Finds why production broke in an app that sends errors to LogBrew and fixes the bug. Reads the error, stack trace, logs…"
+          },
+          {
+            "name": "instrument-app",
+            "description": "Adds LogBrew error tracking, logs, and tracing to an app, picks the right SDK for the framework, and reads the first ev…"
+          },
+          {
+            "name": "product-analytics",
+            "description": "Answers questions about how people use a product from LogBrew product analytics, with the numbers and example sessions…"
+          },
+          {
+            "name": "verify-release",
+            "description": "Checks if a deploy is safe. Records the deployment, compares the new issues, error logs, and trace error rate of the ne…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
