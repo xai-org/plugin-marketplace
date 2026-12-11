@@ -79,6 +79,48 @@
         ]
       }
     },
+    "bono": {
+      "sha": "accb87b02d1308351849584db6268dab22ad625d",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "bono",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "check-draft-for-ai-tells",
+            "description": "Check a draft post, newsletter or thread for writing that sounds machine-made (hype words, \"It's not X. It's Y.\", throa…"
+          },
+          {
+            "name": "draft-post-in-my-voice",
+            "description": "Draft a LinkedIn or X post in the user's own trained Bono voice from an idea, notes or a link, then optionally schedule…"
+          },
+          {
+            "name": "get-started",
+            "description": "First steps after connecting Bono AI, including for a brand-new account. See what this connection can do, set up the br…"
+          },
+          {
+            "name": "set-up-autopilot",
+            "description": "Plan and save a Bono Autopilot campaign with the user (channels, cadence, topics, approval mode and monthly credits) an…"
+          },
+          {
+            "name": "start-a-series",
+            "description": "Design a recurring Bono content series with the user, fill its Up next queue, and make or schedule the first episode. U…"
+          },
+          {
+            "name": "turn-meeting-into-posts",
+            "description": "Pick a recent meeting recorded by Bono and turn its best moments into draft posts. Use when the user wants content from…"
+          },
+          {
+            "name": "weekly-content-review",
+            "description": "Review what went out on Bono last week, what is scheduled next, what needs approval, and suggest next week's topics. Us…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
