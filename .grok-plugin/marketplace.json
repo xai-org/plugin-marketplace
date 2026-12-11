@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "moose-tracker",
+      "description": "Moose Tracker MCP gives your assistant a real synthesizer, sampler and music tracker. Your assistant writes notes in a compact text format; Moose Tracker's engine plays them (analog-style and FM synthesis, organs, 212 presets, sampled instruments, drum kits, physical impacts and the Moose Singer voice). Ten tools cover sound effects, song writing, lyric analysis for singing, WAV/Ogg/Opus render, sheet music (MusicXML and PDF, and reading photos of printed music), adaptive game-music kits, light and deep analysis, player cards, and a composition guidance library. No sign-in. Song text is kept for 2 hours as a working copy, then deleted.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/moose-tracker/moose-tracker-plugin.git",
+        "sha": "aca603faa1c176f5bc007b120968411f86ddc18f",
+        "path": "plugin/moose-tracker"
+      },
+      "homepage": "https://moosetracker.app/about.html",
+      "keywords": ["moose tracker", "moosetracker", "moose tracker synth", "moose tracker music tracker", "moose tracker chiptune"],
+      "domains": ["moosetracker.app", "mcp.moosetracker.app"]
     }
   ]
 }
