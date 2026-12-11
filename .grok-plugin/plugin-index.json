@@ -344,6 +344,24 @@
         ]
       }
     },
+    "contrast": {
+      "sha": "e781d1704c50263e051487ca9e2bfe75ed1129f8",
+      "version": "0.7.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "contrast",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "contrast-data",
+            "description": "Set up Lakeserve, connect and sync sources, find tables, and answer questions with read-only SQL."
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
