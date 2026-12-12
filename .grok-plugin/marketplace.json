@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "clipform",
+      "description": "Official Clipform plugin: build forms people actually finish - exit surveys, video testimonials, quizzes, one-way video interviews and feedback forms - with research-backed skills and the hosted Clipform MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Clipform/claude-skills.git",
+        "sha": "e206b36c84fa010ec466a82bf71b4ceed03f5b5f"
+      },
+      "homepage": "https://www.clipform.io",
+      "keywords": ["clipform", "clipform form", "clipform quiz", "clipform survey", "clipform video testimonial"],
+      "domains": ["clipform.io", "app.clipform.io"],
+      "author": {
+        "name": "Clipform",
+        "url": "https://www.clipform.io"
+      }
     }
   ]
 }
