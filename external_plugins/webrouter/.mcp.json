@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "webrouter": {
+      "command": "uvx",
+      "args": [
+        "--python",
+        ">=3.11",
+        "--from",
+        "webrouter[mcp]==0.18.0",
+        "web-router-mcp"
+      ],
+      "env": {
+        "WEB_ROUTER_MCP_CWD_ENV": "off",
+        "WEB_ROUTER_MCP_REMEMBERED_ENV": "off"
+      }
+    }
+  }
+}
