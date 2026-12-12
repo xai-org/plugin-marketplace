@@ -650,6 +650,28 @@
         ]
       }
     },
+    "fleetkeep": {
+      "sha": "2a662a564bbd452138785e763e05246e59a4d06e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fleetkeep",
+            "description": "stdio"
+          },
+          {
+            "name": "fleetkeep-remote",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fleetkeep-uk-compliance",
+            "description": "Check UK vehicle registration format, MOT and road tax due dates, reminder windows (60/30/14/7 days), DVSA-aligned dail…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
