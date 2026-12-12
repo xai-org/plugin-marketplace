@@ -1580,6 +1580,82 @@
         ]
       }
     },
+    "upload-post": {
+      "sha": "6b050646a5d05f92ea68f88510eaaf6f0617674e",
+      "version": "0.8.0",
+      "components": {
+        "agents": [
+          {
+            "name": "autodm-architect",
+            "description": "Designs Instagram comment-to-DM funnels end-to-end — picks the trigger keyword, drafts the DM body, its link buttons an…"
+          },
+          {
+            "name": "content-strategist",
+            "description": "Analyses Upload-Post account performance and recommends concrete next posts. Use when the user wants content strategy a…"
+          },
+          {
+            "name": "post-debugger",
+            "description": "Diagnoses failed Upload-Post uploads, expired social tokens, scheduling errors, webhooks that did not arrive, and AutoD…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "upload-post",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analyze-performance",
+            "description": "Pull analytics from Upload-Post (account-level and post-level), summarise what is working, and suggest content moves. U…"
+          },
+          {
+            "name": "autodm-setup",
+            "description": "Set up an Instagram comment-to-DM funnel, on one live post or on the whole account. The user picks the post (or every p…"
+          },
+          {
+            "name": "manage-channels",
+            "description": "Change what is already live and run the accounts behind it — edit, repost or forward a published post; manage a Telegra…"
+          },
+          {
+            "name": "manage-comments",
+            "description": "Read, reply to and moderate comments on published posts across Instagram, Facebook, YouTube, LinkedIn, TikTok, X, Threa…"
+          },
+          {
+            "name": "manage-youtube",
+            "description": "Manage a YouTube channel after publishing — video details and thumbnails, playlists, captions, the comment inbox and mo…"
+          },
+          {
+            "name": "phone-numbers",
+            "description": "Buy and run an Upload-Post phone number (paid plans) to connect WhatsApp Business, receive and send SMS, forward calls…"
+          },
+          {
+            "name": "posting-queue",
+            "description": "Configure and inspect the Upload-Post posting queue — the recurring time slots that queued content drips into, fixed or…"
+          },
+          {
+            "name": "repurpose-video",
+            "description": "Turn a long video (talking head, podcast, livestream, webinar) into multiple viral short clips and schedule them to Tik…"
+          },
+          {
+            "name": "schedule-campaign",
+            "description": "Schedule a post (text, photo, video, or thread) across multiple platforms at once. Pick the right MCP upload tool per p…"
+          },
+          {
+            "name": "setup",
+            "description": "Get a new Upload-Post user from install to their first published or scheduled post. Check the connection, list profiles…"
+          },
+          {
+            "name": "team-approvals",
+            "description": "Review and approve or reject posts that team members (Editors and Contributors) sent for approval, check team roles, me…"
+          },
+          {
+            "name": "whitelabel-connect",
+            "description": "Generate a JWT-authenticated connection URL so a client or end-user can OAuth their social accounts into a profile insi…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
       "version": "0.58.1",
