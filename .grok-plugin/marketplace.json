@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "treza",
+      "description": "Make AI videos from Grok Build: one clip from a description, edits to media you already have, and video pipelines that render and post to YouTube and TikTok. Bundles the hosted Treza MCP server (Google sign-in over OAuth, no key to paste) and a skill that prices a render before it starts.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/treza-labs/treza-plugin.git",
+        "sha": "a2d455305df62a5fd03a1ade4b0836e72ffc4cef"
+      },
+      "homepage": "https://www.trezalabs.com/integrations/grok",
+      "keywords": ["treza", "treza video", "treza mcp", "treza pipeline"],
+      "domains": ["trezalabs.com", "www.trezalabs.com"]
     }
   ]
 }
