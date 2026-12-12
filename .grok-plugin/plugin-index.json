@@ -1258,6 +1258,42 @@
         ]
       }
     },
+    "sightradar": {
+      "sha": "163ffbe0520328fbba389a8d93b6a4dbf651c5d9",
+      "version": "1.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "face-batch-indexing",
+            "description": "Index or match thousands of photos in bulk with the SightRadar face recognition batch API and signed webhooks. Use when…"
+          },
+          {
+            "name": "face-compare",
+            "description": "Compare two face photos and get a similarity score, using the SightRadar face recognition API. Use when the user asks w…"
+          },
+          {
+            "name": "face-data-deletion",
+            "description": "Delete face data stored in the SightRadar face recognition API and confirm it is gone. Use when the user needs to remov…"
+          },
+          {
+            "name": "face-detect",
+            "description": "Detect faces in a photo and check their quality, using the SightRadar face recognition API. Use when the user wants to…"
+          },
+          {
+            "name": "face-recognition",
+            "description": "Face recognition with the SightRadar API. Use when the user wants to recognise, match, search, compare, verify or detec…"
+          },
+          {
+            "name": "face-search",
+            "description": "Find every photo a person appears in from one selfie, using the SightRadar face recognition API. Use when the user want…"
+          },
+          {
+            "name": "rekognition-migration",
+            "description": "Migrate face recognition code from AWS Rekognition to the SightRadar API. Use when the user wants an AWS Rekognition al…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
