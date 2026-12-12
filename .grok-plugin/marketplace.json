@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vekha",
+      "description": "Plan selected Vekha trips, read scoped itineraries and tasks, and preview permitted changes before saving.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ShyDamn/vekha-agents.git",
+        "sha": "98f26b03c0217d09a785ca7ce4d34b03bdd6f898",
+        "path": "grok"
+      },
+      "homepage": "https://vekha.synapsea.agency/api/ai",
+      "keywords": [
+        "vekha",
+        "vekha itinerary",
+        "vekha trips"
+      ],
+      "domains": [
+        "vekha.synapsea.agency"
+      ],
+      "author": {
+        "name": "Synapsea",
+        "url": "https://vekha.synapsea.agency/"
+      }
     }
   ]
 }
