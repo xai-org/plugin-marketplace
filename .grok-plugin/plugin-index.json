@@ -1446,6 +1446,142 @@
         ]
       }
     },
+    "synter": {
+      "sha": "33c71176187343665808820d4314aa00d96cd643",
+      "version": "1.3.4",
+      "components": {
+        "agents": [
+          {
+            "name": "audience-builder",
+            "description": "Reviews existing audiences and plans targeting (ABM criteria, lookalike seeds, first-party segments, and exclusions) fo…"
+          },
+          {
+            "name": "campaign-strategist",
+            "description": "Plans cross-platform advertising strategy: channel mix, budget allocation, audience approach, and measurement. Invoke w…"
+          },
+          {
+            "name": "performance-analyst",
+            "description": "Reviews account performance, audiences, attribution, and measurement gaps; recommends next actions without executing ch…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "synter",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ad-policy-compliance",
+            "description": "Checks ad creative and landing pages against platform advertising policies for Google, Meta, LinkedIn, TikTok, and Redd…"
+          },
+          {
+            "name": "anomaly-detector",
+            "description": "Catch spend spikes, CTR or conversion-rate drops, budget runaway, and metric outliers across campaigns, and set sane al…"
+          },
+          {
+            "name": "attribution",
+            "description": "Measure which platforms and touches actually drive conversions across channels, compare attribution views, and read ass…"
+          },
+          {
+            "name": "audience-expansion-strategy",
+            "description": "Expand targeting without wrecking CPA: lookalike ladders, seed quality, audience layering, and exclusion hygiene across…"
+          },
+          {
+            "name": "campaign-structure-auditor",
+            "description": "Audit a Google Ads account's structure: ad group focus, keyword duplication, match-type distribution, cross-campaign co…"
+          },
+          {
+            "name": "competitor-analysis",
+            "description": "Research competitors' advertising: the creative they run, their angles and offers, and where they compete for the same…"
+          },
+          {
+            "name": "connect",
+            "description": "Connect ad accounts and GA4 through the Synter browser flow and verify the selected workspace."
+          },
+          {
+            "name": "conversion-tracking",
+            "description": "Verify available conversion and pixel diagnostics before launch; hand off tag changes to the account owner."
+          },
+          {
+            "name": "creative-fatigue-detector",
+            "description": "Diagnose creative fatigue; refresh cadence; when to swap/rotate ads; frequency caps; CTR drop / CPM rise signals; per-p…"
+          },
+          {
+            "name": "dayparting",
+            "description": "Analyze hour-of-day and day-of-week performance and set ad schedules and bid modifiers to spend when conversions happen…"
+          },
+          {
+            "name": "executive-reporting",
+            "description": "Build C-suite and board ad reports: blended ROAS, month-over-month and year-over-year, pacing, and a plain-English narr…"
+          },
+          {
+            "name": "first-party-data-strategy",
+            "description": "Build a post-cookie first-party data strategy: Enhanced Conversions, server-side tracking, Consent Mode v2, and plannin…"
+          },
+          {
+            "name": "geo-integrity-audit",
+            "description": "Check intended geography against available campaign settings and delivery evidence; identify unverified targeting befor…"
+          },
+          {
+            "name": "help",
+            "description": "Explain the bundled skills, supported MCP tools, OAuth setup, and support options."
+          },
+          {
+            "name": "landing-page-creation",
+            "description": "Prepare landing-page copy and an implementation brief using the advertiser's verified brand, offer, and conversion dest…"
+          },
+          {
+            "name": "linkedin-ads-targeting",
+            "description": "Build LinkedIn Ads audiences with job title, seniority, and company targeting, ABM company lists, lookalikes, and lead…"
+          },
+          {
+            "name": "llm-visibility-audit",
+            "description": "Assess brand discoverability using supplied AI-search results, website content, and crawl evidence. Distinguish observe…"
+          },
+          {
+            "name": "media-plan",
+            "description": "Build a full media plan: objective, channel mix, budget split, projected CPM/CPC/CPA, and a first test flight, before a…"
+          },
+          {
+            "name": "negative-keywords",
+            "description": "Mine and manage negative keywords from search-term reports to stop wasted spend, and detect match-type bleed and cross-…"
+          },
+          {
+            "name": "pixel-capi-auditor",
+            "description": "Audit client-side pixels and server-side Conversions API implementations across Meta, Google, TikTok, LinkedIn, Reddit,…"
+          },
+          {
+            "name": "platform-benchmarks",
+            "description": "Ground channel-mix and budget-split decisions in typical CPM, CPC, and CPA ranges per platform, and set realistic perfo…"
+          },
+          {
+            "name": "quickstart",
+            "description": "Sign in through OAuth, confirm the workspace, and run a first report or campaign plan."
+          },
+          {
+            "name": "report",
+            "description": "Build a cross-channel performance report: spend, conversions, CPA/ROAS, attribution, and an executive narrative. Use wh…"
+          },
+          {
+            "name": "roas-calculator",
+            "description": "Calculate ROAS, CPA, break-even, max CPC, and campaign profitability from real spend and revenue, and set realistic tar…"
+          },
+          {
+            "name": "ugc-creative-brief",
+            "description": "Write creator briefs with verified brand context, hooks, shot lists, claims, deliverables, and usage-rights requirement…"
+          },
+          {
+            "name": "utm-builder",
+            "description": "Build consistent, correctly structured UTM parameters for ad URLs so traffic shows up cleanly in analytics. Use when a…"
+          },
+          {
+            "name": "video-ad-scriptwriter",
+            "description": "Write platform-specific video ad scripts with second-by-second timing marks: YouTube bumpers and pre-roll, TikTok nativ…"
+          }
+        ]
+      }
+    },
     "tableau": {
       "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
       "version": "1.3.0",
