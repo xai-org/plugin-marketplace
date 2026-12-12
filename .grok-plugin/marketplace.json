@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "heymax",
+      "description": "Official HeyMax plugin: find award flights, plan how to fund them with airline miles, bank points, and Max Miles, and use HeyMax rewards.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/max-now/heymax-plugin.git",
+        "sha": "fc103ff675be11af76acc53b7ae6dee75d6cfc0b",
+        "path": "claude"
+      },
+      "homepage": "https://heymax.ai",
+      "keywords": ["heymax", "max miles", "heymax first"],
+      "domains": ["heymax.ai"]
     }
   ]
 }
