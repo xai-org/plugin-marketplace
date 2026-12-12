@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sendplenty",
+      "description": "Run email marketing by chat: contact lists, draft and scheduled campaigns, test sends, opens and clicks.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Parallel-AI-Labs/sendplenty-plugin.git",
+        "sha": "67c907471ed600fa7632b1ca9517a682913b4684"
+      },
+      "homepage": "https://sendplenty.com",
+      "keywords": ["sendplenty", "send plenty"],
+      "domains": ["sendplenty.com", "app.sendplenty.com"],
+      "author": {
+        "name": "SendPlenty",
+        "url": "https://sendplenty.com"
+      }
     }
   ]
 }
