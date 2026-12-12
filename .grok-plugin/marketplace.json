@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vicevox",
+      "description": "Social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms. Hosted MCP server with OAuth sign-in, and a skill.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/zhom/vicevox-mcp.git",
+        "sha": "e3cd307e364b61f5ea1c47939d690a8181c32f20"
+      },
+      "homepage": "https://vicevox.com/docs/mcp",
+      "keywords": ["vicevox", "vicevox mcp", "vicevox social media"],
+      "domains": ["vicevox.com", "mcp.vicevox.com", "api.vicevox.com"],
+      "author": {
+        "name": "ViceVox",
+        "url": "https://vicevox.com"
+      }
     }
   ]
 }
