@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "unitpost",
+      "description": "Your AI Agent sends the messages. Official Unitpost plugin (hosted MCP server + skill): email and SMS infrastructure, run by your agent. Send transactional email and SMS, run campaigns, and manage contacts, templates, domains, and webhooks in your Unitpost workspace. Sign in with your Unitpost account (OAuth 2.1); no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/unitpostcom/unitpost-grok-plugin.git",
+        "sha": "40a71cda6d2624494598dce39b9bd3166cdec8bd"
+      },
+      "homepage": "https://www.unitpost.com/ai/mcp",
+      "keywords": ["unitpost", "unitpost mcp", "unitpost email", "unitpost sms"],
+      "domains": ["unitpost.com", "www.unitpost.com", "mcp.unitpost.com"],
+      "author": {
+        "name": "Unitpost",
+        "url": "https://www.unitpost.com"
+      }
     }
   ]
 }
