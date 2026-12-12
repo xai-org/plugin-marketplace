@@ -650,6 +650,64 @@
         ]
       }
     },
+    "getmattered": {
+      "sha": "be50d927fcc6816ac50413992174b1d4e3268872",
+      "version": "1.27.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "getmattered",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "apply-to-a-job",
+            "description": "Send a real job application with GetMattered. It tailors the resume and cover letter, then fills in and submits the emp…"
+          },
+          {
+            "name": "build-resume-document",
+            "description": "Get the PDF of the user's resume on file, or point to the GetMattered resume builder for a formatted document. Use this…"
+          },
+          {
+            "name": "find-matching-jobs",
+            "description": "Find jobs that fit the user with GetMattered, save or skip them, and change what it looks for. Use this skill whenever…"
+          },
+          {
+            "name": "handle-recruiter-replies",
+            "description": "Read the emails employers sent about the user's applications, explain what each employer wants, and send the user's rep…"
+          },
+          {
+            "name": "prepare-for-interview",
+            "description": "Prepare for a specific job interview with GetMattered and practice answers grounded in the user's experience. Use this…"
+          },
+          {
+            "name": "review-and-send",
+            "description": "Review the applications GetMattered prepared, change them, and send the ones the user approves. Use this skill whenever…"
+          },
+          {
+            "name": "setup-job-search",
+            "description": "Set up a GetMattered account for job matching with the user's resume and job preferences. Use this skill whenever the u…"
+          },
+          {
+            "name": "tailor-for-a-job",
+            "description": "Score and tailor the user's resume to one job posting with GetMattered. Use this skill whenever the user asks how well…"
+          },
+          {
+            "name": "track-applications",
+            "description": "Check where the user's job applications stand with GetMattered, which employers confirmed them, and how many applicatio…"
+          },
+          {
+            "name": "using-getmattered",
+            "description": "Map of the GetMattered tools. It says which skill fits each job-search request, in what order to work, which actions ne…"
+          },
+          {
+            "name": "write-cover-letter",
+            "description": "Write or revise a cover letter for one job with GetMattered. Use this skill whenever the user asks for a cover letter,…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
