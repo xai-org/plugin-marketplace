@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "attentionwatch": {
+      "sha": "ffd271c3afa2e0956f0901f9d0b3509e972c5e8a",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "attentionwatch",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
