@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "easygerber",
+      "description": "AI PCB design, layout, and routing",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EasyGerber/easygerber-agent-plugin.git",
+        "sha": "e5fb5eea2c94a78454be0bc262649a650993ac39",
+        "path": "claude"
+      },
+      "homepage": "https://easygerber.com/agents",
+      "keywords": [
+        "easygerber"
+      ],
+      "domains": [
+        "easygerber.com",
+        "www.easygerber.com"
+      ]
     }
   ]
 }
