@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "medbillanalyzer",
+      "description": "MedBillAnalyzer: compare a medical bill with the insurer's Explanation of Benefits (EOB) and list where they disagree. The check is free; $10 per bill unlocks the detail behind each finding, a dispute letter and a phone script, paid on a Stripe checkout page.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RMKCapital/medbillanalyzer-plugin.git",
+        "sha": "a108786565903548066d603a17c3321b007457b5"
+      },
+      "homepage": "https://medbillanalyzer.com/grok",
+      "keywords": ["medbillanalyzer", "medbill analyzer", "medbillanalyzer.com"],
+      "domains": ["medbillanalyzer.com", "app.medbillanalyzer.com"],
+      "author": {
+        "name": "RMK Capital, Inc",
+        "url": "https://medbillanalyzer.com"
+      }
     }
   ]
 }
