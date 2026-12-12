@@ -692,6 +692,28 @@
         ]
       }
     },
+    "instabids": {
+      "sha": "85bfebee81095e52eb7b55eb36e96594c1a6ee3f",
+      "version": "1.0.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "instabids",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "compare-contractor-bids",
+            "description": "Help a homeowner read and compare the anonymised contractor bids on their own InstaBids job, item by item, without rank…"
+          },
+          {
+            "name": "home-project-request",
+            "description": "Help a homeowner turn a home-repair or improvement job into a written InstaBids request that contractors can bid on, us…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
