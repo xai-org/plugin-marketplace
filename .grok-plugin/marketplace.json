@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ask-supreme",
+      "description": "Ask Supreme, from Supreme Real Estate Group, for commercial real estate (not homes). Describe the property you want to buy or lease and get a structured search with matching Supreme listings, request a CRElytics investment memo on a specific property, or book a consultation with a Supreme broker. No sign-in needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/ask-supreme"
+      },
+      "homepage": "https://asksupreme.com",
+      "keywords": ["ask supreme", "asksupreme", "supreme real estate group", "supreme cre"],
+      "domains": ["asksupreme.com", "mcp.thesreg.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Supreme Real Estate Group, LLC",
+        "email": "invest@thesreg.com",
+        "url": "https://thesreg.com"
+      }
     }
   ]
 }

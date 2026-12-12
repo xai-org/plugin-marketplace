@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "ask-supreme": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ask-supreme",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ask-supreme",
+            "description": "Use when someone asks Ask Supreme or Supreme Real Estate Group to find, buy, lease or tour commercial real estate (offi…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
