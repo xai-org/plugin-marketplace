@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kaiqr",
+      "description": "KaiQR dynamic QR codes (hosted MCP server + skill). Create QR codes, change where a printed code points without reprinting, pause or resume codes, and read scan stats by day, country and device. Sign in with your KaiQR account; no API key needed. Requires KaiQR Premium ($4.99/month, 1-day free trial).",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/kaiqr"
+      },
+      "homepage": "https://kaiqr.com/developers#account-mcp",
+      "keywords": ["kaiqr", "kaiqr mcp", "kaiqr qr code", "kaiqr dynamic qr", "kaiqr scan stats"],
+      "domains": ["kaiqr.com", "api.kaiqr.com", "r.kaiqr.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "KaiQR, LLC",
+        "email": "support@kaiqr.com",
+        "url": "https://kaiqr.com"
+      }
     }
   ]
 }
