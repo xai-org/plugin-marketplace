@@ -692,6 +692,56 @@
         ]
       }
     },
+    "memwyre": {
+      "sha": "222f9588f7294c0c3ede995bfe519c24c9e0b31a",
+      "version": "1.1.0",
+      "components": {
+        "agents": [
+          {
+            "name": "context-gatherer",
+            "description": "Gather relevant architectural decisions, codebase files, and Memwyre Vault memories in parallel before making multi-fil…"
+          }
+        ],
+        "hooks": [
+          {
+            "name": "PreToolUse",
+            "description": "mcp__.*memwyre.*|memwyre_.*"
+          },
+          {
+            "name": "SessionEnd"
+          },
+          {
+            "name": "SessionStart"
+          },
+          {
+            "name": "Stop"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "memwyre",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "memwyre-save",
+            "description": "Save finalized architectural decisions, workspace conventions, debugging insights, or explicit user preferences into Me…"
+          },
+          {
+            "name": "memwyre-search",
+            "description": "Search your persistent Memwyre Vault for past architectural decisions, conventions, bugs fixed, and workspace context a…"
+          },
+          {
+            "name": "memwyre-status",
+            "description": "Check Memwyre authentication, recent memories, tags, and pending inbox items across connected workspaces."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
