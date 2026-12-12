@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "anyreach": {
+      "sha": "e15d3d31b0a7799e31bd316c8025d170638b78fd",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "anyreach",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
