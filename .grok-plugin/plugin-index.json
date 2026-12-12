@@ -958,6 +958,32 @@
         ]
       }
     },
+    "pixelflow": {
+      "sha": "850b569866b0828ca395aaed1e0d84e37e04cb18",
+      "version": "2.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "pixelflow",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "audit-tracking",
+            "description": "Audit an existing PixelFlow site. Use when the user asks why purchases, leads, or ad-platform numbers look wrong, or wa…"
+          },
+          {
+            "name": "setup-tracking",
+            "description": "Set up PixelFlow on a site. Use when the user wants to install PixelFlow, add the pixel, connect Facebook or TikTok, or…"
+          },
+          {
+            "name": "weekly-report",
+            "description": "Weekly PixelFlow report. Use when the user wants last week compared with the week before, a Monday recap, or the number…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
