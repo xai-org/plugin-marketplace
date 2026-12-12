@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rakazo",
+      "description": "Send tasks to your Rakazo bots, read their replies, and answer follow-up questions.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/rakazo"
+      },
+      "homepage": "https://rakazo.com",
+      "keywords": [
+        "rakazo",
+        "rakazo mcp",
+        "rakazo bots"
+      ],
+      "domains": [
+        "rakazo.com",
+        "app.rakazo.com"
+      ]
     }
   ]
 }
