@@ -1526,6 +1526,28 @@
         ]
       }
     },
+    "tenderlead": {
+      "sha": "3a38925abd09dc2ad36985a6becc518c22b8a9c1",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tenderlead",
+            "description": "http"
+          },
+          {
+            "name": "tenderlead-uk-public",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tenderlead-uk-tenders",
+            "description": "Search live UK public-sector notices, qualify tenders across TenderLead's five SME bid/no-bid checks and check Procurem…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
