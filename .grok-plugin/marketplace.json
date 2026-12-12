@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "finhot",
+      "description": "Bilingual China and global financial intelligence. Track cross-source trending market events, search recent financial news, and read daily, weekly, and monthly briefs through a free hosted MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wangdada8208/finhot-mcp.git",
+        "sha": "1614055ca4e432cd27c7996fda345e7cf8d8c9ab"
+      },
+      "homepage": "https://finhot.wangdada8208.xyz/en/agent",
+      "keywords": ["finhot", "finhot finance", "china market intelligence"],
+      "domains": ["finhot.wangdada8208.xyz"],
+      "version": "1.0.6",
+      "author": {
+        "name": "wangdada8208",
+        "url": "https://github.com/wangdada8208"
+      },
+      "tags": ["finance", "market-data", "news", "mcp"]
     }
   ]
 }
