@@ -958,6 +958,32 @@
         ]
       }
     },
+    "posteahora": {
+      "sha": "0650f3ca3dc0d49a5de8d1652304b37b17c4ad3b",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "posteahora",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analytics-report",
+            "description": "Pull social analytics from PosteAhora and summarize how the user's posts are performing across platforms, then optional…"
+          },
+          {
+            "name": "collect-post-ideas",
+            "description": "Brainstorm social post ideas for the user's niche and push them into the PosteAhora kanban (Ideas board → \"Unassigned\"…"
+          },
+          {
+            "name": "schedule-content",
+            "description": "Create, schedule and publish social posts across the user's connected networks (Instagram, TikTok, YouTube, X/Twitter,…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
