@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "asi-names": {
+      "sha": "5b67f0717b6138975e948f48caad962ea62a5361",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "asi-names",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "asi-names",
+            "description": "Look up, register and manage .asi names through the ASI Names MCP server: resolve a .asi name to its address on any EVM…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",

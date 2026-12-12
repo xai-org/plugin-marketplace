@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "asi-names",
+      "description": ".asi names for AI agents (hosted MCP server + skill). Look up, register and manage .asi names on Ethereum mainnet: one name that resolves to an agent's address on every EVM chain, with text records, an IPFS website, ERC-8004 agent attestation and proof of human. Free reads; writes return unsigned transactions for the user's own wallet. No account or API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RWA-ID/asi-names.git",
+        "sha": "5b67f0717b6138975e948f48caad962ea62a5361",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://asinames.xyz/developers",
+      "keywords": [".asi", "asi names", "asinames", ".asi name", "asi name registration"],
+      "domains": ["asinames.xyz", "mcp.asinames.xyz"],
+      "author": {
+        "name": "ASI Names",
+        "url": "https://asinames.xyz"
+      }
     }
   ]
 }
