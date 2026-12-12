@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "description": "Use a connected Lead Scorer workspace to qualify companies against product criteria, organize CRM lists and prepare outreach drafts for review.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nymphar-ai/lead-scorer-plugin.git",
+        "sha": "5f6b7ed3660de0af5051642cc60c2eb3d4eef022",
+        "path": "plugins/lead-scorer-outreach"
+      },
+      "homepage": "https://lead-scorer.com/docs/mcp",
+      "keywords": [
+        "lead scorer",
+        "lead scorer outreach",
+        "nymphar lead scorer"
+      ],
+      "domains": [
+        "lead-scorer.com",
+        "mcp.lead-scorer.com"
+      ],
+      "author": {
+        "name": "NYMPHAR.AI",
+        "url": "https://lead-scorer.com"
+      }
     }
   ]
 }
