@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentsentinel",
+      "description": "AgentSentinel checks your agent's tool calls before they run. It blocks common destructive actions (dropping a database table, force-pushing main, deleting a data volume), asks before deploys and payments, and blocks Stripe and Shopify refunds and payouts over US$50. Free local rules; no account needed.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sentinel/agent-plugins.git",
+        "sha": "82bb480f04ebf6e6df5b1e5db692cc2150880e2c",
+        "path": "plugins/grok-build"
+      },
+      "homepage": "https://docs.agentsentinel.dev/plugins/grok-build",
+      "keywords": ["agentsentinel", "agent sentinel"],
+      "domains": ["agentsentinel.dev"],
+      "author": {
+        "name": "AgentSentinel",
+        "url": "https://agentsentinel.dev"
+      }
     }
   ]
 }
