@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dramapilot": {
+      "type": "http",
+      "url": "https://dramapilot.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DRAMAPILOT_API_KEY}"
+      }
+    }
+  }
+}

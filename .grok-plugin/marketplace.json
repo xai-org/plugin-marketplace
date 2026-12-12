@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dramapilot",
+      "description": "DramaPilot AI short-drama creation (hosted MCP server). Go from an idea to outline, scripts, character and scene images, storyboards, and final video. Each user connects with their own DramaPilot API key.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/dramapilot"
+      },
+      "homepage": "https://dramapilot.com/mcp",
+      "keywords": ["dramapilot", "dramapilot mcp", "dramapilot short drama"],
+      "domains": ["dramapilot.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "DramaPilot",
+        "email": "support@dramapilot.com",
+        "url": "https://dramapilot.com"
+      }
     }
   ]
 }
