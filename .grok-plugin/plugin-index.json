@@ -1897,6 +1897,24 @@
           }
         ]
       }
+    },
+    "xyvenra-cloud": {
+      "sha": "398b9fbab3eba52a464d69c399a0e91ac4194f86",
+      "version": "0.1.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "xyvenra-cloud",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "xyvenra-cloud",
+            "description": "Create, deploy and manage Xyvenra Cloud static sites (https://xyvenra.com/sites/<slug>) and their env vars with the xyv…"
+          }
+        ]
+      }
     }
   }
 }
