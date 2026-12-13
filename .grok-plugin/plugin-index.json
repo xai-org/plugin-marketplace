@@ -650,6 +650,24 @@
         ]
       }
     },
+    "free-search": {
+      "sha": "8a8e84675e704da46834d25a7a15b4074dd93ff3",
+      "version": "0.1.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "free-search",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "consensus-search",
+            "description": "When and how to use the free-search tools (free_search, free_fetch, free_search_test) — especially cross-engine consens…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",

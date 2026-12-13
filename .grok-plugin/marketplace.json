@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "free-search",
+      "description": "Keyless multi-engine web search, page fetch, and live engine health probes — 25 free engines with failure-aware fallback and consensus fan-out. No API key, no account.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/terry2010/cursor-free-search.git",
+        "sha": "8a8e84675e704da46834d25a7a15b4074dd93ff3"
+      },
+      "homepage": "https://github.com/terry2010/cursor-free-search",
+      "keywords": ["free-search", "keyless", "consensus-search"],
+      "version": "0.1.4",
+      "author": {
+        "name": "terry2010",
+        "url": "https://github.com/terry2010"
+      }
     }
   ]
 }
