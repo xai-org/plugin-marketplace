@@ -693,8 +693,8 @@
       }
     },
     "khudi": {
-      "sha": "3728ec55850273f873cd82c57cb50cc1b1a56843",
-      "version": "0.5.1",
+      "sha": "9ac552351b3ee14d23510a8b846a00d2601cb105",
+      "version": "0.5.2",
       "components": {
         "mcpServers": [
           {
@@ -728,10 +728,6 @@
             "description": "Use on a weekly cadence, the same day after any user correction or locked rule, or after importing history (Seed Dreami…"
           },
           {
-            "name": "groceries-and-meals",
-            "description": "Use when planning weekly meals, pantry runs, or batch-cooking: inventory first, aisle-grouped shopping lists, and whole…"
-          },
-          {
             "name": "hub-dataviz",
             "description": "Use when building or extending a local static web view (such as brain/tools/ dashboards or Khudi Hub views): answers-fi…"
           },
@@ -741,7 +737,7 @@
           },
           {
             "name": "onboarding",
-            "description": "Use when a person is setting up Khudi for the first time or connecting a new tool: ask work/personal/both focus to enab…"
+            "description": "Use when a person is setting up Khudi for the first time or connecting a new tool: run khudi init, explain the 15 unive…"
           },
           {
             "name": "own-your-tech",
@@ -754,10 +750,6 @@
           {
             "name": "smart-recall",
             "description": "Use before planning, drafting, or making a recommendation: load L0 wisdom, pull the relevant L1 playbook section, run k…"
-          },
-          {
-            "name": "smart-shopper",
-            "description": "Use before buying gear, tools, services, or subscriptions: fewer-better buying discipline, anti-impulse cooling window,…"
           },
           {
             "name": "starter-wisdoms",
