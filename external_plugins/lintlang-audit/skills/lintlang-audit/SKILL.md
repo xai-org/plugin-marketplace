@@ -13,11 +13,8 @@ zero-LLM — deterministic parsing and structural checks only, no model call, no
 telemetry, no network access during a scan
 (https://github.com/hermes-labs-ai/lintlang).
 
-Run this skill when someone asks for an audit. It is not the plugin's
-`PostToolUse` hook: that hook is separate, fires by itself after a `Write` or
-`Edit`, and checks only the file that was just changed. This skill runs when
-asked, on the file the user names, and reports a full verdict. Neither one
-rewrites a file or blocks a tool call.
+Run this skill when someone asks for an audit of a named file. Report the
+structural findings and leave the source file untouched.
 
 ## What to do
 
@@ -49,8 +46,10 @@ rewrites a file or blocks a tool call.
      `python -m pip install lintlang==0.10.0`. Do not install anything
      persistently on the user's machine yourself.
 
-   A different installed version still works — say which version produced the
-   result, because counts and codes can differ between releases.
+   Compare major, minor and patch as integers. For example, 0.6.0 is
+   older than 0.10.0. Never scan with a runner below 0.10.0. If the pinned
+   runner is unavailable or downloads are disallowed, stop and report the
+   required version. Do not fall back to the outdated executable.
 
 3. **Scan, once, with JSON output.** Use the same runner that passed the
    version check in step 2:
