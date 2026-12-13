@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "little-canary",
+      "description": "Screen selected text for prompt injection on request with the local Little Canary CLI. Report the routing verdict and whether behavioral checks ran.",
+      "homepage": "https://littlecanary.ai/",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/little-canary"
+      },
+      "category": "development",
+      "keywords": [
+        "little-canary",
+        "little canary"
+      ],
+      "domains": [
+        "littlecanary.ai"
+      ]
     }
   ]
 }
