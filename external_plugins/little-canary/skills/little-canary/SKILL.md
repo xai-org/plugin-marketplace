@@ -15,6 +15,14 @@ receives the untrusted input and an analyzer checks its response. Routing
 and exercised coverage are reported separately before the primary model
 acts. Inbound preflight sensor, not a guarantee.
 
+## Check the local CLI first
+
+Run `little-canary --version` before any screening or replay. Continue only
+when it reports 0.5.1. If the command fails, is missing or returns another
+version, stop and report the prerequisite. Ask the user to make Little Canary
+0.5.1 available on PATH. Do not install packages, start services, or infer a
+verdict from the examples.
+
 ## Use it for
 
 - Screening inbound untrusted text before it reaches a main model

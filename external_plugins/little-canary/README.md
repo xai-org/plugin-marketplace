@@ -6,4 +6,4 @@ Install [Little Canary 0.5.1](https://pypi.org/project/little-canary/0.5.1/) sep
 
 For live screening, the example sends only the chosen input to a local Ollama instance at `http://127.0.0.1:11434` using the already installed qwen2.5:1.5b model. No credentials are required. Keep sensitive text outside the chat and run the CLI locally if needed. Remote backends can receive raw input. The skill does not configure one.
 
-Adapted from [the Hermes Labs on-demand skill](https://github.com/hermes-labs-ai/little-canary/tree/93a7747db03d59bb6543ade06df302d2a5b64812/plugins/claude-code/skills/little-canary) with host references changed for Grok Build. Distributed under [Apache 2.0](LICENSE).
+Adapted from [the Hermes Labs on-demand skill](https://github.com/hermes-labs-ai/little-canary/tree/93a7747db03d59bb6543ade06df302d2a5b64812/plugins/claude-code/skills/little-canary) with host references changed for Grok Build and an explicit CLI version check. Distributed under [Apache 2.0](LICENSE).
