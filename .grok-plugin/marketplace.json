@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "evidence-review",
+      "description": "A read-only Hermes Labs Evidence Review MCP for checking evidence coverage and brief readiness, viewing a synthetic AI reliability example, and finding a matching service scope. Send only bounded counts, flags, and categories; keep prompts and trace records out of requests.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/evidence-review"
+      },
+      "homepage": "https://hermes-labs.ai/services#evidence-review-mcp",
+      "keywords": [
+        "hermes evidence review",
+        "hermes labs evidence review",
+        "evidence-review"
+      ],
+      "domains": [
+        "hermes-labs.ai"
+      ],
+      "version": "1.1.0",
+      "author": "Hermes Labs"
     }
   ]
 }
