@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mangrove-agent",
+      "description": "Mangrove gives trading agents guardrails. Built-in risk management on every order: circuit breakers, drawdown limits, automatic risk-based position sizing and automatically generated stop-loss and take-profit orders. Over 100 tools for strategy R&D, backtesting and live execution across more than a dozen exchange venues. Free API key or x402 pay per call.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MangroveTechnologies/mangrove-agent.git",
+        "sha": "bdd969b4ab9c60d0d3bf5f7bb89193637a1c9e4e"
+      },
+      "homepage": "https://mangrove.ai/agents/",
+      "keywords": ["mangrove", "mangrove agent", "mangroveai", "mangrove trading"],
+      "domains": ["mangrove.ai", "mangrove.io", "mangrovedeveloper.ai"]
     }
   ]
 }
