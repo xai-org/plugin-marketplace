@@ -1,6 +1,88 @@
 {
   "version": 1,
   "plugins": {
+    "artfct": {
+      "sha": "f114ca7237bf06ce9f56120a82dd1b87184e4e3f",
+      "version": "1.5.0",
+      "components": {
+        "agents": [
+          {
+            "name": "artfct-librarian",
+            "description": "Searches the team's Artfct library, reads full artifacts and comments, reconciles newer vs. superseded versions, and re…"
+          }
+        ],
+        "hooks": [
+          {
+            "name": "SessionStart",
+            "description": "startup|resume|clear"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "artfct",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "artfct",
+            "description": "Use when you are about to write or have just written self-contained HTML, a dashboard, chart, report, mockup or interac…"
+          },
+          {
+            "name": "artfct-announcements",
+            "description": "A chronological board for team news: decisions, launches, and date changes, newest first."
+          },
+          {
+            "name": "artfct-collaborate",
+            "description": "Use when updating a page others may have changed, or when reading, adding, or resolving comments: read before write, ha…"
+          },
+          {
+            "name": "artfct-context-post",
+            "description": "Use when the person asks to publish a decision, announcement, policy or other team context post, or to update or supers…"
+          },
+          {
+            "name": "artfct-data",
+            "description": "Use when the person asks about a board's cards, a wiki's pages, or a tracker's rows: call db_schema first, read before…"
+          },
+          {
+            "name": "artfct-handoff",
+            "description": "Use when the person asks for a mockup or design that an engineer or coding agent will build from, or for a handoff, dev…"
+          },
+          {
+            "name": "artfct-kanban",
+            "description": "A shared kanban board: columns, cards, and nothing else. The team and its agents share the board, and agents keep it up…"
+          },
+          {
+            "name": "artfct-publish",
+            "description": "Use when you publish, share or update a decision, announcement, report or other page for the team with deploy_artifact,…"
+          },
+          {
+            "name": "artfct-search",
+            "description": "Use for Artfct library research, Librarian requests, and requests to open the library or show an existing artifact. Sea…"
+          },
+          {
+            "name": "artfct-team-doc",
+            "description": "Use when the person asks to publish a memo, letter, short report or one-page brief for the team, or to update one."
+          },
+          {
+            "name": "artfct-team-wiki",
+            "description": "A shared knowledge base with an index, cross-linked pages, an activity log, and a knowledge graph — plus the skill that…"
+          },
+          {
+            "name": "artfct-templates",
+            "description": "Use when pulling an Artfct-authored template with list_templates and pull_template: availability, idempotent pulls, and…"
+          },
+          {
+            "name": "onboard",
+            "description": "Use when the person asks to sign in to Artfct, connect Artfct, set it up, finish set-up, or run /artfct:onboard: check…"
+          },
+          {
+            "name": "presentation",
+            "description": "This skill should be used when the user asks to \"create a presentation\", \"make slides\", \"build a slide deck\", \"turn thi…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
