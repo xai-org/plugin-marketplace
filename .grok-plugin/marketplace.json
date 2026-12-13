@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "moniary",
+      "description": "Moniary accounting integration (MCP server + skill) for Czech companies and sole traders. See what needs attention this week, close the month, prepare the DPH return, control statement and EC sales list, and get ready for the year end from Grok. Changes ask first; filing stays in Moniary.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sunamity/moniary-plugin.git",
+        "sha": "8f961aef1c8a9feb62354463cc5c7e60dfd40824",
+        "path": "plugins/moniary"
+      },
+      "homepage": "https://moniary.com/en/docs",
+      "keywords": ["moniary", "moniary accounting", "moniary dph", "moniary invoices"],
+      "domains": ["moniary.com"],
+      "version": "0.1.0",
+      "author": {
+        "name": "Sunamity, s.r.o.",
+        "url": "https://moniary.com"
+      }
     }
   ]
 }
