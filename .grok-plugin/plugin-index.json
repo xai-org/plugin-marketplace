@@ -1580,6 +1580,32 @@
         ]
       }
     },
+    "vedika": {
+      "sha": "6be06f0ca33c379251ad5554a984b4ed600a1410",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vedika",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vedika-apps",
+            "description": "Use when the person is writing an app, website or bot that calls the Vedika API for charts, panchang, matching, chat or…"
+          },
+          {
+            "name": "vedika-readings",
+            "description": "Use when the person wants a birth chart or kundli, dasha, doshas, kundli matching, panchang, muhurta, horoscope, transi…"
+          },
+          {
+            "name": "vedika-vastu",
+            "description": "Use for Vastu Shastra questions about a house, flat, office or plot, such as checking where rooms sit, auditing a floor…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
       "version": "0.58.1",
