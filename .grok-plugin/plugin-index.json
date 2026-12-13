@@ -1897,6 +1897,28 @@
           }
         ]
       }
+    },
+    "xalen-ephemeris": {
+      "sha": "fad8890ce7eeff32ab1a060bca8bf8ee89d3f1dd",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "xalen-ephemeris",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "migrate-from-pyswisseph",
+            "description": "Use when a Python project imports swisseph or pyswisseph and the person wants to move to XALEN Ephemeris, avoid the AGP…"
+          },
+          {
+            "name": "xalen-ephemeris",
+            "description": "Use for planet positions, birth charts (kundli), ascendant, house cusps, panchang, tithi, nakshatra, Vimshottari dasha,…"
+          }
+        ]
+      }
     }
   }
 }
