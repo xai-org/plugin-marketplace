@@ -508,7 +508,7 @@
     },
     {
       "name": "evidence-review",
-      "description": "A read-only Hermes Labs Evidence Review MCP for checking evidence coverage and brief readiness, viewing a synthetic AI reliability example, and finding a matching service scope. Send only bounded counts, flags, and categories; keep prompts and trace records out of requests.",
+      "description": "Check evaluation coverage and pass rate bounds, prepare a brief, and find a Diagnosis or Engineering scope with the read-only Hermes Labs Evidence Review MCP.",
       "category": "development",
       "source": {
         "type": "local",
@@ -518,12 +518,14 @@
       "keywords": [
         "hermes evidence review",
         "hermes labs evidence review",
-        "evidence-review"
+        "evidence-review",
+        "hermes evidence review pass rate",
+        "hermes pass rate bounds"
       ],
       "domains": [
         "hermes-labs.ai"
       ],
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Hermes Labs",
         "url": "https://hermes-labs.ai"
