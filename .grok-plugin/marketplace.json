@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fidelis",
+      "description": "Recall local decisions and inspect correction history with the Fidelis memory preview. Requires the installed Fidelis CLI, local service and Ollama.",
+      "homepage": "https://github.com/hermes-labs-ai/fidelis",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/fidelis"
+      },
+      "category": "development",
+      "keywords": [
+        "fidelis",
+        "fidelis-memory"
+      ]
     }
   ]
 }
