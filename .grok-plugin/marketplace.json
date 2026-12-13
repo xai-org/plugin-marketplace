@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hypd-ai-ads",
+      "description": "HYPD paid-media analysis. Google Ads, Meta (Facebook) Ads, Google Analytics (GA4) and Merchant Center reporting in plain language, plus keyword and competitor research and landing-page checks.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/HYPD-AI/hypd-grok-plugin.git",
+        "sha": "2ae9cad5d50c3a17bb78ca77fa8d9788caca0885"
+      },
+      "homepage": "https://www.hypd.ai",
+      "keywords": ["hypd", "hypd ai", "hypd google ads", "hypd meta ads", "google ads connector", "google ads agent", "meta ads connector", "facebook ads connector", "google analytics connector", "merchant center connector", "ppc agent"],
+      "domains": ["hypd.ai", "www.hypd.ai", "app.hypd.ai", "docs.hypd.ai", "mcp.hypd.ai"]
     }
   ]
 }
