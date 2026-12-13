@@ -1,16 +1,16 @@
-# Evidence Review for Claude Code
+# Hermes Labs Evidence Review for Grok Build
 
-Connects Claude Code to the read-only Hermes Labs Evidence Review MCP at `https://hermes-labs.ai/api/mcp`. The server offers four tools: assess evidence coverage, inspect an AI reliability example, check brief readiness, and find a matching Diagnosis or Engineering scope.
+Connects Grok Build to the read-only Hermes Labs Evidence Review MCP at `https://hermes-labs.ai/api/mcp`. It offers tools for checking supplied evidence coverage, checking brief readiness, viewing a synthetic reliability example, and finding a matching Diagnosis or Engineering scope.
 
 ## Install
 
-Install the plugin from the Hermes Labs catalog:
+Add the xAI plugin marketplace and install Evidence Review:
 
 ```bash
-claude plugin marketplace add hermes-labs-ai/plugins
-claude plugin install evidence-review@hermes-labs
+grok plugin marketplace add xai-org/plugin-marketplace
+grok plugin install evidence-review
 ```
 
-The tools accept only bounded counts, yes/no answers and fixed categories. Send only coarse counts, flags and categories; keep prompts, transcripts, traces, logs, raw evidence, personal information, credentials, prices and case descriptions out of MCP requests.
+Review the trust prompt and the server URL before approving installation. This plugin uses one remote HTTPS MCP server; it adds no local commands, hooks, agents, skills, shell execution, or credentials.
 
-[Data handling and service documentation](https://hermes-labs.ai/agentic/hermes-evidence-review/README.md) describes accepted inputs and links to the applicable site privacy policy.
+The tools accept only bounded counts, yes/no answers and fixed categories. Send only coarse counts, flags and categories. Keep prompts, transcripts, traces, logs, raw evidence, personal information, credentials, prices and case descriptions out of MCP requests. The product's [data handling and service documentation](https://hermes-labs.ai/agentic/hermes-evidence-review/README.md) describes accepted inputs and links to the site privacy policy.
