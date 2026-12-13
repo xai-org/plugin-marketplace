@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "grok-bot-hardening-pack",
+      "description": "Cut Grok Bot weekly quota burn, harden localToolPermission settings, and generate a static <4 KB KV-cache context index (MIT).",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/honeybee1130/grok-bot-hardening-pack.git",
+        "sha": "78e8a6a9093244531284e5e7981106a6cd26e28b"
+      },
+      "homepage": "https://github.com/honeybee1130/grok-bot-hardening-pack",
+      "keywords": ["grok-bot-hardening-pack", "grok bot hardening", "grok bot quota audit", "localToolPermission"]
     }
   ]
 }
