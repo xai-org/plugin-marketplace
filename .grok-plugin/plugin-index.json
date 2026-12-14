@@ -1526,6 +1526,24 @@
         ]
       }
     },
+    "terminal-tax": {
+      "sha": "ac7186e37fe1dcd6bd4293bd71d6e39d9af747df",
+      "version": "1.0.7",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "terminal-tax",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "file-your-taxes",
+            "description": "E-file a tax return with the IRS through Terminal Tax, paid tax software: collect the user's facts, compute the return,…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
