@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "deepledger",
+      "description": "DeepLedger is the accounting harness for AI. One MCP address, mcp.deepledger.ai/mcp, connects QuickBooks Online, QuickBooks Desktop, Xero, Bill.com (with your own BILL credentials) and Stripe for reporting to Grok and other MCP clients, with your firm's rules, memory for each client and human review built in.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DeepLedger/deepledger-plugin.git",
+        "sha": "6a3ad8d9bbc7ef98f39abcbb6a4f63007fedffb7"
+      },
+      "homepage": "https://deepledger.ai",
+      "keywords": ["deepledger", "deep ledger", "deepledger quickbooks", "deepledger quickbooks desktop", "deepledger xero", "deepledger bookkeeping", "deepledger mcp"],
+      "domains": ["deepledger.ai", "mcp.deepledger.ai", "xero.deepledger.ai"]
     }
   ]
 }
