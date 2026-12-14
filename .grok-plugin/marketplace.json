@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xns-cloud-storage",
+      "description": "Official XNS Storage plugin: set up the XNS Relayer, the gateway of XNS S3-compatible cloud object storage, through the XNS Relayer MCP server, then move data with the xns command line, the AWS CLI, rclone and boto3.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xns-cloud/xns-agent-plugin.git",
+        "sha": "903e6bcb548bf04e195740225b4bf1c7efddbf57"
+      },
+      "homepage": "https://xns.tech/ai-agent-storage",
+      "keywords": ["xns", "xns storage", "xns cloud storage", "xns relayer", "xns bucket"],
+      "domains": ["xns.tech", "console.xns.tech"],
+      "author": {
+        "name": "SCP Corp",
+        "url": "https://xns.tech"
+      }
     }
   ]
 }

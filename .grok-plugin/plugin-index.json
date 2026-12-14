@@ -1897,6 +1897,32 @@
           }
         ]
       }
+    },
+    "xns-cloud-storage": {
+      "sha": "903e6bcb548bf04e195740225b4bf1c7efddbf57",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "xns-relayer",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "manage-xns-relayer",
+            "description": "Look after a running XNS Relayer, the gateway of XNS Storage. Changes its settings, restarts it, backs up and restores…"
+          },
+          {
+            "name": "set-up-xns-storage",
+            "description": "Set up XNS Storage, the S3-compatible cloud object storage service from XNS, from an empty machine to a first working b…"
+          },
+          {
+            "name": "use-xns-storage",
+            "description": "Move data in and out of XNS Storage after set-up. Gives the exact commands to upload, download, list, sync, share and d…"
+          }
+        ]
+      }
     }
   }
 }
