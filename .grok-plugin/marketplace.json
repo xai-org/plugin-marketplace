@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cloudbrowser-tv",
+      "description": "Check the status and plan usage of persistent Cloudbrowser.tv Chrome workspaces through a read-scoped hosted MCP connection.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/cloudbrowser-tv"
+      },
+      "homepage": "https://cloudbrowser.tv/virtual-browser",
+      "keywords": [
+        "cloudbrowser.tv",
+        "cloudbrowser.tv browser inventory"
+      ],
+      "domains": [
+        "cloudbrowser.tv"
+      ]
     }
   ]
 }
