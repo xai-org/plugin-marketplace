@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tellfix",
+      "description": "Tellfix bug reports (hosted MCP server + skill). Read the bug reports and feature requests users send from the Tellfix widget, with the page, browser, console errors and screenshot, find duplicates, fix them, and set status or priority or send a report to GitHub, Azure DevOps or Slack. Sign in with your Tellfix account; no API key needed.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/tellfix"
+      },
+      "homepage": "https://tellfix.app/agents/mcp",
+      "keywords": ["tellfix", "tellfix mcp", "tellfix bug reports", "tellfix feedback", "tellfix widget"],
+      "domains": ["tellfix.app", "app.tellfix.app"]
     }
   ]
 }
