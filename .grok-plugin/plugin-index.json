@@ -497,8 +497,8 @@
       }
     },
     "figma": {
-      "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
-      "version": "2.2.257",
+      "sha": "68e6bc05f47ab860cb320d422a264e9a119f7c81",
+      "version": "2.2.263",
       "components": {
         "mcpServers": [
           {
@@ -510,6 +510,10 @@
           {
             "name": "figma-3d-transforms",
             "description": "Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotat…"
+          },
+          {
+            "name": "figma-add-prototyping",
+            "description": "Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring…"
           },
           {
             "name": "figma-code-connect",
@@ -574,10 +578,6 @@
           {
             "name": "figma-use-slides",
             "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
-          },
-          {
-            "name": "figma-weave-workflows",
-            "description": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carri…"
           }
         ]
       }
