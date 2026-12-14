@@ -693,8 +693,8 @@
       }
     },
     "khudi": {
-      "sha": "66a21f6f27f4823c236fa76ffba0d76488e171cd",
-      "version": "0.6.0",
+      "sha": "09f792bb8378979d24d4eb581c9f9cb62e5408c1",
+      "version": "0.7.0",
       "components": {
         "mcpServers": [
           {
@@ -704,64 +704,36 @@
         ],
         "skills": [
           {
-            "name": "bench-collaboration",
-            "description": "Use when coordinating multiple specialist agents or subagents on a task: keep one clear front-door voice to the human,…"
+            "name": "distil",
+            "description": "Use after khudi import, or when reading back over past conversations: find what the user corrected, loved, and settled,…"
           },
           {
-            "name": "calm-attention",
-            "description": "Master of the Pack & Calm Attention: three operator mantras, human-first labelled-bullet pack format (no markdown table…"
+            "name": "dream",
+            "description": "Use for a separate reflection session, nightly, on Sundays, the same day as a sharp correction, after khudi import, whe…"
           },
           {
-            "name": "clear-writing",
-            "description": "Use when composing emails, formal letters, strategic asks, briefs, or external copy: read process.md first, infer Ultim…"
+            "name": "improve",
+            "description": "Use when the user asks whether a skill really helps, says \"test my skill\", wants a skill changed or made better, or has…"
           },
           {
-            "name": "codex",
-            "description": "Use when tracking relationships, the Social Capital Loop, organisations, markets, opportunities, event rooms, warm-intr…"
+            "name": "make-layer",
+            "description": "Use when the user wants to turn a repeated workflow, skill, or script into something they can reuse on every computer o…"
           },
           {
-            "name": "consensus-research",
-            "description": "Use whenever a question touches science, medicine, nutrition, psychology, neuroscience, fitness, sleep, climate, econom…"
+            "name": "migrate",
+            "description": "Use when the user already has rules, prompts, skills, MCP servers, hooks, or scripts in Claude Code, Cursor, Codex, Ant…"
           },
           {
-            "name": "dreaming",
-            "description": "Use on a weekly cadence, the same day after any user correction or locked rule, or after importing history (Seed Dreami…"
+            "name": "recall",
+            "description": "Use before planning, drafting, or advising, and whenever the topic changes: load the user's principles with their limit…"
           },
           {
-            "name": "hub-dataviz",
-            "description": "Use when building or extending a local static web view (such as brain/tools/ dashboards or Khudi Hub views): answers-fi…"
+            "name": "remember",
+            "description": "Use the moment the user corrects you, states a lasting preference, settles a choice, or says \"remember this\", \"from now…"
           },
           {
-            "name": "make-the-tool",
-            "description": "Use when a workflow repeats, a manual step causes friction, or you are building or auditing skills and personal tools:…"
-          },
-          {
-            "name": "onboarding",
-            "description": "Use when a person is setting up Khudi for the first time or connecting a new tool: run khudi init, explain the 15 unive…"
-          },
-          {
-            "name": "own-your-tech",
-            "description": "Use when setting up sovereign local-first tools, portable backups (rclone), email/calendar workflows, or choosing AI wo…"
-          },
-          {
-            "name": "pack-authoring",
-            "description": "Use when creating, packaging, sharing, selling, or multi-device syncing Khudi packs and skills: strict Layer 1/2/3 boun…"
-          },
-          {
-            "name": "smart-recall",
-            "description": "Use before planning, drafting, or making a recommendation: load L0 wisdom, pull the relevant L1 playbook section, run k…"
-          },
-          {
-            "name": "starter-wisdoms",
-            "description": "Reference guide to Khudi's eight built-in starter nudges seeded on khudi init: why they exist, how they give any AI sha…"
-          },
-          {
-            "name": "two-voice-wisdoms",
-            "description": "Use before planning or acting in any lane, and whenever the user decides, corrects, locks a rule, or states a taste: re…"
-          },
-          {
-            "name": "verify-first",
-            "description": "Use before acting on any compressed note, specialist summary, people claim, or deep-research request: treat summaries a…"
+            "name": "setup",
+            "description": "Use when someone is new to Khudi, says \"set up Khudi\", or a [khudi] setup notice appears: create their brain, ask three…"
           }
         ]
       }
