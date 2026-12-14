@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "needle",
+      "description": "Needle finds leads, reaches out on LinkedIn, Instagram and email, and manages your inbox - straight from Grok Build. Hosted MCP server + skill: sign in with OAuth in the browser, nothing to install.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/needle-ai/needle-mcp.git",
+        "sha": "c9fecbe0f30403cabe7cf11a1d1c234b362827eb"
+      },
+      "homepage": "https://needle.app/docs/mcp/introduction",
+      "keywords": ["needle", "needle linkedin", "needle outreach", "needle leads", "needle mcp"],
+      "domains": ["needle.app"],
+      "author": {
+        "name": "Needle",
+        "url": "https://needle.app"
+      }
     }
   ]
 }
