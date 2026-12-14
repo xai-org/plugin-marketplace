@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "alexein",
+      "description": "Long-term memory shared across your AI tools, via Alexein's hosted MCP server and a memory skill. Grok searches what you've told it before answering and saves new facts, decisions and preferences as you work. Sign in with your Alexein account on first connection; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Alexein-AI/grok-plugin.git",
+        "sha": "d5ecea9bb537c7eb4274fbf7ea7489dbeb67f6ad"
+      },
+      "homepage": "https://alexein.ai",
+      "keywords": ["alexein", "alexein ai", "alexein memory"],
+      "domains": ["alexein.ai", "memory.alexein.ai", "docs.alexein.ai"]
     }
   ]
 }

@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "alexein": {
+      "sha": "d5ecea9bb537c7eb4274fbf7ea7489dbeb67f6ad",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "alexein",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "memory",
+            "description": "How to use Alexein, this person's long-term memory, through its memory tools: when to search before answering, asking o…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
