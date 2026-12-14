@@ -692,6 +692,24 @@
         ]
       }
     },
+    "jevlin-supersearch": {
+      "sha": "2a1198371724b3f9a273358ec855f0ce32137009",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "jevlin",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "search",
+            "description": "Search the web with Jevlin: one `search` asks several search engines at once and returns a single merged, source-labell…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "583b65a74d801452949eee62242c1e432b804b1e",
       "version": "1.0.4",
