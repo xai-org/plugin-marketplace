@@ -1,6 +1,54 @@
 {
   "version": 1,
   "plugins": {
+    "aubadream": {
+      "sha": "49a30208b8036919707d00f8a2e64feb39d8490b",
+      "version": "1.2.1",
+      "components": {
+        "agents": [
+          {
+            "name": "aubadream-director",
+            "description": "Plan an animated film before any code is written - turn a brief into a beat sheet on the score, shots, library referenc…"
+          },
+          {
+            "name": "aubadream-librarian",
+            "description": "Search Aubadream's library of classified dreams, parts and animations for references to imitate, and report a short lis…"
+          },
+          {
+            "name": "aubadream-reviewer",
+            "description": "Review rendered frames, contact sheets or a film folder with fresh eyes and report what is wrong - anatomy, composition…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "aubadream",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aubadream-animation",
+            "description": "Use this skill when animating characters, creatures, objects or drawn effects frame by frame - walk, run, idle, jump, t…"
+          },
+          {
+            "name": "aubadream-creator",
+            "description": "Make animated videos with Aubadream - find classified visual styles and dreams on the Aubadream server to imitate, dire…"
+          },
+          {
+            "name": "aubadream-motion",
+            "description": "Use this skill when planning, directing, making or judging motion design or a short film - story shape and beat sheets…"
+          },
+          {
+            "name": "aubadream-music",
+            "description": "Use this skill when the user wants music or sound effects written note by note and synthesized by code - a soundtrack,…"
+          },
+          {
+            "name": "aubadream-voice",
+            "description": "Use this skill when the user wants a synthetic voice written, made or fixed with aubadream-voice, a physical model of v…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
