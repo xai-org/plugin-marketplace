@@ -1,6 +1,21 @@
 {
   "version": 1,
   "plugins": {
+    "agentsentinel": {
+      "sha": "82bb480f04ebf6e6df5b1e5db692cc2150880e2c",
+      "version": "0.1.2",
+      "components": {
+        "hooks": [
+          {
+            "name": "PreToolUse",
+            "description": "*"
+          },
+          {
+            "name": "SessionStart"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
