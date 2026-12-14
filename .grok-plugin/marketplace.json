@@ -505,6 +505,35 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dealportrait",
+      "description": "Official DealPortrait plugin (MCP Server + 5 Agent Skills). Research B2B prospects, extract Brand Kits, build interactive B2B sales proposals, agency retainers, audit-to-offer decks, and SaaS ROI business cases, run desktop/mobile visual QA, and track buyer signals.",
+      "category": "productivity",
+      "version": "1.5.2",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dealportrait/dealportrait-mcp.git",
+        "sha": "33fe05c57164d60b72eeb912c262ba6d6cfcfba9"
+      },
+      "homepage": "https://dealportrait.com/docs/mcp-server/",
+      "keywords": [
+        "dealportrait",
+        "dealportrait mcp",
+        "dealportrait proposal",
+        "dealportrait sales room",
+        "dealportrait brand kit"
+      ],
+      "domains": [
+        "dealportrait.com",
+        "app.dealportrait.com",
+        "mcp.dealportrait.com"
+      ],
+      "author": {
+        "name": "AreYouMan s.r.o.",
+        "url": "https://dealportrait.com",
+        "email": "hello@dealportrait.com"
+      }
     }
   ]
 }

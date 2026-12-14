@@ -366,6 +366,60 @@
         ]
       }
     },
+    "dealportrait": {
+      "sha": "33fe05c57164d60b72eeb912c262ba6d6cfcfba9",
+      "version": "1.5.2",
+      "components": {
+        "agents": [
+          {
+            "name": "proposal-architect",
+            "description": "Specialized DealPortrait B2B proposal and Digital Sales Room architect for prospect research, 70/30 Master Offer clonin…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "check-deal-signals",
+            "description": "Review buyer engagement telemetry, internal link forwards, unanswered Q&A threads, and formal proposal acceptances acro…"
+          },
+          {
+            "name": "clone-master-offer",
+            "description": "Clone an approved DealPortrait Master Offer (70/30 split) for a new prospect, remap their Brand Kit cleanly, tailor the…"
+          },
+          {
+            "name": "create-proposal",
+            "description": "Research a target B2B prospect, extract their Brand Kit, and draft a co-branded interactive DealPortrait Buyer Room wit…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "dealportrait",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agency-retainer-pitch",
+            "description": "Turns discovery call notes and a prospect company URL into a co-branded software agency, AI consultancy, or fractional…"
+          },
+          {
+            "name": "audit-to-offer",
+            "description": "Converts a technical, UX, SEO, conversion, security, or operational audit of a prospect's website or workflow into a ca…"
+          },
+          {
+            "name": "b2b-sales-proposal",
+            "description": "Creates personalized B2B sales proposals, interactive client decks, executive deal rooms, ROI calculators, buying-commi…"
+          },
+          {
+            "name": "dealportrait",
+            "description": "End-to-end B2B proposal, sales deck, and executive DealRoom architect for the DealPortrait (`DealPortrait` MCP at `http…"
+          },
+          {
+            "name": "saas-roi-business-case",
+            "description": "Builds a CFO-ready B2B SaaS business case with transparent conservative ROI calculations, payback period modeling, and…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
