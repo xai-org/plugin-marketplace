@@ -1580,6 +1580,80 @@
         ]
       }
     },
+    "velloo": {
+      "sha": "261ff981a47ebe4ebf895cbcb8b58b5a56b2cf2f",
+      "version": "0.11.0",
+      "components": {
+        "agents": [
+          {
+            "name": "velloo-design-reviewer",
+            "description": "Reviews Velloo screens without modifying them — the folder's own stated design rules, dark-mode adaptation, theme token…"
+          },
+          {
+            "name": "velloo-designer",
+            "description": "Composes and iterates screens on the Velloo canvas through the velloo MCP tools. Use for focused design work — building…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "design",
+            "description": "Design a screen or flow on the Velloo canvas"
+          },
+          {
+            "name": "implement",
+            "description": "Turn a Velloo design into production code"
+          },
+          {
+            "name": "review",
+            "description": "Independent design review of Velloo screens"
+          },
+          {
+            "name": "setup",
+            "description": "Set Velloo up for this app — the first step after velloo init"
+          },
+          {
+            "name": "sketchbook",
+            "description": "Explore directions, mood boards and page mocks before building, with Velloo's sketchbook"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "velloo",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "velloo-brand",
+            "description": "Run a brand-identity engagement top-down in Velloo — framing → strategy → competitive audit → visual territories → pale…"
+          },
+          {
+            "name": "velloo-design",
+            "description": "Design UI through Velloo, a local code-shaped design canvas whose components are the project's real shadcn library. Use…"
+          },
+          {
+            "name": "velloo-design-system",
+            "description": "Turn a brand into a working design system in Velloo — token scales (color, type, spacing, radius), a themed component i…"
+          },
+          {
+            "name": "velloo-implement",
+            "description": "Turn a Velloo design into production code — emit the theme, snippets, and screens as framework-native IR (shadcn/Tailwi…"
+          },
+          {
+            "name": "velloo-logo",
+            "description": "Design a logo, wordmark, and full favicon/app-icon set in Velloo — explore marks across directions, converge on one ide…"
+          },
+          {
+            "name": "velloo-setup",
+            "description": "Set a Velloo design up for the app it designs — the first thing to do after `velloo init`. Import the app's real theme…"
+          },
+          {
+            "name": "velloo-sketchbook",
+            "description": "Explore how a design could look before building it, with Velloo's sketchbook: write a brief from the app (or with the u…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "81906c56e78959c72a06b83b835d53215684ffb6",
       "version": "0.58.1",
