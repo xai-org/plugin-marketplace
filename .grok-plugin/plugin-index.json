@@ -79,6 +79,100 @@
         ]
       }
     },
+    "beehiiv": {
+      "sha": "ce4cdffaaab1081e04ac89da63af4e8d006576a8",
+      "version": "0.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "beehiiv",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "audit-website",
+            "description": "Run a read-only, scored audit of a beehiiv website for broken or disabled internal links, missing SEO fields, navigatio…"
+          },
+          {
+            "name": "automation-dropoff",
+            "description": "Find where subscribers disengage or leave in a beehiiv automation such as a welcome series, and explain why. Use when s…"
+          },
+          {
+            "name": "brand-newsletter",
+            "description": "Set the post theme, post template theme, and footer to match the publication's brand colours and style from a site URL,…"
+          },
+          {
+            "name": "build-segment",
+            "description": "Turn a plain-language description of an audience into a beehiiv subscriber segment and report how many readers it match…"
+          },
+          {
+            "name": "design-website",
+            "description": "Give a beehiiv website a distinctive look that fits the newsletter's subject, audience, and voice, applied to the draft…"
+          },
+          {
+            "name": "draft-post",
+            "description": "Write a new beehiiv post draft in the publication's own voice from notes, a transcript, an outline, a link, or a topic.…"
+          },
+          {
+            "name": "edit-post",
+            "description": "Edit, tighten, or rewrite an existing beehiiv post in the publication's own voice. Use when someone wants a post or dra…"
+          },
+          {
+            "name": "edit-website",
+            "description": "Change the content of existing beehiiv website pages or site-wide sections, such as adding a page, rewriting a section,…"
+          },
+          {
+            "name": "image-alt-text",
+            "description": "Write alt text and titles for images in a publication's media library where they are blank or only a file name, so they…"
+          },
+          {
+            "name": "media-kit",
+            "description": "Build a sponsor-ready media kit for a beehiiv newsletter from its real audience, engagement, and growth numbers. Use wh…"
+          },
+          {
+            "name": "newsletter-advisor",
+            "description": "Help a beehiiv publisher with the growth work around the newsletter, social posts that promote an issue, a lead magnet,…"
+          },
+          {
+            "name": "onboarding",
+            "description": "Audit a new beehiiv publication, show what is set up and what is missing, and finish the setup the publisher picks. Use…"
+          },
+          {
+            "name": "performance-report",
+            "description": "Analyse how a beehiiv newsletter's recent posts performed, including link clicks, and explain what drove the difference…"
+          },
+          {
+            "name": "pre-send-check",
+            "description": "Check a drafted beehiiv post before it goes out, covering subject and preview text, links, images, placeholder markers,…"
+          },
+          {
+            "name": "revenue-report",
+            "description": "Report what a beehiiv publication earned over a period and where the money came from, across the ad network, paid subsc…"
+          },
+          {
+            "name": "start-here",
+            "description": "Work out where a beehiiv publisher is up to and suggest the one task to do first. Use when someone asks what you can do…"
+          },
+          {
+            "name": "subscribe-form",
+            "description": "Create and style a subscribe form for the publication, from the publisher's site URL, logo, or brand. Use when someone…"
+          },
+          {
+            "name": "unsubscribe-spikes",
+            "description": "Find when a beehiiv newsletter lost unusual numbers of subscribers and trace each loss to the post that likely caused i…"
+          },
+          {
+            "name": "upgrade-campaign",
+            "description": "Build a campaign that turns engaged free readers into paid subscribers on beehiiv, as a segment of likely upgraders plu…"
+          },
+          {
+            "name": "win-back-inactive",
+            "description": "Build a segment of subscribers who stopped opening, plus a draft win-back automation of two or three emails that ends w…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
