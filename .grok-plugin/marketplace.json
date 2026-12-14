@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tanqory",
+      "description": "Connect to one Tanqory store or access development stores and review themes as a Tanqory partner. Sign in with OAuth.",
+      "category": "commerce",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tanqory/mcp-connectors.git",
+        "sha": "92363865b9900c313944579cec1f1b9df395daa5"
+      },
+      "homepage": "https://docs.tanqory.com/connectors/",
+      "keywords": [
+        "tanqory",
+        "tanqory store",
+        "tanqory partners"
+      ],
+      "domains": [
+        "tanqory.com"
+      ]
     }
   ]
 }
