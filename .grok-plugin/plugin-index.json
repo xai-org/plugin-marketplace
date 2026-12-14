@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "aicommander": {
+      "sha": "6eb54ffefe6d878a43d6e5d3b8ea8b326a3d1dec",
+      "version": "1.0.7",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aicommander",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "remote-machines",
+            "description": "Work on the user's own remote machines through the AI Commander tools (list_machines, session_status, remote_exec, remo…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
