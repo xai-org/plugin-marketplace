@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "property-pros-ai",
+      "description": "Property Pros AI connector for the Property Pros Rated real estate CRM. Ask Grok about your leads, contacts, deals and tasks, and get follow-up email and text drafts you review before anything is sent.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/PropertyProsRated/property-pros-ai-plugin.git",
+        "sha": "34e10bb294f99284397bb0ba2cc62400c9c5bd71"
+      },
+      "homepage": "https://propertyprosrated.com/ai-assistants/",
+      "keywords": ["property pros ai", "property pros rated", "property pros crm"],
+      "domains": ["propertyprosrated.com", "crm.propertyprosrated.com"],
+      "author": {
+        "name": "Aurum Transfers Limited",
+        "url": "https://propertyprosrated.com"
+      }
     }
   ]
 }
