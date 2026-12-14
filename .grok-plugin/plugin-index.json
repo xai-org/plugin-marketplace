@@ -1569,8 +1569,8 @@
       }
     },
     "transcribe-so": {
-      "sha": "ea8ac20c75bd992f46cb928aa89f884377b43d93",
-      "version": "1.9.2",
+      "sha": "04662bd8aa800fde45e8b2a2af87750750fc2c83",
+      "version": "1.10.0",
       "components": {
         "mcpServers": [
           {
@@ -1581,11 +1581,23 @@
         "skills": [
           {
             "name": "get-transcript",
-            "description": "Retrieve a finished transcription from transcribe.so: chapters, sections, cited Q&A, speaker-labelled timestamped segme…"
+            "description": "Read a recording already transcribed by Transcribe so: transcript, chapters, timestamped quotes, subtitles and clips. A…"
+          },
+          {
+            "name": "summarize-video",
+            "description": "Summarize an X video post, YouTube video or podcast: chapters with timestamps, key takeaways and show notes. Use for 's…"
           },
           {
             "name": "transcribe-audio",
-            "description": "Transcribe audio or video from a YouTube URL, platform URL (Apple Podcasts, SoundCloud, Vimeo, Twitch, Loom, public Tik…"
+            "description": "Transcribe an X video post, YouTube video, podcast or other recording word for word, with speaker labels and timestamps…"
+          },
+          {
+            "name": "translate-video",
+            "description": "Translate the speech in an X video post, YouTube video or podcast into another language, line by line with timestamps.…"
+          },
+          {
+            "name": "who-said-what",
+            "description": "Find what someone said and when in an X video post, YouTube video or podcast, and check whether a quote was really said…"
           }
         ]
       }
