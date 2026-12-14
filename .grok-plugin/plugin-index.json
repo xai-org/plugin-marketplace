@@ -892,7 +892,7 @@
       }
     },
     "norman-finance": {
-      "sha": "151ca0424301640135cf2872f7b154774e30e017",
+      "sha": "1067cd8b88d752f970cd1aef4d6460fe41ca5fdf",
       "version": "1.0.0",
       "components": {
         "mcpServers": [
@@ -931,6 +931,10 @@
             "description": "Create and optionally send a new invoice to a client. Use when the user wants to invoice someone, bill a client, or cre…"
           },
           {
+            "name": "datev-export-check",
+            "description": "Germany only. Check a German GmbH or UG ledger in Norman before DATEV handoff. Use for DATEV-Export prüfen, missing doc…"
+          },
+          {
             "name": "de-office-month",
             "description": "Run a German tax office's month across its clients (Steuerberatung, German clients only) - which clients are ready for…"
           },
@@ -943,12 +947,24 @@
             "description": "Get a complete financial overview of the business including balance, recent transactions, outstanding invoices, and upc…"
           },
           {
+            "name": "find-missing-invoices",
+            "description": "Find expenses still missing a purchase invoice or receipt in Norman. Use for fehlende Belege or brakujące faktury koszt…"
+          },
+          {
             "name": "find-receipts",
             "description": "Find and attach missing receipts for business transactions. Search Gmail, email, or other sources for invoices and rece…"
           },
           {
+            "name": "german-vat-readiness",
+            "description": "Germany only. Check an existing German UStVA in Norman for missing receipts, unresolved entries and changes after filin…"
+          },
+          {
             "name": "gewerbe-registration",
             "description": "Prepare a German trade-office registration (Gewerbeanmeldung, form GewA 1) through a guided chat. Use when the user wan…"
+          },
+          {
+            "name": "ksef-invoice-review",
+            "description": "Review a Polish KSeF connection and incoming invoices already saved in Norman. Use for sprawdź ostatni import KSeF, fak…"
           },
           {
             "name": "manage-clients",
@@ -1011,6 +1027,10 @@
             "description": "A Polish JDG or sp. z o.o. reads or changes its tax settings in Norman (forma opodatkowania, stawka ryczałtu, stawka CI…"
           },
           {
+            "name": "polish-jpk-readiness",
+            "description": "Review a Polish company's existing JPK_V7M or JPK_V7K register in Norman for exclusions, status and UPO evidence. Use f…"
+          },
+          {
             "name": "run-payroll-month",
             "description": "Run the monthly payroll (Lohnabrechnung) of a German GmbH, UG, partnership or self-employed company on an SKR ledger wi…"
           },
@@ -1061,6 +1081,10 @@
           {
             "name": "verfahrensdokumentation",
             "description": "Help a German company with its GoBD Verfahrensdokumentation (process documentation). Use when the user asks for the Ver…"
+          },
+          {
+            "name": "year-end-accounting-check",
+            "description": "Germany only. Review a German company’s books for year-end in Norman. Use for Jahresabschluss prüfen, open items and mi…"
           }
         ]
       }
