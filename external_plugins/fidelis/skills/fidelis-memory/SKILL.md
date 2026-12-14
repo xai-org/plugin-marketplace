@@ -9,6 +9,8 @@ license: Apache-2.0
 Use `fidelis_recall` when the current turn needs earlier evidence. Default fast
 recall uses local embeddings without a generative LLM. Use `as_of` for historical
 validity and `mode: "thorough"` for explicit hybrid retrieval.
+Use integer limits of 1–20 for `fidelis_recall` and 1–50 for `fidelis_recent`.
+A rejected limit is an input error. Never treat it as an empty result.
 
 Read the record ID and temporal status alongside the text. Superseded records
 remain visible as history. Quote the original wording and preserve constraints;
