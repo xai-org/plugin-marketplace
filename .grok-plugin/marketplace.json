@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "itmly",
+      "description": "Search, add, edit, lend and import the things you own in your itmly catalogue, just by asking. Check market values and export your inventory as a CSV. Sign in with your itmly account on first connect.",
+      "category": "productivity",
+      "source": { "type": "local", "path": "./external_plugins/itmly" },
+      "homepage": "https://itmly.app/mcp",
+      "keywords": ["itmly", "itmly inventory", "itmly catalogue", "itmly mcp"],
+      "domains": ["itmly.app"],
+      "author": {
+        "name": "Holy Schmitt Studios",
+        "url": "https://itmly.app"
+      }
     }
   ]
 }
