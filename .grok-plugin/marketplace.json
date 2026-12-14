@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "completa",
+      "description": "Official Completa integration (remote MCP server). Build, change, deploy and monitor business apps for your team: plan an app, write it from a Completa template, connect your team's data, run a go-live check and deploy to Dev, Test or Live.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/b2w-innovations/completa-grok-plugin.git",
+        "sha": "a5fb8e71b5fb35b3b581fc33dabcdde2b5aa9316"
+      },
+      "homepage": "https://github.com/b2w-innovations/completa-grok-plugin",
+      "keywords": ["completa", "completa app", "completa studio"],
+      "domains": ["completa.studio", "app.completa.studio", "mcp.completa.studio"],
+      "author": {
+        "name": "B2Wise",
+        "url": "https://completa.studio"
+      }
     }
   ]
 }
