@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "bellyfed",
+      "description": "Plan trips, check itineraries, manage packing lists and track travel spending with BellyFed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BellyFed/bellyfed-mcp.git",
+        "sha": "8d440fe46ef8d16227e2e1b264ecf54f0576a601",
+        "path": "plugins/bellyfed"
+      },
+      "homepage": "https://www.bellyfed.com/help/connected-apps",
+      "keywords": ["bellyfed", "travel", "itinerary"],
+      "domains": ["bellyfed.com"]
     }
   ]
 }

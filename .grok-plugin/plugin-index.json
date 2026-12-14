@@ -79,6 +79,24 @@
         ]
       }
     },
+    "bellyfed": {
+      "sha": "8d440fe46ef8d16227e2e1b264ecf54f0576a601",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "bellyfed",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "bellyfed",
+            "description": "Use the connected BellyFed MCP tools to read trips with direct links, check itineraries, create private trips from text…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
