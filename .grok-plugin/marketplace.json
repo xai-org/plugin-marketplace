@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "whenmeet",
+      "description": "WhenMeet.me scheduling integration (hosted MCP server + skill). Find times when everyone is free across Google Calendar and Microsoft Outlook, schedule group meetings with a Meet or Teams link, and book, reschedule or cancel appointments on personal and team booking links. Sign in with Google or Microsoft; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CoderAI-dev/whenmeet-claude-plugin.git",
+        "sha": "c2dcf464bf8e07831cab39f86aea5e3392ecf314"
+      },
+      "homepage": "https://whenmeet.me/integrations/mcp",
+      "keywords": ["whenmeet", "whenmeet.me", "whenmeet mcp", "whenmeet booking link"],
+      "domains": ["whenmeet.me"]
     }
   ]
 }
