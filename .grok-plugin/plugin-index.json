@@ -651,8 +651,8 @@
       }
     },
     "getstream": {
-      "sha": "5aec01a067fb34ca8b4fcd2a6abe22bae36f06af",
-      "version": "0.3.2",
+      "sha": "d047d132f2b40e187e47f1686e2207903f65d518",
+      "version": "0.3.4",
       "components": {
         "mcpServers": [
           {
@@ -662,7 +662,12 @@
         ],
         "skills": [
           {
-            "name": "stream"
+            "name": "stream",
+            "description": "Stream overview, CLI, and router for Chat, Video, Feeds, Moderation, and Agents. Use for any Stream task: building or i…"
+          },
+          {
+            "name": "stream-agents",
+            "description": "Build, configure, debug, test, and deploy text, voice, and video AI agents with Stream Agents across all 12 SDKs (React…"
           },
           {
             "name": "stream-android",
@@ -670,7 +675,7 @@
           },
           {
             "name": "stream-backend",
-            "description": "Migrate a server-side (backend) Stream integration from a legacy hand-written SDK to the generated OpenAPI SDK. Covers…"
+            "description": "Build greenfield server-side Stream backends (Node.js/TypeScript, Go, Python, Ruby, PHP, Java, .NET) for Chat, Video, F…"
           },
           {
             "name": "stream-builder",
