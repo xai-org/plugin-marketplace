@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "botspot",
+      "description": "Official BotSpot hosted MCP integration. Connect AI agents to your broker to review accounts and positions, create and backtest LumiBot strategies, and request trades for approval. Free to connect with BotSpot OAuth; paid plans unlock heavier backtests, live bots and real-money trades.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Lumiwealth/botspot-mcp.git",
+        "sha": "01e6e7714cca7d24275d224fb5c6c19e21219107"
+      },
+      "homepage": "https://botspot.trade/agents",
+      "keywords": ["botspot", "lumibot", "lumiwealth", "trading", "backtesting"],
+      "domains": ["botspot.trade", "mcp.botspot.trade"]
     }
   ]
 }
