@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "thumbgate",
+      "description": "Pre-action checks for AI coding agents: blocks force-push, rm -rf on home and destructive SQL before they run, and turns a thumbs-down into a rule that persists across sessions. Runs locally from the plugin's own copy; no account.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/IgorGanapolsky/ThumbGate.git",
+        "sha": "a9c4683530f9c9baf57087661019a5c4025c879a",
+        "path": "plugins/cursor-marketplace"
+      },
+      "homepage": "https://thumbgate.ai",
+      "keywords": ["guardrails", "pre-action", "hooks", "agent safety", "thumbs down", "force-push"],
+      "domains": ["thumbgate.ai"],
+      "author": {
+        "name": "Igor Ganapolsky",
+        "url": "https://thumbgate.ai"
+      }
     }
   ]
 }
