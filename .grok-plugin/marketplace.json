@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "burs-ia",
+      "description": "Burs-IA checks public MCP servers every day and tells your agent which ones work right now: handshake, tool list, login needed, post-quantum TLS, and whether a server's tool list changed since it was measured. Find a working server for a task with a ready-to-paste config, check one URL in a single short answer, and run a safety check before trusting a destination. Read-only, no key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/soyeladice-svg/burs-ia-mcp.git",
+        "sha": "e2ffa7107ee7cdb982ab1063c85403d17cefed95"
+      },
+      "homepage": "https://burs-ia.com",
+      "keywords": ["burs-ia", "bursia", "burs-ia mcp"],
+      "domains": ["burs-ia.com"],
+      "author": {
+        "name": "Burs-IA",
+        "url": "https://burs-ia.com"
+      }
     }
   ]
 }
