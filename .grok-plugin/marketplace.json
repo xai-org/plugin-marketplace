@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "retriever",
+      "description": "Official Retriever plugin: build and qualify lists of companies and people, research accounts, find emails and phone numbers, read and export Retriever tables, and run LinkedIn and email outreach through the hosted Retriever MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RetrieverGTM/retriever-plugin.git",
+        "sha": "0f8a3c25f507b222b7ea323c2e95a76c2e29fd3b"
+      },
+      "homepage": "https://retriever.run/mcp",
+      "keywords": ["retriever", "retriever.run", "retriever leads", "retriever list building"],
+      "domains": ["retriever.run", "app.retriever.run"],
+      "author": {
+        "name": "Retriever",
+        "url": "https://retriever.run"
+      }
     }
   ]
 }
