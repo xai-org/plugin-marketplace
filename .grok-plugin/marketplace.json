@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "gridrocket",
+      "description": "Cloud GPU and VPS hosting integration via the hosted GridRocket MCP server. Inspect hosting plans, list instances, and launch, reboot, or destroy servers. Sign in with a GridRocket account over OAuth.",
+      "category": "deployment",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/gridrocket"
+      },
+      "homepage": "https://gridrocket.dev",
+      "keywords": [
+        "gridrocket",
+        "gridrocket mcp",
+        "gridrocket hosting",
+        "gridrocket gpu"
+      ],
+      "domains": [
+        "gridrocket.dev"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
