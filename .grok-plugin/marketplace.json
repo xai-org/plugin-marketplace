@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "socialtap",
+      "description": "Official SocialTap plugin: live public social media data (posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X, Instagram, YouTube, TikTok, Facebook and more) in one schema, through the hosted SocialTap MCP server with browser sign-in.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SocialTapDev/socialtap-mcp.git",
+        "sha": "67916730769814e9ebc57d959218af05015696c3"
+      },
+      "homepage": "https://socialtap.dev/mcp/",
+      "keywords": ["socialtap", "socialtap api", "socialtap mcp"],
+      "domains": ["socialtap.dev"],
+      "author": {
+        "name": "SocialTap",
+        "url": "https://socialtap.dev"
+      }
     }
   ]
 }
