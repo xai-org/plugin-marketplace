@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "affixio-tool-gate": {
+      "sha": "027e361e614e4fbc1ef50baefd368235bd98bb2c",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "affixio-tool-gate",
+            "description": "stdio"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
