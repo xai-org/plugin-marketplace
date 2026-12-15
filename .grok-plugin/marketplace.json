@@ -505,6 +505,15 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "thrivedesk",
+      "description": "Official ThriveDesk help desk integration (hosted MCP server + skills). Search, reply to, tag, assign and report on ThriveDesk conversations, contacts, live chats and knowledge base. Sign in with your ThriveDesk account; no API key needed.",
+      "category": "productivity",
+      "source": {"type": "local", "path": "./external_plugins/thrivedesk"},
+      "homepage": "https://www.thrivedesk.com/mcp/",
+      "keywords": ["thrivedesk", "thrivedesk mcp", "thrivedesk help desk", "thrivedesk shared inbox"],
+      "domains": ["thrivedesk.com", "www.thrivedesk.com", "app.thrivedesk.com", "mcp.thrivedesk.com", "help.thrivedesk.com"]
     }
   ]
 }

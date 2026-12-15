@@ -1526,6 +1526,35 @@
         ]
       }
     },
+    "thrivedesk": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "thrivedesk",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "connect-thrivedesk-mcp",
+            "description": "Connect an AI assistant to a ThriveDesk workspace through the ThriveDesk MCP server, and fix the usual connection error…"
+          },
+          {
+            "name": "reply-to-thrivedesk-customers",
+            "description": "Draft, schedule or send a reply to a ThriveDesk customer. Draft first, send only when the person agrees, and retry with…"
+          },
+          {
+            "name": "report-on-thrivedesk-helpdesk",
+            "description": "Pull ThriveDesk helpdesk reports. Get conversation and resolution counts per agent, and agent and team summaries, over…"
+          },
+          {
+            "name": "triage-thrivedesk-conversations",
+            "description": "Find, read and sort ThriveDesk conversations. Search inboxes, summarize a thread, look up a contact, then tag, assign,…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
