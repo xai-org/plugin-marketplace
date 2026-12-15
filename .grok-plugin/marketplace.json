@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "prospectplenty",
+      "description": "Find, enrich and export B2B contacts by chat: search people and companies, find work emails, job titles and company data, save contacts to lists and export them to CSV.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Parallel-AI-Labs/prospectplenty-plugin.git",
+        "sha": "8ebff1af8ddc7c22ed71fb0311e300f1c4484f1c"
+      },
+      "homepage": "https://prospectplenty.com",
+      "keywords": ["prospectplenty", "prospect plenty"],
+      "domains": ["prospectplenty.com", "app.prospectplenty.com"],
+      "author": {
+        "name": "ProspectPlenty",
+        "url": "https://prospectplenty.com"
+      }
     }
   ]
 }
