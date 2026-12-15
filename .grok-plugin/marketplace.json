@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "miro",
+      "description": "Official Miro MCP server and skills. Bring board context (PRDs, specs, diagrams, tables) into your coding session, and write back to the board: explain a codebase as diagrams, review a PR visually, or store implementation specs on a Miro board.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/miroapp/miro-ai.git",
+        "sha": "a47127f066470daa05f8c9df8535646349764870",
+        "path": "grok-plugins/miro"
+      },
+      "homepage": "https://miro.com/ai/mcp/",
+      "keywords": ["miro"],
+      "domains": ["miro.com"],
+      "author": {
+        "name": "Miro",
+        "url": "https://miro.com"
+      }
     }
   ]
 }
