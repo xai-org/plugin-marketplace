@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "beringio",
+      "description": "Beringio shared team context for Grok Build (hosted MCP server). Check what your team decided before you build, catch up on what changed, save decisions (the hub flags conflicts with earlier ones), look up the team glossary, recap recorded team calls, read and post in the hub chat, and work with the shared board. Sign in with your Beringio account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/beringio/beringio-plugin.git",
+        "sha": "cd4adc9d909b04bbd59515d9ad65bc162330cf83"
+      },
+      "homepage": "https://beringio.com",
+      "keywords": ["beringio", "beringio mcp", "beringio hub", "beringio decisions"],
+      "domains": ["beringio.com"]
     }
   ]
 }
