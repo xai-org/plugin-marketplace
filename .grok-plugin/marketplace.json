@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "adlicio",
+      "description": "Scrape public comments and reviews from Reddit, YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Amazon, Trustpilot, G2, Google Maps, the App Store and 30+ platforms as quoted text with source links. Find competitor ads (Meta, Google, LinkedIn), pull video transcripts and hooks, and fetch SEO keywords and backlinks via hosted MCP with OAuth.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/daniel-ddtech/adlicio-plugin.git",
+        "sha": "d25b88b174448c5828524dcd27873afece81c073"
+      },
+      "homepage": "https://tryadlicio.com/",
+      "keywords": ["adlicio", "adlicio research", "tryadlicio"],
+      "domains": ["tryadlicio.com", "mcp.tryadlicio.com"]
     }
   ]
 }

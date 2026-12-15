@@ -1,6 +1,56 @@
 {
   "version": 1,
   "plugins": {
+    "adlicio": {
+      "sha": "d25b88b174448c5828524dcd27873afece81c073",
+      "version": "1.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "adlicio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adlicio-ad-angles",
+            "description": "Write ad hooks, ad angles, ad copy, UGC or video ad scripts, landing page copy or positioning from what real customers…"
+          },
+          {
+            "name": "adlicio-advertorial",
+            "description": "Plan and write an advertorial funnel for Meta ads: static image ads whose only job is the click, sending people to a sh…"
+          },
+          {
+            "name": "adlicio-competitor-ads",
+            "description": "Research competitors' paid ads and funnels from the public Meta Ad Library: who advertises in a niche, which ads have r…"
+          },
+          {
+            "name": "adlicio-customer-research",
+            "description": "Find out what real customers say, with verbatim quotes and source links, using the Adlicio MCP tools. Use whenever the…"
+          },
+          {
+            "name": "adlicio-forum-answers",
+            "description": "Find the forum threads people land on from Google for the questions a product answers (Reddit, Quora, Facebook groups,…"
+          },
+          {
+            "name": "adlicio-get-started",
+            "description": "Introduce Adlicio and run a first research task. Use when the user has just connected Adlicio, asks what Adlicio can do…"
+          },
+          {
+            "name": "adlicio-repurpose-video",
+            "description": "Turn one published long-form video into Shorts, Reels or TikToks with exact timestamps, X posts or a thread, and Telegr…"
+          },
+          {
+            "name": "adlicio-video-plan",
+            "description": "Plan what a YouTube creator should film next from what their audience is asking right now, using Adlicio to read real Y…"
+          },
+          {
+            "name": "adlicio-viewer-questions",
+            "description": "Read the comments under a creator's own YouTube videos (and Instagram reels or TikToks when asked) and turn them into t…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
