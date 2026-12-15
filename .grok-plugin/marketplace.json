@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pushary",
+      "description": "Grok Build sends you a push when it needs an answer. If you enable calls and miss the push, Pushary can ring you. Answer and Grok continues in the same session. Connect your Pushary account to the hosted MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Pushary/grok-build-plugin.git",
+        "sha": "9178e6ceccba3420feea47c1b524efe7173df0e8"
+      },
+      "homepage": "https://pushary.com/docs/agents/guides/grok-build",
+      "keywords": ["pushary", "pushary mcp", "pushary notifications", "pushary approval"],
+      "domains": ["pushary.com"],
+      "author": {
+        "name": "Pushary",
+        "url": "https://pushary.com"
+      }
     }
   ]
 }
