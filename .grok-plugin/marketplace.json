@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "paubox",
+      "description": "Official Paubox plugin (MCP Server + Skills) for HIPAA compliant, HITRUST r2 certified email. Send encrypted email with idempotent retries, check delivery status, set up and verify sending domains, receive inbound mail, run secure intake forms with Paubox Forms, and manage webhooks. Sign in with your Paubox account on first connect.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Paubox/paubox-skills.git",
+        "sha": "b0b45eb18e297868d28a362cc715f7eaa43ae084",
+        "path": "plugins/paubox"
+      },
+      "homepage": "https://docs.paubox.com/mcp-server/index",
+      "keywords": ["paubox", "paubox email", "paubox email api", "paubox forms", "paubox mcp"],
+      "domains": ["paubox.com", "docs.paubox.com", "next.paubox.com"],
+      "author": {
+        "name": "Paubox",
+        "email": "support@paubox.com",
+        "url": "https://www.paubox.com"
+      }
     }
   ]
 }
