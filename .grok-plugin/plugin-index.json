@@ -1258,6 +1258,48 @@
         ]
       }
     },
+    "seobyagents": {
+      "sha": "e56a031c67d2d25b4acbaff529fb5a072b07f058",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "seobyagents",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ai-visibility-audit",
+            "description": "Checks whether ChatGPT, Perplexity, Gemini and Claude name the brand when buyers ask for recommendations, explains why…"
+          },
+          {
+            "name": "keyword-plan",
+            "description": "Builds a keyword plan for one project: starts from what the site already gets impressions for, adds new ideas from a fe…"
+          },
+          {
+            "name": "link-building",
+            "description": "Plans backlinks for one project: compares its link profile with competitors, suggests target pages, and, only with the…"
+          },
+          {
+            "name": "listicle-hunt",
+            "description": "Finds the \"best X\" articles that Google ranks and AI assistants quote for the human's category, scores which are worth…"
+          },
+          {
+            "name": "search-console",
+            "description": "Answers questions from the site's own Google Search Console data: what moved, which pages are close to page one, which…"
+          },
+          {
+            "name": "seo-setup",
+            "description": "First run of SeoByAgents for a website. Confirms the key works, creates the project with what the site sells and who it…"
+          },
+          {
+            "name": "weekly-review",
+            "description": "A short weekly report for one project: Search Console changes, ranking moves from tracking, AI answer trend and money s…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
