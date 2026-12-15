@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "genppt",
+      "description": "Create, revise, and export designed PowerPoint (.pptx), native Editable PowerPoint, PDF, and social carousel presentations via GenPPT remote MCP (OAuth 2.1 + Bearer key).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Illyism/genppt-claude-plugin.git",
+        "sha": "521c6f164797b004aae2512e4dfafb4363ecdee1"
+      },
+      "homepage": "https://genppt.com/docs/mcp",
+      "keywords": ["genppt", "powerpoint", "pptx", "slides", "presentation", "pitch deck", "carousel"],
+      "domains": ["genppt.com"]
     }
   ]
 }
