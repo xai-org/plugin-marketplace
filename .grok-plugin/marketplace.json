@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vibewatch",
+      "description": "Give Grok access to your community's vibe. Connects Grok to your Vibewatch organization through the hosted Vibewatch MCP server — see who's still waiting on a reply, what the vibe is and why it changed, with message search, conversations, daily insights, reports, and market context. Owners and admins can also mark who's been answered. Sign in with your Vibewatch account. Social listening for web3 teams.",
+      "category": "analytics",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibewatch-io/vibewatch-mcp.git",
+        "sha": "c98b6836e03a1dba7b27c1dc80229c4942e47bae",
+        "path": "plugins/vibewatch"
+      },
+      "homepage": "https://vibewatch.io",
+      "keywords": ["vibewatch", "vibewatch mcp", "vibe watch"],
+      "domains": ["vibewatch.io", "app.vibewatch.io"]
     }
   ]
 }

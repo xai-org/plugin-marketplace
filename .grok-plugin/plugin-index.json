@@ -1807,6 +1807,24 @@
         ]
       }
     },
+    "vibewatch": {
+      "sha": "c98b6836e03a1dba7b27c1dc80229c4942e47bae",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibewatch",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "use-vibewatch",
+            "description": "Read a community's vibe from Vibewatch and see who is waiting on a reply: current sentiment, the trend over time, the m…"
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
