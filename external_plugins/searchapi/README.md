@@ -1,9 +1,9 @@
 # SearchApi plugin for Grok Build
 
-Connect Grok Build to [SearchApi](https://www.searchapi.io), a real-time SERP API that
-returns search results as structured JSON. Search Google (web, Maps, Shopping, Flights,
-Hotels, News, Scholar, Images, Jobs, Trends), Bing, YouTube, Amazon and 100+ other
-engines through the hosted SearchApi MCP server, one tool per engine.
+Connect Grok Build to [SearchApi](https://www.searchapi.io), a real-time SERP API. Search
+Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Images, Jobs, Trends), Bing,
+YouTube, Amazon and other engines through the hosted SearchApi MCP server, one tool per
+engine.
 
 ## Installation
 

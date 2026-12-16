@@ -4,7 +4,7 @@ description: >-
   Search the live web and structured data sources through the SearchApi MCP server:
   Google (web, Images, News, Scholar, Jobs, Shopping, Maps, Flights, Hotels, Trends,
   Patents), Bing, DuckDuckGo, YouTube, Amazon, eBay, Walmart, Reddit, TikTok, LinkedIn,
-  GitHub and 100+ other engines, returned as structured JSON. Use whenever "SearchApi",
+  GitHub and other engines. Use whenever "SearchApi",
   "searchapi.io", a SERP or "search results" come up, or when the user needs current
   information, prices, listings, reviews, jobs, citations or a video transcript that is
   not in your training data.
