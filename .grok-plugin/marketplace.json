@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "b2bsearch",
+      "description": "B2B lead generation from chat: count a segment for free, then pull people with work emails, decision makers by company domain, company lists with funding and job postings as hiring signals. Runs on Apify Actors, paid per row on your own Apify account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/keyvwin/b2bsearch-plugin.git",
+        "sha": "fd72b9477972014e2af387e93eb6a51c5d9722cf"
+      },
+      "homepage": "https://apify.com/b2bsearch",
+      "keywords": ["b2bsearch", "b2bsearch leads", "b2bsearch apify", "b2b leads finder"],
+      "author": {
+        "name": "b2bsearch",
+        "url": "https://apify.com/b2bsearch"
+      }
     }
   ]
 }
