@@ -1526,6 +1526,50 @@
         ]
       }
     },
+    "telnyx": {
+      "sha": "86f713153a4d5b3cd629f92ac48db724af44f523",
+      "version": "0.3.0",
+      "components": {
+        "agents": [
+          {
+            "name": "telnyx-builder",
+            "description": "Builds Telnyx integrations end to end — picks the right product, applies reference architectures, enforces security and…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "telnyx-developer-kit",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "telnyx-kit-architecture-patterns",
+            "description": "Reference architectures for Telnyx builds: AI voice agents, high-volume messaging, webhook processing, and multi-produc…"
+          },
+          {
+            "name": "telnyx-kit-debugging",
+            "description": "Triage Telnyx API errors and runtime failures fast: exact error-code meanings, retryability, silent-failure traps (TeXM…"
+          },
+          {
+            "name": "telnyx-kit-guardrails",
+            "description": "Security and compliance guardrails for any Telnyx build: webhook signature verification, API key handling, 10DLC compli…"
+          },
+          {
+            "name": "telnyx-kit-product-navigator",
+            "description": "Pick the right Telnyx product and API for a job before writing code. Use at the START of any Telnyx build: maps use cas…"
+          },
+          {
+            "name": "telnyx-kit-quickstart",
+            "description": "Go from zero to a working Telnyx integration in one session: account and key setup, the first verified API call, and th…"
+          },
+          {
+            "name": "telnyx-kit-twilio-switch",
+            "description": "Orient fast when moving from Twilio to Telnyx: concept and name mapping, the differences that silently break ported cod…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
