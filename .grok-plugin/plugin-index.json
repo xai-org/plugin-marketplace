@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "aiclickthisshit": {
+      "sha": "ab15c63051e62049a08ff6b7cfebf3abe7c574a2",
+      "version": "0.2.0",
+      "components": {
+        "skills": [
+          {
+            "name": "desktop",
+            "description": "Use AIClickThatShit for a requested local screen, mouse or keyboard task. Uses existing local permissions and does not…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
