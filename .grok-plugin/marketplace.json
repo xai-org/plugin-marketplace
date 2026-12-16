@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "overdrive-lab",
+      "description": "Overdrive Lab plugin: write, schedule and publish a brand's social media posts, then see how they did, through the hosted Overdrive Lab MCP server. Sign in with your Overdrive Lab account on first connect; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shifteddevlabs/overdrive-lab-agents.git",
+        "sha": "86fff09610accc341739c93316fe64a221f4cd19",
+        "path": "plugins/overdrive-lab"
+      },
+      "homepage": "https://overdrivelab.com/grok-build",
+      "keywords": ["overdrive lab", "overdrive lab social posts"],
+      "domains": ["overdrivelab.com", "mcp.overdrivelab.com"],
+      "author": {
+        "name": "Overdrive Lab",
+        "url": "https://overdrivelab.com"
+      }
     }
   ]
 }
