@@ -1,6 +1,32 @@
 {
   "version": 1,
   "plugins": {
+    "antiagency-effects": {
+      "sha": "965b56f4fd8ee7abecb7074b608d04e043bdfb54",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "antiagency-effects",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "motion-trails",
+            "description": "Use when choosing editable exposure echoes or split RGB delays for moving footage, with a specific shot and desired mot…"
+          },
+          {
+            "name": "print-separation",
+            "description": "Use for CMY plate separation, off-register dots or pen-like hatching on live footage."
+          },
+          {
+            "name": "subject-composite",
+            "description": "Use to plan a selective point cloud, isolate a foreground subject or place a rendered object behind a moving silhouette."
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
