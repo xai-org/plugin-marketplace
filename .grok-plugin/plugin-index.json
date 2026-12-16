@@ -920,6 +920,24 @@
         ]
       }
     },
+    "opensouk-search": {
+      "sha": "9b117f398e1b5d52d03ca394219ab14f5d9b67a6",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "opensouk",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "opensouk-search",
+            "description": "Use when the user wants to find, compare or choose a paid API, data service or other product an AI agent can use, asks…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
