@@ -651,19 +651,13 @@
       }
     },
     "firedrill": {
-      "sha": "22b31cd49f283c0f8a602c39d3a037a755cb4535",
-      "version": "1.0.2",
+      "sha": "afdd3be7f06c4065959ef06ad1294a8b750141d9",
+      "version": "4.0.0",
       "components": {
-        "mcpServers": [
-          {
-            "name": "firedrill",
-            "description": "http"
-          }
-        ],
         "skills": [
           {
-            "name": "firedrill-simulations",
-            "description": "Use Firedrill to simulate, test or evaluate an AI agent you are building. Run it in a world of simulated apps, data and…"
+            "name": "firedrill",
+            "description": "Test a web app with Firedrill's AI users, who use it in real browsers and report where they succeeded, struggled or gav…"
           }
         ]
       }

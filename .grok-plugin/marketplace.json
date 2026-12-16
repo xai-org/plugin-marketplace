@@ -7,17 +7,17 @@
   "plugins": [
     {
       "name": "firedrill",
-      "description": "Simulation platform for AI agents. Run the agent you are building in a simulated world of apps, data and people, and see what it did, what went wrong and why. Grok sets up and runs simulations through Firedrill's remote MCP server; your agent keeps running on your machine.",
+      "description": "Test your web app with Firedrill's AI users: they use it in real browsers, on localhost or a deployed address, and report where they succeeded, struggled or gave up, with evidence and next steps. The skill teaches Grok when and how to run Firedrill and act on the findings.",
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/firedrill-tools/firedrill-plugin.git",
-        "sha": "22b31cd49f283c0f8a602c39d3a037a755cb4535"
+        "url": "https://github.com/firedrill-tools/firedrill-skills.git",
+        "sha": "afdd3be7f06c4065959ef06ad1294a8b750141d9"
       },
-      "homepage": "https://firedrill.run/agents",
-      "keywords": ["firedrill", "ai agent simulation", "agent testing", "simulation environment"],
-      "domains": ["firedrill.run", "mcp.firedrill.run", "docs.firedrill.run"],
-      "version": "1.0.2",
+      "homepage": "https://firedrill.run",
+      "keywords": ["firedrill", "firedrill ai users", "firedrill simulation"],
+      "domains": ["firedrill.run", "app.firedrill.run", "mcp.firedrill.run", "docs.firedrill.run"],
+      "version": "4.0.0",
       "author": { "name": "Firedrill" }
     },
     {
