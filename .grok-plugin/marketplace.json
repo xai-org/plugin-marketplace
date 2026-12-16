@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-global",
+      "description": "Official Kling AI Global plugin for image and video generation via OAuth with a user's Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/",
+      "keywords": [
+        "kling",
+        "kling ai",
+        "image generation",
+        "video generation",
+        "mcp",
+        "global"
+      ],
+      "domains": [
+        "kling.ai"
+      ]
     }
   ]
 }
