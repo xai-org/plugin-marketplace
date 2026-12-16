@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "talaria",
+      "description": "Talaria observability for agents. Instrument agent code, observe production errors, traces, and replays over hosted MCP, triage issues, and verify that fixes hold after release.",
+      "category": "observability",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/newtalaria/talaria-agent-plugin.git",
+        "sha": "8c869e01eac398dbdabf4d657a9c6c359e0b5201"
+      },
+      "homepage": "https://www.newtalaria.com/mcp",
+      "keywords": [
+        "talaria",
+        "talaria mcp",
+        "newtalaria"
+      ],
+      "domains": [
+        "newtalaria.com",
+        "www.newtalaria.com",
+        "api.newtalaria.com"
+      ]
     }
   ]
 }
