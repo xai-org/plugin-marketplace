@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "stadiq",
+      "description": "Check Belgian low-emission zones, detours, parking and air quality.",
+      "homepage": "https://stadiq.app/developers/mcp",
+      "keywords": [
+        "stadiq"
+      ],
+      "license": "MIT",
+      "category": "data",
+      "domains": [
+        "stadiq.app"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/stadiq"
+      }
     }
   ]
 }
