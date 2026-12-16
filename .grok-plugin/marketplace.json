@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "nexlayer",
+      "description": "Nexlayer integration (hosted MCP server + skills). Ask Grok to ship your app and get a live URL: it writes your nexlayer.yaml, builds the image for you, deploys websites, APIs, databases and AI agents, confirms they're live, and reads logs to fix what breaks. Sign in with your Nexlayer account; no API key or local Docker needed.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Nexlayer/nexlayer-plugin.git",
+        "sha": "59b155844321d0efaf5fc23e0e2ba749e105b66a"
+      },
+      "homepage": "https://nexlayer.com",
+      "keywords": ["nexlayer", "nexlayer deploy", "deploy to nexlayer", "nexlayer.yaml", "ship it nexlayer"],
+      "domains": ["nexlayer.com", "nexlayer.ai"],
+      "author": {
+        "name": "Nexlayer",
+        "url": "https://nexlayer.com"
+      }
     }
   ]
 }
