@@ -650,6 +650,40 @@
         ]
       }
     },
+    "health-vietnam": {
+      "sha": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "health-vietnam",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "lab-result-interpreter",
+            "description": "Interpret routine clinical lab results (HbA1c, lipid panel, kidney eGFR CKD-EPI 2021, liver FIB-4, HOMA-IR/TyG insulin…"
+          },
+          {
+            "name": "maternal-and-family-wellness",
+            "description": "Support pregnancy due-date & milestone tracking, blood pressure & MAP classification (VNHA/ESC), 90-minute sleep & hydr…"
+          },
+          {
+            "name": "medical-qa-research",
+            "description": "Answer evidence-based medical, condition, symptom, medication, and preventive care questions in 8 languages (vi, en, zh…"
+          },
+          {
+            "name": "nutrition-and-diet-planner",
+            "description": "Calculate WHO Asia-Pacific BMI, BMR, TDEE, waist-to-height visceral fat risk, GLP-1/fitness protein targets, and daily…"
+          },
+          {
+            "name": "sea-multilingual-health-navigator",
+            "description": "Navigate 28 clinical specialties, 131 sub-specialties, 961 A-Z health topics, and evidence-based guides across 8 Southe…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
