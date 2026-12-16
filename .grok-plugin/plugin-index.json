@@ -788,6 +788,40 @@
         ]
       }
     },
+    "monoscope": {
+      "sha": "8e1cc7b87f000ba5a2147d277970c53b811a351c",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "monoscope",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "instrument",
+            "description": "Instrument an application with OpenTelemetry to send traces, logs, and metrics to Monoscope. Use when asked to add obse…"
+          },
+          {
+            "name": "investigate",
+            "description": "Investigate production incidents and debug issues in Monoscope. Use when asked to look into an error, find logs, search…"
+          },
+          {
+            "name": "kql-reference",
+            "description": "Reference for Monoscope's KQL (Kusto Query Language) dialect used in log and trace search queries. Use when writing, ex…"
+          },
+          {
+            "name": "manage",
+            "description": "Create and manage Monoscope alert monitors and dashboards as code. Use when asked to set up an alert (\"alert me when...…"
+          },
+          {
+            "name": "triage",
+            "description": "Triage open issues, log patterns, and alert monitors in Monoscope. Use when asked to do an on-call sweep, review alerts…"
+          }
+        ]
+      }
+    },
     "neon": {
       "version": "1.0.0",
       "components": {
