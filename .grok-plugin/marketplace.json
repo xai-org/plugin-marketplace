@@ -508,16 +508,16 @@
     },
     {
       "name": "plori",
-      "description": "Plori runs AI agents in cloud Workspaces. Give an agent a task and keep its files for the next run.",
+      "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/plori-ai/claude-plugin.git",
-        "sha": "7cc806ec044714b427604d14332756e93aef58f8",
+        "sha": "c719bc0e4f83d5917eb5089da25ce148d5f48993",
         "path": "plugins/plori"
       },
       "homepage": "https://plori.ai",
-      "keywords": ["plori", "plori ai", "plori agent", "plori cloud agent", "plori mcp"],
+      "keywords": ["plori", "plori ai", "plori mcp", "x search", "reddit search", "video rendering"],
       "domains": ["plori.ai", "api.plori.ai"]
     }
   ]
