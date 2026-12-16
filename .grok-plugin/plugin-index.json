@@ -692,6 +692,28 @@
         ]
       }
     },
+    "little-big-brain": {
+      "sha": "03553904c48f76ddd53200592ae6a10bf1446fc4",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "little-big-brain",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "lbb-integrate",
+            "description": "Add Little Big Brain to an application as its memory, search, or retrieval layer, with the TypeScript or Python client.…"
+          },
+          {
+            "name": "lbb-remote",
+            "description": "Work with the user's Little Big Brain graph. Use when the user asks a question about data in a Little Big Brain graph,…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

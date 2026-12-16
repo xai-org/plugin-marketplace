@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "little-big-brain",
+      "description": "Little Big Brain plugin: ask questions in plain words, search by meaning, query with SPARQL, add facts with their evidence and trace any answer to its source, through the hosted Little Big Brain MCP server. Sign in with your Little Big Brain account on first connection; no API key needed.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/littlebigbrains/lbb-mcp.git",
+        "sha": "03553904c48f76ddd53200592ae6a10bf1446fc4",
+        "path": "claude-plugin"
+      },
+      "homepage": "https://littlebigbrain.com",
+      "keywords": ["little big brain", "littlebigbrain", "little big brain graph", "little big brain mcp", "lbb mcp"],
+      "domains": ["littlebigbrain.com", "docs.littlebigbrain.com", "cloud.littlebigbrain.com", "mcp.littlebigbrain.com"],
+      "author": {
+        "name": "Little Big Brain",
+        "url": "https://littlebigbrain.com"
+      }
     }
   ]
 }
