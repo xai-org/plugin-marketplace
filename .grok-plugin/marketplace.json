@@ -505,6 +505,32 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-global-plugin",
+      "description": "Official Kling AI Global plugin for image and video generation, motion control, reusable Elements, and task tracking through the OAuth MCP service. Uses credits from the connected Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/",
+      "keywords": ["kling ai", "kling ai plugin", "kling global plugin", "kling image generation", "kling video generation"],
+      "domains": ["kling.ai"]
+    },
+    {
+      "name": "kling-ai-china-plugin",
+      "description": "Official Kling AI China plugin for image and video generation, audio workflows, motion control, reusable Elements, and task tracking through the OAuth MCP service. Uses credits from the connected China Kling account; Global and China accounts are separate.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "444e64eea84c6c01247d8c3383990657c9afee4c"
+      },
+      "homepage": "https://klingai.com/app",
+      "keywords": ["kling ai", "kling ai plugin", "kling china plugin", "klingai.com", "kling image generation", "kling video generation"],
+      "domains": ["klingai.com"]
     }
   ]
 }
