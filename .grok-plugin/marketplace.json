@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "posterly",
+      "description": "Schedule, validate and publish social media posts to 18 platforms (Instagram, TikTok, LinkedIn, X, YouTube, Google Business and more) from Grok Build, with media upload and post analytics. Needs a posterly plan with the API and MCP add-on.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/awpthorp/posterly-agent.git",
+        "sha": "c37b9a7c2679dc9805d3e68a379a31aef6a20eea"
+      },
+      "homepage": "https://www.poster.ly",
+      "keywords": ["posterly"],
+      "domains": ["poster.ly"],
+      "author": {
+        "name": "posterly",
+        "email": "alex@poster.ly",
+        "url": "https://www.poster.ly"
+      }
     }
   ]
 }
