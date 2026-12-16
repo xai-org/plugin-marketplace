@@ -505,6 +505,21 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-global-plugin",
+      "description": "Official Kling AI Global Agent Plugin. Create and edit images and videos, use motion control and Elements, and track tasks through the Global OAuth MCP service. Uses credits from a Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/app/mcp/guide",
+      "keywords": ["kling", "kling ai", "kling global", "image generation", "video generation", "image editing", "mcp plugin", "agent plugin"],
+      "domains": ["kling.ai"],
+      "version": "1.4.0",
+      "author": {"name": "KLING AI Pte Ltd", "url": "https://kling.ai"}
     }
   ]
 }
