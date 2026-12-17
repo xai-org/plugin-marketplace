@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloudbrowser-tv": {
+      "type": "http",
+      "url": "https://cloudbrowser.tv/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDBROWSER_TV_READ_TOKEN}"
+      }
+    }
+  }
+}

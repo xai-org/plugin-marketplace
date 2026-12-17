@@ -254,6 +254,23 @@
         ]
       }
     },
+    "cloudbrowser-tv": {
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cloudbrowser-tv",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "browser-inventory",
+            "description": "Report running browsers and workspace usage when a user asks about their Cloudbrowser.tv browser inventory."
+          }
+        ]
+      }
+    },
     "cloudflare": {
       "sha": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
       "version": "1.0.4",
