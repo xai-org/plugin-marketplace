@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "svami",
+      "description": "Verified luxury hotel, yacht, and train knowledge base (2,410+ properties) with permanent Agentic IDs (AI-XXXXXX) and 4-GDS crosswalks (Sabre, Amadeus, Galileo/Apollo, Worldspan).",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/svami-ai/svami-grok-plugin.git",
+        "sha": "af500982b159f120b02f088d9398a51c7e97c349"
+      },
+      "homepage": "https://mytour.travel/aid",
+      "keywords": ["svami", "luxury hotels", "agentic id", "gds", "sabre", "amadeus", "travel"],
+      "domains": ["mytour.travel", "app.mytour.travel"],
+      "version": "1.0.2",
+      "author": {
+        "name": "SVAMI (3TA Tourism Management Ltd.)",
+        "url": "https://github.com/svami-ai"
+      }
     }
   ]
 }
