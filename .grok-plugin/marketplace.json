@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "scrapeguys",
+      "description": "Hosted MCP server for the ScrapeGuys managed web-scraping API: live flight prices, hotel rates and e-commerce data as clean JSON.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/scrapeguys/scrapeguys-mcp.git",
+        "sha": "ae3a616fb32c426d4d386b66277c4c52d38903de"
+      },
+      "homepage": "https://scrapeguys.com/docs/mcp",
+      "keywords": ["scrapeguys"],
+      "domains": ["scrapeguys.com"]
     }
   ]
 }
