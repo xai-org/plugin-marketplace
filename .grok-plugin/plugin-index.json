@@ -1176,6 +1176,23 @@
         ]
       }
     },
+    "qencode": {
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "qencode",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "qencode",
+            "description": "Transcode, analyze and play video, check encoding jobs, manage Qencode Media Storage buckets and run live streams throu…"
+          }
+        ]
+      }
+    },
     "quo": {
       "sha": "04abd6ef9cd98ffba2105bb7437c13623c26a675",
       "version": "1.0.0",
