@@ -692,6 +692,42 @@
         ]
       }
     },
+    "imzala-musavir": {
+      "sha": "03282a466de466012e61d7f2390afc7d2cd048c7",
+      "version": "1.1.0",
+      "components": {
+        "agents": [
+          {
+            "name": "fatura-mutabakat-denetcisi",
+            "description": "SMMM ve YMM iş akışlarında fiş/fatura listelerini, KDV tevkifatını, 191-391 ve 120-320 mutabakatını, 100/131 adat ve KK…"
+          },
+          {
+            "name": "ozelge-vergi-arastirmacisi",
+            "description": "18.437 GİB özelgesi, Danıştay vergi dava daireleri kararları, yürürlükteki vergi kanunları ve VUK 370 izaha davet sürel…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "imzala-musavir",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fis-fatura-mutabakat-anomali",
+            "description": "Fiş ve fatura okuma, KDV ve cari hesap mutabakatı, tevkifat kontrolü, KKEG/adat denetimi, finansal anomali ve muhasebe…"
+          },
+          {
+            "name": "ozelge-denetim-izaha-davet",
+            "description": "SMMM, YMM ve vergi denetçileri için GİB özelgesi, Danıştay vergi içtihadı, vergi mevzuatı, VUK 370 izaha davet süresi v…"
+          },
+          {
+            "name": "vergi-takvimi-nakit-akisi",
+            "description": "Resmî GİB vergi takvimi, SGK/muhtasar bordro yükü, geçici/kurumlar vergisi ve 6183 tecil/gecikme oranlarıyla 30-90 günl…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
