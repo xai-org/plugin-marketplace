@@ -344,6 +344,33 @@
         ]
       }
     },
+    "cocoindex-code": {
+      "sha": "a552c3975b6fe611b96f275959cf255320980f99",
+      "version": "1.0.0",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostToolUse",
+            "description": "Edit|Write|MultiEdit|search_replace"
+          },
+          {
+            "name": "SessionStart"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "cocoindex-code",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ccc",
+            "description": "This skill should be used when code search is needed (whether explicitly requested or as part of completing a task), wh…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
