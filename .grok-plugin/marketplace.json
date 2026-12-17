@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "improvado",
+      "description": "Query advertising, web analytics, and CRM data connected to an Improvado workspace.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tekliner/improvado-mcp.git",
+        "sha": "44208ca3efb0ebbfb2cb3259deb63c44272e2b70",
+        "path": "plugins/improvado"
+      },
+      "homepage": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "keywords": [
+        "improvado",
+        "improvado mcp"
+      ],
+      "domains": [
+        "improvado.io"
+      ],
+      "author": {
+        "name": "Improvado",
+        "url": "https://improvado.io"
+      }
     }
   ]
 }
