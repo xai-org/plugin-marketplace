@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "plori",
+      "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/plori-ai/claude-plugin.git",
+        "sha": "b162286c69f75c8f9bd13037b2e52ae4da1afc47",
+        "path": "plugins/plori"
+      },
+      "homepage": "https://plori.ai",
+      "keywords": ["plori", "plori ai", "plori mcp", "x search", "reddit search", "video rendering"],
+      "domains": ["plori.ai", "api.plori.ai"]
     }
   ]
 }
