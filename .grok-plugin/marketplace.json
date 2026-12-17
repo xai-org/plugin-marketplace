@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cap",
+      "description": "Official Cap plugin: record your screen with the Cap CLI, and search, read, comment on, organize and upload Cap recordings through the hosted Cap MCP server.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CapSoftware/cap-plugins.git",
+        "sha": "7ec238502b66f3fd63e92e8855a5dc5b66067b9a"
+      },
+      "homepage": "https://cap.so/agents",
+      "keywords": ["cap", "cap.so", "cap recording", "cap screen recorder", "cap transcript"],
+      "domains": ["cap.so"],
+      "author": {
+        "name": "Cap Software",
+        "url": "https://cap.so"
+      }
     }
   ]
 }
