@@ -79,6 +79,24 @@
         ]
       }
     },
+    "brewpage": {
+      "sha": "d2eb98c5180d3400434189bab69857bee704480b",
+      "version": "1.1.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "brewpage",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "brewpage-publish",
+            "description": "Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports H…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
