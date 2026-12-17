@@ -505,6 +505,34 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dreamagent",
+      "description": "DreamAgent app-builder integration. Create and deploy websites, Telegram bots, Discord bots and AI agents from chat, watch builds go live, then edit projects with natural-language instructions, precise file edits, version history and live screenshots via the hosted DreamAgent MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nivethaug/dreamagent-mcp-server.git",
+        "sha": "bc40dd0316e49954eb70664483c66115c8d867b2"
+      },
+      "homepage": "https://github.com/nivethaug/dreamagent-mcp-server",
+      "keywords": [
+        "dreamagent",
+        "app builder",
+        "telegram bot",
+        "discord bot",
+        "deploy",
+        "website builder"
+      ],
+      "domains": [
+        "dreamagent.cloud",
+        "mcp.dreamagent.cloud"
+      ],
+      "version": "1.1.0",
+      "author": {
+        "name": "DreamAgent",
+        "url": "https://dreamagent.cloud"
+      }
     }
   ]
 }
