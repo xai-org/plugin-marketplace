@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xyvenra-cloud",
+      "description": "Xyvenra Cloud by Ouroboros: create and deploy Xyvenra Cloud static sites, check deploy status, and manage site env vars from your agent.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/LAHutchins91/xyvenra-plugins.git",
+        "sha": "398b9fbab3eba52a464d69c399a0e91ac4194f86",
+        "path": "plugins/xyvenra-cloud"
+      },
+      "homepage": "https://xyvenra.com",
+      "keywords": [
+        "xyvenra",
+        "xyvenra cloud",
+        "xyvenra-cloud"
+      ],
+      "domains": [
+        "xyvenra.com"
+      ],
+      "author": {
+        "name": "Ouroboros Apps LLC",
+        "url": "https://xyvenra.com"
+      }
     }
   ]
 }
