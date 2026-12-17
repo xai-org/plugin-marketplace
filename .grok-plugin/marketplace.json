@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tqx",
+      "description": "Research Hong Kong and US equities with TQX, backtest strategies, review portfolio holdings, and place, modify or cancel orders with trading authorization.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tqx-ai/tqx-ts.git",
+        "sha": "2fa93c0911b64011035c452367cc488482a19885",
+        "path": "plugins/grok-plugin"
+      },
+      "homepage": "https://www.tqx.ai",
+      "keywords": ["tqx", "tqx research", "tqx trading", "tqx market data"],
+      "domains": ["tqx.ai", "docs.tqx.ai"],
+      "version": "0.12.0-beta.2",
+      "author": {
+        "name": "TQX Team",
+        "email": "joshua@tqx.ai",
+        "url": "https://www.tqx.ai"
+      }
     }
   ]
 }
