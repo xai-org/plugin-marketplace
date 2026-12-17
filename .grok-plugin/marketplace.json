@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "northwest-registered-agent",
+      "description": "Official Northwest Registered Agent plugin: form an LLC or corporation, track state filings and compliance deadlines, manage registered agent service, and set up a business domain, email, and phone number through your Northwest account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Northwest-Registered-Agent/nwra-grok-plugin.git",
+        "sha": "0eafe4ca5517bab5e3ccd48f160653cc29af262b",
+        "path": "plugins/nwra"
+      },
+      "homepage": "https://github.com/Northwest-Registered-Agent/nwra-grok-plugin",
+      "keywords": ["northwest registered agent", "nwra", "northwest llc", "northwest annual report"],
+      "domains": ["northwestregisteredagent.com"],
+      "author": {
+        "name": "Northwest Registered Agent",
+        "url": "https://www.northwestregisteredagent.com"
+      }
     }
   ]
 }
