@@ -391,8 +391,8 @@
       }
     },
     "expo": {
-      "sha": "d7589dd9875ad491421babcd1cc530a330cee9d4",
-      "version": "1.17.8",
+      "sha": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+      "version": "1.17.11",
       "components": {
         "mcpServers": [
           {
@@ -415,7 +415,7 @@
           },
           {
             "name": "eas-simulator",
-            "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read b…"
+            "description": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). Read…"
           },
           {
             "name": "eas-update",
@@ -723,8 +723,8 @@
       }
     },
     "modern-web-guidance": {
-      "sha": "583b65a74d801452949eee62242c1e432b804b1e",
-      "version": "1.0.4",
+      "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "version": "1.0.5",
       "components": {
         "skills": [
           {
@@ -989,8 +989,8 @@
       }
     },
     "pstack": {
-      "sha": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
-      "version": "0.15.50",
+      "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
+      "version": "0.15.51",
       "components": {
         "agents": [
           {
@@ -1078,6 +1078,10 @@
           {
             "name": "no-comments",
             "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+          },
+          {
+            "name": "no-prose",
+            "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remainin…"
           },
           {
             "name": "poteto-help",
@@ -1198,10 +1202,6 @@
           {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
-          },
-          {
-            "name": "sharpen",
-            "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
           }
         ]
       }
@@ -1307,8 +1307,8 @@
       }
     },
     "stripe": {
-      "sha": "7ba87e3ea0352ad8616ce6d516aacfcf5f8bf44e",
-      "version": "0.14.2",
+      "sha": "43ac9d1a33de484379ccd7fd9700fc38060667b4",
+      "version": "0.14.9",
       "components": {
         "agents": [
           {
@@ -1403,8 +1403,8 @@
       }
     },
     "superpowers": {
-      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "version": "7.0.2",
+      "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "version": "7.1.0",
       "components": {
         "hooks": [
           {
@@ -1611,8 +1611,8 @@
       }
     },
     "vercel": {
-      "sha": "6364ee41088f127fc88e96b130869d8e0247c659",
-      "version": "0.58.0",
+      "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
+      "version": "0.58.3",
       "components": {
         "agents": [
           {
@@ -1788,7 +1788,7 @@
           },
           {
             "name": "vercel-cli",
-            "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, queryin…"
+            "description": "Vercel CLI expert guidance. Use when installing or upgrading Vercel CLI, deploying, managing environment variables, lin…"
           },
           {
             "name": "vercel-connect",
@@ -1855,8 +1855,8 @@
       }
     },
     "wix": {
-      "sha": "366c58ef1067a1c356c200ce8a98ce688d597b2a",
-      "version": "1.43.0",
+      "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
+      "version": "1.44.0",
       "components": {
         "mcpServers": [
           {
