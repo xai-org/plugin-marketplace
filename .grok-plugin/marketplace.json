@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "thunderphone",
+      "description": "AI voice agent that answers and places business calls in 62 languages, takes caller details, calls back leads, and lets you read calls and test changes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thunderphone/skills.git",
+        "sha": "694dc583c875c58817ddee66fafd591a6cd284be",
+        "path": "plugins/thunderphone-agent-plugin"
+      },
+      "homepage": "https://thunderphone.com/docs/guides/use-in-other-ai-apps",
+      "keywords": ["thunderphone", "thunderphone mcp", "thunderphone voice agent", "thunderphone phone agent"],
+      "domains": ["thunderphone.com", "api.thunderphone.com"]
     }
   ]
 }
