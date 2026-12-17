@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "upapi",
+      "description": "Call a catalog of ready-to-use APIs through one upAPI account and key, without signing up for each upstream service.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "upapi"
+      },
+      "homepage": "https://upapi.io/docs/mcp",
+      "keywords": ["upapi", "upapi mcp"],
+      "domains": ["upapi.io", "app.upapi.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
