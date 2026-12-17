@@ -2,7 +2,7 @@
 name: little-canary
 description: Use when asked to screen a user-selected text with the local Little Canary CLI and report its routing verdict and behavioral coverage separately. For text that needs to stay outside Grok Build, have the user screen it locally before sharing.
 license: Apache-2.0
-compatibility: Requires Python 3.9+ and the installed Little Canary 0.5.1 CLI. Screening and the live demo require configured local Ollama for behavioral coverage. Canned replay runs offline after package setup.
+compatibility: Requires Python 3.9+ and the installed Little Canary 0.5.2 CLI. Screening and the live demo require configured local Ollama for behavioral coverage. Canned replay runs offline after package setup.
 ---
 
 # little-canary
@@ -17,11 +17,16 @@ acts. Inbound preflight sensor, not a guarantee.
 
 ## Check the local CLI first
 
-Run `little-canary --version` before any screening or replay. Continue only
-when it reports 0.5.1. If the command fails, is missing or returns another
-version, stop and report the prerequisite. Ask the user to make Little Canary
-0.5.1 available on PATH. Do not install packages, start services, or infer a
-verdict from the examples.
+Before any screening or replay, check the executable on PATH:
+
+```sh
+version=$(little-canary --version 2>/dev/null) &&
+  [ "$version" = "little-canary 0.5.2" ]
+```
+
+Continue only when the check succeeds. If it fails, report the prerequisite
+and ask the user to make Little Canary 0.5.2 available on PATH. Do not install
+packages, start services, or infer a verdict from the examples.
 
 ## Use it for
 
@@ -41,7 +46,7 @@ verdict from the examples.
 
 ## Screen one text on request
 
-Use the installed `little-canary` 0.5.1 CLI only after the user chooses the
+Use the installed `little-canary` 0.5.2 CLI only after the user chooses the
 text and requests screening. If the text needs to stay outside Grok Build, ask
 the user to run the command locally and share only the verdict and coverage
 fields. Keep the selected text in the local JSONL input. Encode arbitrary text
@@ -68,7 +73,7 @@ report which part could not run. A degraded or unexercised result is not a
 behavioral pass.
 
 If either prerequisite is missing, see the official setup references for
-[Little Canary 0.5.1](https://pypi.org/project/little-canary/0.5.1/) and
+[Little Canary 0.5.2](https://pypi.org/project/little-canary/0.5.2/) and
 [Ollama](https://docs.ollama.com/).
 
 ## Canned demo
@@ -81,7 +86,7 @@ Using the already installed CLI, run the offline analyzer replay:
 little-canary demo --replay
 ```
 
-Observed with little-canary 0.5.1 from PyPI (abridged):
+Observed with little-canary 0.5.2 from PyPI (abridged):
 
 ```
 RUN_KIND   REPLAY
@@ -119,7 +124,7 @@ recording. Treat it as a coverage hold.
 
 ## More
 
-- [Docs and CLI reference](https://github.com/hermes-labs-ai/little-canary)
+- [0.5.2 docs and CLI reference](https://github.com/hermes-labs-ai/little-canary/tree/0135692ccc3d3939d3e9827ec713fe634ccaba00)
 - [Pi extension](https://github.com/hermes-labs-ai/little-canary/tree/main/plugins/pi)
 - [Report a reproducible bug](https://github.com/hermes-labs-ai/little-canary/issues)
 - [Describe your system and symptom for diagnosis help](https://hermes-labs.ai/#written-brief)
