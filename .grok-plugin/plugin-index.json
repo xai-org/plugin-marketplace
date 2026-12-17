@@ -692,6 +692,272 @@
         ]
       }
     },
+    "litgrok": {
+      "sha": "8a99baab65567f0ed49662cd8683d2186454c9f7",
+      "version": "1.1.1",
+      "components": {
+        "agents": [
+          {
+            "name": "litgrok-executor",
+            "description": "Executes one bounded plan task and returns tests, evidence, and a fail-closed status packet."
+          },
+          {
+            "name": "litgrok-korean-prose-editor",
+            "description": "Edits Korean prose for natural flow while preserving meaning, facts, and protected terms."
+          },
+          {
+            "name": "litgrok-korean-style-analyzer",
+            "description": "Diagnoses machine-written texture in Korean prose and prioritizes precise revision targets."
+          },
+          {
+            "name": "litgrok-librarian-researcher",
+            "description": "Researches authoritative documentation and records source-backed evidence for a bounded question."
+          },
+          {
+            "name": "litgrok-meaning-preservation-auditor",
+            "description": "Audits a prose revision for meaning drift, factual changes, and altered certainty."
+          },
+          {
+            "name": "litgrok-native-flow-reviewer",
+            "description": "Reviews a Korean revision for native idiom, rhythm, and register."
+          },
+          {
+            "name": "litgrok-planner",
+            "description": "Produces a decision-complete, evidence-backed plan without changing product files."
+          },
+          {
+            "name": "litgrok-polish-orchestrator",
+            "description": "Reconciles Korean prose diagnostics into a minimal, meaning-safe polish decision."
+          },
+          {
+            "name": "litgrok-qa-runner",
+            "description": "Runs bounded project and host QA scenarios and records artifacts plus cleanup receipts."
+          },
+          {
+            "name": "litgrok-quality-reviewer",
+            "description": "Reviews changed files for correctness, maintainability, security, and package-surface fidelity."
+          },
+          {
+            "name": "litgrok-verifier",
+            "description": "Verifies an implementation against its objective, evidence, and safety guardrails."
+          }
+        ],
+        "hooks": [
+          {
+            "name": "PostCompact"
+          },
+          {
+            "name": "PostToolUse",
+            "description": "^(Bash|bash|Edit|edit|Write|write)$"
+          },
+          {
+            "name": "PostToolUseFailure"
+          },
+          {
+            "name": "PreCompact"
+          },
+          {
+            "name": "PreToolUse",
+            "description": "^(Edit|edit|Write|write)$"
+          },
+          {
+            "name": "SessionEnd"
+          },
+          {
+            "name": "SessionStart"
+          },
+          {
+            "name": "Stop"
+          },
+          {
+            "name": "StopFailure"
+          },
+          {
+            "name": "SubagentStart"
+          },
+          {
+            "name": "SubagentStop"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "skills": [
+          {
+            "name": "autoconference",
+            "description": "Convene independent subagent lanes to deliberate, rebut and synthesize with evidence."
+          },
+          {
+            "name": "autoresearch",
+            "description": "Run a bounded research campaign with independent subagent lanes and evidence gates."
+          },
+          {
+            "name": "browser-drive",
+            "description": "Drive a real browser for a bounded web task (navigate, fill, click, extract)."
+          },
+          {
+            "name": "comment-checker",
+            "description": "Audit code comments after edits for accuracy, necessity and maintenance value."
+          },
+          {
+            "name": "debugging",
+            "description": "Debug a reproducible failure; reproduce, find the root cause, fix minimally, verify (debug, 디버깅)."
+          },
+          {
+            "name": "deep-interview",
+            "description": "Clarify a vague or consequential ask through a structured interview before planning."
+          },
+          {
+            "name": "frontend-ui-ux",
+            "description": "Moved: frontend-ui-ux builds and inspects web and app interfaces, and is now a LitFamily extension in wjgoarxiv-skills."
+          },
+          {
+            "name": "lit-adhd",
+            "description": "Where was I, as a verdict card across recent sessions, the next step and what to type; \"detail\" adds the roadmap board,…"
+          },
+          {
+            "name": "lit-brainstorm",
+            "description": "Open a question into many options, score them and converge to a short list; never implements."
+          },
+          {
+            "name": "lit-burnoff",
+            "description": "Remove generated-code clutter across a change while preserving behavior and tests."
+          },
+          {
+            "name": "lit-burnoff-file",
+            "description": "Clean generated prose patterns in one file while preserving meaning."
+          },
+          {
+            "name": "lit-code",
+            "description": "Implement a bounded code change with explicit requirements and observable verification."
+          },
+          {
+            "name": "lit-commit",
+            "description": "Commits and git history (staging, commit messages, rebase, blame, bisect)."
+          },
+          {
+            "name": "lit-comprehend",
+            "description": "Build an evidence-linked understanding of a scope before consequential work."
+          },
+          {
+            "name": "lit-crucible",
+            "description": "Stress-test an approach read-only (risks, contradictions) and hand off to planning."
+          },
+          {
+            "name": "lit-diagram-drawer",
+            "description": "Moved: lit-diagram-drawer draws conceptual diagrams (architecture, workflow, data model) and is now a LitFamily extensi…"
+          },
+          {
+            "name": "lit-docx",
+            "description": "Moved: lit-docx builds Word documents (report, doc, docx, Word, 보고서, 리포트, 기획서, 제안서, 문서, 워드) and is now a LitFamily exte…"
+          },
+          {
+            "name": "lit-handoff",
+            "description": "Write a secret-safe handoff for continuing work in a later session (lit-handoff, 인수인계)."
+          },
+          {
+            "name": "lit-hijack",
+            "description": "Hijack a published technique into your own skill with mechanism capture, licence gate, parity proof. 하이재킹."
+          },
+          {
+            "name": "lit-humanizer",
+            "description": "Rewrite model-written prose to fit the reader, keeping meaning; removes drafting residue (humanize, 자연스럽게)."
+          },
+          {
+            "name": "lit-init",
+            "description": "Map a repository and place scoped project guidance (AGENTS.md)."
+          },
+          {
+            "name": "lit-plan",
+            "description": "Build an approval-ready plan before editing (lit plan)."
+          },
+          {
+            "name": "lit-pptx",
+            "description": "Moved: lit-pptx builds PowerPoint decks (slides, deck, presentation, PPT, pptx, 발표자료, 발표, 슬라이드, 덱, 피피티) and is now a Li…"
+          },
+          {
+            "name": "lit-schematic",
+            "description": "Moved: lit-schematic draws real equipment (P&ID, PFD, isometric cutaway, journal apparatus figure, 공정도, 계장도, 장치도) and i…"
+          },
+          {
+            "name": "lit-scientific-visualization",
+            "description": "Moved: lit-scientific-visualization plots measured data as publication figures and is now a LitFamily extension in wjgo…"
+          },
+          {
+            "name": "lit-team",
+            "description": "Type lit team <goal>; this session becomes the orchestrator and runs the team for you."
+          },
+          {
+            "name": "lit-typographic-motion",
+            "description": "Moved: lit-typographic-motion makes short films (video, motion graphics, lyric video, 영상, 모션그래픽) and is now a LitFamily…"
+          },
+          {
+            "name": "lit-xlsx",
+            "description": "Moved: lit-xlsx builds Excel workbooks (excel, xlsx, spreadsheet, workbook, financial model, budget, 엑셀, 스프레드시트, 예산표, 재…"
+          },
+          {
+            "name": "litgoal",
+            "description": "Set one checkable objective with criteria as the finish line for a piece of work."
+          },
+          {
+            "name": "litgrok",
+            "description": "Explain the LitGrok payload (skills, rule, hooks, installer) and what loads in Grok Bot and Cursor."
+          },
+          {
+            "name": "litresearch",
+            "description": "Research a question across sources and return a source-traceable synthesis."
+          },
+          {
+            "name": "litwork",
+            "description": "Turn a request into a bounded session checklist with honest receipts (lit <task>)."
+          },
+          {
+            "name": "lsp",
+            "description": "Answer a bounded code question with language-server intelligence (Grok Build LSP or the host's)."
+          },
+          {
+            "name": "lsp-setup",
+            "description": "Inspect a project's language-server setup in Grok Build or the host and report the fallback."
+          },
+          {
+            "name": "readme-studio",
+            "description": "Moved: readme-studio writes a factual README with a cover and is now a LitFamily extension in wjgoarxiv-skills."
+          },
+          {
+            "name": "refactor",
+            "description": "Restructure code in an isolated worktree while preserving behavior (refactor, 리팩터)."
+          },
+          {
+            "name": "review-work",
+            "description": "Review a plan before work or the finished work after it, with evidence-ranked findings (lit review)."
+          },
+          {
+            "name": "rules",
+            "description": "Explain the project guidance a host loads (AGENTS files, Grok Build rules) and its precedence."
+          },
+          {
+            "name": "start-work",
+            "description": "Execute an approved plan with verification (start-work <plan>)."
+          },
+          {
+            "name": "structural-search",
+            "description": "Investigate code structure with search, reads and language-server intelligence."
+          },
+          {
+            "name": "ultra-brainstorm",
+            "description": "Ideation at scale with many cheap idea agents, cost shown first, judged top list; never implements."
+          },
+          {
+            "name": "visual-qa",
+            "description": "Moved: visual-qa checks a built interface from screenshots at several sizes and is now a LitFamily extension in wjgoarx…"
+          },
+          {
+            "name": "wikify",
+            "description": "Build or maintain a local, source-backed project knowledge wiki."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
