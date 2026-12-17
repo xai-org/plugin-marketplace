@@ -505,6 +505,35 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "imzala",
+      "description": "Official imzala.net Turkish legal research, contract review, and litigation plugin (hosted OAuth MCP server + 16 legal skills + 4 specialist agents). Search 11.7M+ Turkish court & regulatory decisions (Yargitay, Danistay, Constitutional Court, ECHR, KVKK, Competition Board, Tax Rulings) and current Turkish statutes, verify case citations and dissenting-opinion traps, run deterministic procedural deadlines and 19-mode legal/tax calculations, and export UYAP .udf pleadings or OOXML Word redlines.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/asimokat/imzala-eklenti.git",
+        "sha": "fe87217deff1e2b8f0862b6246cf4745f718157d"
+      },
+      "homepage": "https://imzala.net/yapay-zeka",
+      "keywords": [
+        "imzala",
+        "imzala.net",
+        "imzala mcp",
+        "imzala hukuk",
+        "imzala ictihat"
+      ],
+      "domains": [
+        "imzala.net",
+        "mcp.imzala.net",
+        "arabulucu.imzala.net"
+      ],
+      "version": "1.2.2",
+      "author": {
+        "name": "imzala.net",
+        "email": "imza@imzala.net",
+        "url": "https://imzala.net"
+      }
     }
   ]
 }
