@@ -650,6 +650,42 @@
         ]
       }
     },
+    "gitranks-contribute": {
+      "sha": "bc09a15800e557ff87e8482c4227cf2c2296f58e",
+      "version": "0.8.1",
+      "components": {
+        "commands": [
+          {
+            "name": "build",
+            "description": "Build a real program step by step with GitRanks Build, or continue your GitRanks build"
+          },
+          {
+            "name": "find",
+            "description": "Find open-source GitHub issues matched to your skills on GitRanks Contribute, and start on the one you choose"
+          },
+          {
+            "name": "status",
+            "description": "Show the issues you took on GitRanks Contribute and your pull requests, and what each one needs from you"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "gitranks",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "build",
+            "description": "Use for \"teach me how to build something with GitRanks\", \"build something with GitRanks\", \"GitRanks Build\", \"what can I…"
+          },
+          {
+            "name": "contribute",
+            "description": "Work on an open-source issue picked for you by GitRanks Contribute. Use when the user asks to find an open-source or Gi…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
