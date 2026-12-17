@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "holywants",
+      "description": "HolyWants universal wishlist integration (Remote MCP Server + Skills). Save product links from any store or social post, organize wishlists, check price watches on supported stores, browse curated gift catalogs, and reserve friends' gifts.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/holywants/plugins.git",
+        "sha": "d0bc096454a272ab04204c66d0967a77befe38e1"
+      },
+      "homepage": "https://holywants.com/agent",
+      "keywords": ["holywants", "wishlist", "shopping", "gifts", "price tracking", "mcp"],
+      "domains": ["holywants.com"]
     }
   ]
 }

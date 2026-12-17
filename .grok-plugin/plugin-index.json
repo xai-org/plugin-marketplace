@@ -662,6 +662,44 @@
         ]
       }
     },
+    "holywants": {
+      "sha": "d0bc096454a272ab04204c66d0967a77befe38e1",
+      "version": "0.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "holywants",
+            "description": "http"
+          },
+          {
+            "name": "holywants-catalog",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "export-cart",
+            "description": "Export My Cart from HolyWants or prepare a selected cart summary for sharing. Use for exporting JSON, sharing a list, c…"
+          },
+          {
+            "name": "organize-cart",
+            "description": "Organize HolyWants using tags, filtered selections, or bulk status changes and deletion. Use for cleaning up, grouping,…"
+          },
+          {
+            "name": "review-cart",
+            "description": "Review My Cart in HolyWants, compare saved items, inspect spending by currency, and help the user decide what they boug…"
+          },
+          {
+            "name": "save-item",
+            "description": "Add a product or other item to HolyWants from a link and known details. Use when the user says save, add to my list, wi…"
+          },
+          {
+            "name": "somedaycart",
+            "description": "Manage HolyWants items through MCP. Use for opening the interactive cart, editing saved products, normalizing product t…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
