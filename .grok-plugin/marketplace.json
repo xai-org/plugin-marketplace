@@ -505,6 +505,33 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pulado-arcade-studio",
+      "description": "Arcade and HTML5 game studio integration via the hosted Pulado Arcade Studio MCP server. List and inspect games, scenes, mechanics, mods, and studio chat history, and build or modify browser games. Sign in with a Pulado account over OAuth.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/pulado-arcade-studio"
+      },
+      "homepage": "https://www.pulado.com",
+      "keywords": [
+        "pulado",
+        "pulado arcade studio",
+        "pulado-arcade-studio",
+        "pulado mcp"
+      ],
+      "domains": [
+        "pulado.com",
+        "www.pulado.com",
+        "pulado.app"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
