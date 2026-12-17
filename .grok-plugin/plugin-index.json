@@ -692,6 +692,32 @@
         ]
       }
     },
+    "miro": {
+      "sha": "a47127f066470daa05f8c9df8535646349764870",
+      "version": "2.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "miro",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "miro-code-explain-on-board",
+            "description": "Use when the user wants to explain or visualize a codebase on a Miro board — produces a minimal, notation-correct set o…"
+          },
+          {
+            "name": "miro-code-review",
+            "description": "Use when the user wants to create a visual code review on a Miro board from a pull/merge request (GitHub, GitLab, or an…"
+          },
+          {
+            "name": "miro-code-spec",
+            "description": "Use when the user wants to extract a Miro board's specs (documents, diagrams, prototypes, tables, frames, images) to lo…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
