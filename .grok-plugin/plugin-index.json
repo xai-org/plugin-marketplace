@@ -891,6 +891,44 @@
         ]
       }
     },
+    "nexlayer": {
+      "sha": "59b155844321d0efaf5fc23e0e2ba749e105b66a",
+      "version": "1.3.0",
+      "components": {
+        "agents": [
+          {
+            "name": "nexlayer-deploy",
+            "description": "Runs a full Nexlayer deployment end-to-end in its own context — Dockerfile, remote build, validate, deploy, verify the…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "debug-nexlayer",
+            "description": "Debug a live Nexlayer deployment — namespace info, logs, exec, file edits, DB queries, restarts."
+          },
+          {
+            "name": "ship-it-nexlayer",
+            "description": "Ship this project to Nexlayer — build, validate, deploy, verify, return the live URL."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "nexlayer-mcp",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "debug-nexlayer",
+            "description": "Find out why an app on Nexlayer is down, crashing, erroring or behaving wrong, and fix it. Use when a deployed Nexlayer…"
+          },
+          {
+            "name": "ship-it-nexlayer",
+            "description": "Deploy any app to Nexlayer and hand back a live URL that works. Use when the user says ship, deploy, host, publish, put…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
