@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "officeevals",
+      "description": "Compare local and cloud AI models on real office jobs with the OfficeEvals MCP server. Filter leaderboards by hardware class and trust level, view test sets and results, or upload your own.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kevintheo-ai/officeevals-mcp.git",
+        "sha": "74f3023aee03e9621a2c44cd3c723882f31b42ca"
+      },
+      "homepage": "https://officeevals.com/docs/mcp",
+      "keywords": ["officeevals", "office evals", "officeevals leaderboard"],
+      "domains": ["officeevals.com"],
+      "author": {
+        "name": "Kevin Theobald",
+        "url": "https://officeevals.com"
+      }
     }
   ]
 }
