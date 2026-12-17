@@ -1372,6 +1372,36 @@
         ]
       }
     },
+    "superbooks": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "superbooks",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "chasing-unpaid-invoices",
+            "description": "Reviews money owed to the business in SuperBooks: unpaid and overdue invoices, who owes the most, the total outstanding…"
+          },
+          {
+            "name": "cleaning-up-bookkeeping",
+            "description": "Tidies up SuperBooks transactions and receipts: categorizes or recategorizes transactions, fixes a transaction's catego…"
+          },
+          {
+            "name": "drafting-invoices",
+            "description": "Drafts a SuperBooks invoice for a customer, optionally from tracked time, creates the customer if needed, and sends it…"
+          },
+          {
+            "name": "reading-financial-reports",
+            "description": "Reports how the business is doing from SuperBooks data: profit and loss, revenue, spending by category, burn rate, runw…"
+          }
+        ]
+      }
+    },
     "superpowers": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "version": "7.1.0",
