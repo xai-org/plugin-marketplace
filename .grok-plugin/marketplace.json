@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mcpemails",
+      "description": "Official MCPEmails plugin: read, search, draft, send and organize email in Gmail, Outlook / Microsoft 365 or any IMAP mailbox through the hosted MCPEmails server, with skills for inbox triage, reply drafts, a daily brief, cleanup and follow-ups. Sends and deletes wait for the user's confirmation.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Albretsen/mcpemails-plugin.git",
+        "sha": "e636ad7311b50a4c57983071a4f5fe5e8dc948c8"
+      },
+      "homepage": "https://mcpemails.com/docs/clients",
+      "keywords": ["mcpemails", "mcpemails inbox", "mcpemails mcp"],
+      "domains": ["mcpemails.com"],
+      "author": {
+        "name": "Albretsen AS",
+        "url": "https://mcpemails.com"
+      }
     }
   ]
 }
