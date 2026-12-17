@@ -1258,6 +1258,23 @@
         ]
       }
     },
+    "signal-lab": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "signal-lab",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "signal-lab",
+            "description": "Find free finance, economics and research data sources with Signal Lab. Use when the user needs a free API or dataset (…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
