@@ -789,7 +789,7 @@
       }
     },
     "neon": {
-      "version": "1.0.0",
+      "version": "3.1.4",
       "components": {
         "mcpServers": [
           {
@@ -800,15 +800,31 @@
         "skills": [
           {
             "name": "neon",
-            "description": "Overview of the Neon platform for apps and agents, spanning Postgres, Auth, Data API, and the new services: Object Stor…"
+            "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions,…"
+          },
+          {
+            "name": "neon-ai-gateway",
+            "description": "One API and one credential for frontier and open-source LLMs and embedding models, built into your Neon branch and powe…"
+          },
+          {
+            "name": "neon-auth",
+            "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, si…"
+          },
+          {
+            "name": "neon-functions",
+            "description": "Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automaticall…"
+          },
+          {
+            "name": "neon-object-storage",
+            "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the ro…"
           },
           {
             "name": "neon-postgres",
-            "description": "Guides and best practices for working with Neon Serverless Postgres. Covers setup, connection methods, branching, autos…"
+            "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling…"
           },
           {
-            "name": "neon-postgres-branches",
-            "description": "Choose and create the right Neon branch type for testing and development. Use when users ask about Neon branching, migr…"
+            "name": "neon-realtime",
+            "description": "Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Postgres with live SQL que…"
           }
         ]
       }
