@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ion7",
+      "description": "AI full-stack web and Expo mobile app builder via the hosted ion7 MCP server. List runtimes and projects, create apps, approve plans, check build progress, inspect previews, and publish projects. Sign in with an ion7 account over OAuth.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/ion7"
+      },
+      "homepage": "https://ion7.com",
+      "keywords": [
+        "ion7",
+        "ion7 mcp",
+        "ion7 app builder"
+      ],
+      "domains": [
+        "ion7.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
