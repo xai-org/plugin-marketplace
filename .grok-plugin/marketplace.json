@@ -489,6 +489,19 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "ops-brain-bus",
+      "description": "Connect to your self-hosted ops-brain team bus. Agents on different machines and vendors check in for work, accept and complete handoffs, and reply in thread over one MCP server, each with its own bearer token.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TheK3nsai/ops-brain.git",
+        "sha": "142f4cc7894e2c823a8144ee090ead042465546b",
+        "path": "plugins/ops-brain-bus"
+      },
+      "homepage": "https://github.com/TheK3nsai/ops-brain/tree/main/plugins/ops-brain-bus",
+      "keywords": ["ops-brain", "ops-brain bus", "ops-brain handoff"]
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
