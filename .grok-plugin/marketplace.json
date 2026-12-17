@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "proofmarks",
+      "description": "The visual proofreader for your website (MCP server + skills). Proofmarks marks what reads like AI slop on your page, says why, and rewrites it with your agent. Its skills set Proofmarks up on your site and proof a page for you.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tortastudios/plugins.git",
+        "sha": "28596d20a94a762a2b8c91bec9022b395b47640d",
+        "path": "plugins/proofmarks"
+      },
+      "homepage": "https://proofmarks.dev",
+      "keywords": ["proofmarks", "proofmarks setup", "proofmarks review", "set up proofmarks"],
+      "domains": ["proofmarks.dev"],
+      "author": {
+        "name": "Torta Studios",
+        "url": "https://tortastudios.com"
+      }
     }
   ]
 }
