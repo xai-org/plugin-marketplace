@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "transita",
+      "description": "Look up visa routes, requirements and programme changes.",
+      "homepage": "https://transita.app/mcp",
+      "keywords": [
+        "transita"
+      ],
+      "license": "MIT",
+      "category": "travel",
+      "domains": [
+        "transita.app"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/transita"
+      }
     }
   ]
 }
