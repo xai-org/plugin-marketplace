@@ -1526,6 +1526,32 @@
         ]
       }
     },
+    "taxlocus": {
+      "sha": "fb2955c8326df7b03653f1efc48a5e063b4df5df",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "taxlocus",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "taxlocus-api",
+            "description": "Integrate the TaxLocus US sales-tax API: real-time rate lookups, cart/checkout tax calculation, economic-nexus tracking…"
+          },
+          {
+            "name": "taxlocus-payroll-tax",
+            "description": "Use the TaxLocus connector to answer US payroll-tax questions — federal FICA/FUTA, state personal income tax and SUTA w…"
+          },
+          {
+            "name": "taxlocus-sales-tax",
+            "description": "Use the TaxLocus connector to answer US sales tax questions accurately: combined rate lookups, economic nexus, product…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
