@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "birdingbuddy",
+      "description": "Plan birding outings with recent eBird evidence via the hosted BirdingBuddy MCP service.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/korsakowii/birdingbuddy-mcp.git",
+        "sha": "8356b86a82749aed0e9748383cd9b3c3a8113290"
+      },
+      "homepage": "https://birdingbuddy.app/",
+      "keywords": ["birdingbuddy"],
+      "domains": ["birdingbuddy.app", "mcp.birdingbuddy.app"]
     }
   ]
 }
