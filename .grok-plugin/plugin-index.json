@@ -1372,6 +1372,46 @@
         ]
       }
     },
+    "super-amplify": {
+      "sha": "34e874cd3c7b04884921a902e17c24934417c2ab",
+      "version": "2.0.0",
+      "components": {
+        "agents": [
+          {
+            "name": "context-advisor",
+            "description": "Read-only Super Amplify Curator specialist that assembles 5-layer ICM organization context, resolves Company Brain answ…"
+          },
+          {
+            "name": "governance-reviewer",
+            "description": "Read-only Super Amplify Governor specialist that runs PHI/secret/policy/budget preflight checks, 3-pass release readine…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "super-amplify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ai-context",
+            "description": "Assemble and verify organization AI context, Company Brain answers, ICM+ standards, metrics, codebases, and SOP process…"
+          },
+          {
+            "name": "ai-governance",
+            "description": "Run Super Amplify Governor preflight policy, PHI/secret, budget, model routing, spend ROI, audit evidence, and 3-pass r…"
+          },
+          {
+            "name": "setup",
+            "description": "Connect any coding agent or AI client to Super Amplify AI Context (Curator) and AI Governance (Governor) via OAuth 2.1,…"
+          },
+          {
+            "name": "superpowers",
+            "description": "Super Amplify-adapted obra/superpowers software engineering workflow — brainstorming, planning, git worktrees, TDD, sys…"
+          }
+        ]
+      }
+    },
     "superpowers": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "version": "7.1.0",
