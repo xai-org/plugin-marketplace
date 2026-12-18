@@ -1568,6 +1568,36 @@
         ]
       }
     },
+    "tqx": {
+      "sha": "2fa93c0911b64011035c452367cc488482a19885",
+      "version": "0.12.0-beta.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tqx",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tqx-data",
+            "description": "Use when the user needs Hong Kong or US market data through the local Python tqx-data package, including setup, daily p…"
+          },
+          {
+            "name": "tqx-research",
+            "description": "Use when the user wants HK/US Qube factors, analyses, strategy source, backtests, versions or tuning through Research M…"
+          },
+          {
+            "name": "tqx-setup",
+            "description": "Use when the user needs to connect, authorize, diagnose, or verify the TQX MCP server, or when the user's request is am…"
+          },
+          {
+            "name": "tqx-trading",
+            "description": "Use when the user asks to inspect or operate a TQX trading account, including account snapshots, positions, active orde…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
       "version": "0.1.10-beta",
