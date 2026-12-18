@@ -1568,6 +1568,40 @@
         ]
       }
     },
+    "transcribe-so": {
+      "sha": "04662bd8aa800fde45e8b2a2af87750750fc2c83",
+      "version": "1.10.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "transcribe-so",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-transcript",
+            "description": "Read a recording already transcribed by Transcribe so: transcript, chapters, timestamped quotes, subtitles and clips. A…"
+          },
+          {
+            "name": "summarize-video",
+            "description": "Summarize an X video post, YouTube video or podcast: chapters with timestamps, key takeaways and show notes. Use for 's…"
+          },
+          {
+            "name": "transcribe-audio",
+            "description": "Transcribe an X video post, YouTube video, podcast or other recording word for word, with speaker labels and timestamps…"
+          },
+          {
+            "name": "translate-video",
+            "description": "Translate the speech in an X video post, YouTube video or podcast into another language, line by line with timestamps.…"
+          },
+          {
+            "name": "who-said-what",
+            "description": "Find what someone said and when in an X video post, YouTube video or podcast, and check whether a quote was really said…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
       "version": "0.1.10-beta",
