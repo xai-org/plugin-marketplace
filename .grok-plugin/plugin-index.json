@@ -958,6 +958,24 @@
         ]
       }
     },
+    "polarrank": {
+      "sha": "f29f749d98ff79f83e74dcf766663c524b12a176",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "polarrank",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "polarrank",
+            "description": "Use Polar Rank from an agent to find out whether ChatGPT, Gemini and Perplexity recommend a website, who they name inst…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
