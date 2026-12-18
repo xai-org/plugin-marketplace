@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "gainflow",
+      "description": "Live web data for agents through Gainflow's hosted MCP server: current prices, stock and listings read from store and marketplace pages, JavaScript pages and PDFs, web search, site maps and crawls, any domain's logos, colors, fonts and a DESIGN.md styleguide, KYB/MCC checks, and page monitors that watch chosen parts of a page, alert by email, Telegram or webhook and can be managed by name. Sign in with your Gainflow account on first connection; no API key to paste.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/JJJLabs/gainflow-plugin.git",
+        "sha": "3bf8c67caca8773f412ddfa5a95ca416ab1dfc04"
+      },
+      "homepage": "https://gainflow.ai",
+      "keywords": ["gainflow", "gainflow mcp"],
+      "domains": ["gainflow.ai", "docs.gainflow.ai", "app.gainflow.ai"],
+      "author": {
+        "name": "Gainflow",
+        "url": "https://gainflow.ai"
+      }
     }
   ]
 }
