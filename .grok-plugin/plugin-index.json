@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "adneuron": {
+      "sha": "4f584f7c7bf771b617154df625f18289875e5e6a",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "adneuron",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
