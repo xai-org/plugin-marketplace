@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sendly",
+      "description": "Send transactional email, run campaigns, and manage contacts, lists and segments in Sendly.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "dce8a3a48da8822d2b830ce59623ef8ba53e4de5",
+        "path": "sendly"
+      },
+      "homepage": "https://docs.sendly.now/guides/mcp",
+      "keywords": ["sendly", "sendly mcp"],
+      "domains": ["sendly.now", "app.sendly.now"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
