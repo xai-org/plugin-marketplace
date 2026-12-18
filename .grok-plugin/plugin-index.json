@@ -1258,6 +1258,32 @@
         ]
       }
     },
+    "shorty": {
+      "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "shorty",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "researching-summary-library",
+            "description": "Searches and reads the user's saved Shorty summaries and transcriptions, answers questions from them with each source n…"
+          },
+          {
+            "name": "summarizing-sources",
+            "description": "Summarizes a YouTube video, web page, article, pasted text, or a file already in Shorty by starting a Shorty summary jo…"
+          },
+          {
+            "name": "transcribing-media",
+            "description": "Transcribes an audio or video URL, or adds subtitle and caption tracks to a video, by starting a Shorty job after the u…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
