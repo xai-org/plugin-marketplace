@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "shapefs",
+      "description": "Official Shape FS integration (hosted MCP server + skill). Shared file system for people and AI agents: browse folders, search by name, content, tag, or Field, read text and PDFs, save versioned files, organize entries, and publish assets to Shape's CDN. Sign in with your Shape account via OAuth 2.0; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shapefs/shape-plugin.git",
+        "sha": "79d0aebb402f858fdf03a13cf7486272f271800c",
+        "path": "claude"
+      },
+      "homepage": "https://shapefs.com/mcp",
+      "keywords": ["shapefs", "shape fs", "shape mcp", "shape workspace", "shape files"],
+      "domains": ["shapefs.com", "shapefs.app"],
+      "author": {
+        "name": "Shape FS",
+        "email": "support@shapefs.com",
+        "url": "https://shapefs.com"
+      }
     }
   ]
 }
