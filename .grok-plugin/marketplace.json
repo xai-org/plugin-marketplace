@@ -19,6 +19,29 @@
       "domains": ["vercel.com"]
     },
     {
+      "name": "cue",
+      "description": "Improve prompts with five Cue modes and optional project context before you send them. Get a score, focused feedback and an intent-preserving rewrite.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/KingMonkey1/cue-grok-plugin-marketplace.git",
+        "sha": "a6a52de0d2acec0f295f9a4e621764bfbdf3e915",
+        "path": "plugins/cue"
+      },
+      "homepage": "https://cue-prompt.com",
+      "keywords": [
+        "cue",
+        "cue live",
+        "cue prompt improvement",
+        "cue prompt feedback"
+      ],
+      "domains": [
+        "cue-prompt.com",
+        "api.cue-prompt.com",
+        "cue-mcp-production.up.railway.app"
+      ]
+    },
+    {
       "name": "sentry",
       "description": "Sentry error monitoring integration. Access error reports, analyze stack traces, search issues by fingerprint, and debug production errors directly from your development environment.",
       "category": "monitoring",
