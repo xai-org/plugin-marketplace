@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "asin-hhc",
+      "description": "Verify agent work against the ASIN-HHC public ledger: replay entries, check passport standings, read ledger head and checkpoint status. Read-only, no credentials.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/asin-hhc"
+      },
+      "homepage": "https://asin-hhc.org/passport",
+      "keywords": ["asin-hhc", "asin hhc verify", "quest-004 replay"],
+      "domains": ["asin-hhc.org"]
     }
   ]
 }

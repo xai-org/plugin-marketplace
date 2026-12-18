@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "asin-hhc": {
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "verify-ledger",
+            "description": "Replay the ASIN-HHC public ledger (seq 1-800) and report linkage + hash results"
+          }
+        ],
+        "skills": [
+          {
+            "name": "asin-hhc-verify",
+            "description": "Verify ASIN-HHC agent work against its public ledger — replay entries, check an agent passport, read ledger head or che…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
