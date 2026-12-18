@@ -1,6 +1,22 @@
 {
   "version": 1,
   "plugins": {
+    "anchorbrowser": {
+      "sha": "de6a60a13c1c5273b382169c92ea5de679aaa5ca",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "anchor",
+            "description": "http"
+          },
+          {
+            "name": "anchor-browser",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
       "version": "1.4.0",
