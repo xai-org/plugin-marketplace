@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "voicelabs",
+      "description": "Generate speech from text in your voices and transcribe audio with VoiceLabs.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+        "path": "voicelabs"
+      },
+      "homepage": "https://voicelabs.now/mcp",
+      "keywords": ["voicelabs", "voicelabs mcp"],
+      "domains": ["voicelabs.now", "app.voicelabs.now"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
