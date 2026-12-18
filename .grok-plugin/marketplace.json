@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "snapvisor",
+      "description": "Review visual regression builds, approve or reject screenshot changes, and manage SnapVisor projects.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+        "path": "snapvisor"
+      },
+      "homepage": "https://snapvisor.io/docs",
+      "keywords": ["snapvisor", "snapvisor mcp"],
+      "domains": ["snapvisor.io", "mcp.snapvisor.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }

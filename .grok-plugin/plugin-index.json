@@ -1276,6 +1276,36 @@
         ]
       }
     },
+    "snapvisor": {
+      "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "snapvisor",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "discussing-builds",
+            "description": "Reads and joins the comment threads on a SnapVisor build, test, or media item: summarizes the discussion, replies, reac…"
+          },
+          {
+            "name": "handling-flaky-changes",
+            "description": "Handles flaky or known visual changes in SnapVisor: ignores or un-ignores a change after confirmation, finds flaky test…"
+          },
+          {
+            "name": "reporting-snapvisor-usage",
+            "description": "Reports SnapVisor account activity and access: builds and screenshots per period, busiest projects, daily, weekly, or m…"
+          },
+          {
+            "name": "reviewing-visual-builds",
+            "description": "Reviews a SnapVisor visual regression build: shows what changed in the screenshot diffs for a branch or commit and appr…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "c7a0580169add3913fded64b9aeb6c43e87ca794",
       "version": "0.15.2",
