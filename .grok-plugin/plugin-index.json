@@ -958,6 +958,32 @@
         ]
       }
     },
+    "postify": {
+      "sha": "dce8a3a48da8822d2b830ce59623ef8ba53e4de5",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "postify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "drafting-social-posts",
+            "description": "Writes a platform-ready social media post and saves it as a Postify draft for a connected LinkedIn, X (Twitter), Instag…"
+          },
+          {
+            "name": "managing-content-calendar",
+            "description": "Reviews and reorganizes the social media content calendar in Postify: lists scheduled, draft, published, and failed pos…"
+          },
+          {
+            "name": "reviewing-social-performance",
+            "description": "Reports how social posts performed in Postify: posts delivered, delivery rate, failures, per-channel stats, and the bes…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
