@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "local-business-leads",
+      "description": "Build local business lead lists from Grok Build: any niche and city from Google Maps, plus Yellow Pages (US, Canada, Australia), Gelbe Seiten, Yelp, BBB ratings, and dentist, contractor, HVAC, law firm, real estate, car dealer and restaurant lists with phones, websites, ratings and business emails. Dedupe, validate emails, export CSV. Runs as pay-per-result Actors on your own Apify account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/afzalbuilds/local-business-leads.git",
+        "sha": "83326272eb2a21aab136c61cf40bf11e7b8aba83"
+      },
+      "homepage": "https://github.com/afzalbuilds/local-business-leads",
+      "keywords": ["imzlab local business leads", "imzlab leads"],
+      "version": "1.3.0",
+      "author": {
+        "name": "Imzlab Technologies",
+        "email": "info@imzlab.com",
+        "url": "https://imzlab.com"
+      }
     }
   ]
 }
