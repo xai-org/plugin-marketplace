@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "social-media-studio",
+      "description": "Official Social media studio plugin: plan, schedule and publish posts to the social accounts connected in Social media studio (X, Facebook, Instagram, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon and more), and handle post approvals, Platform Sync and Auto-share rules, analytics, and inbox and comment replies through the hosted Social media studio MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/7t1-studio/so-me-studio-grok-plugin.git",
+        "sha": "2c328b2413b659018858b9f4d15986bb15f82bff"
+      },
+      "homepage": "https://docs.so-me.studio/mcp/overview",
+      "keywords": ["social media studio", "so-me studio", "so-me.studio"],
+      "domains": ["so-me.studio", "app.so-me.studio", "api.so-me.studio", "docs.so-me.studio"],
+      "version": "1.3.0",
+      "author": {
+        "name": "7t1 Studio",
+        "email": "support@so-me.studio",
+        "url": "https://so-me.studio"
+      }
     }
   ]
 }
