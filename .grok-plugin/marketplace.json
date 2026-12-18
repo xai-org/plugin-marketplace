@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ctrader",
+      "description": "cTrader by Spotware (hosted MCP server + skill). Review balances, equity, open positions, pending orders and trade history, compare bid and ask prices and inspect historical candles of your cTrader account. Read-only: it places no trades and prepares links that open order forms in cTrader. Sign in with your cTrader ID; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/spotware/ctrader-agent-plugin.git",
+        "sha": "74ec26dc07a5cec3d909e660ba541766d30e4a4a"
+      },
+      "homepage": "https://ctrader.com/",
+      "keywords": ["ctrader", "ctrader mcp", "ctrader account", "ctrader trading", "spotware"],
+      "domains": ["ctrader.com", "help.ctrader.com", "mcp.ctrader.com"]
     }
   ]
 }
