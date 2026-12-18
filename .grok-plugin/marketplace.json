@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "planetscale",
+      "description": "Official PlanetScale plugin (hosted MCP server + skills). Sign in with your PlanetScale account to work with organizations, databases, branches, schemas, deploy requests and Query Insights, with skills for PlanetScale Postgres, Vitess/MySQL and Neki.",
+      "category": "database",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/planetscale/claude-plugin.git",
+        "sha": "0fc260d46007d8a2f2425f94733861f259abdd84"
+      },
+      "homepage": "https://planetscale.com/docs/mcp-server",
+      "keywords": [
+        "planetscale",
+        "planetscale postgres",
+        "planetscale vitess",
+        "planetscale mcp",
+        "pscale"
+      ],
+      "domains": [
+        "planetscale.com",
+        "app.planetscale.com"
+      ]
     }
   ]
 }
