@@ -114,6 +114,24 @@
         ]
       }
     },
+    "cap": {
+      "sha": "7ec238502b66f3fd63e92e8855a5dc5b66067b9a",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cap",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "cap",
+            "description": "Always use Cap's CLI or local MCP first when the user mentions Cap, a Cap URL, screen recording, editing a .cap project…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
