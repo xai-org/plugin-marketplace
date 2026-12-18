@@ -1569,9 +1569,15 @@
       }
     },
     "unity": {
-      "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
-      "version": "0.1.10-beta",
+      "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
+      "version": "0.1.12-beta",
       "components": {
+        "hooks": [
+          {
+            "name": "SessionStart",
+            "description": "startup|clear|compact"
+          }
+        ],
         "skills": [
           {
             "name": "using-unity",
