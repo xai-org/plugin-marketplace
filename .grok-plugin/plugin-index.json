@@ -1276,6 +1276,32 @@
         ]
       }
     },
+    "snapbooks": {
+      "sha": "3378e873c5db824749406ce05855e1a8cba62d67",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "snapbooks",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "month-end-check",
+            "description": "Use when the user wants to close a month or VAT period in Snapbooks, asks what is left before the VAT return, or wants…"
+          },
+          {
+            "name": "snapbooks-bookkeeping",
+            "description": "Use when the user asks anything about their bookkeeping in Snapbooks — looking up journal entries, documents, bank tran…"
+          },
+          {
+            "name": "supplier-invoice-review",
+            "description": "Use when the user asks to review, check or explain supplier invoices or receipts in Snapbooks — what they are, whether…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "c7a0580169add3913fded64b9aeb6c43e87ca794",
       "version": "0.15.2",

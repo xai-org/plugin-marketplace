@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "snapbooks",
+      "description": "Snapbooks accounting integration for Norwegian companies (hosted MCP server + skills). Look up journal entries, supplier and sales invoices, bank transactions and account balances, check what is left before the VAT return, review supplier invoices, and prepare entries, invoices and payroll changes for approval. Sign in with your Snapbooks account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/snapbooks-app/snapbooks-ai-plugin.git",
+        "sha": "3378e873c5db824749406ce05855e1a8cba62d67"
+      },
+      "homepage": "https://github.com/snapbooks-app/snapbooks-ai-plugin",
+      "keywords": ["snapbooks", "snapbooks accounting", "snapbooks regnskap", "snapbooks bokføring"],
+      "domains": ["snapbooks.no", "snapbooks.com", "app.snapbooks.no", "api.snapbooks.com"]
     }
   ]
 }
