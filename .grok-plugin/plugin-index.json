@@ -1580,6 +1580,36 @@
         ]
       }
     },
+    "uptimely": {
+      "sha": "dce8a3a48da8822d2b830ce59623ef8ba53e4de5",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "uptimely",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adding-uptime-monitors",
+            "description": "Adds a new uptime monitor to an Uptimely project without duplicating an existing one, and optionally runs a first check…"
+          },
+          {
+            "name": "checking-uptime-status",
+            "description": "Reports the current health and recent history of an Uptimely project: monitor status, open incidents and alerts, uptime…"
+          },
+          {
+            "name": "responding-to-incidents",
+            "description": "Runs incident response in Uptimely one confirmed step at a time: declares incidents, acknowledges or resolves incidents…"
+          },
+          {
+            "name": "writing-postmortems",
+            "description": "Drafts an incident postmortem from Uptimely's real incident timeline, monitor history, and alerts, and saves it on the…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",

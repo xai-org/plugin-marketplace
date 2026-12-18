@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "uptimely",
+      "description": "Manage uptime monitors, incidents and status pages, and read check results, in Uptimely.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "dce8a3a48da8822d2b830ce59623ef8ba53e4de5",
+        "path": "uptimely"
+      },
+      "homepage": "https://getuptimely.com/integrations",
+      "keywords": ["uptimely", "uptimely mcp"],
+      "domains": ["getuptimely.com", "app.getuptimely.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
