@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "aplai": {
+      "sha": "76d912fd803b3c84492a6e663eeb6c8ab8ba4a16",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "apply",
+            "description": "Run the free APLAI job-application workflow (fetches live canonical rules from https://apl.ai/agent)"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aplai",
+            "description": "Free job-application skill for Meta Muse, Claude, Grok Bot, Codex, and Cursor. Finds live roles on direct ATS boards, t…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
