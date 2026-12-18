@@ -366,6 +366,36 @@
         ]
       }
     },
+    "downbad": {
+      "sha": "bb75503ead5642f850a8b635c79285e4cf5b98e0",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "downbad",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "deploy-maintenance",
+            "description": "Put DownBad monitors into maintenance around a deploy, so a planned restart doesn't send alerts. Use when the user asks…"
+          },
+          {
+            "name": "diagnose-incident",
+            "description": "Find out why a DownBad monitor is down. Use when DownBad reports an incident, a monitor is failing, or the user asks wh…"
+          },
+          {
+            "name": "fix-and-recheck",
+            "description": "Fix a failing DownBad monitor and have DownBad confirm the fix from several regions. Use after diagnosing a DownBad inc…"
+          },
+          {
+            "name": "import-monitors",
+            "description": "Move uptime monitors from another monitoring service into DownBad, showing a preview before anything is created. Use wh…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
