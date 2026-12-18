@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "aimport": {
+      "sha": "78bcca73bb496b9293063b3181cf8b02077a370b",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aimport",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
