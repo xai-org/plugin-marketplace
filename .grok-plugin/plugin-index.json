@@ -650,6 +650,40 @@
         ]
       }
     },
+    "folio": {
+      "sha": "b2337104fa70640970834d8a8d3a4a77b10a278c",
+      "version": "1.1.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "folio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "folio",
+            "description": "Query 76.5M+ official companies across 24 countries, directors, ownership graphs, 6 sanctions regimes, financial benchm…"
+          },
+          {
+            "name": "folio-b2b-screening",
+            "description": "Screen and shortlist B2B acquisition targets, suppliers, or prospects across France and 25+ countries using Folio's str…"
+          },
+          {
+            "name": "folio-due-diligence",
+            "description": "Run complete corporate KYC/KYB and M&A due diligence across 26 countries using Folio MCP (identity, active & former dir…"
+          },
+          {
+            "name": "folio-french-real-estate",
+            "description": "Analyze French real-estate prices per m² (DGFiP DVF), local household income and affordability (INSEE Filosofi), and co…"
+          },
+          {
+            "name": "folio-sanctions-pep",
+            "description": "Run multi-regime sanctions, enforcement, PEP, and offshore-leaks compliance checks on companies and individuals using F…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
