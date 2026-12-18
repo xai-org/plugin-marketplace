@@ -489,6 +489,23 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "idiolect",
+      "description": "Write and revise emails, messages, posts, replies, and docs with your Idiolect AI Writing Profile.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/moshpit-labs/idiolect-mcp.git",
+        "sha": "48b892eff27142bde329079f0af255d4d20b322f"
+      },
+      "homepage": "https://idiolect.app",
+      "keywords": [
+        "idiolect",
+        "idiolect ai"
+      ],
+      "domains": [
+        "idiolect.app"
+      ]
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
