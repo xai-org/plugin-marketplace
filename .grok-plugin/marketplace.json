@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "postcapy",
+      "description": "Draft social posts, find open calendar slots, schedule posts and review performance through Postcapy. Requires a Postcapy account and a paid plan after a seven-day trial.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AmberCodeApps/postcapy-agent.git",
+        "sha": "831efdf3e909cb50f8d82f7cff218faaf3216596"
+      },
+      "homepage": "https://postcapy.com/docs/mcp",
+      "keywords": [
+        "postcapy"
+      ],
+      "domains": [
+        "postcapy.com"
+      ],
+      "author": {
+        "name": "Postcapy",
+        "url": "https://postcapy.com"
+      }
     }
   ]
 }
