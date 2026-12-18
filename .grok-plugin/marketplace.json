@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "genppt",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Illyism/genppt-claude-plugin.git",
+        "sha": "6e1822921ffb3c74fff590f1afa67b68f545c927"
+      },
+      "description": "Create, revise, and export designed slide decks (.pptx, native Editable PowerPoint, PDF, and social carousels) via the GenPPT remote MCP server.",
+      "category": "productivity",
+      "homepage": "https://genppt.com/docs/mcp",
+      "keywords": ["genppt", "genppt deck", "genppt slides", "genppt pptx", "genppt carousel", "genppt mcp"],
+      "domains": ["genppt.com"]
     }
   ]
 }
