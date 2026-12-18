@@ -505,6 +505,76 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vibetool-api",
+      "description": "Hosted backend for mobile apps and websites: per-app database, file storage, end-user sign-in and email behind one API key, with an MCP server and a skill.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibe-Tool-Org/vibetool-api-skill.git",
+        "sha": "8440c74302006991db7f3badff4b510fadc100f8",
+        "path": "grok"
+      },
+      "homepage": "https://api.vibetool.org/console/",
+      "keywords": ["vibetool api", "api.vibetool.org", "vibetool backend"],
+      "domains": ["vibetool.org", "api.vibetool.org"]
+    },
+    {
+      "name": "vibepay",
+      "description": "Accept mobile-wallet payments for your site: check setup, create test payments, simulate payments, inspect webhooks and wallets through the VibePay MCP server.",
+      "category": "payments",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibe-Tool-Org/vibepay-skill.git",
+        "sha": "ee9894737314132d923e662f96b328ac1722bfb6",
+        "path": "grok"
+      },
+      "homepage": "https://payment.vibetool.org",
+      "keywords": ["vibepay", "vibepay payments", "payment.vibetool.org"],
+      "domains": ["payment.vibetool.org"]
+    },
+    {
+      "name": "vibetool-image-api",
+      "description": "Generate images with your own VibeTool AI Image Generator API plan: styles, saved character and environment blueprints, and your image history.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibe-Tool-Org/vibetool-image-api-skill.git",
+        "sha": "b0b47d851f1548d600dc7ea7e6e317786de7cdca",
+        "path": "grok"
+      },
+      "homepage": "https://app.vibetool.org/mcp",
+      "keywords": ["vibetool image api", "vibetool image generator"],
+      "domains": ["app.vibetool.org"]
+    },
+    {
+      "name": "vibetool-audio-api",
+      "description": "Turn text into MP3 speech with your own VibeTool AI Audio Generator API plan: voices, speech models and cloned voices.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibe-Tool-Org/vibetool-audio-api-skill.git",
+        "sha": "04961c5bad86a4a501147a6eaed532544c190f07",
+        "path": "grok"
+      },
+      "homepage": "https://app.vibetool.org/mcp",
+      "keywords": ["vibetool audio api", "vibetool text to speech"],
+      "domains": ["app.vibetool.org"]
+    },
+    {
+      "name": "vibetool-sfx-api",
+      "description": "Make sound effects from a text description with your own VibeTool AI SFX Generator API plan, with presets for games, video and apps.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vibe-Tool-Org/vibetool-sfx-api-skill.git",
+        "sha": "2756782e1a3e096387d57a0f743fe7cb2fc61190",
+        "path": "grok"
+      },
+      "homepage": "https://app.vibetool.org/mcp",
+      "keywords": ["vibetool sfx api", "vibetool sound effects"],
+      "domains": ["app.vibetool.org"]
     }
   ]
 }
