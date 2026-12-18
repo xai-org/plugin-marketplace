@@ -1580,6 +1580,32 @@
         ]
       }
     },
+    "unotes": {
+      "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "unotes",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "building-study-guides",
+            "description": "Turns one or more uNotes documents into a study guide, summary, cheat sheet, or practice questions in the chat, and qui…"
+          },
+          {
+            "name": "planning-revision",
+            "description": "Builds a revision plan from the user's uNotes flashcard decks, quizzes, study streak, and monthly quota. Use when the u…"
+          },
+          {
+            "name": "researching-course-material",
+            "description": "Searches the uNotes study library for course material such as past exams, assignments, lab reports, and lecture notes,…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",
