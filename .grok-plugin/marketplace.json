@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hio",
+      "description": "HiO business integration (hosted MCP server). Read your business's customer conversations and HiO's draft replies, search what HiO knows about the business, review the growth opportunities HiO found, and ask HiO questions. Sign in with your HiO account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hioctave-ai/hio-plugin.git",
+        "sha": "b00c2c722c2a75f85e90ab086f0d2f73e29d93bb"
+      },
+      "homepage": "https://hio.ai",
+      "keywords": ["hio", "hio.ai"],
+      "domains": ["hio.ai", "app.hio.ai", "api.hio.ai"]
     }
   ]
 }
