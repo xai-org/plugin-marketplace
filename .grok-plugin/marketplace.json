@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "enrichr",
+      "description": "Enrichr Web Capture: see how a live web page was built (DOM, CSS, design tokens, motion, WebGL, assets) through the hosted Enrichr MCP server, then verify and rebuild it. Needs an Enrichr account.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/chrisjeffries24/claude-enrichr-skill.git",
+        "sha": "67623cbd833351993a9034a5074bd5b73ffe4396"
+      },
+      "homepage": "https://enrichr.dev",
+      "keywords": [
+        "enrichr",
+        "enrichr web capture",
+        "enrichr.dev"
+      ],
+      "domains": [
+        "enrichr.dev"
+      ],
+      "author": {
+        "name": "Enrichr",
+        "url": "https://enrichr.dev"
+      }
     }
   ]
 }
