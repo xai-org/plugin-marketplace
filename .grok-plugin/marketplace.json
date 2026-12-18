@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "getstream",
+      "description": "Official Stream plugin. Build with Stream Chat, Video, Feeds, and Moderation: scaffold apps, add Stream to existing projects, and query and manage your Stream apps through the hosted Stream MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/GetStream/agent-skills.git",
+        "sha": "d047d132f2b40e187e47f1686e2207903f65d518"
+      },
+      "homepage": "https://getstream.io/agent-skills/",
+      "keywords": ["getstream", "stream chat sdk", "stream video sdk", "stream feeds sdk", "stream activity feeds", "stream moderation api", "stream mcp"],
+      "domains": ["getstream.io", "dashboard.getstream.io"],
+      "author": {
+        "name": "Stream",
+        "url": "https://getstream.io"
+      }
     }
   ]
 }
