@@ -308,6 +308,19 @@
       "domains": ["browser-use.com", "cloud.browser-use.com"]
     },
     {
+      "name": "norman-finance",
+      "description": "Connect Norman Finance via OAuth to review invoices, receipts and bookkeeping. Includes German DATEV and ELSTER workflows and Polish KPiR and JPK checks.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/norman-finance/norman-mcp-server.git",
+        "sha": "1067cd8b88d752f970cd1aef4d6460fe41ca5fdf"
+      },
+      "homepage": "https://norman.finance/de/en/mcp",
+      "keywords": ["norman finance", "norman bookkeeping", "norman mcp"],
+      "domains": ["norman.finance", "app.norman.finance", "mcp.norman.finance"]
+    },
+    {
       "name": "datadog",
       "description": "Datadog observability integration. Query logs, metrics, traces, and profiles, search and manage monitors, dashboards, and incidents, and investigate issues directly from Grok.",
       "category": "observability",
