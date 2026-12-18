@@ -508,12 +508,12 @@
     },
     {
       "name": "agent-analytics",
-      "description": "agentanalytics.sh: ask your agent where your site loses signups and what to fix next (hosted MCP server + skills). Run a growth audit, read traffic, pages, funnels, retention and session paths, and create and read A/B experiments. Try it with no account on read-only demo data, or sign in with Google or GitHub; no API key needed.",
+      "description": "agentanalytics.sh: MCP-only hosted server at https://mcp.agentanalytics.sh/mcp plus 3 skills. Run a growth audit and read traffic, funnels, retention, and session paths. One-click Try with demo data needs no account or API key; all 39 tools are safely callable with non-persisted synthetic writes. Or sign in with Google or GitHub.",
       "category": "monitoring",
       "source": {
         "source": "url",
         "url": "https://github.com/Agent-Analytics/skills.git",
-        "sha": "9f150f7a9d61c140fb016877e9420274ff0c60b0"
+        "sha": "6a5494e2254335aa55699e35753908e894608bdf"
       },
       "homepage": "https://agentanalytics.sh/?utm_source=grok-marketplace&utm_medium=listing",
       "keywords": ["agentanalytics.sh", "agent analytics", "agent analytics mcp", "agent analytics growth audit"],
