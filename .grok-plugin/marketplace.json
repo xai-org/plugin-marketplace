@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "stocklake",
+      "description": "Stock market data for 3,500+ US, European and Asian stocks and ETFs via Stocklake's hosted MCP server: prices (delayed about 15 minutes), fundamentals, technical indicators, daily history, earnings, insider filings and financial statements, plus AI research, signals and macro/sector intelligence on Pro. 13 tools work with no account; Pro signs in with OAuth in the browser. 22 of 23 tools only read data; the other one edits your own Stocklake watchlist (Pro). Ships 12 skills and 3 commands.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mweber89/stocklake-plugin.git",
+        "sha": "864a5e4079a46a205f964f22799da8168e2f4f33"
+      },
+      "homepage": "https://www.stocklake.dev",
+      "keywords": ["stocklake", "stocklake mcp", "stocklake market data", "stocklake api"],
+      "domains": ["stocklake.dev", "www.stocklake.dev", "api.stocklake.dev"]
     }
   ]
 }
