@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "przypominamy",
+      "description": "Schedule SMS reminders with calendar links, preview costs, send SMS, MMS or voice, and check delivery via Przypominamy.com.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pawelmamcarz/przypominamy-grok-plugin.git",
+        "sha": "796859d3df6caeacee766709a93ac4546ad8c970"
+      },
+      "homepage": "https://przypominamy.com/mcp",
+      "keywords": ["przypominamy", "przypominamy sms", "przypominamy.com", "przypominamy mcp"],
+      "domains": ["przypominamy.com", "mcp.przypominamy.com", "app.przypominamy.com", "api.przypominamy.com"]
     }
   ]
 }
