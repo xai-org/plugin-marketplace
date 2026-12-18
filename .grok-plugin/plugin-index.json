@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "agentisend": {
+      "sha": "175908a2b852591210ee887a14ce793b80b00f5c",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agentisend",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agentisend",
+            "description": "AgentiSend is a transactional email API. Check what you may spend, preflight a send for free, and ask a person when a s…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
