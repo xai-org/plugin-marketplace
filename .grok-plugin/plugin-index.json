@@ -51,6 +51,32 @@
         ]
       }
     },
+    "backspin": {
+      "sha": "f2b74776d5a74cf94c137e013a721ebc0841cd16",
+      "version": "0.6.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "backspin",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "backspin-feed-builder",
+            "description": "Use when the user wants to size a niche job board filter, preview 10 free sample roles, forecast monthly XML/CSV feed j…"
+          },
+          {
+            "name": "backspin-job-search",
+            "description": "Use when the user wants to search direct employer ATS job postings across 68 platforms, pull a company hiring dossier,…"
+          },
+          {
+            "name": "backspin-job-watches",
+            "description": "Use when the user wants to set up recurring MonitorAgent job watchlists, inspect incremental /v1/changes or free /v1/cl…"
+          }
+        ]
+      }
+    },
     "base44": {
       "sha": "0d3b72a76e91d920f4a151b68dd224510ca5dc14",
       "version": "1.0.0-beta.1",
