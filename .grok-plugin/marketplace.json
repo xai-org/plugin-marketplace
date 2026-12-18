@@ -505,6 +505,15 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sandbase",
+      "description": "Find AI models and data APIs, inspect their inputs and prices, and run selected tools through the SandBase MCP server.",
+      "category": "development",
+      "source": { "type": "local", "path": "./external_plugins/sandbase" },
+      "homepage": "https://www.sandbase.ai",
+      "keywords": ["sandbase", "sandbase mcp", "sandbase api"],
+      "domains": ["sandbase.ai", "www.sandbase.ai", "api.sandbase.ai"]
     }
   ]
 }

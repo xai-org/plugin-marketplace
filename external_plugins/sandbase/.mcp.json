@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sandbase": {
+      "url": "https://api.sandbase.ai/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SANDBASE_API_KEY}"
+      }
+    }
+  }
+}
