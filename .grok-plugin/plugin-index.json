@@ -366,6 +366,32 @@
         ]
       }
     },
+    "dodomain": {
+      "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "dodomain",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "checking-domain-connections",
+            "description": "Reviews the DNS health of existing doDomain connections and queues rechecks after confirmation. Use when the user asks…"
+          },
+          {
+            "name": "connecting-customer-domains",
+            "description": "Starts and follows a doDomain connect session that points a customer's own domain at one of the user's apps, returns th…"
+          },
+          {
+            "name": "preflighting-domains",
+            "description": "Pre-flights a domain in doDomain before anyone touches DNS: finds who runs DNS, the DNS provider and registrable zone,…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
