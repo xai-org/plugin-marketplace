@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agorantis",
+      "description": "Product prices and stock at shops, each with the shop's own page and the time it was checked. Shops are ordered by price and check time only: no shop can pay to rank higher, and none is hidden.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Agorantis/agorantis-plugin.git",
+        "sha": "2eeaefaf275cbdb57b074c69a7c6bfede0a49bec"
+      },
+      "homepage": "https://agorantis.com",
+      "keywords": ["agorantis", "agorantis price", "agorantis prices", "agorantis price check"],
+      "domains": ["agorantis.com"],
+      "author": {
+        "name": "Agorantis, LLC",
+        "url": "https://agorantis.com"
+      }
     }
   ]
 }
