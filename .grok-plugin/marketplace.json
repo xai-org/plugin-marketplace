@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "novacopilot",
+      "description": "NovaCopilot: deterministic EU regulatory JSON with SHA-256 receipts. Source-bound answers on GDPR, EU AI Act, DORA and EU law through a remote MCP server (26 tools, 18 free). No key needed for free tools.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stigprivate-design/nova-open-agents.git",
+        "sha": "e7940ddfa0d344d6904fa937fd76de153f99e32b"
+      },
+      "homepage": "https://legal.exploreworldai.com/en/developers/mcp",
+      "keywords": ["novacopilot", "novacopilot mcp"],
+      "domains": ["legal.exploreworldai.com"]
     }
   ]
 }
