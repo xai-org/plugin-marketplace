@@ -1188,6 +1188,28 @@
         ]
       }
     },
+    "raconte": {
+      "sha": "5fbf64f51bf91dc25b6aaf731c68029226875171",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "raconte",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "customer-interviews",
+            "description": "Launch a series of customer interviews with Raconte from a research question. Use when someone wants to understand cust…"
+          },
+          {
+            "name": "interview-synthesis",
+            "description": "Synthesize the transcripts of a Raconte interview into findings. Use when someone asks what participants said, wants th…"
+          }
+        ]
+      }
+    },
     "railway": {
       "sha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
       "version": "1.8.1",

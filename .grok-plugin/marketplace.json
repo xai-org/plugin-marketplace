@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "raconte",
+      "description": "Raconte AI voice interviews: turn a research question into a voice interview, invite participants by link or email, and read or synthesize the transcripts through the hosted Raconte MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/raconte-ai/raconte-mcp.git",
+        "sha": "5fbf64f51bf91dc25b6aaf731c68029226875171"
+      },
+      "homepage": "https://raconte.ai",
+      "keywords": ["raconte", "raconte interview", "raconte transcript"],
+      "domains": ["raconte.ai"],
+      "author": {
+        "name": "Raconte",
+        "url": "https://raconte.ai"
+      }
     }
   ]
 }
