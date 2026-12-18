@@ -650,6 +650,40 @@
         ]
       }
     },
+    "flightclaw": {
+      "sha": "29ecd3839538f84addb8ebb31ee2cd4a1d949af3",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "flightclaw",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "book-flight",
+            "description": "Books real flights with AI through the FlightClaw MCP server. Searches about 300 airlines for cheap flights, ranks opti…"
+          },
+          {
+            "name": "manage-booking",
+            "description": "Manages flight bookings made with the FlightClaw MCP server. Lists orders, shows booking references and status, quotes…"
+          },
+          {
+            "name": "plan-group-trip",
+            "description": "Plans and books group trips and multi-city flights with the FlightClaw MCP server. Saves each traveler once, groups the…"
+          },
+          {
+            "name": "track-flight-price",
+            "description": "Tracks flight prices with the FlightClaw MCP server and emails an alert when a fare drops. Works as an AI flight price…"
+          },
+          {
+            "name": "traveler-profile",
+            "description": "Manages the traveler profile in the FlightClaw MCP server so an AI flight booking agent knows who flies and what they l…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
