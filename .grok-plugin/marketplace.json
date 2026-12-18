@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "redocly",
+      "description": "Official Redocly plugin: skills for Redocly CLI, lint rules and Redocly docs projects, plus the Redocly MCP server for live search in the Redocly documentation.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Redocly/redocly-plugin.git",
+        "sha": "dcce7eb4edba0eff4999a946c71badd2f36dde93",
+        "path": "plugins/redocly"
+      },
+      "homepage": "https://github.com/Redocly/redocly-plugin",
+      "keywords": ["redocly", "redocly cli", "redocly.yaml", "redocly lint", "recheck"],
+      "domains": ["redocly.com"]
     }
   ]
 }
