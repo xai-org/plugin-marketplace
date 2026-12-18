@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sync-socials",
+      "description": "Sign in to save a free social draft without an API key. Manage media, schedule approved posts on an eligible plan and check publishing results.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DamianoTobasco/sync-socials-agent.git",
+        "sha": "b5f354d6f485bd4fd984a97ad0089d3acd8d9233",
+        "path": "plugins/grok-sync-socials"
+      },
+      "homepage": "https://sync-socials.com/ai-social-media-agent.html",
+      "keywords": ["sync-socials", "sync socials"],
+      "domains": ["sync-socials.com", "app.sync-socials.com"],
+      "author": {
+        "name": "Evolve AI LLC",
+        "url": "https://sync-socials.com"
+      }
     }
   ]
 }
