@@ -1212,6 +1212,56 @@
         ]
       }
     },
+    "saymd": {
+      "sha": "8c991d7d1423a0bc4d4e8d441298d15778cbb5f1",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "saymd",
+            "description": "Record speech or an audio file into .ai/prompt.md, then load it into the current task"
+          },
+          {
+            "name": "saymd-bug",
+            "description": "Record a bug-report voice prompt into .ai/prompt.md (--template bug)"
+          },
+          {
+            "name": "saymd-continue",
+            "description": "Merge new speech into an existing .ai/prompt.md (Pro)"
+          },
+          {
+            "name": "saymd-feature",
+            "description": "Record a feature-spec voice prompt into .ai/prompt.md (--template feature)"
+          },
+          {
+            "name": "saymd-inbox",
+            "description": "Pull voice notes sent from the phone (saymd Telegram bot) into this repo, then pick up the next task or spec (Pro Cloud)"
+          },
+          {
+            "name": "saymd-out",
+            "description": "Speak in one language and write the Markdown prompt in another (Pro --out)"
+          },
+          {
+            "name": "saymd-plan",
+            "description": "Record an implementation-plan voice prompt into .ai/prompt.md (--template plan)"
+          },
+          {
+            "name": "saymd-review",
+            "description": "Review .ai/prompt.md for gaps before implementation (Pro)"
+          },
+          {
+            "name": "saymd-split",
+            "description": "Split one long voice memo into ordered task files in .ai/tasks/, grounded in this repo (Pro --split --ground)"
+          }
+        ],
+        "skills": [
+          {
+            "name": "saymd",
+            "description": "Voice inbox for the repo. Turn spoken ideas, audio files or Telegram voice notes into a structured Markdown spec (.ai/p…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
