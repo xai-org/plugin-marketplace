@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "nano-fetch",
+      "description": "Pay-per-call HTTP 402 in Nano (XNO). Fetch a URL and, when it answers 402 with a Nano price, pay it once through the operator's own signer and retry. Per-call cap and total budget in raw, a replay journal that survives a restart, standard-library Python only, and no key or seed in the plugin.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dhyabi2/the-unowned-rail.git",
+        "sha": "c46ae8d15d6d32960310a1e6670af8b759cd9842",
+        "path": "skills/nano-fetch"
+      },
+      "homepage": "https://github.com/dhyabi2/the-unowned-rail/tree/main/skills/nano-fetch",
+      "keywords": ["nano-fetch", "nano xno", "xno payment", "nano x402"],
+      "author": {
+        "name": "dhyabi2",
+        "url": "https://github.com/dhyabi2"
+      }
     }
   ]
 }
