@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "statify",
+      "description": "Read App Store, Google Play and Microsoft Store analytics, reviews and keyword ranks, every number quality-labelled, with Statify.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "fdda0dcf8bf05f57751fd353587ff039e3015f8e",
+        "path": "statify"
+      },
+      "homepage": "https://statify.now/docs/mcp",
+      "keywords": ["statify", "statify mcp"],
+      "domains": ["statify.now", "app.statify.now"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
