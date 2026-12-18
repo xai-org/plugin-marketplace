@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mimon",
+      "description": "Mimon runs coordinated Creator launches for software on X. Brands follow their launches, the Creators who posted and what the posts brought, and set up a new launch; Creators see their offers, posts and earnings and hand in their post link. Hosted OAuth MCP server; never writes a Creator's post, moves money or posts to X.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Codehagen/mimon-agent.git",
+        "sha": "4f294bf27f330f3f31bd755f45ae7aa96b13c0df"
+      },
+      "homepage": "https://getmimon.com/agents",
+      "keywords": ["mimon", "mimon launch", "mimon creators", "mimon offers"],
+      "domains": ["getmimon.com"]
     }
   ]
 }
