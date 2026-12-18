@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "praxy-jobs",
+      "description": "Praxy Jobs search. Find open jobs from employer career sites and public job boards, read full job descriptions, see a company's openings and the newest postings, with direct apply links.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Praxyhq/praxy-jobs-mcp.git",
+        "sha": "5f9387db51f422d1b960a74750527ebb7e4c73c4"
+      },
+      "homepage": "https://praxyjobs.com/docs/mcp",
+      "keywords": ["praxy", "praxy jobs", "praxyjobs"],
+      "domains": ["praxyjobs.com"],
+      "author": {
+        "name": "Praxel",
+        "url": "https://praxyjobs.com"
+      }
     }
   ]
 }
