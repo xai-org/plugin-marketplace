@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sightradar",
+      "description": "Official SightRadar plugin: seven skills for the SightRadar face recognition API. Find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries, and delete face data.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sightradar-hq/sightradar-skills.git",
+        "sha": "163ffbe0520328fbba389a8d93b6a4dbf651c5d9"
+      },
+      "homepage": "https://sightradar.com",
+      "keywords": ["sightradar", "sightradar api", "sightradar face recognition", "sightradar face search"],
+      "domains": ["sightradar.com", "api.sightradar.com"],
+      "author": {
+        "name": "SightRadar",
+        "url": "https://sightradar.com"
+      }
     }
   ]
 }
