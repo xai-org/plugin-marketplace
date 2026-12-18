@@ -650,6 +650,32 @@
         ]
       }
     },
+    "glitchless": {
+      "sha": "e5d3301fd8da546c3789119ba24fe71d8ba41c62",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "glitchless",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "dashboard",
+            "description": "Build a game's own Glitchless dashboard. Work out what this game's developer wants to know, add the collectors for it (…"
+          },
+          {
+            "name": "instrument",
+            "description": "Add Glitchless observability to a game (Unity 6.0+, Godot 4.5+, Unreal Engine 5.8 or 5.9, Three.js or React Three Fiber…"
+          },
+          {
+            "name": "triage",
+            "description": "Find and fix the most important problem in a game (Unity, Godot, Unreal, Three.js, GameMaker, Roblox, Phaser, Babylon.j…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
