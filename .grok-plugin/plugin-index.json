@@ -366,6 +366,32 @@
         ]
       }
     },
+    "desearch": {
+      "sha": "b2962d9c4d1beb88c75b349f2b0e10898f77db03",
+      "version": "0.8.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "desearch",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "desearch",
+            "description": "Choose which Desearch MCP tool to call. Use when the task needs a web search, a public page as text, markdown or HTML,…"
+          },
+          {
+            "name": "desearch-company-search",
+            "description": "Find companies that match a plain-language description, or enrich domains the user already has, with their public email…"
+          },
+          {
+            "name": "desearch-people-search",
+            "description": "Find people and creators on X, YouTube, LinkedIn, or TikTok who match a plain-language description with the Desearch Pe…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
