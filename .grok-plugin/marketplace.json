@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "linkly",
+      "description": "Official Linkly plugin: create branded short links, track click analytics, and keep the links in your docs healthy through the hosted Linkly MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Linkly-HQ/linkly-claude-plugin.git",
+        "sha": "005245fc3604ede1f7eef0a79bb88ba5f353a503"
+      },
+      "homepage": "https://linklyhq.com/support/mcp-server",
+      "keywords": ["linkly", "linkly mcp", "linkly short link", "linkly analytics"],
+      "domains": ["linklyhq.com", "app.linklyhq.com", "mcp.linklyhq.com"],
+      "author": {
+        "name": "Linkly",
+        "email": "support@linklyhq.com",
+        "url": "https://linklyhq.com"
+      }
     }
   ]
 }
