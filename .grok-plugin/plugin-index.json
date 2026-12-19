@@ -1,6 +1,28 @@
 {
   "version": 1,
   "plugins": {
+    "account-executive-jobs": {
+      "sha": "f3b90005b2829820e6880da05732ed14324df12c",
+      "version": "1.1.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "account-executive-jobs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "account-executive-jobs",
+            "description": "Use when someone wants to find account executive or sales jobs, apply to a job hosted on AccountExecutiveJobs.com, revi…"
+          },
+          {
+            "name": "hire-first-account-executive",
+            "description": "Use when a founder or small team wants to make their first sales hire. Covers deciding between a founding AE and an SDR…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
