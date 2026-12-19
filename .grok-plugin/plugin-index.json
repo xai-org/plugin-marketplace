@@ -692,6 +692,28 @@
         ]
       }
     },
+    "intent-verify": {
+      "sha": "7b7ff7687f0d9b51f17a59ff54c758d0d93e14a5",
+      "version": "0.2.1",
+      "components": {
+        "commands": [
+          {
+            "name": "check",
+            "description": "Check a markdown spec against a repository for lexical coverage (advisory only)"
+          },
+          {
+            "name": "map",
+            "description": "Map markdown acceptance items to explicit source and test evidence roots (advisory only)"
+          }
+        ],
+        "skills": [
+          {
+            "name": "intent-verify",
+            "description": "Check a markdown spec, INTENT.md, or handoff doc against a repository for lexical coverage, or map its acceptance items…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

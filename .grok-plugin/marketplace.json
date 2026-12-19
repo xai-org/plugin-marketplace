@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "intent-verify",
+      "description": "Compare a Markdown spec with a repository and map acceptance criteria to source and test files. Intent Verify reports lexical matches and gaps for review. Requires the local intent-verify CLI.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hermes-labs-ai/intent-verify.git",
+        "sha": "7b7ff7687f0d9b51f17a59ff54c758d0d93e14a5"
+      },
+      "homepage": "https://github.com/hermes-labs-ai/intent-verify",
+      "keywords": ["intent-verify", "intent verify"]
     }
   ]
 }
