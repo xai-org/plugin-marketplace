@@ -505,6 +505,41 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kling-ai-china",
+      "description": "Official Kling AI China plugin for image and video generation using a China Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin-cn.git",
+        "sha": "301ee60742a1836770aa07cc22b27a349c41afa8"
+      },
+      "homepage": "https://klingai.com/",
+      "keywords": [
+        "kling",
+        "kling ai",
+        "image generation",
+        "video generation",
+        "mcp",
+        "china"
+      ],
+      "domains": [
+        "klingai.com"
+      ]
+    },
+    {
+      "name": "kling-ai-global",
+      "description": "Official Kling AI Global plugin for image and video generation using a Global Kling account.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git",
+        "sha": "d8935d5586d12a823490b69c9fd1e66dc70635e2"
+      },
+      "homepage": "https://kling.ai/",
+      "keywords": ["kling", "kling ai", "kling image generation", "kling video generation", "kling 4.0", "global"],
+      "domains": ["kling.ai"]
     }
   ]
 }
