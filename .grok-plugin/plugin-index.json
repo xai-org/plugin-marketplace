@@ -1,6 +1,72 @@
 {
   "version": 1,
   "plugins": {
+    "auditmatic": {
+      "sha": "68513d406b5b0be55ea6692923f322b6efe97eef",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "auditmatic",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "auditmatic-ai-prompt-research",
+            "description": "Find the questions people ask about a market, how ChatGPT answers them, and which sites get cited in the answers. Use w…"
+          },
+          {
+            "name": "auditmatic-ai-visibility-audit",
+            "description": "Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most likely to…"
+          },
+          {
+            "name": "auditmatic-audit-fix",
+            "description": "Run a site audit, fix the findings in the site's code, and confirm the score change with a second audit. Use when asked…"
+          },
+          {
+            "name": "auditmatic-competitive-landscape",
+            "description": "Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps."
+          },
+          {
+            "name": "auditmatic-competitor-analysis",
+            "description": "Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps."
+          },
+          {
+            "name": "auditmatic-keyword-clustering",
+            "description": "Cluster keywords by intent and map them to existing or proposed pages."
+          },
+          {
+            "name": "auditmatic-keyword-research",
+            "description": "Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms."
+          },
+          {
+            "name": "auditmatic-link-prospecting",
+            "description": "Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals."
+          },
+          {
+            "name": "auditmatic-local-seo",
+            "description": "Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location."
+          },
+          {
+            "name": "auditmatic-seo-audit",
+            "description": "Audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes m…"
+          },
+          {
+            "name": "auditmatic-seo-coach",
+            "description": "Enter a friendly Auditmatic coach mode that explains workflows, recommends next steps, and helps users use agents, web…"
+          },
+          {
+            "name": "auditmatic-seo-project-setup",
+            "description": "Populate a project's shared Auditmatic context — site scope, goals, positioning, competitors, key pages, and preference…"
+          },
+          {
+            "name": "auditmatic-seo-report",
+            "description": "Write and save an Auditmatic report as one self-contained HTML page. Use when a skill has finished its research, and wh…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
