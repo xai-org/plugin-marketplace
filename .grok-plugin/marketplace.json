@@ -6,6 +6,15 @@
   },
   "plugins": [
     {
+      "name": "lintlang-audit",
+      "description": "Audit a named AI agent instruction, system prompt, tool definition, or configuration with LintLang's deterministic offline CLI. Run on request; no model call or network access during scans.",
+      "category": "development",
+      "source": { "type": "local", "path": "./external_plugins/lintlang-audit" },
+      "homepage": "https://lintlang.ai/",
+      "keywords": ["lintlang", "lintlang audit", "hermes labs"],
+      "domains": ["lintlang.ai"]
+    },
+    {
       "name": "vercel",
       "description": "Vercel deployment platform integration. Manage deployments, check build status, access logs, configure domains, and control your frontend infrastructure directly from Grok.",
       "category": "deployment",
