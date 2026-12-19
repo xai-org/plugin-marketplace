@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "bitpont-networks",
+      "description": "Check a token’s address, native status and decimal precision on a named network using Bitpont’s hosted MCP server before building a wallet or bridge integration.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bitpont/agent-skills.git",
+        "sha": "6ea5c9ead4b16802eb9008615fbc5bfa6b56496f",
+        "path": "plugins/bitpont-networks"
+      },
+      "homepage": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "keywords": ["bitpont", "bitpont networks"],
+      "domains": ["bitpont.com", "www.bitpont.com"],
+      "author": {
+        "name": "Bitpont",
+        "url": "https://www.bitpont.com/"
+      }
     }
   ]
 }
