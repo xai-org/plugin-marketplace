@@ -489,6 +489,19 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "dotsy",
+      "description": "Official dotsy plugin: build, edit, import and publish websites from your AI agent through the hosted dotsy MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dotsy-ai/dotsy.git",
+        "sha": "7a65eb4a88c349f50b238464b7e1015957155b0f"
+      },
+      "homepage": "https://dotsy.ai",
+      "keywords": ["dotsy", "website builder", "hosting", "mcp"],
+      "domains": ["dotsy.ai", "mcp.dotsy.ai"]
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
