@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dazzi",
+      "description": "Search the files on your own computer from Grok through Dazzi: read-only OAuth sign-in with personal data masked on your computer.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Marker-Inc-Korea/AutoRAG.git",
+        "sha": "9bc11ce7bbd3e2614d021572bb779e5b79239ca6",
+        "path": "plugins/dazzi"
+      },
+      "homepage": "https://dazziapp.com/guides/connect-ai/",
+      "keywords": ["dazzi", "dazzi-finder"],
+      "domains": ["dazziapp.com"]
     }
   ]
 }
