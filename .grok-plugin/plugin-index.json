@@ -692,6 +692,50 @@
         ]
       }
     },
+    "iprwise": {
+      "sha": "0c00943d6669c8ecd11c636fa3693bc8ad7acc08",
+      "version": "1.4.0",
+      "components": {
+        "agents": [
+          {
+            "name": "filing-planner",
+            "description": "Specialist IP subagent that plans international brand protection and multi-country trademark, patent, and industrial de…"
+          },
+          {
+            "name": "refusal-auditor",
+            "description": "Specialist IP subagent that triages WIPO Madrid provisional refusals and national office actions using IPRwise MCP tool…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "iprwise",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "filing-strategy",
+            "description": "Use when a user wants international brand protection or to protect a trademark, patent or industrial design in several…"
+          },
+          {
+            "name": "foreign-associate",
+            "description": "Use when a user needs to find an IP lawyer, trademark attorney or patent attorney abroad (local counsel, foreign associ…"
+          },
+          {
+            "name": "get-started",
+            "description": "Shows a user who has just connected IPRwise what it can do and suggests first questions."
+          },
+          {
+            "name": "ip-watch-and-leads",
+            "description": "Use when monitoring brands or auditing a company's or competitor's international IP filings and Madrid, PCT or worldwid…"
+          },
+          {
+            "name": "refusal-triage",
+            "description": "Use when a user receives a WIPO Madrid provisional refusal or a national IP office action - inspecting the registration…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
