@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ace",
+      "description": "ACE, the agentic stock market search engine (hosted MCP server + skill). Research any theme, find its niche players and walk the supply chain: which listed companies are in a field, how each one earns and the share of revenue of each activity, and who its customers, suppliers, partners and competitors are, with the figures and words of the companies' own annual reports. Sign in with a Google account; nine read-only tools.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ace-market-map/ace-agent.git",
+        "sha": "ee9ed11b76c28739f2fe28a06e01d9e8865b92a8",
+        "path": "grok"
+      },
+      "homepage": "https://www.acemarketmap.com",
+      "keywords": ["ace market map", "acemarketmap", "ace stock research", "ace mcp"],
+      "domains": ["acemarketmap.com", "api.acemarketmap.com"],
+      "author": {
+        "name": "ACE Analytics Ltd",
+        "url": "https://www.acemarketmap.com"
+      }
     }
   ]
 }
