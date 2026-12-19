@@ -508,12 +508,12 @@
     },
     {
       "name": "windsock",
-      "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number, via Windsock's hosted MCP server (OAuth sign-in, free account). Includes skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence.",
+      "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number, via Windsock's hosted MCP server (OAuth sign-in, free account). Includes skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence. Estimates only; not tax, legal or financial advice.",
       "category": "data",
       "source": {
         "source": "url",
         "url": "https://github.com/team-windsock/windsock-mcp.git",
-        "sha": "8fb5fb62c7670542ad7d56909bc7690c75e356ee",
+        "sha": "be5de556de1765cea2124c03ad432866901a06c4",
         "path": "plugins/windsock"
       },
       "homepage": "https://windsock.ai/mcp",
