@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "meridian",
+      "description": "Meridian project management office (PMO) integration. Ask about your dashboard, projects, work items, cycles, requirements, test cases and runs, pages, delivery reports, risks, milestones, status reports and timesheets, log time, update work items or record test results, through the hosted Meridian MCP server with OAuth sign-in.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/meridian4pm/meridian-grok-plugin.git",
+        "sha": "9270891ddbcf4747fe753f86eecde2b1d7e1b08d"
+      },
+      "homepage": "https://www.meridian4pm.com/mcp-server",
+      "keywords": ["meridian", "meridian pmo", "meridian4pm", "meridian mcp"],
+      "domains": ["meridian4pm.com"]
     }
   ]
 }
