@@ -505,6 +505,36 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "typesheet",
+      "description": "Strictly typed spreadsheets for agents and operators (hosted OAuth MCP server + skill). Query typed tables, manage column schemas, constraints, and computed formulas, propose source-cited rows for one-click human diff approval, and export zero-dependency TypeScript, Zod, PostgreSQL DDL, Python Pydantic, JSON Schema, and CSV.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/typesheet/plugins.git",
+        "sha": "7d208eb52c20d069507e086001e02ebcdfa68502"
+      },
+      "homepage": "https://typesheet.com",
+      "keywords": [
+        "typesheet",
+        "spreadsheet",
+        "typed spreadsheet",
+        "csv",
+        "excel",
+        "zod",
+        "postgresql",
+        "pydantic",
+        "typesheet mcp"
+      ],
+      "domains": [
+        "typesheet.com"
+      ],
+      "version": "2.1.0",
+      "author": {
+        "name": "Typesheet",
+        "url": "https://typesheet.com"
+      }
     }
   ]
 }
