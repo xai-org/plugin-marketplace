@@ -1276,6 +1276,28 @@
         ]
       }
     },
+    "spotcam": {
+      "sha": "88d716a8a147a67520fe061d240741ab405b788c",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "spotcam",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "spotcam",
+            "description": "Use when the user asks about their SpotCam cameras — which cameras they have, whether a camera is online, what a camera…"
+          },
+          {
+            "name": "spotcam-ai-plans",
+            "description": "Use when the user asks which SpotCam AI detection plan they need, what a camera can detect, what a plan includes or cos…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "c7a0580169add3913fded64b9aeb6c43e87ca794",
       "version": "0.15.2",

@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "spotcam",
+      "description": "Official SpotCam plugin: list your SpotCam cloud cameras, view each camera's latest image, search recorded events, and export video clips and time-lapses through the hosted SpotCam MCP server. Sign in with your SpotCam account (OAuth).",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SpotCam-Cloud/spotcam-plugins.git",
+        "sha": "88d716a8a147a67520fe061d240741ab405b788c",
+        "path": "plugins/spotcam"
+      },
+      "homepage": "https://github.com/SpotCam-Cloud/spotcam-plugins",
+      "keywords": ["spotcam", "spotcam camera", "myspotcam"],
+      "domains": ["myspotcam.com", "mcp.myspotcam.com"],
+      "author": {
+        "name": "SpotCam Co., Ltd.",
+        "url": "https://www.myspotcam.com"
+      }
     }
   ]
 }
