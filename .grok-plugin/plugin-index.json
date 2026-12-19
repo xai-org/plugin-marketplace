@@ -496,6 +496,23 @@
         ]
       }
     },
+    "fidelis": {
+      "version": "0.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fidelis",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fidelis-memory",
+            "description": "Recall local records when a turn depends on prior work or decisions, or store and correct facts the user intends to ret…"
+          }
+        ]
+      }
+    },
     "figma": {
       "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
       "version": "2.2.257",
