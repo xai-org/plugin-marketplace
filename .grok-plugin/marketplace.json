@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wakato",
+      "description": "Run your business from Grok Build with Wakato: contacts, tables, documents, pages and websites, forms, bookings, social posts, your shop and the Wakato Marketplace. Signs in with Connect with Wakato (OAuth); you choose your whole account or some spaces, and what it may do.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wakato-inc/grok-plugin.git",
+        "sha": "6e6d1ceac99269a938cfedea854cf7f2eb827621"
+      },
+      "homepage": "https://www.wakato.io/developers/connect-ai-apps",
+      "keywords": ["wakato", "wakato marketplace", "wakato space", "wakato shop"],
+      "domains": ["wakato.io"],
+      "author": {
+        "name": "Wakato Inc.",
+        "url": "https://www.wakato.io"
+      }
     }
   ]
 }
