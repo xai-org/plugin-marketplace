@@ -505,6 +505,14 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rule-audit",
+      "description": "Find conflicting rules, coverage gaps and ambiguous priorities in a named system prompt. Rule Audit runs locally with Python and the installed rule-audit CLI.",
+      "category": "development",
+      "source": { "type": "local", "path": "./external_plugins/rule-audit" },
+      "homepage": "https://github.com/hermes-labs-ai/rule-audit",
+      "keywords": ["rule-audit", "rule audit"]
     }
   ]
 }

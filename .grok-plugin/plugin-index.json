@@ -1212,6 +1212,17 @@
         ]
       }
     },
+    "rule-audit": {
+      "version": "0.5.0",
+      "components": {
+        "skills": [
+          {
+            "name": "rule-audit",
+            "description": "Audit a named AI system-prompt file for contradictions, coverage gaps, priority ambiguities, meta-paradoxes and absolut…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
