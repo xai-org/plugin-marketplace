@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "zaer",
+      "description": "Official Zaer plugin: find where visitors get stuck on your website. Simulated visitors test it and report what to fix, through the hosted Zaer MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ZaerHQ/zaer-mcp.git",
+        "sha": "fecebf35277fdf9f2f4fa870e0003a79912e0ab7"
+      },
+      "homepage": "https://zaer.ai/developers/mcp",
+      "keywords": ["zaer", "zaer mcp", "zaer usability test"],
+      "domains": ["zaer.ai", "zaer.live"],
+      "author": {
+        "name": "Zaer",
+        "url": "https://zaer.ai"
+      }
     }
   ]
 }
