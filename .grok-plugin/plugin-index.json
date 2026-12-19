@@ -692,6 +692,32 @@
         ]
       }
     },
+    "justraised": {
+      "sha": "c9b4f206f9caaf64bf3899ee9126c976b2307d66",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "justraised",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "justraised-funding-signals",
+            "description": "Use when the user wants to find recently funded startups, track unannounced SEC EDGAR Form D quiet raises, monitor 24 l…"
+          },
+          {
+            "name": "justraised-icp-outreach",
+            "description": "Use when the user wants to match their B2B service or product offering to recently funded startups using Client-VC warm…"
+          },
+          {
+            "name": "justraised-vc-dry-powder",
+            "description": "Use when the user wants to track venture capital firms raising fresh dry powder via SEC Form D fund filings, analyze VC…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

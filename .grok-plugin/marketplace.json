@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "justraised",
+      "description": "JustRaised plugin: search recently funded startups, SEC Form D filings, buying triggers and venture capital firms through the hosted JustRaised MCP server. Sign in with your JustRaised account on first connect.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/854Labs/justraised.git",
+        "sha": "c9b4f206f9caaf64bf3899ee9126c976b2307d66"
+      },
+      "homepage": "https://justraisedfunding.com/developers",
+      "keywords": ["justraised", "justraised mcp", "just raised funding"],
+      "domains": ["justraisedfunding.com"],
+      "author": {
+        "name": "854 Labs LLC",
+        "url": "https://justraisedfunding.com"
+      }
     }
   ]
 }
