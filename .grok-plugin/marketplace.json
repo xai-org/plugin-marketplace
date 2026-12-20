@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pospo",
+      "description": "List brands and connected social channels using an existing Pospo connection.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shifuhuang/pospo-grok.git",
+        "sha": "fdf2f6ccc28080de50f393b88dd51b6400b2c330"
+      },
+      "homepage": "https://pospo.ai",
+      "keywords": ["pospo"],
+      "domains": ["pospo.ai"]
     }
   ]
 }
