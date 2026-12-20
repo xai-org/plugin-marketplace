@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taskade",
+      "description": "Official Taskade plugin: manage projects, tasks, AI agents and automations in your Taskade workspace, and build, check and fix Taskade Genesis apps, through the hosted Taskade MCP server with OAuth sign-in. Works on every Taskade plan, Free included.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/taskade/mcp.git",
+        "sha": "bbf26a86dd4fd220d8da6805d98a8e2d59e29899",
+        "path": "plugins/taskade"
+      },
+      "homepage": "https://www.taskade.com/docs/mcp",
+      "keywords": ["taskade", "taskade genesis", "taskade eve", "taskade mcp", "taskade workspace"],
+      "domains": ["taskade.com", "www.taskade.com"],
+      "author": {
+        "name": "Taskade",
+        "url": "https://www.taskade.com"
+      }
     }
   ]
 }
