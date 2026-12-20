@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vestige": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "vestige-mcp-server@7.2.2"
+      ]
+    }
+  }
+}

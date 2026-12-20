@@ -1807,6 +1807,45 @@
         ]
       }
     },
+    "vestige": {
+      "version": "7.2.2",
+      "components": {
+        "agents": [
+          {
+            "name": "executioner",
+            "description": "One-turn verifier checking draft claims against high-trust durable Vestige Strata memory and returning pass or veto."
+          },
+          {
+            "name": "rust-auditor",
+            "description": "Strict Rust 2024 code and security auditor checking panics, unsafe blocks, determinism, Clippy hygiene, and tests."
+          },
+          {
+            "name": "synthesis-composer",
+            "description": "Converts Vestige Strata retrievals into concise evidence-backed recommendations and tradeoffs."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "vestige",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vestige-causal-debug",
+            "description": "Trace failures backward to exact commits with causal_walk and inspect Chesterton Fence guards before modifying code."
+          },
+          {
+            "name": "vestige-guardrails",
+            "description": "Enforce sub-millisecond Rust rules, inspect signed Operator receipts via recall, and persist repo invariants in Strata."
+          },
+          {
+            "name": "vestige-proof-pr",
+            "description": "Verify offline Ed25519 in-toto DSSE Proof-Carrying Pull Requests linked to an exact git tree hash."
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
