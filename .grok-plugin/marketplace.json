@@ -6,6 +6,19 @@
   },
   "plugins": [
     {
+      "name": "roboad",
+      "description": "Audit a public homepage for SEO, AI search and answer readiness. Prioritize fixes using crawler, structured data and content evidence.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RoboAdApp/roboad-plugin.git",
+        "sha": "2ffee723489a594b55161d8046f57636ddb2361a"
+      },
+      "homepage": "https://www.roboad.ai",
+      "keywords": ["roboad", "roboad site scan"],
+      "domains": ["roboad.ai"]
+    },
+    {
       "name": "vercel",
       "description": "Vercel deployment platform integration. Manage deployments, check build status, access logs, configure domains, and control your frontend infrastructure directly from Grok.",
       "category": "deployment",
