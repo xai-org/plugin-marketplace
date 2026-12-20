@@ -505,6 +505,32 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "name-on-record",
+      "description": "Name on Record (remote MCP server + skills): check a name across trademark, company and domain registers, and watch it. Screen a brand name or a shortlist, read who holds a mark, and check each office's opposition deadline. Needs a Name on Record key. Not legal advice.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ANTEVO-CH/plugins.git",
+        "sha": "069a42a0e20510511bd9cecc6737164a2aa783d9",
+        "path": "plugins/name-on-record"
+      },
+      "homepage": "https://nameonrecord.com/names/",
+      "keywords": [
+        "name on record",
+        "trademark search",
+        "company register",
+        "domain check"
+      ],
+      "domains": [
+        "nameonrecord.com"
+      ],
+      "author": {
+        "name": "Name on Record",
+        "email": "contact@antevo.ch",
+        "url": "https://nameonrecord.com"
+      }
     }
   ]
 }
