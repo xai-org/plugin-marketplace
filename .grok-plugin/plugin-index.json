@@ -1207,13 +1207,87 @@
       }
     },
     "roasaurus": {
-      "sha": "a935ece2b3a5bc666b0851eb847b943bcb5a77c7",
-      "version": "1.0.0",
+      "sha": "981dc53ec4fda140150ad5edfe6f61ef55ed0ea7",
+      "version": "1.1.0",
       "components": {
+        "agents": [
+          {
+            "name": "roasaurus-analyst",
+            "description": "Webshop analyst that answers questions about one store's profit, ads, customers, products, website and tracking from th…"
+          }
+        ],
         "commands": [
+          {
+            "name": "ad-platforms",
+            "description": "TikTok, Reddit, LinkedIn and X ads"
+          },
+          {
+            "name": "attribution",
+            "description": "Compare attribution models per channel and campaign"
+          },
           {
             "name": "audit",
             "description": "Audit the store's ad accounts and rank fixes by measured profit"
+          },
+          {
+            "name": "budget",
+            "description": "Split the ad budget over channels with the marketing mix model"
+          },
+          {
+            "name": "change",
+            "description": "Prepare an ad change as a proposal for approval"
+          },
+          {
+            "name": "costs",
+            "description": "Check and set product, shipping and fixed costs"
+          },
+          {
+            "name": "creative-fatigue",
+            "description": "Ads whose click-through rate is falling, and which to refresh"
+          },
+          {
+            "name": "google-ads",
+            "description": "Google Ads: search terms, keywords, Performance Max and profit"
+          },
+          {
+            "name": "history",
+            "description": "What changed in the ad accounts and sites, and what it did"
+          },
+          {
+            "name": "leads",
+            "description": "Leads, pipeline and HighLevel follow-ups"
+          },
+          {
+            "name": "ltv",
+            "description": "Customer lifetime value, repeat purchases, subscriptions and audiences"
+          },
+          {
+            "name": "meta",
+            "description": "Meta ads: delivery, fatigue, profit and tracking"
+          },
+          {
+            "name": "metric",
+            "description": "Evaluate one metric or formula for a period and segment"
+          },
+          {
+            "name": "products",
+            "description": "Products that make money, and stock to reorder or move"
+          },
+          {
+            "name": "profit",
+            "description": "Profit and loss report with contribution margins"
+          },
+          {
+            "name": "promo",
+            "description": "Plan a sale or discount on profit"
+          },
+          {
+            "name": "seo",
+            "description": "Search Console, GA4, site, reviews and WordPress"
+          },
+          {
+            "name": "stores",
+            "description": "One report across every store you can open"
           },
           {
             "name": "tracking-health",
@@ -1222,6 +1296,14 @@
           {
             "name": "wasted-spend",
             "description": "Find ad spend without sales or profit and propose pauses to the Actions inbox"
+          },
+          {
+            "name": "weekly-brief",
+            "description": "Weekly brief: profit, goals, what changed and the open action plan"
+          },
+          {
+            "name": "why",
+            "description": "Explain why a number moved"
           }
         ],
         "mcpServers": [
@@ -1232,8 +1314,80 @@
         ],
         "skills": [
           {
+            "name": "ad-platforms",
+            "description": "TikTok, Reddit, LinkedIn and X (Twitter) ads with ROASaurus: live campaigns, ad groups, ads and performance, profit per…"
+          },
+          {
             "name": "ads-audit",
             "description": "Audit a webshop's paid ads with ROASaurus data (profit per campaign, attribution, ad performance, anomalies) and rank f…"
+          },
+          {
+            "name": "anomaly-explainer",
+            "description": "Explain why a webshop number moved with ROASaurus: statistical anomalies in revenue, orders, conversion rate, ad spend,…"
+          },
+          {
+            "name": "attribution-compare",
+            "description": "Compare attribution models in ROASaurus (last click, first click, last non-direct, linear, position-based, time decay,…"
+          },
+          {
+            "name": "budget-planner",
+            "description": "Plan an ad budget split across channels with ROASaurus's marketing mix model, budget optimiser and peer benchmarks, and…"
+          },
+          {
+            "name": "campaign-changes",
+            "description": "Prepare ad changes with ROASaurus (pause, budgets, bids, new Meta ads and ad sets, Google Ads keywords and ads, TikTok,…"
+          },
+          {
+            "name": "change-history",
+            "description": "What changed in the ad accounts and sites, and what it did to profit, with ROASaurus: the weekly action plan, the decis…"
+          },
+          {
+            "name": "costs-setup",
+            "description": "Check and set a webshop's costs in ROASaurus (product costs, shipping costs, fixed and custom costs, custom metrics) so…"
+          },
+          {
+            "name": "creative-fatigue",
+            "description": "Find tired ad creatives with ROASaurus: ads whose click-through rate is falling on real spend, which still earn their s…"
+          },
+          {
+            "name": "custom-metrics",
+            "description": "Custom metrics and dashboards in ROASaurus: evaluate any built-in or custom metric or formula over a period with filter…"
+          },
+          {
+            "name": "customer-ltv",
+            "description": "Analyse customer lifetime value, repeat purchases, cohorts, subscriptions and audiences of a webshop with ROASaurus. Re…"
+          },
+          {
+            "name": "google-ads",
+            "description": "Google Ads with ROASaurus: search terms, keywords, Performance Max, campaigns, conversion tracking, profit per campaign…"
+          },
+          {
+            "name": "leads-crm",
+            "description": "Leads and pipeline from ROASaurus and HighLevel: leads per channel and campaign, cost per lead, qualification and win r…"
+          },
+          {
+            "name": "meta-ads",
+            "description": "Meta (Facebook and Instagram) ads with ROASaurus: live insights, delivery diagnosis, the activity log, creative fatigue…"
+          },
+          {
+            "name": "multi-store-report",
+            "description": "One report across every store an agency or owner can open in ROASaurus: revenue, orders, ad spend, MER, net profit and…"
+          },
+          {
+            "name": "product-profit",
+            "description": "Show which products make money and which need stock, with ROASaurus product, inventory and cost data. Read-only. Use wh…"
+          },
+          {
+            "name": "profit-report",
+            "description": "A profit and loss report of a webshop from ROASaurus: revenue, product costs, shipping and fees, ad spend, other costs,…"
+          },
+          {
+            "name": "promo-planner",
+            "description": "Plan a sale or promotion on profit with ROASaurus (Black Friday, Cyber Monday, seasonal sales, discount codes): profit…"
+          },
+          {
+            "name": "seo-site",
+            "description": "Check a webshop's search and site performance with ROASaurus's Search Console, GA4, web analytics, Google Business Prof…"
           },
           {
             "name": "tracking-health",
@@ -1242,6 +1396,10 @@
           {
             "name": "wasted-spend",
             "description": "Find campaigns that spend without attributed orders, or with orders but negative profit, in ROASaurus, and turn the one…"
+          },
+          {
+            "name": "weekly-brief",
+            "description": "Write a short weekly brief of a webshop from ROASaurus data (profit, goals, what changed, alerts and the open action pl…"
           }
         ]
       }
