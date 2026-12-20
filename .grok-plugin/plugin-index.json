@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "asterwise": {
+      "sha": "0df943a57944c690d3cf6607e39cbfb585d191bd",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "asterwise",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
