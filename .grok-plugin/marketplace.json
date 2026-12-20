@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kdraigo",
+      "description": "Research, backtest and run trading strategies with your own AI: labs with notes and verdicts, Go strategies backtested on one-minute data, validation, a shared chart, alerts, and orders that wait for your confirmation. The hosted kdraigo MCP server plus two skills.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kdraigo/kdraigo_mcp.git",
+        "sha": "1c4fce23760d808fde17801c4c982ad4d66f2896",
+        "path": "plugin"
+      },
+      "homepage": "https://kdraigo.com",
+      "keywords": ["kdraigo", "kdraigo mcp", "kdraigo strategy", "kdraigo backtest", "kdraigo lab"],
+      "domains": ["kdraigo.com", "mcp.kdraigo.com"],
+      "author": {
+        "name": "kdraigo",
+        "url": "https://kdraigo.com"
+      }
     }
   ]
 }
