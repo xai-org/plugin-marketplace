@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rake-mcp",
+      "description": "Rake turns your PCB design into a simulated board so your coding agent can run your firmware, find bugs and test fixes.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rakelabs-ai/rake-mcp.git",
+        "sha": "bb368daf5bd7ba7d6144607a2143784e430144c6"
+      },
+      "homepage": "https://www.rakelabs.ai/docs/firmware-mcp",
+      "keywords": ["rake labs", "rake mcp", "rake twin"],
+      "domains": ["rakelabs.ai", "mcp.rakelabs.ai"],
+      "author": {
+        "name": "Rake Labs",
+        "url": "https://www.rakelabs.ai"
+      }
     }
   ]
 }
