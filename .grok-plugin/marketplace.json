@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "zaptoll",
+      "description": "ZapToll live data for AI agents (hosted MCP server): stock and crypto prices, SEC filings and company financials, insider trades, web search and page reading, and US property, flood and fire zone checks. Pay per call; new keys start with $1 of free credit.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/zaptoll"
+      },
+      "homepage": "https://zaptoll.com",
+      "keywords": [
+        "zaptoll",
+        "zaptoll mcp",
+        "zaptoll data"
+      ],
+      "domains": [
+        "zaptoll.com"
+      ]
     }
   ]
 }

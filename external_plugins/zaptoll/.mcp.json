@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "zaptoll": {
+      "type": "http",
+      "url": "https://zaptoll.com/mcp",
+      "headers": { "Authorization": "Bearer ${ZAPTOLL_API_KEY}" }
+    }
+  }
+}
