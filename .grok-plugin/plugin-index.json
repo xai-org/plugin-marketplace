@@ -689,8 +689,8 @@
       }
     },
     "loomascale": {
-      "sha": "7ec77f9eca5e102bd10f0404dbcc581a2f0d74b2",
-      "version": "1.1.7",
+      "sha": "4325700673955a52cec5b834612d10df890e8b20",
+      "version": "1.2.28",
       "components": {
         "mcpServers": [
           {
@@ -700,12 +700,64 @@
         ],
         "skills": [
           {
+            "name": "ads-performance-audit",
+            "description": "Run a deep, read-only audit of connected advertising accounts using LoomaScale MCP tools. Use when asked to audit ad pe…"
+          },
+          {
+            "name": "budget-pacing",
+            "description": "Check ad budget pacing and plan reallocation across connected Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and Reddit…"
+          },
+          {
+            "name": "competitor-ad-research",
+            "description": "Research competitors' public Google Ads, Meta Ads (Facebook and Instagram) and TikTok Ads creatives with LoomaScale. Us…"
+          },
+          {
+            "name": "conversion-tracking-audit",
+            "description": "Audit the path from ad click to conversion with LoomaScale across Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Reddi…"
+          },
+          {
+            "name": "creative-performance",
+            "description": "Analyze ad creative performance in connected Meta Ads, TikTok Ads, LinkedIn Ads and Google Ads accounts with LoomaScale…"
+          },
+          {
             "name": "cross-source-insights",
-            "description": "Explain marketing performance using relevant connected Google Ads, Meta Ads (Facebook Ads and Instagram Ads), LinkedIn…"
+            "description": "Explain marketing performance using relevant connected Google Ads, Meta Ads (Facebook Ads and Instagram Ads), TikTok Ad…"
+          },
+          {
+            "name": "gbp-local-seo-report",
+            "description": "Report local SEO performance for a connected Google Business Profile (GBP) with LoomaScale. Compare Google Search and M…"
+          },
+          {
+            "name": "gbp-profile-audit",
+            "description": "Audit a connected Google Business Profile (GBP) location with LoomaScale for incomplete or outdated details and rank th…"
+          },
+          {
+            "name": "gbp-review-management",
+            "description": "Analyze Google reviews on a connected Google Business Profile (GBP) with LoomaScale, draft a personalized owner reply t…"
+          },
+          {
+            "name": "getting-started",
+            "description": "Get started with the full LoomaScale plugin. On a first visit or setup recheck, show a verified 30-day snapshot of each…"
           },
           {
             "name": "loomascale",
-            "description": "Work with connected LoomaScale integrations for Google Ads, Meta Ads (Facebook Ads and Instagram Ads), LinkedIn Ads, Go…"
+            "description": "Work with connected LoomaScale integrations for Google Ads, Meta Ads (Facebook Ads and Instagram Ads), TikTok Ads, Link…"
+          },
+          {
+            "name": "performance-review",
+            "description": "Review paid campaign performance in connected Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and Reddit Ads accounts wi…"
+          },
+          {
+            "name": "scheduled-checks",
+            "description": "Run a recurring check of connected Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and Reddit Ads accounts with LoomaSca…"
+          },
+          {
+            "name": "seo-content-audit",
+            "description": "Audit organic search and content performance with LoomaScale using Google Search Console (GSC) and Google Analytics 4 (…"
+          },
+          {
+            "name": "waste-audit",
+            "description": "Find wasted ad spend in connected Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads or Reddit Ads accounts with LoomaScale…"
           }
         ]
       }

@@ -490,16 +490,16 @@
     },
     {
       "name": "loomascale",
-      "description": "Audit and manage Google Ads, Meta Ads, LinkedIn Ads, and analyze GA4, Google Tag Manager, Search Console and Merchant Center data via LoomaScale's hosted OAuth MCP server. Every change is shown first and runs only after you approve it; ad budgets are checked against your daily spend cap.",
+      "description": "Audit and manage Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, and analyze GA4, Google Tag Manager, Search Console and Merchant Center data via LoomaScale's hosted OAuth MCP server. Every change is shown first and runs only after you approve it; ad budgets are checked against your daily spend cap.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/loomascale/agent-plugin.git",
-        "sha": "7ec77f9eca5e102bd10f0404dbcc581a2f0d74b2",
-        "path": "plugins/loomascale"
+        "sha": "4325700673955a52cec5b834612d10df890e8b20",
+        "path": "plugins/grok/loomascale"
       },
       "homepage": "https://github.com/loomascale/agent-plugin",
-      "keywords": ["loomascale", "loomascale mcp", "loomascale ads", "loomascale google ads", "loomascale meta ads", "loomascale facebook ads", "loomascale instagram ads", "loomascale linkedin ads", "loomascale google analytics", "loomascale ga4", "loomascale google tag manager", "loomascale gtm", "loomascale search console", "loomascale gsc", "loomascale merchant center", "loomascale gmc"],
+      "keywords": ["loomascale", "loomascale mcp", "loomascale ads", "loomascale google ads", "loomascale meta ads", "loomascale facebook ads", "loomascale instagram ads", "loomascale tiktok ads", "loomascale linkedin ads", "loomascale google analytics", "loomascale ga4", "loomascale google tag manager", "loomascale gtm", "loomascale search console", "loomascale gsc", "loomascale merchant center", "loomascale gmc"],
       "domains": ["loomascale.com", "api.loomascale.com"]
     }
   ]
