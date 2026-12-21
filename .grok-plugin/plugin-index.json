@@ -1824,6 +1824,31 @@
         ]
       }
     },
+    "wildcrane": {
+      "sha": "6cf90037d82a29633b2f2683d5d7420421e08bf7",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "wildcrane",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "discuss-goal",
+            "description": "Use to discuss new work and prepare a WildCrane goal when WildCrane goal instructions are not already in this session."
+          },
+          {
+            "name": "task",
+            "description": "Use to discuss, refine, revise, resolve questions, implement, or land an existing WildCrane task."
+          },
+          {
+            "name": "wildcrane",
+            "description": "Open WildCrane settings on this computer — sign in, project folders and AI tools."
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
       "version": "1.44.0",
