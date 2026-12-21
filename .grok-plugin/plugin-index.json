@@ -1897,6 +1897,32 @@
           }
         ]
       }
+    },
+    "yottamod": {
+      "sha": "3ff80b38c0fc9177ae4bf3317ba3d0fcc8e4909f",
+      "version": "0.6.22",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "yottamod",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "briefing",
+            "description": "Summarize recent activity, reported usage, verified outcomes, and unfinished work for the local project authorized in Y…"
+          },
+          {
+            "name": "spend",
+            "description": "Show this month's AI spend for the local project authorized in YottaMod, with a month-end forecast, cache hit rate, spe…"
+          },
+          {
+            "name": "weekly",
+            "description": "Review this week, Monday through now, for the local project authorized in YottaMod: what got done, what it cost, and wh…"
+          }
+        ]
+      }
     }
   }
 }
