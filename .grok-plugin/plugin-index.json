@@ -366,6 +366,24 @@
         ]
       }
     },
+    "dhi-bursa-malaysia": {
+      "sha": "ac9653d7169c3e6b2ee0d50025bff7f025e98c3c",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "dhi-bursa",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "bursa-malaysia",
+            "description": "Look up companies listed on Bursa Malaysia (KLSE) through DHI-AI's MCP server: find a company, read its announcements t…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
