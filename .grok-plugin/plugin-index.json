@@ -1897,6 +1897,23 @@
           }
         ]
       }
+    },
+    "zoo": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "zoo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "zoo-cad",
+            "description": "Build, edit, measure, or preview parametric CAD models when the user selects Zoo, supplies a Zoo KCL project, or contin…"
+          }
+        ]
+      }
     }
   }
 }
