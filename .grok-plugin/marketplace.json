@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "upspring",
+      "description": "Live ads intelligence across 15M+ domains via Upspring's hosted MCP server. Look up advertisers, see advertiser spend and traffic tiers, how each advertiser sells and who they sell to, and which ads were added or removed each day. Sign in with your Upspring account on first connection; no API key needed.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RonDaha/upspring-cursor-plugin.git",
+        "sha": "5545b312550dadb987694fa61fb30749ac78c7eb"
+      },
+      "homepage": "https://upspring.ai",
+      "keywords": ["upspring", "upspring mcp", "upspring ads", "upspring advertisers"],
+      "domains": ["upspring.ai", "www.upspring.ai", "app.upspring.ai"],
+      "author": {
+        "name": "Upspring",
+        "url": "https://upspring.ai"
+      }
     }
   ]
 }
