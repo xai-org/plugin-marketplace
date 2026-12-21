@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "datapipe",
+      "description": "Datapipe data sources integration (hosted MCP server + skill). Query Google Analytics, Search Console, ad accounts, CRMs, stores and more in your Datapipe projects, combine sources in one read-only SQL query, build reports and make the changes your workspace allows. Sign in with your Datapipe account; no API key needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/datapipe"
+      },
+      "homepage": "https://trydatapipe.com",
+      "keywords": ["datapipe", "datapipe mcp", "marketing data", "google analytics", "search console"],
+      "domains": ["trydatapipe.com"]
     }
   ]
 }
