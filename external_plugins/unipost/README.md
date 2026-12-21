@@ -16,7 +16,8 @@ can use, and approve. Don't paste an API key into chat.
 |---|---|
 | `list_accounts` | Lists the social accounts connected to the workspace (read-only) |
 | `list_posts` | Lists scheduled, published, and failed posts (read-only) |
-| `schedule_post` | Creates a post with text and public image or video links that waits for approval. After approval it publishes at the scheduled time. TikTok settings are chosen through the approval link, or the post can go to the creator's TikTok inbox as a draft. |
+| `create_upload` | Creates temporary links for adding the user's own images or video: direct upload links for the agent, or a page where the user adds the files. Unused uploads are deleted automatically. |
+| `schedule_post` | Creates a post with text and optional images or video, from `create_upload` or public https links. It publishes at the scheduled time, or waits for approval when approval is turned on. Posts that include TikTok always wait for approval; the user picks TikTok's settings through the approval link, or the post can go to the creator's TikTok inbox as a draft. |
 | `approve_post` | Approves a pending post after the user agrees to it in the chat. Posts that include TikTok are approved through a link instead, where the user picks TikTok's settings. |
 | `cancel_post` | Cancels a post that hasn't been published yet |
 | `get_analytics` | Views, likes, comments, and shares for published posts (read-only) |
@@ -35,6 +36,9 @@ Network endpoints:
 - `https://mcp.unipost.ai/register`, `/authorize`, `/token`, `/revoke`: OAuth 2.1, DCR, and
   token revocation
 - `https://unipost.ai/oauth/authorize`: human sign-in and consent
+- `https://unipost.ai/upload/...`: page where the user adds files, from `create_upload`
+- `https://*.r2.cloudflarestorage.com`: UniPost's private file storage, for the direct upload links
+  from `create_upload`
 
 Credentials: a UniPost account that administers the workspace you connect. The access token is used
 as `Authorization: Bearer` on `/mcp`, is scoped to that one workspace, and expires after 24 hours;
