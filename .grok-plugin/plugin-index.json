@@ -1807,6 +1807,23 @@
         ]
       }
     },
+    "vibe-patent": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibe-patent",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "code-to-patent",
+            "description": "Turns the current repository into a Vibe Patent software specification disclosure. Use when the user asks to patent, pr…"
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
