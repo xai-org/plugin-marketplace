@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "receiptor-ai",
+      "description": "Official Receiptor AI plugin: read a receipt, check an invoice CSV for duplicates, or compare a bank statement with your receipts for free. Connect your Receiptor workspace through the hosted Receiptor MCP server to find saved receipts and invoices, review expense categories and prepare a draft monthly document pack for your accountant.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Receiptor-AI/receiptor-plugin.git",
+        "sha": "9fc35aa357c277d3cf0598ad47d964ebfbac3ef4"
+      },
+      "homepage": "https://receiptor.ai",
+      "keywords": ["receiptor", "receiptor ai", "receiptor receipts", "receiptor invoices", "receiptor monthly pack"],
+      "domains": ["receiptor.ai", "app.receiptor.ai", "mcp.receiptor.ai"],
+      "author": {
+        "name": "Merlino, Inc. (Receiptor AI)",
+        "url": "https://receiptor.ai"
+      }
     }
   ]
 }
