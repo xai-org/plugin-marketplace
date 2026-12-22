@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "humancalls",
+      "description": "Official HumanCalls plugin. Have a real person phone a US or Canadian business for you and report back what was said: stock checks, quotes, opening hours, appointment inquiries and order follow-ups, through the hosted HumanCalls MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Hire-Overseas/humancalls-mcp.git",
+        "sha": "7e27ec2f5519b846107af4e5df24ebb2f216fe89"
+      },
+      "homepage": "https://humancalls.ai",
+      "keywords": ["humancalls", "human calls", "humancalls.ai", "humancalls phone call"],
+      "domains": ["humancalls.ai", "www.humancalls.ai"],
+      "author": {
+        "name": "Hire Overseas",
+        "email": "support@humancalls.ai",
+        "url": "https://humancalls.ai"
+      }
     }
   ]
 }
