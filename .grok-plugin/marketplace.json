@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ori-notebook",
+      "description": "Save, find and read pages in Ori Notebook, the local-first Markdown notebook, through the ori command. Every change an agent makes is marked in Ori and undone in one press.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/orinotebook/ori-plugins.git",
+        "sha": "6e37437a18d04c9ae98312533cec8c4a9dc20868",
+        "path": "plugins/ori-notebook"
+      },
+      "homepage": "https://www.orinotebook.com/",
+      "keywords": ["ori", "ori notebook", "notes", "notebook", "markdown"],
+      "domains": ["orinotebook.com"]
     }
   ]
 }
