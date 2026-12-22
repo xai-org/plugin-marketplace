@@ -1,6 +1,6 @@
 # 0xArchive plugin for Grok Build
 
-Connect Grok Build to [0xArchive](https://0xarchive.io), the market-data platform for Hyperliquid and Lighter, two onchain crypto exchanges. Read order books, trades, candles, funding, open interest, positions and data coverage through the hosted 0xArchive MCP server.
+Connect Grok Build to [0xArchive](https://0xarchive.io), crypto trading data for Hyperliquid and Lighter. Read order books, trades, candles, funding, open interest, positions and data coverage through the hosted 0xArchive MCP server.
 
 ## Installation
 
