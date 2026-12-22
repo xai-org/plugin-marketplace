@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "den",
+      "description": "Den is your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you. Connects Den's hosted MCP server (den.talk/mcp) over HTTP; sign in with your phone number in the browser, no API key.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/get-den/den.git",
+        "sha": "0ed51e0e61e469f4c3bb04e8d608524830ccc3a8"
+      },
+      "homepage": "https://den.talk",
+      "keywords": ["den", "den.talk"],
+      "domains": ["den.talk"],
+      "author": {
+        "name": "Den Incorporated",
+        "url": "https://den.talk"
+      }
     }
   ]
 }
