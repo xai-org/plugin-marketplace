@@ -505,6 +505,48 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "studiomeyer-memory",
+      "description": "Persistent AI memory and knowledge graph via hosted MCP (StudioMeyer Memory). Search past decisions, recall project context, detect contradictions, and resume sessions across clients. OAuth 2.1, EU hosting (Nuremberg), free tier.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
+        "sha": "a05dc68ca86d67c3aaebabe2b79bb0a075c4ee8a",
+        "path": "plugins/studiomeyer-memory"
+      },
+      "homepage": "https://studiomeyer.io/en/services/memory",
+      "keywords": ["studiomeyer", "studiomeyer memory", "ai memory mcp", "knowledge graph mcp"],
+      "domains": ["memory.studiomeyer.io", "studiomeyer.io"]
+    },
+    {
+      "name": "studiomeyer-crm",
+      "description": "Headless MCP-native CRM with 37 tools for companies, contacts, deals, pipeline forecasts, leads, follow-ups, notes, health scores, and Stripe sync. OAuth 2.1, PostgreSQL in Germany (EU), free tier.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
+        "sha": "a05dc68ca86d67c3aaebabe2b79bb0a075c4ee8a",
+        "path": "plugins/studiomeyer-crm"
+      },
+      "homepage": "https://studiomeyer.io/en/services/crm",
+      "keywords": ["studiomeyer", "studiomeyer crm", "mcp crm", "headless crm"],
+      "domains": ["crm.studiomeyer.io", "studiomeyer.io"]
+    },
+    {
+      "name": "studiomeyer-rag",
+      "description": "Document archive and citation-verified RAG via hosted MCP (18 tools). Search text reports, PDFs, and images, compare document versions, and cite the exact passage and physical PDF page. OAuth 2.1, EU hosting, free plan for 10 active documents.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
+        "sha": "a05dc68ca86d67c3aaebabe2b79bb0a075c4ee8a",
+        "path": "plugins/studiomeyer-rag"
+      },
+      "homepage": "https://studiomeyer.io/en/services/rag",
+      "keywords": ["studiomeyer", "studiomeyer rag", "document archive mcp", "pdf citations mcp"],
+      "domains": ["rag.studiomeyer.io", "studiomeyer.io"]
     }
   ]
 }
