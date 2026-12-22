@@ -1270,6 +1270,24 @@
         ]
       }
     },
+    "spork": {
+      "sha": "be3d53b39defea3acc73d9c8b2ba44620243ac3b",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "spork",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "spork",
+            "description": "Use Spork's connected MCP tools for website screenshots, webpage and document to Markdown, schema-validated JSON extrac…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
       "version": "0.15.6",
