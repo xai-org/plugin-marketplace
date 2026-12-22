@@ -1,7 +1,7 @@
 # Loftwind plugin for Grok Build
 
 Connect Grok Build to [Loftwind](https://loftwind.com), a weekly growth plan
-built from a site owner's own Search Console and Analytics data.
+built from a site owner's own Search Console data.
 
 ## Installation
 
@@ -16,8 +16,8 @@ in with a Loftwind account and approve access. Do not paste a token into chat.
 - `get_weekly_plan`: this week's plan for a site (read only)
 - `update_task_status`: marks a plan task done or open
 - `check_site`: runs a public check on a site's pages (read only)
-- `get_insights`: Search Console, Analytics or Ads figures for a connected site (read only)
-- `connect_data_source`: returns a link that starts a Google data source connection
+- `get_insights`: Search Console figures for a connected site (read only)
+- `connect_data_source`: returns a link that starts connecting Search Console
 
 ## Authentication
 
