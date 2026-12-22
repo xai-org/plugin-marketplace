@@ -891,6 +891,204 @@
         ]
       }
     },
+    "norman-finance": {
+      "sha": "1067cd8b88d752f970cd1aef4d6460fe41ca5fdf",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "norman-finance",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "accounting-cutover",
+            "description": "Analyze and migrate opening balances or prior DATEV books into Norman's SME Ledger. Germany only, for a GmbH or UG on S…"
+          },
+          {
+            "name": "bookkeeping-bot-run",
+            "description": "Run Norman's bookkeeping bot over a month, quarter or year, the way the \"Run the bookkeeping bot\" button on Accounting…"
+          },
+          {
+            "name": "calculators-and-forms",
+            "description": "Calculate public what-if estimates or find and prepare Polish forms. Use for VAT/net/gross, JDG PIT/ZUS, depreciation,…"
+          },
+          {
+            "name": "categorize-transactions",
+            "description": "Review and categorize uncategorized bank transactions, match them with invoices, and verify bookkeeping entries. Use wh…"
+          },
+          {
+            "name": "company-incorporation",
+            "description": "Found a German GmbH or UG (haftungsbeschränkt) through a guided chat. Use when the user wants to open, found or incorpo…"
+          },
+          {
+            "name": "corporate-tax-registration",
+            "description": "Prepare the corporate tax registration (Fragebogen zur steuerlichen Erfassung for a GmbH/UG) through a guided chat. Use…"
+          },
+          {
+            "name": "create-invoice",
+            "description": "Create and optionally send a new invoice to a client. Use when the user wants to invoice someone, bill a client, or cre…"
+          },
+          {
+            "name": "datev-export-check",
+            "description": "Germany only. Check a German GmbH or UG ledger in Norman before DATEV handoff. Use for DATEV-Export prüfen, missing doc…"
+          },
+          {
+            "name": "de-office-month",
+            "description": "Run a German tax office's month across its clients (Steuerberatung, German clients only) - which clients are ready for…"
+          },
+          {
+            "name": "expense-report",
+            "description": "Generate a detailed expense breakdown by category for a given period. Use when the user asks for an expense report, spe…"
+          },
+          {
+            "name": "financial-overview",
+            "description": "Get a complete financial overview of the business including balance, recent transactions, outstanding invoices, and upc…"
+          },
+          {
+            "name": "find-missing-invoices",
+            "description": "Find expenses still missing a purchase invoice or receipt in Norman. Use for fehlende Belege or brakujące faktury koszt…"
+          },
+          {
+            "name": "find-receipts",
+            "description": "Find and attach missing receipts for business transactions. Search Gmail, email, or other sources for invoices and rece…"
+          },
+          {
+            "name": "german-vat-readiness",
+            "description": "Germany only. Check an existing German UStVA in Norman for missing receipts, unresolved entries and changes after filin…"
+          },
+          {
+            "name": "gewerbe-registration",
+            "description": "Prepare a German trade-office registration (Gewerbeanmeldung, form GewA 1) through a guided chat. Use when the user wan…"
+          },
+          {
+            "name": "ksef-invoice-review",
+            "description": "Review a Polish KSeF connection and incoming invoices already saved in Norman. Use for sprawdź ostatni import KSeF, fak…"
+          },
+          {
+            "name": "manage-clients",
+            "description": "Manage business clients - list, search, create, or update client information. Use when the user mentions clients, conta…"
+          },
+          {
+            "name": "manage-products",
+            "description": "Manage the Products & Services catalog - list, create, update, or archive the products and services a company sells, an…"
+          },
+          {
+            "name": "manage-vendors",
+            "description": "Manage vendors (suppliers, Lieferanten, Kreditoren) - list, create, update, find duplicates and merge them. Use when th…"
+          },
+          {
+            "name": "monthly-reconciliation",
+            "description": "Perform a complete monthly financial reconciliation - review all transactions, match invoices, check outstanding paymen…"
+          },
+          {
+            "name": "office-bots",
+            "description": "Run an accounting office's own bots - its checklist as steps Norman runs in each client's books every month - and the o…"
+          },
+          {
+            "name": "office-client-care",
+            "description": "Look after an accounting office's relationship with each client - answer clients' invitations to work on their books, f…"
+          },
+          {
+            "name": "office-client-onboarding",
+            "description": "Bring new clients into an accounting office - add one, import a list of Polish NIPs checked on the White list, start a…"
+          },
+          {
+            "name": "office-inbox",
+            "description": "Work through an accounting office's inbox across all its clients - who wrote and waits for an answer, which document re…"
+          },
+          {
+            "name": "office-team",
+            "description": "Run an accounting office's team - who works there, what each person may open in the clients' books, who handles which c…"
+          },
+          {
+            "name": "office-week",
+            "description": "Plan an accounting office's week across all its clients - what is due by day (Polish JPK_V7, PIT and CIT advances, ZUS…"
+          },
+          {
+            "name": "overdue-reminders",
+            "description": "Find overdue invoices and send payment reminders (Zahlungserinnerungen / Mahnungen) to clients. Use when the user asks…"
+          },
+          {
+            "name": "pl-office-month",
+            "description": "Run a Polish accounting office's month across its clients (biuro rachunkowe) - whose JPK_V7 is ready, what is still to…"
+          },
+          {
+            "name": "pl-opening-balance",
+            "description": "A Polish sp. z o.o. brings its opening balance (bilans otwarcia) and the year's turnover from its previous books into P…"
+          },
+          {
+            "name": "pl-payroll-month",
+            "description": "Run the monthly payroll (lista płac) of a Polish sp. z o.o. with Norman - people and contracts (umowa o pracę, zlecenie…"
+          },
+          {
+            "name": "pl-tax-settings",
+            "description": "A Polish JDG or sp. z o.o. reads or changes its tax settings in Norman (forma opodatkowania, stawka ryczałtu, stawka CI…"
+          },
+          {
+            "name": "polish-jpk-readiness",
+            "description": "Review a Polish company's existing JPK_V7M or JPK_V7K register in Norman for exclusions, status and UPO evidence. Use f…"
+          },
+          {
+            "name": "run-payroll-month",
+            "description": "Run the monthly payroll (Lohnabrechnung) of a German GmbH, UG, partnership or self-employed company on an SKR ledger wi…"
+          },
+          {
+            "name": "run-workflow",
+            "description": "Run a Norman workflow (month-end close, monthly reconciliation, VAT-return readiness, invoice to payment, client docume…"
+          },
+          {
+            "name": "suggest-category",
+            "description": "Find the right SKR account code for a bookkeeping category (Germany only, a GmbH/UG or a sole trader on the ledger; a P…"
+          },
+          {
+            "name": "ta-client-period",
+            "description": "Show which clients of a tax advisor need work in one month, quarter or year, the way the advisor's client list shows it…"
+          },
+          {
+            "name": "ta-company-review",
+            "description": "Full company review for tax advisors. Generates a structured health report covering financials, document completeness,…"
+          },
+          {
+            "name": "ta-datev-preparation",
+            "description": "Prepare a DATEV export for a German client company (Germany only). Verifies all transactions are categorized, receipts…"
+          },
+          {
+            "name": "ta-missing-receipts",
+            "description": "Find and collect missing receipts for a client company. Identify high-priority items, suggest a ping strategy, and bulk…"
+          },
+          {
+            "name": "ta-month-close",
+            "description": "Close, reopen or check a German client's VAT period for a tax advisor, and read the state of its year. Use when a tax a…"
+          },
+          {
+            "name": "ta-sign-declarations",
+            "description": "Sign German clients' tax declarations with the advisor's own ELSTER certificate (Germany only). Check each declaration…"
+          },
+          {
+            "name": "ta-tax-compliance",
+            "description": "Tax compliance check for a German or Polish client company. Checks all tax periods (UStVA, ZM and EÜR in Germany; JPK_V…"
+          },
+          {
+            "name": "tax-deduction-finder",
+            "description": "Scan transactions for potentially missed tax deductions and suggest proper categorization. Use when the user asks about…"
+          },
+          {
+            "name": "tax-report",
+            "description": "Review and manage tax reports. German companies: VAT (UStVA, ZM, Umsatzsteuer), income tax prepayments and Finanzamt su…"
+          },
+          {
+            "name": "verfahrensdokumentation",
+            "description": "Help a German company with its GoBD Verfahrensdokumentation (process documentation). Use when the user asks for the Ver…"
+          },
+          {
+            "name": "year-end-accounting-check",
+            "description": "Germany only. Review a German company’s books for year-end in Norman. Use for Jahresabschluss prüfen, open items and mi…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
