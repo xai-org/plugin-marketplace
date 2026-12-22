@@ -635,8 +635,8 @@
       }
     },
     "guaardvark": {
-      "sha": "b5326ac9d6de457ccee29d41d1ef3b67cb246ae5",
-      "version": "3.5.0",
+      "sha": "817744042a5a9f9ab4a4130d97186a8831b84489",
+      "version": "3.11.0",
       "components": {
         "mcpServers": [
           {
@@ -646,12 +646,44 @@
         ],
         "skills": [
           {
+            "name": "3d",
+            "description": "Turn one picture into a textured 3D model (.glb) on the user's own GPU through Guaardvark (TRELLIS.2): a prop, a produc…"
+          },
+          {
+            "name": "backup",
+            "description": "Make, list, pin, download and restore Guaardvark backups, and read the automatic backup settings. Use when the user ask…"
+          },
+          {
             "name": "cast",
             "description": "Build consistent characters, environments and props in Guaardvark's Cast Library and train LoRAs for them locally (refe…"
           },
           {
+            "name": "chat",
+            "description": "Talk to Guaardvark's own chat from an outside agent: ask it a question that needs the owner's documents, memory, rules…"
+          },
+          {
+            "name": "cli",
+            "description": "Drive Guaardvark from a terminal with the `guaardvark` command when there is no MCP connection or a shell is the simple…"
+          },
+          {
             "name": "code",
             "description": "Code intelligence over repositories Guaardvark has indexed: semantic code search, exact-text search, file listing, Page…"
+          },
+          {
+            "name": "content",
+            "description": "Write files with Guaardvark's local LLM: a new document, config or code file from a description, a CSV table of generat…"
+          },
+          {
+            "name": "desktop",
+            "description": "Play, pause, skip and set the volume of music on the machine that runs Guaardvark, and, only where the owner has switch…"
+          },
+          {
+            "name": "explainer",
+            "description": "Make a VarkVid, a narrated motion-graphics explainer video (title cards, lists, steps, comparisons, stats and charts wi…"
+          },
+          {
+            "name": "extensions",
+            "description": "Install a catalogued Guaardvark extension in one step (such as Mr. McBeak, the voice team), see which extensions and wh…"
           },
           {
             "name": "film-crew",
@@ -666,8 +698,12 @@
             "description": "Answer from the user's own indexed documents with Guaardvark's local RAG, browse and read indexed files section by sect…"
           },
           {
+            "name": "long-take",
+            "description": "Make one unbroken camera move of 5 to 60 seconds (a slow push-in, pull-back, pan, crane, track or follow) on the user's…"
+          },
+          {
             "name": "models",
-            "description": "Add any Hugging Face image or video model, checkpoint or LoRA to Guaardvark from a URL, list what is installed, and dow…"
+            "description": "Add any Hugging Face image or video model, checkpoint or LoRA to Guaardvark from a URL, list what is installed, downloa…"
           },
           {
             "name": "music",
@@ -686,12 +722,28 @@
             "description": "Draft and review social outreach with Guaardvark's supervised outreach system (Reddit, YouTube, Discord, Facebook): gro…"
           },
           {
+            "name": "research",
+            "description": "Search the web, read a page, audit a page's title and description for SEO, and read a long file or report part by part…"
+          },
+          {
+            "name": "rules",
+            "description": "Read, add and change the rules Guaardvark's chat follows (standing instructions at system, project, client or user leve…"
+          },
+          {
+            "name": "schedule",
+            "description": "Queue Guaardvark work to run later instead of now: on the night shift, when the machine is left alone at night, or at a…"
+          },
+          {
             "name": "setup",
             "description": "Connect this agent to a running Guaardvark (self-hosted AI studio) and check what it can do right now. Use first when t…"
           },
           {
             "name": "swarm",
             "description": "Launch and watch Guaardvark's Swarm Orchestrator: parallel coding agents, each in its own git worktree, working a markd…"
+          },
+          {
+            "name": "troubleshoot",
+            "description": "Find out why a Guaardvark install is not working and say what fixes it: the backend not answering, a blank or stale web…"
           },
           {
             "name": "upscale",
@@ -702,8 +754,20 @@
             "description": "Generate video clips on the user's own GPU through Guaardvark: text-to-video, image-to-video, first+last frame animatio…"
           },
           {
+            "name": "video-editor",
+            "description": "Edit video the user already has with Guaardvark's Video Editor (MLT/melt and auto-editor, on the CPU): cut a bin of cli…"
+          },
+          {
             "name": "voice",
             "description": "Narration and text-to-speech on the user's machine through Guaardvark's Audio Foundry (Chatterbox, Kokoro, Piper) and c…"
+          },
+          {
+            "name": "voice-team",
+            "description": "Set up and run Mr. McBeak, Guaardvark's hands-free voice team: a listener that hears the user, a team of coding assista…"
+          },
+          {
+            "name": "workspace",
+            "description": "Create and keep Guaardvark's own records: projects, clients with their business details, and websites with their sitema…"
           }
         ]
       }
