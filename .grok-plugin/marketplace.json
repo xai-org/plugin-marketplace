@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "infracircle",
+      "description": "Official infracircle plugin: compare bare metal and dedicated servers across providers by price, CPU, RAM, storage, bandwidth and location, and read each provider's ratings, through infracircle's hosted MCP server. No account or API key needed.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/waynehamadi/infracircle-mcp.git",
+        "sha": "025133075216e2ab4fda057997c55fc17b3d8924"
+      },
+      "homepage": "https://infracircle.dev/docs/mcp",
+      "keywords": ["infracircle", "infracircle servers", "infracircle bare metal", "infracircle mcp"],
+      "domains": ["infracircle.dev"],
+      "author": {
+        "name": "infracircle",
+        "url": "https://infracircle.dev"
+      }
     }
   ]
 }
