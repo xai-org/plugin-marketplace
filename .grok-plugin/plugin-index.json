@@ -692,6 +692,42 @@
         ]
       }
     },
+    "iconik": {
+      "sha": "450ef6b143e480e523cf2789ffb5223912bbada7",
+      "version": "0.2.0",
+      "components": {
+        "commands": [
+          {
+            "name": "harness",
+            "description": "Start or continue an Iconik harness job"
+          },
+          {
+            "name": "install",
+            "description": "Find an Iconik skill for a job and install it"
+          },
+          {
+            "name": "memory",
+            "description": "Show or change what an Iconik skill remembers about you"
+          },
+          {
+            "name": "publish",
+            "description": "Publish a folder, a GitHub link or a new skill to Iconik"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "iconik",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "iconik",
+            "description": "Use Iconik, the user's registry of agent skills. Use when a task might be covered by one of the user's Iconik skills, w…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

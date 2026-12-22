@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "iconik",
+      "description": "Official Iconik plugin: install, publish and share versioned agent skills, with a memory per skill, through the hosted Iconik MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/iconik-ai/plugin.git",
+        "sha": "450ef6b143e480e523cf2789ffb5223912bbada7"
+      },
+      "homepage": "https://iconikai.com/connect-agent",
+      "keywords": ["iconik", "iconik skills", "iconik harness"],
+      "domains": ["iconikai.com"],
+      "author": {
+        "name": "Iconik",
+        "url": "https://iconikai.com"
+      }
     }
   ]
 }
