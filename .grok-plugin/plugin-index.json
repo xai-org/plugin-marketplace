@@ -1580,6 +1580,44 @@
         ]
       }
     },
+    "upspring": {
+      "sha": "5545b312550dadb987694fa61fb30749ac78c7eb",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "upspring",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ad-velocity-tracking",
+            "description": "Use when a marketer wants to know which advertisers are scaling or declining, how many ads an advertiser added or remov…"
+          },
+          {
+            "name": "advertiser-market-research",
+            "description": "Use when a marketer wants to research a market, vertical, category, or country and understand which advertisers are act…"
+          },
+          {
+            "name": "campaign-planning-insights",
+            "description": "Use when a marketer is planning a campaign and wants data on the advertisers in a category: who is active and scaling,…"
+          },
+          {
+            "name": "competitor-benchmarking",
+            "description": "Use when a marketer wants to benchmark one advertiser against its competitors: compare advertiser volume and scale (spe…"
+          },
+          {
+            "name": "upspring-ad-context",
+            "description": "Use this when the user wants live ads intelligence across 15M+ domains through the Upspring MCP: advertisers, categorie…"
+          },
+          {
+            "name": "upspring-get-started",
+            "description": "Set up and get oriented with Upspring: confirm the Upspring connection, explain what advertiser intelligence is availab…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",
