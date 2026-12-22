@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "agentcall": {
+      "sha": "c8c39f8618aabe87151082519921e0a9524a7ae6",
+      "version": "1.1.31",
+      "components": {
+        "commands": [
+          {
+            "name": "join-meeting",
+            "description": "AgentCall (agentcall.dev) — Join a video meeting (Google Meet, Teams, Zoom) as an AI bot with voice and visual presence…"
+          }
+        ],
+        "skills": [
+          {
+            "name": "join-meeting",
+            "description": "AgentCall (agentcall.dev) — Join a video meeting (Google Meet, Teams, Zoom) as an AI bot with voice and visual presence…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
