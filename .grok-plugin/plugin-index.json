@@ -1520,6 +1520,24 @@
         ]
       }
     },
+    "tickwire-metatrader": {
+      "sha": "35e49fabcedc0733eb7d61c99c36bbea9acd3237",
+      "version": "1.0.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tickwire-metatrader",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tickwire-metatrader",
+            "description": "Use Tickwire's hosted MetaTrader 4 and 5 MCP server or REST API safely for account data, market data and explicitly app…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",

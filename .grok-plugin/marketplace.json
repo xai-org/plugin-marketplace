@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tickwire-metatrader",
+      "description": "Connect Grok Build to authorized MetaTrader 4 and 5 accounts through Tickwire. Read market and account data, inspect audit evidence, and place only explicitly approved trades inside scoped permissions.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Desmath3/metatrader-mcp.git",
+        "sha": "35e49fabcedc0733eb7d61c99c36bbea9acd3237"
+      },
+      "homepage": "https://tickwire.io/metatrader-mcp-server/",
+      "keywords": ["tickwire", "tickwire metatrader", "tickwire mt4", "tickwire mt5"],
+      "domains": ["tickwire.io", "api.tickwire.io"],
+      "author": {
+        "name": "Tickwire",
+        "url": "https://tickwire.io/"
+      }
     }
   ]
 }
