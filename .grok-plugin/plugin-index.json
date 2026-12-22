@@ -920,6 +920,24 @@
         ]
       }
     },
+    "oriane": {
+      "sha": "0ac488bd86861b0a0d926531575a354790d390d7",
+      "version": "1.0.6",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "oriane",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "oriane-search",
+            "description": "Required playbook before calling any Oriane MCP tool or REST endpoint (search_contents, search_profiles, acquire_conten…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
