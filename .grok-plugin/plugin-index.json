@@ -20,8 +20,8 @@
       }
     },
     "axiom": {
-      "sha": "bd3d648821b12ccbf7d0c74aecbf504cead1bfad",
-      "version": "1.3.0",
+      "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
+      "version": "1.5.1",
       "components": {
         "mcpServers": [
           {
@@ -32,11 +32,11 @@
         "skills": [
           {
             "name": "axiom-alerting",
-            "description": "Create and manage Axiom monitors and notifiers via the v2 public API. Use when building alerting, routing notifications…"
+            "description": "Configure Axiom monitors and notifiers through MCP. Use when creating alerts, changing notification routing, or investi…"
           },
           {
             "name": "axiom-build-dashboard",
-            "description": "Designs and builds Axiom dashboards via API. Covers chart types, APL and metrics/MPL query patterns, SmartFilters, layo…"
+            "description": "Design, create, edit, and migrate Axiom dashboards. Use when selecting measurements, charts, filters, or investigation…"
           },
           {
             "name": "axiom-control-costs",
@@ -44,15 +44,11 @@
           },
           {
             "name": "axiom-create-org",
-            "description": "Provision a temporary Axiom organization with one unauthenticated API call, store its one-time token securely, and hand…"
+            "description": "Create a temporary Axiom organization through the CLI. Use when the user needs an organization before account setup or…"
           },
           {
             "name": "axiom-ingest",
-            "description": "Send data to Axiom. Picks an org from ~/.axiom.toml, or provisions a temporary one when none is configured, creates the…"
-          },
-          {
-            "name": "axiom-metrics-chart",
-            "description": "Render saved Axiom metrics v2 or v3 JSON as line charts in a terminal or transcript. Uses Unicode/ASCII by default and…"
+            "description": "Send non-OpenTelemetry logs and events to Axiom. Use when importing event files or configuring ongoing event delivery."
           },
           {
             "name": "axiom-spl-to-apl",
@@ -61,6 +57,14 @@
           {
             "name": "axiom-sre",
             "description": "Expert SRE investigator for incidents and debugging. Uses hypothesis-driven methodology and systematic triage. Can quer…"
+          },
+          {
+            "name": "otel-instrumentation",
+            "description": "Implement OpenTelemetry traces, metrics, and logs for Axiom. Use when selecting signals, configuring SDKs, or changing…"
+          },
+          {
+            "name": "otel-semantic-conventions",
+            "description": "Choose or review OpenTelemetry attribute names, types, placement and convention versions for Axiom."
           }
         ]
       }
@@ -129,8 +133,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "8dd516e3de26ee159a51dae2f3ed58db92ced72a",
-      "version": "1.14.0",
+      "sha": "9d8807965bf75af31355836283684672de97c3c8",
+      "version": "1.17.0",
       "components": {
         "mcpServers": [
           {
@@ -405,8 +409,8 @@
       }
     },
     "expo": {
-      "sha": "c5e536273b6b4a7a3ad5dd9d74b6098c15138b21",
-      "version": "1.16.0",
+      "sha": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+      "version": "1.17.11",
       "components": {
         "mcpServers": [
           {
@@ -425,11 +429,11 @@
           },
           {
             "name": "eas-observe",
-            "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, mar…"
+            "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInt…"
           },
           {
             "name": "eas-simulator",
-            "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read b…"
+            "description": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). Read…"
           },
           {
             "name": "eas-update",
@@ -511,8 +515,8 @@
       }
     },
     "figma": {
-      "sha": "5e4790847aedd4312fff65a11f7695c9c9382be0",
-      "version": "2.2.239",
+      "sha": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e",
+      "version": "2.2.272",
       "components": {
         "mcpServers": [
           {
@@ -526,12 +530,16 @@
             "description": "Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotat…"
           },
           {
+            "name": "figma-add-prototyping",
+            "description": "Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring…"
+          },
+          {
             "name": "figma-code-connect",
             "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user m…"
           },
           {
             "name": "figma-code-workflows",
-            "description": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub upda…"
+            "description": "Import existing local projects, HTML files, or GitHub/GitLab/Azure DevOps repos into Figma as editable Design layers, r…"
           },
           {
             "name": "figma-create-new-file",
@@ -579,7 +587,7 @@
           },
           {
             "name": "figma-use-figjam",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has…"
+            "description": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…"
           },
           {
             "name": "figma-use-motion",
@@ -587,18 +595,14 @@
           },
           {
             "name": "figma-use-slides",
-            "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has…"
-          },
-          {
-            "name": "figma-weave-workflows",
-            "description": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carri…"
+            "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
           }
         ]
       }
     },
     "firecrawl": {
-      "sha": "a6af1882b1839d57d46ef20f5d3c54a10f3ec448",
-      "version": "1.3.2",
+      "sha": "628da0cf0dafe0ea7c849c44584061e8efb1e667",
+      "version": "1.4.0",
       "components": {
         "commands": [
           {
@@ -707,8 +711,8 @@
       }
     },
     "modern-web-guidance": {
-      "sha": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "version": "1.0.2",
+      "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "version": "1.0.5",
       "components": {
         "skills": [
           {
@@ -828,8 +832,8 @@
       }
     },
     "netlify": {
-      "sha": "759b1c8d0745e2ef4cccc347bb487bdd75e3cf6f",
-      "version": "1.9.1",
+      "sha": "3df2a66e88e4220c02c6b5dff3763aa68099e639",
+      "version": "1.10.0",
       "components": {
         "mcpServers": [
           {
@@ -852,7 +856,7 @@
           },
           {
             "name": "netlify-blobs",
-            "description": "Store and retrieve unstructured objects, files, and cache-like state on Netlify with the @netlify/blobs module. Use whe…"
+            "description": "Store and serve unstructured objects with Netlify Blobs (the @netlify/blobs key/value store) from Netlify Functions, Ed…"
           },
           {
             "name": "netlify-caching",
@@ -973,8 +977,8 @@
       }
     },
     "pstack": {
-      "sha": "aaeb0ea3a0584995aa8f55ce44c6c5259414b896",
-      "version": "0.15.46",
+      "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
+      "version": "0.15.51",
       "components": {
         "agents": [
           {
@@ -1062,6 +1066,10 @@
           {
             "name": "no-comments",
             "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+          },
+          {
+            "name": "no-prose",
+            "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remainin…"
           },
           {
             "name": "poteto-help",
@@ -1176,16 +1184,12 @@
             "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the u…"
           },
           {
+            "name": "reframe",
+            "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same pro…"
+          },
+          {
             "name": "setup-pstack",
             "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an a…"
-          },
-          {
-            "name": "sharpen",
-            "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-          },
-          {
-            "name": "show-me-your-work",
-            "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, e…"
           }
         ]
       }
@@ -1203,15 +1207,9 @@
       }
     },
     "railway": {
-      "sha": "29b37e471cfd9530de411d79b3b2d1e28d955d05",
-      "version": "1.7.1",
+      "sha": "a4064f24f16d856f74d4183abacb876533776c82",
+      "version": "1.9.0",
       "components": {
-        "hooks": [
-          {
-            "name": "PreToolUse",
-            "description": "Bash"
-          }
-        ],
         "mcpServers": [
           {
             "name": "railway",
@@ -1221,14 +1219,14 @@
         "skills": [
           {
             "name": "use-railway",
-            "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, datab…"
+            "description": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy…"
           }
         ]
       }
     },
     "sentry": {
-      "sha": "3b4ec482aa94a964b210d004c817bdce15cda8f7",
-      "version": "1.4.6",
+      "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
+      "version": "1.4.8",
       "components": {
         "mcpServers": [
           {
@@ -1291,8 +1289,8 @@
       }
     },
     "stripe": {
-      "sha": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
-      "version": "0.13.5",
+      "sha": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "version": "0.15.4",
       "components": {
         "agents": [
           {
@@ -1359,7 +1357,7 @@
           },
           {
             "name": "stripe-projects",
-            "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a…"
+            "description": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Trigg…"
           }
         ]
       }
@@ -1387,8 +1385,8 @@
       }
     },
     "superpowers": {
-      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "version": "7.0.2",
+      "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "version": "7.1.0",
       "components": {
         "hooks": [
           {
@@ -1460,9 +1458,51 @@
         ]
       }
     },
+    "tableau": {
+      "sha": "03c8f46fd09113a5237d86133f27928c0431b8fc",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "Tableau",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tableau-about",
+            "description": "Explain what the Tableau plugin is for and how it helps users work with existing or new Tableau content. Use when someo…"
+          },
+          {
+            "name": "tableau-content-viewer",
+            "description": "Show, open, or render an existing Tableau view, dashboard, or workbook as a link plus a static image (get-view-image),…"
+          },
+          {
+            "name": "tableau-dashboard-advisor",
+            "description": "Advise users on how to design and build effective Tableau dashboards from business questions, audience needs, and an av…"
+          },
+          {
+            "name": "tableau-data-app-authoring",
+            "description": "Build and publish a Tableau data app, a custom viz-extension web app that queries a published datasource live, or a dat…"
+          },
+          {
+            "name": "tableau-data-quality-sentinel",
+            "description": "Profile published Tableau datasource metadata for schema hygiene, field naming, likely type or role mismatches, calcula…"
+          },
+          {
+            "name": "tableau-viz-critique",
+            "description": "Review and score Tableau dashboards or views from a render plus available Tableau metadata, using an evidence-based sev…"
+          },
+          {
+            "name": "tableau-workbook-authoring",
+            "description": "Create, edit, copy, or republish a Tableau workbook by editing TWB XML and publishing it through Tableau MCP. Requires…"
+          }
+        ]
+      }
+    },
     "tavily": {
-      "sha": "ec39437f3b4abe9b3ae52604f2c95cb852927ce6",
-      "version": "2.4.2",
+      "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
+      "version": "2.4.3",
       "components": {
         "mcpServers": [
           {
@@ -1541,9 +1581,15 @@
       }
     },
     "unity": {
-      "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
-      "version": "0.1.10-beta",
+      "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
+      "version": "0.1.12-beta",
       "components": {
+        "hooks": [
+          {
+            "name": "SessionStart",
+            "description": "startup|clear|compact"
+          }
+        ],
         "skills": [
           {
             "name": "using-unity",
@@ -1553,8 +1599,8 @@
       }
     },
     "vercel": {
-      "sha": "5e43a50cf5d4d10a02f1c20aaf634a202d3d0753",
-      "version": "0.57.0",
+      "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
+      "version": "0.58.3",
       "components": {
         "agents": [
           {
@@ -1725,8 +1771,12 @@
             "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved acti…"
           },
           {
+            "name": "vercel-ci",
+            "description": "Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task s…"
+          },
+          {
             "name": "vercel-cli",
-            "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, queryin…"
+            "description": "Vercel CLI expert guidance. Use when installing or upgrading Vercel CLI, deploying, managing environment variables, lin…"
           },
           {
             "name": "vercel-connect",
@@ -1793,8 +1843,8 @@
       }
     },
     "wix": {
-      "sha": "4938f2bc2211f44213e0021303f4d7de6a7ada7b",
-      "version": "1.41.11",
+      "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
+      "version": "1.44.0",
       "components": {
         "mcpServers": [
           {
