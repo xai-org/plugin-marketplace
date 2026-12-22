@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "placecall",
+      "description": "Official PlaceCall plugin by VOYGR: place real phone calls to US businesses to book, ask or get a quote, and read back the outcome and transcript. Paid service; new accounts start with free calls.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/voygr-tech/placecall.git",
+        "sha": "1aa4ef43d1a2eaa4c2f66428ae337143a2dc0684"
+      },
+      "homepage": "https://voygr.tech/placecall/",
+      "keywords": [
+        "placecall",
+        "voygr",
+        "voygr placecall",
+        "placecall mcp"
+      ],
+      "domains": [
+        "voygr.tech",
+        "api.voygr.tech"
+      ],
+      "author": {
+        "name": "VOYGR",
+        "url": "https://voygr.tech"
+      }
     }
   ]
 }
