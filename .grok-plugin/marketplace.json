@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentsms",
+      "description": "Let Grok send a text to you or to people who opted in: \"send me a text when the build finishes\" or \"send a text to Sarah that I'm late\". Hosted MCP server; sign in with your phone number and reply 1, no API key. 3 free texts a day.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/agentsms"
+      },
+      "homepage": "https://agentsms.dev",
+      "keywords": ["agentsms", "agentsms text", "agentsms sms", "agentsms mcp"],
+      "domains": ["agentsms.dev"]
     }
   ]
 }
