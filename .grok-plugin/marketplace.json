@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "litodds",
+      "description": "Official Litodds plugin (hosted MCP server + skill) for Litodds Standard & Pro accounts. Check bot status and open positions, review daily P&L and trade history, read live Kalshi and Polymarket prices, and stop or start Litodds bots with server-enforced two-step confirmation. Sign in with your Litodds account via OAuth.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alexsho/litodds-mcp-plugin.git",
+        "sha": "040dd2790be90f97dd1e0f2443de145d1c556942"
+      },
+      "homepage": "https://litodds.com/plugin",
+      "keywords": [
+        "litodds",
+        "litodds mcp",
+        "litodds plugin",
+        "litodds bots"
+      ],
+      "domains": [
+        "litodds.com"
+      ],
+      "author": {
+        "name": "Shoham Capital LLC",
+        "url": "https://litodds.com"
+      }
     }
   ]
 }
