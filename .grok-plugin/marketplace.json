@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "przypominamy",
+      "description": "Count SMS parts and check public prices. A separate account connection enables reminders, sending and delivery reports.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pawelmamcarz/przypominamy-grok-plugin.git",
+        "sha": "832b4b763e65e41d6e6572b3817064fdb62f4e41"
+      },
+      "homepage": "https://przypominamy.com/mcp",
+      "keywords": ["przypominamy", "przypominamy sms", "przypominamy.com", "przypominamy mcp"],
+      "domains": ["przypominamy.com", "mcp.przypominamy.com", "app.przypominamy.com", "api.przypominamy.com"]
     }
   ]
 }
