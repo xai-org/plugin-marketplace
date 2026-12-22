@@ -958,6 +958,28 @@
         ]
       }
     },
+    "posteady": {
+      "sha": "fb270a419edcd401616d671d22fa9ec4d3a0241a",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "posteady",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "posteady-analytics",
+            "description": "Review social media post performance, follower growth, and optimal posting times in Posteady. Use when the user asks fo…"
+          },
+          {
+            "name": "posteady-publish",
+            "description": "Draft, adapt, schedule, or publish social media posts through Posteady. Use when the user asks to write, schedule, batc…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
