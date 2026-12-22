@@ -650,6 +650,40 @@
         ]
       }
     },
+    "folio": {
+      "sha": "27771642fa7669472d5c20c04bf8606e3f1f0cdc",
+      "version": "1.3.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "folio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "folio",
+            "description": "Looks up a company in public registers and cites the source of each fact. Use when the user asks who a company is, whet…"
+          },
+          {
+            "name": "folio-b2b-screening",
+            "description": "Builds a list of French companies by activity (NAF code), area, size or revenue and compares them with their sector. Us…"
+          },
+          {
+            "name": "folio-due-diligence",
+            "description": "Prepares a sourced due diligence or KYB file on a supplier, client or acquisition target. Covers identity, directors, a…"
+          },
+          {
+            "name": "folio-french-real-estate",
+            "description": "Looks up sale prices (DVF), parcels, company property rights and copropriétés in France. Use when the user asks about p…"
+          },
+          {
+            "name": "folio-sanctions-pep",
+            "description": "Compares a person or company name with public sanctions, asset freeze and debarment lists and reviews public office (PE…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
