@@ -920,6 +920,24 @@
         ]
       }
     },
+    "pdata": {
+      "sha": "07f7c51b9b4620044352ea594b6f1ed9cb0cb7a6",
+      "version": "0.3.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "pdata",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "prediction-market-odds",
+            "description": "Use for odds on future events: elections, Fed, prices. Polymarket, Kalshi and 12 more venues via pdata.world. Read-only…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",

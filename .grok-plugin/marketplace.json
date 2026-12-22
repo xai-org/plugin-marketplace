@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pdata",
+      "description": "Read-only prediction-market odds, history, rules and results from 14 venues through pdata.world's hosted MCP server. No key.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/noskillcoding/pdata-client.git",
+        "sha": "07f7c51b9b4620044352ea594b6f1ed9cb0cb7a6"
+      },
+      "homepage": "https://pdata.world/agents",
+      "keywords": ["pdata", "pdata prediction markets", "pdata odds"],
+      "domains": ["pdata.world"],
+      "author": {
+        "name": "pdata.world",
+        "url": "https://pdata.world"
+      }
     }
   ]
 }
