@@ -958,6 +958,64 @@
         ]
       }
     },
+    "podgagement": {
+      "sha": "d0156b6a3e3c7127e1450701a27c07716e351422",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "podgagement",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "listener-feedback",
+            "description": "Go through a podcast's listener messages and voicemails, pull out questions and stories for the next episode, draft rep…"
+          },
+          {
+            "name": "podcast-charts",
+            "description": "Show where a podcast ranks in Apple Podcasts and Spotify charts by country and category, what moved and when, its best…"
+          },
+          {
+            "name": "podcast-checkup",
+            "description": "Report how a podcast, or every podcast in an account, is doing across downloads, ratings, reviews, charts, search, and…"
+          },
+          {
+            "name": "podcast-networking",
+            "description": "Find podcasts whose listeners overlap with the user's show, based on Apple Podcasts \"You Might Also Like\" recommendatio…"
+          },
+          {
+            "name": "podcast-promotion",
+            "description": "Get a podcast more ratings, reviews, and followers with its LovethePodcast and FollowthePodcast links, wording to say o…"
+          },
+          {
+            "name": "podcast-reviews",
+            "description": "Read, search, summarize, and organize a podcast's ratings and reviews from every platform and country, find quotes to r…"
+          },
+          {
+            "name": "podcast-seo",
+            "description": "See where a podcast and its episodes appear in Apple Podcasts and Spotify search, find search terms worth targeting, an…"
+          },
+          {
+            "name": "podcast-setup",
+            "description": "Connect Podgagement, add podcasts, and check that each show is set up to collect ratings, reviews, rankings, and downlo…"
+          },
+          {
+            "name": "podcast-sponsors",
+            "description": "Prepare a podcast's Sponsor kit and media kit, make private links for sponsors, go through sponsor inquiries, and draft…"
+          },
+          {
+            "name": "podcast-stats",
+            "description": "Explain a podcast's downloads, including how each episode launched, what's growing or fading, where listeners are, and…"
+          },
+          {
+            "name": "podcast-website-widgets",
+            "description": "Put a podcast's reviews, rating badge, chart rankings, review form, or voicemail and feedback form on a website, with t…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
