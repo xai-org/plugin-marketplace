@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "qa-army",
+      "description": "Official QA.army plugin (Hosted OAuth MCP Server + Skills + Setup Command). Create Projects, author plain-language Tests for web apps, run Cloud Runs, and inspect evidence-backed verdicts and GitHub PR checks.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/QA-army/skills.git",
+        "sha": "609b79c00130bec8956c2b58a0ad63717fbf6fc7"
+      },
+      "homepage": "https://qa.army",
+      "keywords": ["qa-army", "qa.army", "qa-army-mcp", "qa-army-cli"],
+      "domains": ["qa.army", "app.qa.army", "mcp.qa.army", "docs.qa.army"],
+      "author": {
+        "name": "QA.army",
+        "url": "https://qa.army"
+      }
     }
   ]
 }
