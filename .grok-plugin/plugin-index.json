@@ -650,6 +650,44 @@
         ]
       }
     },
+    "firmkit": {
+      "sha": "5accdb25feafd2bab09cc8efbb02961c23f94462",
+      "version": "1.1.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "firmkit",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "answer-email",
+            "description": "Answer the customer emails of the founder's Firmkit company: list the ones waiting for a reply, read each, draft a shor…"
+          },
+          {
+            "name": "grow",
+            "description": "Bring the founder's Firmkit company customers, one week at a time: look back at real results, run one or two small expe…"
+          },
+          {
+            "name": "launch",
+            "description": "Launch an offer for the founder's Firmkit company and take payments: a concrete offer or pre-order, a Stripe payment li…"
+          },
+          {
+            "name": "setup-routines",
+            "description": "Turn on the founder's daily ideas, Firmkit's one routine: a scheduled task in their own AI that once a day looks at wha…"
+          },
+          {
+            "name": "start-my-business",
+            "description": "Start the founder's business on Firmkit, fast: from one answer (their website or LinkedIn or another social, or an idea…"
+          },
+          {
+            "name": "weekly-review",
+            "description": "The founder's weekly review of their Firmkit company: real results of the last 7 days (visitors, sign-ups, revenue), wh…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
