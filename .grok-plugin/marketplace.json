@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "leftoff",
+      "description": "Shared project memory that lives in the repo. Set up Leftoff, save a handoff, and check how fresh the notes are, so the next session and the rest of the team can continue from the same place.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Leftoff/leftoff.git",
+        "sha": "aba0e86bc4b5eed53627ad410b27057bceba3446",
+        "path": "plugins/leftoff"
+      },
+      "homepage": "https://leftoffai.com",
+      "keywords": ["leftoff", "leftoff handoff", "leftoff-ai"],
+      "domains": ["leftoffai.com"]
     }
   ]
 }
