@@ -650,6 +650,54 @@
         ]
       }
     },
+    "genppt": {
+      "sha": "6e1822921ffb3c74fff590f1afa67b68f545c927",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "carousel",
+            "description": "Generate a designed LinkedIn, Instagram, or TikTok carousel deck via GenPPT MCP"
+          },
+          {
+            "name": "export",
+            "description": "Export an existing GenPPT presentation to PowerPoint (.pptx), native Editable PowerPoint, PDF, or slide images"
+          },
+          {
+            "name": "powerpoint",
+            "description": "Generate a designed 16:9 PowerPoint (.pptx) presentation from a topic, local files, or repository context via GenPPT MCP"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "genppt",
+            "description": "streamable-http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "claude-powerpoint",
+            "description": "Create, revise, and export designed 16:9 PowerPoint (.pptx) presentations and social carousels from prompts, local file…"
+          },
+          {
+            "name": "create-presentation",
+            "description": "Create, inspect, revise, and export presentation decks (.pptx, native Editable PowerPoint, PDF, or slide images) with G…"
+          },
+          {
+            "name": "data-to-deck",
+            "description": "Turn uploaded PDFs, Word documents, spreadsheets, CSVs, financial notes, or public report URLs into fact-checked execut…"
+          },
+          {
+            "name": "get-started",
+            "description": "First-run onboarding guide for GenPPT. Runs after installation to verify the connected GenPPT account, inspect recent d…"
+          },
+          {
+            "name": "social-carousel",
+            "description": "Research trending topics and design portrait social carousels and slideshows (LinkedIn PDF carousels, Instagram carouse…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
