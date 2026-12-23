@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "compabase",
+      "description": "Polish company data (hosted MCP server + skill). Look up companies from the KRS and CEIDG registers, read financial statements, management and beneficial owners, and check public tenders, EU funds, insolvency and sanctions records. Read-only; sign in with a free Compabase account.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/compabase"
+      },
+      "homepage": "https://compabase.com/docs/mcp/",
+      "keywords": ["compabase", "compabase mcp", "polish company data", "polish company register"],
+      "domains": ["compabase.com"]
     }
   ]
 }
