@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "linqsender",
+      "description": "LinqSender is a LinkedIn campaign assistant for AI agents: see whether campaigns are running and why, read results and replies, keep your people and do-not-contact list in order, and prepare campaigns. The hosted MCP server at https://mcp.linqsender.com/mcp signs in with OAuth (dynamic client registration); there is no API key to paste. No tool sends a message or starts a campaign: a person confirms every campaign in the LinqSender app, and no tool can raise a limit.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/linqsender/linqsender-plugin.git",
+        "sha": "2b78319c793c99db0b85d3f2ac689e28fcafc4ab"
+      },
+      "homepage": "https://linqsender.com/docs/agents",
+      "keywords": [
+        "linqsender",
+        "linqsender mcp",
+        "linqsender campaign",
+        "linqsender campaigns",
+        "linqsender replies",
+        "linqsender connector"
+      ],
+      "domains": [
+        "linqsender.com",
+        "app.linqsender.com",
+        "mcp.linqsender.com"
+      ]
     }
   ]
 }
