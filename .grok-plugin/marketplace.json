@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rpg-ai-selfie",
+      "description": "AI RPG character portrait integration via the hosted RPG AI Selfie MCP server. Browse character options, manage selfie pools, generate stylized RPG portraits, and inspect jobs and orders. Sign in with an RPG AI Selfie account over OAuth.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/rpg-ai-selfie"
+      },
+      "homepage": "https://rpgaiselfie.com",
+      "keywords": [
+        "rpg ai selfie",
+        "rpg-ai-selfie",
+        "rpgaiselfie",
+        "rpgaiselfie mcp"
+      ],
+      "domains": [
+        "rpgaiselfie.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
