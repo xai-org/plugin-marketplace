@@ -891,6 +891,78 @@
         ]
       }
     },
+    "northwest-registered-agent": {
+      "sha": "0eafe4ca5517bab5e3ccd48f160653cc29af262b",
+      "version": "0.1.0",
+      "components": {
+        "commands": [
+          {
+            "name": "filings",
+            "description": "Show upcoming state filings and compliance deadlines for your Northwest Registered Agent companies"
+          },
+          {
+            "name": "form-business",
+            "description": "Start forming a new business (LLC, corporation, etc.) with Northwest Registered Agent"
+          },
+          {
+            "name": "setup-identity",
+            "description": "Set up a business domain, email, and phone number through Northwest Registered Agent"
+          },
+          {
+            "name": "status",
+            "description": "Show an overview of your Northwest Registered Agent account — companies, open orders, and anything needing attention"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "nwra",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "nwra-account-companies",
+            "description": "Use when the user asks about their Northwest Registered Agent (NWRA) account or companies — account overview, list of c…"
+          },
+          {
+            "name": "nwra-business-formation",
+            "description": "Use when the user wants to form a new business through Northwest Registered Agent (NWRA) — an LLC, corporation, nonprof…"
+          },
+          {
+            "name": "nwra-business-services",
+            "description": "Use when the user wants to form or manage a business through Northwest Registered Agent (NWRA) — forming an LLC or corp…"
+          },
+          {
+            "name": "nwra-cart-billing",
+            "description": "Use when the user wants to browse or buy Northwest Registered Agent (NWRA) products, review or change their cart, check…"
+          },
+          {
+            "name": "nwra-documents-mail",
+            "description": "Use when the user asks about documents or mail Northwest Registered Agent (NWRA) received or holds for their company —…"
+          },
+          {
+            "name": "nwra-domains",
+            "description": "Use when the user wants to search for, buy, renew, or manage a domain through Northwest Registered Agent (NWRA) — DNS r…"
+          },
+          {
+            "name": "nwra-email",
+            "description": "Use when the user wants business email through Northwest Registered Agent (NWRA) — email hosting plans, buying or chang…"
+          },
+          {
+            "name": "nwra-filings-compliance",
+            "description": "Use when the user asks about state filings or compliance for a Northwest Registered Agent (NWRA) company — annual repor…"
+          },
+          {
+            "name": "nwra-phone",
+            "description": "Use when the user wants a business phone number through Northwest Registered Agent (NWRA) — phone plans, finding and re…"
+          },
+          {
+            "name": "nwra-vehicle-registration",
+            "description": "Use when the user wants to register a vehicle through Northwest Registered Agent (NWRA) or check their existing Northwe…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
