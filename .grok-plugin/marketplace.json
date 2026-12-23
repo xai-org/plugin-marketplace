@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "gridrocket-relay",
+      "description": "Remote Delphi and Free Pascal build relay via the hosted GridRocket Relay MCP server. Inspect connected relays and compiler info, upload build archives, trigger compiles on your paired Windows relay connector, and track or cancel jobs.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/gridrocket-relay"
+      },
+      "homepage": "https://gridrocket.dev/relay",
+      "keywords": [
+        "gridrocket relay",
+        "gridrocket-relay",
+        "gridrocket relay mcp",
+        "gridrocket compiler"
+      ],
+      "domains": [
+        "gridrocket.dev"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
