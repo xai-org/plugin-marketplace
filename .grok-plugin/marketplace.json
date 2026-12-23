@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "carteamare",
+      "description": "Free Romanian company data. Look up any Romanian firm by name or CUI: trade register identity, ANAF VAT and e-Factura status, tax debts, financial statements 2008 to 2025 and a risk score, through the hosted CarteaMare MCP server. No sign-in needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/carteamare"
+      },
+      "homepage": "https://carteamare.ro/en/api",
+      "keywords": [
+        "carteamare",
+        "carteamare mcp",
+        "romanian company data",
+        "romanian cui lookup",
+        "anaf vat check"
+      ],
+      "domains": [
+        "carteamare.ro"
+      ]
     }
   ]
 }

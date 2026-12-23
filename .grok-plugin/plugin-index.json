@@ -114,6 +114,23 @@
         ]
       }
     },
+    "carteamare": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "carteamare",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "carteamare",
+            "description": "Look up any Romanian company by name or CUI. Returns trade register identity, ANAF VAT and e-Factura status, tax debts,…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
