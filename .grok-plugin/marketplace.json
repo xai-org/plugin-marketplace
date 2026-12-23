@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dronebundle-airspace",
+      "description": "DroneBundle Airspace (hosted MCP server). Ask whether a drone can fly at a place in the US, the UK, Europe, Japan, Australia and more, and get the verdict, altitude limit, zones, permission to ask for (such as LAANC) and a map link. Free, no sign-in.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DroneBundle/dronebundle-airspace-mcp.git",
+        "sha": "74ebcc7cacdaa40973bf95941d5ba9d0fdd11bd9"
+      },
+      "homepage": "https://dronebundle.com/drone-airspace-map",
+      "keywords": ["dronebundle airspace", "dronebundle no-fly zone", "dronebundle airspace map", "dronebundle laanc"],
+      "author": {
+        "name": "DroneBundle",
+        "url": "https://dronebundle.com"
+      }
     }
   ]
 }
