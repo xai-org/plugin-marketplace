@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "heaven",
+      "description": "Official Heaven plugin (hosted MCP server + skill). Create and manage Linux VM sandboxes for agents, run code and tests in them, transfer files, and pause and resume with files, memory and processes intact. Billed by the second while running. Sign in with your Heaven account; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heavendotdev/claude-plugins.git",
+        "sha": "ece30daab4a57dd8fc38e79fa58da3794bfcf699",
+        "path": "plugins/heaven"
+      },
+      "homepage": "https://heaven.dev",
+      "keywords": ["heaven.dev", "heaven sandbox", "heaven sandboxes", "heaven mcp"],
+      "domains": ["heaven.dev"]
     }
   ]
 }
