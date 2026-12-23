@@ -505,6 +505,15 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wa2agent",
+      "description": "Read-only WhatsApp access for Grok Build via the hosted wa2agent MCP server. List the chats you chose to share and read new messages to find plans, tasks and follow-ups. Cannot send messages. Browser sign-in on first connect.",
+      "category": "productivity",
+      "source": { "type": "local", "path": "./external_plugins/wa2agent" },
+      "homepage": "https://wa2agent.link",
+      "keywords": ["wa2agent", "wa2agent whatsapp", "wa2agent mcp"],
+      "domains": ["wa2agent.link"]
     }
   ]
 }
