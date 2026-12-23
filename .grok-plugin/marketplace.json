@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "liliphant",
+      "description": "Liliphant meeting memory integration (hosted MCP server). List your meetings and ask what was decided, who promised what or what is still blocked, with answers quoted from the meeting they came from. Sign in with your Liliphant account through OAuth; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/walkover-mcp/liliphant.git",
+        "sha": "a9b23502500b5c62b2dc6b7d987ef07ef9dd4584"
+      },
+      "homepage": "https://liliphant.com",
+      "keywords": ["liliphant", "liliphant mcp", "liliphant meetings"],
+      "domains": ["liliphant.com", "mcp.liliphant.com"],
+      "author": {
+        "name": "Walkover",
+        "url": "https://github.com/walkover-mcp"
+      }
     }
   ]
 }
