@@ -366,6 +366,40 @@
         ]
       }
     },
+    "datafortok": {
+      "sha": "9ce6eb3b1a559a7d954fc237727d88f0ae25bed6",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "datafortok",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "datafortok-api",
+            "description": "Fetch public TikTok data with the DataForTok API or its MCP server - a profile's follower, following, like and video co…"
+          },
+          {
+            "name": "tiktok-campaign-report",
+            "description": "Report on a set of TikTok posts from an influencer or brand campaign - fetch every post's current plays, likes, comment…"
+          },
+          {
+            "name": "tiktok-creator-analysis",
+            "description": "Analyze a public TikTok creator from their profile and a sample of their videos - audience size, lifetime likes per vid…"
+          },
+          {
+            "name": "tiktok-creator-comparison",
+            "description": "Compare several public TikTok creators side by side - followers, lifetime likes per video, follower-to-following ratio,…"
+          },
+          {
+            "name": "tiktok-video-stats-tracker",
+            "description": "Track public TikTok videos' plays, likes, comments, shares and saves over time - take snapshots on a schedule into a CS…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
