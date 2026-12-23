@@ -958,6 +958,28 @@
         ]
       }
     },
+    "proofmarks": {
+      "sha": "28596d20a94a762a2b8c91bec9022b395b47640d",
+      "version": "0.1.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "proofmarks",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "proofmarks",
+            "description": "Set up Proofmarks on a person's website, so it marks AI-sounding writing on their real pages and their agent can rewrit…"
+          },
+          {
+            "name": "proofmarks-self-driving",
+            "description": "Proof a page with Proofmarks yourself while the person watches it update in their browser, then leave the rewrites for…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
