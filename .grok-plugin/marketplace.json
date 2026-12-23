@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pipeworx",
+      "description": "Live public data with source citations: SEC EDGAR filings and company financials, FDA, FRED and BLS economics, Census, USPTO patents, ClinicalTrials.gov, national company registers, weather and more, through the Pipeworx hosted MCP gateway. Read-only; works without an account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pipeworx-io/grok-plugin.git",
+        "sha": "7eab86c3aaf2f7c2e1c3efb2b37d595efa2f46bc"
+      },
+      "homepage": "https://pipeworx.io",
+      "keywords": ["pipeworx", "pipeworx gateway", "pipeworx mcp"],
+      "domains": ["pipeworx.io", "gateway.pipeworx.io"]
     }
   ]
 }
