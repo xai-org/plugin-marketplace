@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "revemaker",
+      "description": "Official Revemaker plugin (hosted MCP server + skills). Sign in with your Revemaker account to make short videos from product photos, remove image backgrounds and transcribe recordings.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/revemaker/plugins.git",
+        "sha": "f7b10592f162dcf1262782b1fbc4b5167064d7ec",
+        "path": "plugins/revemaker"
+      },
+      "homepage": "https://revemaker.com",
+      "keywords": ["revemaker", "revemaker video", "revemaker transcribe"],
+      "domains": ["revemaker.com"]
     }
   ]
 }
