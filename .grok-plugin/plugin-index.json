@@ -1206,6 +1206,36 @@
         ]
       }
     },
+    "sendly": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "sendly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "building-onboarding-workflows",
+            "description": "Builds, reviews, and troubleshoots Sendly workflow automations such as welcome, drip, and onboarding email series; new…"
+          },
+          {
+            "name": "checking-email-deliverability",
+            "description": "Diagnoses why Sendly mail is not landing and fixes the sending setup: domain health, DKIM, SPF, and DMARC records, send…"
+          },
+          {
+            "name": "reviewing-email-performance",
+            "description": "Reports how the user's Sendly email performed: sends, opens, bounces, campaign stats, a single email's history, and how…"
+          },
+          {
+            "name": "sending-email-campaigns",
+            "description": "Picks an audience, drafts a Sendly email campaign, sends a test, and sends the campaign only after the user confirms th…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
