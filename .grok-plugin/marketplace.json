@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sendforme",
+      "description": "Official SendForMe integration (remote MCP server and skill). SendForMe lets your AI agent mail real paper letters: it writes the letter or takes your PDF, and SendForMe prints it, mails it by USPS First-Class or Certified Mail, and tracks it.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sendforme-co/sendforme.git",
+        "sha": "35b2f5f53e2eff61878474e60ce6b52d21555c47"
+      },
+      "homepage": "https://sendforme.co",
+      "keywords": ["sendforme", "sendforme mcp", "sendforme letters", "sendforme mail"],
+      "domains": ["sendforme.co"]
     }
   ]
 }
