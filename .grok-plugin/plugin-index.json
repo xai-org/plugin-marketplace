@@ -650,6 +650,36 @@
         ]
       }
     },
+    "getitdone": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "getitdone",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capturing-tasks",
+            "description": "Creates, updates, links, completes, and archives GetItDone tasks, showing extracted tasks before creating them and aski…"
+          },
+          {
+            "name": "investigating-tasks",
+            "description": "Explains a single GetItDone task in full: its content, status, dependencies, attachments, and what an attached video or…"
+          },
+          {
+            "name": "reviewing-workload",
+            "description": "Summarizes what is on the user's plate in GetItDone: tasks due, in progress, in review, and blocked, per workspace or p…"
+          },
+          {
+            "name": "searching-getitdone-api-docs",
+            "description": "Answers questions about the GetItDone developer API from its own documentation. Use when the user asks 'what does the 4…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
