@@ -1521,6 +1521,82 @@
       }
     },
     "tinyfish": {
+    "thumbgate": {
+      "sha": "a9c4683530f9c9baf57087661019a5c4025c879a",
+      "version": "1.101.1",
+      "components": {
+        "agents": [
+          {
+            "name": "reliability-reviewer",
+            "description": "A reliability-focused reviewer agent that checks code changes against known failure patterns from the project's ThumbGa…"
+          },
+          {
+            "name": "sdk-run-governor",
+            "description": "Reviews Cursor SDK agent launch plans, cloud VM runs, subagent scopes, and auto-PR settings against ThumbGate gates."
+          }
+        ],
+        "commands": [
+          {
+            "name": "capture-feedback",
+            "description": "Quick feedback capture with structured signals."
+          },
+          {
+            "name": "check-gates",
+            "description": "Run a Pre-Action Gate check against prevention rules before executing a risky action."
+          },
+          {
+            "name": "show-lessons",
+            "description": "Display promoted lessons and their corrective actions."
+          }
+        ],
+        "hooks": [
+          {
+            "name": "afterAgentResponse"
+          },
+          {
+            "name": "afterMCPExecution"
+          },
+          {
+            "name": "afterShellExecution",
+            "description": "swarm-claim\\.py"
+          },
+          {
+            "name": "beforeMCPExecution"
+          },
+          {
+            "name": "beforeShellExecution"
+          },
+          {
+            "name": "beforeSubmitPrompt"
+          },
+          {
+            "name": "stop"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capture-feedback",
+            "description": "Capture structured thumbs up/down feedback with context, history-aware lesson distillation, tags, and optional rubric s…"
+          },
+          {
+            "name": "prevention-rules",
+            "description": "Generate and review prevention rules auto-promoted from repeated failure patterns."
+          },
+          {
+            "name": "programmatic-agent-runs",
+            "description": "Govern Cursor SDK local, cloud, self-hosted, and subagent coding runs before they create branches or PRs."
+          },
+          {
+            "name": "recall-context",
+            "description": "Recall relevant past failures, prevention rules, and context packs before starting a coding task."
+          },
+          {
+            "name": "search-lessons",
+            "description": "Search promoted lessons for corrective actions, lifecycle state, linked rules, and linked gates."
+          }
+        ]
+      }
+    },
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
       "components": {
