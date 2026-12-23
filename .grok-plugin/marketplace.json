@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "big-vik-claw",
+      "description": "Big Vik Claw desktop AI app integration. Drive BVC's tools, panels and plugins from Grok Build over its secure local bridge. Runs locally via npx; needs Big Vik Claw running on the same machine.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FizzNetwork/big-vik-claw-mcp.git",
+        "sha": "b4bd3dba36c79dd5d3826ae52f88e328ce8f7019",
+        "path": "grok"
+      },
+      "homepage": "https://claw.viktim.xyz",
+      "keywords": ["big vik claw", "big-vik-claw", "bvc desktop"],
+      "domains": ["claw.viktim.xyz"],
+      "author": {
+        "name": "FizzNetwork",
+        "url": "https://claw.viktim.xyz"
+      }
     }
   ]
 }
