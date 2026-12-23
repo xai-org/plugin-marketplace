@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "salesql",
+      "description": "Official SalesQL plugin (hosted MCP server + skill): find B2B leads, reveal emails (with verification status) and phone numbers, verify email addresses, and enrich people and companies. Sign in with your SalesQL account; no API key needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/salesql"
+      },
+      "homepage": "https://salesql.com/docs/mcp",
+      "keywords": ["salesql", "salesql mcp", "salesql prospector", "salesql leads", "salesql contacts"],
+      "domains": ["salesql.com", "app.salesql.com", "dashboard.salesql.com", "mcp.salesql.com"],
+      "author": {
+        "name": "SalesQL",
+        "url": "https://salesql.com"
+      }
     }
   ]
 }
