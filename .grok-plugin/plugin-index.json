@@ -1897,6 +1897,42 @@
           }
         ]
       }
+    },
+    "xpay": {
+      "sha": "ce9a0d3594bf5a65efed59274388e06c3a255fad",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "discover",
+            "description": "Check XPay’s live Base or BNB payment capabilities and facilitator status."
+          },
+          {
+            "name": "integrate",
+            "description": "Plan an XPay Base or BNB merchant integration with the official developer reference."
+          },
+          {
+            "name": "review",
+            "description": "Compare an unsigned XPay-compatible x402 challenge with the user's expected payment terms."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "xpay",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "xpay-integration",
+            "description": "Help developers integrate XPay’s facilitator and merchant payment tools on Base or BNB using current XPay capabilities…"
+          },
+          {
+            "name": "xpay-payment-review",
+            "description": "Review unsigned XPay-compatible x402 requirements and estimate paid API spending against explicit user-supplied limits."
+          }
+        ]
+      }
     }
   }
 }
