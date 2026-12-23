@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "forthclear",
+      "description": "Official ForthClear plugin: search B2B surplus and overstock liquidation inventory, inspect lot pricing and retail comps, request bulk quotes, and manage seller listings through the hosted ForthClear MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Forthclear/claude-plugin.git",
+        "sha": "a67d93a90574d06c8cacc5e468b8d8b0409649c8"
+      },
+      "homepage": "https://forthclear.io",
+      "keywords": ["forthclear", "forthclear mcp", "forthclear liquidation", "forthclear surplus", "forthclear wholesale"],
+      "domains": ["forthclear.io", "app.forthclear.io"],
+      "version": "1.0.1",
+      "author": {
+        "name": "ForthClear",
+        "email": "support@forthclear.io",
+        "url": "https://forthclear.io"
+      }
     }
   ]
 }
