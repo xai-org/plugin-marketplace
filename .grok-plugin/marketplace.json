@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "termalin",
+      "description": "Official Termalin plugin: SSH, SFTP, databases and monitoring for your own Linux servers through the hosted Termalin MCP server. Run commands and background jobs, read and write files, query databases, read metrics and alerts on the servers you connected, without handing an SSH key to the agent. Ten skills for server health, incident triage, deploy checks and safe command runs. Sign in with your Termalin account on first connect.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/termalinapp/termalin-plugin.git",
+        "sha": "b5b6098706973b7eabd947f50e072384fed561a0"
+      },
+      "homepage": "https://termal.in/mcp/",
+      "keywords": ["termalin", "termal.in", "termalin ssh", "termalin mcp", "termalin connector"],
+      "domains": ["termal.in"],
+      "author": {
+        "name": "Termalin",
+        "url": "https://termal.in"
+      }
     }
   ]
 }
