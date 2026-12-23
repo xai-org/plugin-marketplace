@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hostsmith",
+      "description": "Official Hostsmith plugin (MCP server + skill). Publish web pages, static sites and files such as PDFs at a live HTTPS link, update them at the same link, and host each site in the EU or the US. Sign in with your Hostsmith account on first connection; no API key needed.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hostsmith/mcp-server.git",
+        "sha": "ca206998508f93b6a0221d2ada829f04d61bd972",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://hostsmith.net/mcp/",
+      "keywords": ["hostsmith", "hostsmith mcp", "publish to hostsmith", "deploy to hostsmith"],
+      "domains": ["hostsmith.net"]
     }
   ]
 }
