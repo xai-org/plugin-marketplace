@@ -6,6 +6,22 @@
   },
   "plugins": [
     {
+      "name": "platic",
+      "description": "Connect Grok Build to Platic with OAuth to find conversations, manage customer support and campaigns, and work with agent versions.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/platicamx/platica-ai-plugins.git",
+        "sha": "854ea5abecb8173432e99234b17161affdd63ade",
+        "path": "grok"
+      },
+      "homepage": "https://platic.ai/",
+      "keywords": ["platic", "platic crm", "platic agents", "platic campaigns"],
+      "domains": ["platic.ai", "api.platic.ai", "docs.platic.ai"],
+      "version": "1.2.0",
+      "author": { "name": "Platic", "url": "https://platic.ai/" }
+    },
+    {
       "name": "vercel",
       "description": "Vercel deployment platform integration. Manage deployments, check build status, access logs, configure domains, and control your frontend infrastructure directly from Grok.",
       "category": "deployment",
