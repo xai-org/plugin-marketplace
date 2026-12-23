@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "timesheet",
+      "description": "Official Timesheet plugin: start and stop timers, log time entries, see hours by project, export timesheets, and manage projects, todos, time off and teams in your Timesheet account through the hosted Timesheet MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/timesheetIO/timesheet-plugin.git",
+        "sha": "19035dc12db3be54a9efaae7a08f0405311edcc0"
+      },
+      "homepage": "https://timesheet.io",
+      "keywords": ["timesheet", "timesheet.io", "timesheet timer"],
+      "domains": ["timesheet.io"],
+      "author": {
+        "name": "Timesheet.io",
+        "url": "https://timesheet.io"
+      }
     }
   ]
 }
