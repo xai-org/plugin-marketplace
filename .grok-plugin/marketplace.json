@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "superbooks",
+      "description": "Work with your SuperBooks books: transactions and categories, invoices, customers, receipts, time tracking and financial reports.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+        "path": "superbooks"
+      },
+      "homepage": "https://docs.superbooks.io/mcp",
+      "keywords": ["superbooks", "superbooks mcp"],
+      "domains": ["superbooks.io", "app.superbooks.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
