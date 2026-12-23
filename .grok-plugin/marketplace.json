@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tunesizzle",
+      "description": "AI music and music video integration via the hosted TuneSizzle MCP server. Search public songs, inspect tracks, manage your song library, and generate songs and music videos. Sign in with a TuneSizzle account over OAuth.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/tunesizzle"
+      },
+      "homepage": "https://tunesizzle.com",
+      "keywords": [
+        "tunesizzle",
+        "tunesizzle ai",
+        "tunesizzle mcp",
+        "tunesizzle music"
+      ],
+      "domains": [
+        "tunesizzle.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
