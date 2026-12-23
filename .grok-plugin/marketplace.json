@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "inboxplenty",
+      "description": "Sending mailboxes, warm-up and email sequences by chat: write email sequences, review each email before it goes out, stop a sequence when someone replies, read every reply in one inbox and track warm-up for each mailbox.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Parallel-AI-Labs/inboxplenty-plugin.git",
+        "sha": "69cf290a65e038f55d13e060c9a28cfb560290ed"
+      },
+      "homepage": "https://inboxplenty.com",
+      "keywords": ["inboxplenty", "inbox plenty"],
+      "domains": ["inboxplenty.com", "app.inboxplenty.com"],
+      "author": {
+        "name": "InboxPlenty",
+        "url": "https://inboxplenty.com"
+      }
     }
   ]
 }
