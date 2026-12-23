@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "electroatlas",
+      "description": "Electric cars and plug-in hybrids in Russia: rouble prices, rated and winter range, dealers, sales and import fees, with sources (MCP server + skill). Answers are in Russian. No sign-in.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/electroatlas/mcp.git",
+        "sha": "7a8d39578171fde04261332238a43fa2c051ff75",
+        "path": "plugins/electroatlas"
+      },
+      "homepage": "https://electroatlas.ru",
+      "keywords": ["electroatlas"],
+      "domains": ["electroatlas.ru"],
+      "author": {
+        "name": "ElectroAtlas",
+        "url": "https://electroatlas.ru"
+      }
     }
   ]
 }
