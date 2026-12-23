@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "adanos",
+      "description": "Official Adanos plugin with a hosted MCP server and skill. Read stock and ETF buzz and sentiment on Reddit, X, News and Polymarket. Sign in with your Adanos account over OAuth to read your watchlist and add or remove stocks when requested. A free account works.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/adanos-software/adanos-mcp.git",
+        "sha": "738ed8d77f34a6c31cbbaade8588f21304520a16"
+      },
+      "homepage": "https://adanos.com",
+      "keywords": [
+        "adanos",
+        "adanos mcp",
+        "adanos sentiment",
+        "adanos buzz"
+      ],
+      "domains": [
+        "adanos.com",
+        "adanos.org"
+      ]
     }
   ]
 }
