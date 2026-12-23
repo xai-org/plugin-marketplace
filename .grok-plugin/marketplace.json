@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hermoso",
+      "description": "Hermoso AI ad generator and marketing agent (hosted MCP server + skill). Research the ads competitors run, make finished image and video ads with your brand's real products, post and schedule to your own social accounts, and build campaigns on your own ad accounts. Sign in with your Hermoso account; no API key needed.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/hermoso"
+      },
+      "homepage": "https://hermoso.ai",
+      "keywords": ["hermoso", "hermoso ads", "hermoso ai", "hermoso mcp"],
+      "domains": ["hermoso.ai", "app.hermoso.ai"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Hermoso AI",
+        "email": "hello@hermoso.ai",
+        "url": "https://hermoso.ai"
+      }
     }
   ]
 }
