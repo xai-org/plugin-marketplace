@@ -958,6 +958,28 @@
         ]
       }
     },
+    "primitive-systems": {
+      "sha": "91a1f7907bea9e182c8734cfe6f4ed111687cf36",
+      "version": "1.0.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "docs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "diagnose-job-retries",
+            "description": "Determine whether a retried background job committed a duplicate export. Use for a worker crash after writing a file, m…"
+          },
+          {
+            "name": "primitive-background-jobs",
+            "description": "Choose a first worker for a slow Next.js request or TypeScript export. Check delivery deadlines, runtime fit, retry cos…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",

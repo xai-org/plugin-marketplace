@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "primitive-systems",
+      "description": "Use Primitive Systems to check report deadlines, estimate retry costs and investigate duplicate exports with two skills and a read-only MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/primitivesystemsdev/examples.git",
+        "sha": "91a1f7907bea9e182c8734cfe6f4ed111687cf36",
+        "path": "plugins/primitive-systems"
+      },
+      "homepage": "https://primitivesystems.dev/agents",
+      "keywords": ["primitive systems"],
+      "domains": ["primitivesystems.dev"]
     }
   ]
 }
