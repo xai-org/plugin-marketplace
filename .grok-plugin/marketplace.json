@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "copantry",
+      "description": "CoPantry household food integration. Search and save recipes, check the pantry and what expires soon, plan meals on the shared household calendar and build a shopping list for what is missing, through the hosted CoPantry MCP server (OAuth sign-in, no API key).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/copantry/copantry-mcp.git",
+        "sha": "921d17aa02eb28f1ca165ca1ca6cdcb88b6c5f60"
+      },
+      "homepage": "https://www.copantry.com/mcp",
+      "keywords": ["copantry", "copantry pantry", "copantry recipes", "copantry meal plan", "copantry shopping list"],
+      "domains": ["copantry.com", "app.copantry.com", "api.copantry.com"]
     }
   ]
 }
