@@ -505,6 +505,35 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "saveswoop",
+      "description": "Search verified promo codes, Swoopons, and automatic store discounts worldwide via the SaveSwoop remote MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SaveSwoop/mcp.git",
+        "sha": "67bae75ce220a11df6ce32884cf738de7d8539aa"
+      },
+      "homepage": "https://saveswoop.com/ai",
+      "keywords": [
+        "saveswoop",
+        "coupons",
+        "promo-codes",
+        "discounts",
+        "deals",
+        "shopping",
+        "mcp"
+      ],
+      "domains": [
+        "saveswoop.com"
+      ],
+      "version": "1.0.2",
+      "author": {
+        "name": "SaveSwoop",
+        "email": "partners@saveswoop.com",
+        "url": "https://saveswoop.com"
+      }
     }
   ]
 }
