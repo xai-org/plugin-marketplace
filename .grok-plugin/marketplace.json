@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "onyxmetric",
+      "description": "Read and manage OnyxMetric web analytics: traffic, errors, funnels, goals, sites and segments.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Cuanto-Labs/onyxmetric-mcp.git",
+        "sha": "14fdc8f5d6ee5ff0450c58aaf099152cbade6dc9"
+      },
+      "homepage": "https://onyxmetric.com",
+      "keywords": [
+        "onyxmetric",
+        "onyxmetric mcp"
+      ],
+      "domains": [
+        "onyxmetric.com",
+        "app.onyxmetric.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "OnyxMetric",
+        "url": "https://onyxmetric.com"
+      }
     }
   ]
 }
