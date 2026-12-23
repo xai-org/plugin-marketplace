@@ -1562,6 +1562,24 @@
         ]
       }
     },
+    "tokemizer": {
+      "sha": "c215b4d5d2618115d2b604ba9499ecafae50665b",
+      "version": "0.3.6",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tokemizer",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "tokemizer",
+            "description": "Investigate failing tests, builds or CI and inspect stack traces, logs, diffs or files shared as Tokemizer references."
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
