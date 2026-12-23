@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "valorbrain",
+      "description": "Shared memory for teams that work with AI agents: find what was decided, by whom and when, record new decisions as dated facts, and hand off unfinished work with its context. Hosted MCP server with OAuth sign-in and three skills.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ValorBrain/valorbrain-plugin.git",
+        "sha": "4c10a596ab6154209675c08045061c3abaf9cc21"
+      },
+      "homepage": "https://valorbrain.si/",
+      "keywords": ["valorbrain", "valor brain", "valorbrain memory", "valorbrain mcp"],
+      "domains": ["valorbrain.si", "valorbrain.com.br", "docs.valorbrain.com.br"],
+      "author": {
+        "name": "Valor Digital",
+        "url": "https://valor.digital"
+      }
     }
   ]
 }
