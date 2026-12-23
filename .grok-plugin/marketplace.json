@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ravix",
+      "description": "Ravix is a shared, always-on cloud workspace where a team's coding agents run. Connect over MCP at https://app.ravix.sh/mcp with OAuth to list projects, start tasks, send follow-up prompts, and get the pull request and live preview links.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ravix-hq/ravix-plugin.git",
+        "sha": "bf5b1c4f2bd6d8b1dce2384c6dc1b1805111901b"
+      },
+      "homepage": "https://ravix.sh",
+      "keywords": ["ravix", "ravix tasks", "ravix cloud workspace"],
+      "domains": ["ravix.sh", "app.ravix.sh"],
+      "author": {
+        "name": "Ravi Inc",
+        "url": "https://ravix.sh"
+      }
     }
   ]
 }
