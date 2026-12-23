@@ -920,6 +920,36 @@
         ]
       }
     },
+    "parrotrank": {
+      "sha": "7adf8d2559b2afb9b61fb8a640d53195e5012e39",
+      "version": "0.4.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "parrotrank",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "offsite-aeo-citation-hunter",
+            "description": "Use when the user asks to run ParrotRank's Off-Site AEO Citation Hunter to discover third-party Reddit threads, X Artic…"
+          },
+          {
+            "name": "parrotrank",
+            "description": "Use when the user asks for ParrotRank to run live Google SERP rank checks, ChatGPT/Perplexity/Google AI Mode/Gemini AI…"
+          },
+          {
+            "name": "ship-seo",
+            "description": "Use when the user asks to run ParrotRank's Pre-Ship Repo Gate (/ship-seo) to inspect local build/HTML, robots.txt AI bo…"
+          },
+          {
+            "name": "youtube-to-seo-engine",
+            "description": "Use when the user asks for ParrotRank's YouTube-to-SEO Engine to turn a founder's YouTube video transcript or X Article…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
