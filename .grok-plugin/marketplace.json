@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "monoscope",
+      "description": "Monoscope observability: investigate production incidents, triage issues and alerts, write KQL over logs and traces, manage monitors and dashboards as code, and instrument apps with OpenTelemetry. Uses Monoscope's hosted MCP server with OAuth sign-in.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/monoscope-tech/skills.git",
+        "sha": "8e1cc7b87f000ba5a2147d277970c53b811a351c"
+      },
+      "homepage": "https://monoscopehq.com/docs/ai/",
+      "keywords": ["monoscope", "monoscope logs", "monoscope traces", "monoscope issues"],
+      "domains": ["monoscopehq.com", "monoscope.tech"],
+      "author": {
+        "name": "Monoscope",
+        "url": "https://monoscopehq.com"
+      }
     }
   ]
 }
