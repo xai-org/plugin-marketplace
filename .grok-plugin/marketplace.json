@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "backspin",
+      "description": "Official Backspin plugin: direct employer ATS job search across 68 hiring platforms (zero LinkedIn or Indeed scraping) via hosted OAuth 2.1 MCP server (40 model tools + 3 workflow skills) for company hiring dossiers, free filter sizing, /v1/changes sync code generation, hosted XML/CSV job feeds, and recurring watchlists.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/854Labs/backspin-mcp.git",
+        "sha": "f2b74776d5a74cf94c137e013a721ebc0841cd16"
+      },
+      "homepage": "https://backspin.io/docs/mcp",
+      "keywords": ["backspin", "backspin jobs", "backspin mcp", "backspin api"],
+      "domains": ["backspin.io", "mcp.backspin.io", "app.backspin.io"],
+      "author": {
+        "name": "854 Labs",
+        "url": "https://backspin.io"
+      }
     }
   ]
 }
