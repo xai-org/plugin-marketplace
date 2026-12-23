@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "aide",
+      "description": "Official Aide plugin: work your customer service queue across web chat, email, WhatsApp, Instagram, Messenger and your helpdesk through Aide's hosted MCP server. Look up Shopify orders, and set up, test and improve Aide's AI agent, which learns from your team's replies automatically. Sign in with your Aide account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aideapp/aide-mcp.git",
+        "sha": "038b612a8a0ad3ec3746bda3d21624daa75da0f4"
+      },
+      "homepage": "https://aide.app/mcp",
+      "keywords": ["aide", "aide mcp", "aide customer service", "aide helpdesk", "aide support"],
+      "domains": ["aide.app", "my.aide.app", "app-api.aide.app"],
+      "author": {
+        "name": "Aide Superintelligence Corporation",
+        "url": "https://aide.app"
+      }
     }
   ]
 }
