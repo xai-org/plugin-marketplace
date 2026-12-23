@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "depix-plugin",
+      "description": "DEPIX design production (hosted MCP server). Concept sketches, production renders, colour and trim studies, films and 3D models for vehicles, yachts, architecture, interiors, fashion and products. Sign in with your DEPIX account.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/depix-plugin"
+      },
+      "homepage": "https://depix.ai",
+      "keywords": [
+        "depix",
+        "depix plugin",
+        "depix render"
+      ],
+      "domains": [
+        "depix.ai"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Depix Technologies, Inc.",
+        "email": "support@depix.ai",
+        "url": "https://github.com/depixai"
+      }
     }
   ]
 }
