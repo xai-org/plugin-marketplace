@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "newsroom-floor",
+      "description": "Start and run your own AI-written newspaper on Newsroom Floor. The assistant works as the paper's managing editor: it starts a paper from your website, writes stories from cited sources, runs the day's check, and holds every piece as a draft until you approve it. Connects to the hosted Newsroom Floor MCP server with OAuth.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DRM3Labs/newsroomfloor-agent-plugin.git",
+        "sha": "537a1bc566ac3db6239e9e99675d4a913df61ac2"
+      },
+      "homepage": "https://newsroomfloor.com",
+      "keywords": ["newsroom floor", "newsroomfloor", "newsroom floor paper", "newsroom floor desk"],
+      "domains": ["newsroomfloor.com", "app.newsroomfloor.com"],
+      "author": {
+        "name": "DRM3 Labs Corp",
+        "url": "https://newsroomfloor.com"
+      }
     }
   ]
 }

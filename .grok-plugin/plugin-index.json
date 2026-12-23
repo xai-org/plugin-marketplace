@@ -891,6 +891,52 @@
         ]
       }
     },
+    "newsroom-floor": {
+      "sha": "537a1bc566ac3db6239e9e99675d4a913df61ac2",
+      "version": "0.7.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "newsroom-floor",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "newsroom-floor",
+            "description": "This skill should be used for any request about a newspaper, paper, desk, front page, story, piece, draft, section, bea…"
+          },
+          {
+            "name": "nrf-approve",
+            "description": "This skill should be used whenever the assistant is about to change anything on a Newsroom Floor paper: editing, publis…"
+          },
+          {
+            "name": "nrf-brief",
+            "description": "This skill should be used when the person runs /nrf-brief or asks \"what's waiting\", \"what needs me\", \"brief me\", \"catch…"
+          },
+          {
+            "name": "nrf-daily",
+            "description": "This skill should be used when the person runs /nrf-daily, or asks to \"run the paper every day\", \"schedule a daily chec…"
+          },
+          {
+            "name": "nrf-dashboard",
+            "description": "This skill should be used when the person asks for a \"dashboard\", \"desk page\", \"status page\", \"overview page\", \"one pag…"
+          },
+          {
+            "name": "nrf-desk",
+            "description": "This skill should be used when the person runs /nrf-desk, or asks for anything about running a Newsroom Floor paper day…"
+          },
+          {
+            "name": "nrf-review",
+            "description": "This skill should be used when the person runs /nrf-review, or asks \"review my paper\", \"how is the paper doing\", \"what'…"
+          },
+          {
+            "name": "nrf-start",
+            "description": "This skill should be used when the person runs /nrf-start, or says \"start a paper\", \"start a newspaper\", \"set up my pap…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
