@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "bono",
+      "description": "Bono AI: marketing content in your own trained voice. Sign in with a Bono account to draft LinkedIn and X posts, blogs, carousels and newsletters, check your content calendar, and schedule or publish to connected channels.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/11X-Ventures/bono-plugin.git",
+        "sha": "accb87b02d1308351849584db6268dab22ad625d"
+      },
+      "homepage": "https://heybono.ai/docs/api/mcp",
+      "keywords": ["bono", "bono ai", "heybono"],
+      "domains": ["heybono.ai", "api.heybono.ai"],
+      "author": {
+        "name": "Bono AI",
+        "url": "https://heybono.ai"
+      }
     }
   ]
 }
