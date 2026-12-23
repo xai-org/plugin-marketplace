@@ -366,6 +366,32 @@
         ]
       }
     },
+    "demofy": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "demofy",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "editing-demos",
+            "description": "Edits finished Demofy demos and their look: reads a demo's script beat by beat, proposes changes to narration, cuts, ca…"
+          },
+          {
+            "name": "making-demo-videos",
+            "description": "Makes a narrated product demo video in Demofy from a web address and a sentence of intent: sharpens the brief, picks op…"
+          },
+          {
+            "name": "managing-demos",
+            "description": "Reviews and organizes the user's Demofy demos: lists recent demos, checks one demo's status and gets its video and shar…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
