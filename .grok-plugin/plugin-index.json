@@ -51,6 +51,102 @@
         ]
       }
     },
+    "b2bsearch": {
+      "sha": "fd72b9477972014e2af387e93eb6a51c5d9722cf",
+      "version": "1.4.0",
+      "components": {
+        "commands": [
+          {
+            "name": "b2b-count",
+            "description": "Count a B2B segment for free before buying a single row. How many people match titles, seniority, countries, company si…"
+          },
+          {
+            "name": "call-list",
+            "description": "Build a cold calling list with verified mobile numbers. Either from filters (every lead with a mobile and a live email)…"
+          },
+          {
+            "name": "champion-moves",
+            "description": "Find your champions who moved. Former employees of a customer (or a competitor) and where they work now, then their wor…"
+          },
+          {
+            "name": "crm-bounce-check",
+            "description": "Find the CRM contacts whose email will bounce because they changed jobs. Checks profile URLs against the email addresse…"
+          },
+          {
+            "name": "decision-makers",
+            "description": "Find the decision makers at a list of companies by website domain, ranked per company (founder and CEO first, or the le…"
+          },
+          {
+            "name": "hiring-now",
+            "description": "Find the companies hiring for a role right now, in a country or city, or the employers whose job postings mention a tec…"
+          },
+          {
+            "name": "hiring-to-calls",
+            "description": "Chain from a hiring signal to a call list. Companies hiring for a role now, the decision makers who own the hire, then…"
+          },
+          {
+            "name": "leads",
+            "description": "Build a B2B lead list where every row has a live email, from your ideal customer profile (titles, seniority, country, c…"
+          },
+          {
+            "name": "new-hires",
+            "description": "Find new senior hires at your target accounts by company domain, with the start month, new title and the company and ti…"
+          },
+          {
+            "name": "qualify-signup",
+            "description": "Qualify inbound sign-ups by email, Gmail included. The person behind each address (name, title, seniority, company), th…"
+          },
+          {
+            "name": "weekly-topup",
+            "description": "Add new leads to a list every week without repeats. Reruns the same search with every earlier dataset excluded, so nobo…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "b2bsearch",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "audience-lists",
+            "description": "Two ready-made audiences on the b2bsearch Actors, both run through call-actor. b2bsearch/shopify-store-owner-leads find…"
+          },
+          {
+            "name": "company-lists",
+            "description": "Company search, company enrichment by domain and target account lists for B2B sales and ABM. b2bsearch--company-databas…"
+          },
+          {
+            "name": "crm-enrichment",
+            "description": "CRM enrichment and cleanup for HubSpot, Salesforce, Pipedrive, Attio or a CSV export. Finds the gaps in contact and com…"
+          },
+          {
+            "name": "decision-makers-and-emails",
+            "description": "Decision makers, buying committee and email finder by company domain, name or profile URL. b2bsearch--domain-to-decisio…"
+          },
+          {
+            "name": "jobs-and-hiring-signals",
+            "description": "Hiring signals and job postings as buying intent for B2B sales. b2bsearch--linkedin-job-search-api searches 50M+ postin…"
+          },
+          {
+            "name": "leads-with-emails",
+            "description": "B2B lead generation with a live email on every row, with the b2bsearch--b2b-leads-finder tool. Job title, seniority, co…"
+          },
+          {
+            "name": "people-search",
+            "description": "People search and ICP sizing for B2B prospecting, with the b2bsearch--people-database-search tool. Filters are job titl…"
+          },
+          {
+            "name": "prospecting-playbook",
+            "description": "Start here for B2B prospecting, lead generation, account research or market sizing with the b2bsearch tools (\"find me l…"
+          },
+          {
+            "name": "ready-made-tasks",
+            "description": "Tested inputs for 31 B2B data jobs on the b2bsearch Actors, each a public Apify task page: lead lists from an ideal cus…"
+          }
+        ]
+      }
+    },
     "base44": {
       "sha": "0d3b72a76e91d920f4a151b68dd224510ca5dc14",
       "version": "1.0.0-beta.1",
