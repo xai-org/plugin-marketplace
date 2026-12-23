@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "aglit",
+      "description": "Aglit remote control for your Mac and Windows computers. Installs the Aglit CLI, runs guided setup for browser and desktop control, then you control one or many computers from the Aglit Console or the mobile app. Instructions only: one skill, no MCP server or hooks.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Aglit-AI/aglit-skill.git",
+        "sha": "57346de2b8965d2b176d8dbe116cf57eca973d8b"
+      },
+      "homepage": "https://aglit.ai",
+      "keywords": ["aglit", "aglit console", "aglit remote control", "aglit cli"],
+      "domains": ["aglit.ai", "console.aglit.ai"]
     }
   ]
 }
