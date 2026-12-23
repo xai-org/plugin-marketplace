@@ -1,6 +1,36 @@
 {
   "version": 1,
   "plugins": {
+    "21st": {
+      "sha": "713bf2b7fffaef9a537fe7f533aae74ec5d2d33a",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "21st",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "21st",
+            "description": "Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas t…"
+          },
+          {
+            "name": "21st-design-sync",
+            "description": "Look at the current project's design (its shadcn / Tailwind CSS variables and color tokens) and publish it to the 21st.…"
+          },
+          {
+            "name": "21st-registry",
+            "description": "Publish your own work to 21st.dev and manage it from the terminal with the `21st` CLI (`@21st-dev/cli`): publish a Reac…"
+          },
+          {
+            "name": "21st-video",
+            "description": "Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the e…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
