@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wildcrane",
+      "description": "Save goals, manage WildCrane tasks, and open local WildCrane settings from Grok Build.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wildcrane-ai/wildcrane.git",
+        "sha": "aab5cfaeb75b6240f43c6306966e316e9a94e780"
+      },
+      "homepage": "https://wildcrane.ai/",
+      "keywords": [
+        "wildcrane"
+      ],
+      "domains": [
+        "wildcrane.ai",
+        "app.wildcrane.ai"
+      ],
+      "version": "0.1.27",
+      "author": {
+        "name": "WildCrane"
+      }
     }
   ]
 }
