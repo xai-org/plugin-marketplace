@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mcp-code-mode",
+      "description": "Code Mode MCP server for Notion, GitHub, Vercel, and Supabase. Four tools (list_apis, search, describe, execute) instead of one tool per endpoint: search compact API signatures, then run one sandboxed Rhai script that chains the calls and returns only its final value. Local stdio server; tokens come from your environment.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Andersonlimahw/mcp-code-mode.git",
+        "sha": "ae9e40bc74a646d0841982fcbc241a586a6e2289"
+      },
+      "homepage": "https://github.com/Andersonlimahw/mcp-code-mode",
+      "keywords": ["mcp-code-mode", "code mode mcp"],
+      "author": {
+        "name": "Anderson Lima",
+        "url": "https://lemon.dev.br"
+      }
     }
   ]
 }

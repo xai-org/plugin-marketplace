@@ -692,6 +692,24 @@
         ]
       }
     },
+    "mcp-code-mode": {
+      "sha": "ae9e40bc74a646d0841982fcbc241a586a6e2289",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mcp-code-mode",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "mcp-code-mode",
+            "description": "Migrate an MCP server or HTTP API onto mcp-code-mode. One process loads many OpenAPI adapters and exposes four tools (l…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
