@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "caly",
+      "description": "Find open meeting times, book, reschedule and cancel meetings, and read your event types, bookings and schedules in Caly.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+        "path": "caly"
+      },
+      "homepage": "https://trycaly.com/docs/",
+      "keywords": ["caly", "caly mcp"],
+      "domains": ["trycaly.com", "mcp.trycaly.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }

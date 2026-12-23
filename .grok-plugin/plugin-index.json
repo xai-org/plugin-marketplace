@@ -114,6 +114,32 @@
         ]
       }
     },
+    "caly": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "caly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "booking-meetings",
+            "description": "Books a meeting in Caly on one of the user's event types: finds a free slot, collects the attendee's details and the ev…"
+          },
+          {
+            "name": "finding-meeting-times",
+            "description": "Finds open times to meet in Caly: lists the user's event types, reads their working-hours schedules, and returns the fr…"
+          },
+          {
+            "name": "managing-bookings",
+            "description": "Reviews and changes the user's Caly bookings: lists upcoming, past, cancelled or unconfirmed meetings, looks one up by…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
