@@ -1271,9 +1271,15 @@
       }
     },
     "socialneuron": {
-      "sha": "2225bad3fbe4bf4f215b37fa787a6d1f5376db55",
-      "version": "3.0.0",
+      "sha": "90759f1ad03f47a33a176c0c5c557a1aa6606603",
+      "version": "4.0.0",
       "components": {
+        "agents": [
+          {
+            "name": "sn-analyst",
+            "description": "Summarise supplied Social Neuron evidence for one confirmed brand and propose one measurable organic content test."
+          }
+        ],
         "mcpServers": [
           {
             "name": "socialneuron",
@@ -1314,12 +1320,20 @@
             "description": "Social Neuron routines. Use when the user wants Social Neuron to prepare recurring draft plans for one brand on a sched…"
           },
           {
+            "name": "sn-setup",
+            "description": "Connect Social Neuron with browser OAuth, choose or switch an authorised brand in chat, check platform capabilities and…"
+          },
+          {
             "name": "sn-studio",
             "description": "Social Neuron studio. Use when the user wants Social Neuron to make or repurpose a caption, script, image or carousel f…"
           },
           {
             "name": "sn-tiktok",
             "description": "Social Neuron TikTok lane. Use when the user wants Social Neuron to run one brand's TikTok week - trends, photo carouse…"
+          },
+          {
+            "name": "sn-troubleshoot",
+            "description": "Diagnose Social Neuron sign-in, scope, project, analytics, trend output, credit policy, approval and stalled media erro…"
           },
           {
             "name": "sn-x",
@@ -1331,7 +1345,7 @@
           },
           {
             "name": "socialneuron",
-            "description": "Social Neuron chief of staff. Use when the user names Social Neuron or wants to set up, plan, create, approve, schedule…"
+            "description": "Start Social Neuron with a zero-credit brand and performance First-Look, draft three organic posts in chat or route a s…"
           }
         ]
       }
