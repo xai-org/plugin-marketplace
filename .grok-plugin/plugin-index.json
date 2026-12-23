@@ -1824,6 +1824,32 @@
         ]
       }
     },
+    "voicelabs": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "voicelabs",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "managing-voice-library",
+            "description": "Lists and manages the voice profiles on a VoiceLabs account: shows voices, adds built-in preset voices, suggests a voic…"
+          },
+          {
+            "name": "reading-text-aloud",
+            "description": "Turns text into spoken audio in the user's VoiceLabs voices and hands back the audio link. Use when the user asks to 'r…"
+          },
+          {
+            "name": "transcribing-audio",
+            "description": "Transcribes an audio file to text with VoiceLabs and finds earlier transcripts and recordings. Use when the user asks t…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
       "version": "1.44.0",
