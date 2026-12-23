@@ -366,6 +366,32 @@
         ]
       }
     },
+    "dns-doctor": {
+      "sha": "6404c15c600699b7aabfe694860b146badd7148b",
+      "version": "1.25.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "dns-doctor",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "dns-doctor",
+            "description": "Use when the user wants to look up DNS records, verify a DNS change, check propagation across regions, read domain regi…"
+          },
+          {
+            "name": "fix-dmarc",
+            "description": "Use when the user wants to fix, add, tighten or move up their DMARC record, asks how to get from p=none to quarantine o…"
+          },
+          {
+            "name": "verify-change",
+            "description": "Use when the user has just published or edited a DNS record (DMARC, SPF, DKIM, MX, TXT, CNAME, A) and asks whether it w…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
