@@ -1,6 +1,17 @@
 {
   "version": 1,
   "plugins": {
+    "anesthesio": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "anesthesio",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",

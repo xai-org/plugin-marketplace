@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "anesthesio",
+      "description": "Anesthesio anesthesia job marketplace (hosted MCP server). Search CRNA, anesthesiologist, and CAA jobs, compare salary context, manage job alerts, and prepare private job-post drafts. Sign in with an Anesthesio account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/anesthesio"
+      },
+      "homepage": "https://anesthesio.com/agents",
+      "keywords": ["anesthesio", "anesthesio jobs", "anesthesio mcp"],
+      "domains": ["anesthesio.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Anesthesio",
+        "email": "support@anesthesio.com",
+        "url": "https://anesthesio.com"
+      }
     }
   ]
 }
