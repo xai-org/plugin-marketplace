@@ -79,6 +79,32 @@
         ]
       }
     },
+    "bioflow": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "bioflow",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analyzing-page-performance",
+            "description": "Reports how a BioFlow link-in-bio page performs and who it captured: views, link clicks, CTR, top links, referrers, tip…"
+          },
+          {
+            "name": "editing-page-drafts",
+            "description": "Edits the draft of a BioFlow link-in-bio page: adds, changes, removes, or reorders links, images, products, newsletter…"
+          },
+          {
+            "name": "publishing-pages",
+            "description": "Publishes or schedules a BioFlow page's draft so it goes live, after showing a preview of what changes and getting the…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
