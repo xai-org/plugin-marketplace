@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "saasframe",
+      "description": "Official SaaSFrame plugin: search real SaaS website pages, product screens, user flows and UI sections with the design tokens measured on each live page, follow a design guide per screen type and export references to code through the hosted SaaSFrame MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/saasframe-io/saasframe-grok-plugin.git",
+        "sha": "c6c845fb8201c2eef53fd57d6897d4a82d675684"
+      },
+      "homepage": "https://www.saasframe.io/agents",
+      "keywords": ["saasframe", "saasframe mcp", "saasframe screens", "saasframe flows"],
+      "domains": ["saasframe.io"],
+      "author": {
+        "name": "SaaSFrame",
+        "url": "https://www.saasframe.io"
+      }
     }
   ]
 }
