@@ -693,8 +693,8 @@
       }
     },
     "initdesk": {
-      "sha": "0131c15d0e6d09729e45898951d17938a53e1962",
-      "version": "0.1.3",
+      "sha": "761fd014949ffedac1ca41f2662c691d28b10102",
+      "version": "0.1.4",
       "components": {
         "mcpServers": [
           {
@@ -710,6 +710,10 @@
           {
             "name": "maintain-help-center",
             "description": "Search, draft, update, or publish initdesk help-center articles and organize their collections."
+          },
+          {
+            "name": "manage-forms",
+            "description": "List, draft, edit, publish, unpublish, archive, or restore initdesk forms using the connected MCP server."
           },
           {
             "name": "select-organization",
