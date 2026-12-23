@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "artfct",
+      "description": "Artfct team library: publish what your AI makes (reports, docs, dashboards, mockups, decks) to your team's Artfct workspace, and search and cite what other agents already made, through the hosted Artfct MCP server. Sign in with your Artfct account over OAuth.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/artfct-dev/artfct-plugin.git",
+        "sha": "f114ca7237bf06ce9f56120a82dd1b87184e4e3f"
+      },
+      "homepage": "https://artfct.dev",
+      "keywords": ["artfct", "artfct library", "artfct workspace", "artfct artifact", "artfct mcp"],
+      "domains": ["artfct.dev"],
+      "author": {
+        "name": "Artfct",
+        "url": "https://artfct.dev"
+      }
     }
   ]
 }
