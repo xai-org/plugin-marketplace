@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "llcdrop",
+      "description": "Search Florida business filings and property records, and work your LLCDrop leads and lists.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Cuanto-Labs/llcdrop-mcp.git",
+        "sha": "0b4f6f4f59dba7e4db35972da8f349fabe5cb4f8"
+      },
+      "homepage": "https://llcdrop.com",
+      "keywords": [
+        "llcdrop",
+        "llcdrop mcp"
+      ],
+      "domains": [
+        "llcdrop.com",
+        "app.llcdrop.com",
+        "api.llcdrop.com"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "LLCDrop",
+        "url": "https://llcdrop.com"
+      }
     }
   ]
 }
