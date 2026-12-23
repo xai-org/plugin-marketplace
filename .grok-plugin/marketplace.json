@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "galo-memory",
+      "description": "Portable relationship memory that belongs to the person, not to the agent: load, use and update a GALO memory folder (plain Markdown with history, validity windows and temporary exceptions, hash-verified export). Local files only: no network, MCP or hooks.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/andersonfdp-galo/galo-gambiarra.git",
+        "sha": "c1c2e59c8e8a7ce0edca9e49275e2d27351af47f",
+        "path": "plugins/galo-memory"
+      },
+      "homepage": "https://github.com/andersonfdp-galo/galo-gambiarra/tree/main/plugins/galo-memory",
+      "keywords": ["galo-memory", "galo gambiarra"]
     }
   ]
 }
