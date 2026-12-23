@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "revyl",
+      "description": "Official Revyl integration (hosted MCP server + skill). Open your app's Revyl Atlas map and live cloud iOS, Android and web sessions inside Grok through Revyl's hosted MCP server; macOS computers open in your browser. Sign in with your Revyl account on first connection; no API key or local install needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RevylAI/revyl-cli.git",
+        "sha": "fe539319bc5efc0d7af6da4f0c17b4da01654c5f",
+        "path": "plugins/revyl-grok"
+      },
+      "homepage": "https://revyl.com",
+      "keywords": ["revyl", "revyl atlas", "revyl device", "revyl session", "revyl mcp"],
+      "domains": ["revyl.com", "revyl.ai", "app.revyl.ai", "docs.revyl.com"],
+      "author": {
+        "name": "Revyl",
+        "url": "https://revyl.com"
+      }
     }
   ]
 }
