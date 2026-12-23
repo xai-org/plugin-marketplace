@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "gofaceless",
+      "description": "Create, quote, preview, generate, monitor, and revise AI short videos and trending video templates through GoFaceless's hosted OAuth MCP service.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/goagentic/gofaceless-agent-plugin.git",
+        "sha": "0b79367ccdb7752f6e58531896a435290a63f323"
+      },
+      "homepage": "https://gofaceless.ai",
+      "keywords": ["gofaceless", "video", "short video", "video templates", "faceless video"],
+      "domains": ["gofaceless.ai", "mcp.gofaceless.ai"]
     }
   ]
 }
