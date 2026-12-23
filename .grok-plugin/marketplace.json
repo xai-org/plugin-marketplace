@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vergabemeister",
+      "description": "VergabeMeister bid assistant for German public tenders (hosted MCP server + skills). Find and qualify tenders, record requirements and deadlines from the tender documents, fill the forms and check the submission. Sign in with your VergabeMeister account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/krautdawg/vergabemeister-plugin.git",
+        "sha": "35fc1bd088f9763088022c6a1128661d5a87f832",
+        "path": "plugins/vergabemeister"
+      },
+      "homepage": "https://vergabemeister.de",
+      "keywords": [
+        "vergabemeister",
+        "vergabemeister mcp",
+        "vergabemeister tenders"
+      ],
+      "domains": [
+        "vergabemeister.de",
+        "app.vergabemeister.de",
+        "mcp.vergabemeister.de"
+      ]
     }
   ]
 }
