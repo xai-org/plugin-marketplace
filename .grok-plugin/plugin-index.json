@@ -1520,6 +1520,72 @@
         ]
       }
     },
+    "thunderphone": {
+      "sha": "694dc583c875c58817ddee66fafd591a6cd284be",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "thunderphone",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "add-knowledge",
+            "description": "Give a ThunderPhone agent facts to answer from: create a knowledge base, add text or a public page, attach it to the ag…"
+          },
+          {
+            "name": "call-a-person",
+            "description": "Have a ThunderPhone agent call the user's own phone (a morning briefing, a reminder, \"call me\") or one person or busine…"
+          },
+          {
+            "name": "create-agent",
+            "description": "Build a ThunderPhone AI phone agent from a plain-language brief and leave it as a draft that is ready to test. Use when…"
+          },
+          {
+            "name": "get-phone-number",
+            "description": "Get a phone number for a ThunderPhone agent: buy a ThunderPhone number or bring the user's own carrier, then route it t…"
+          },
+          {
+            "name": "get-started",
+            "description": "Take someone new from \"what is this?\" to an AI phone agent they have heard, then a number and live calls. Use when some…"
+          },
+          {
+            "name": "iterate-on-agent",
+            "description": "Improve a live ThunderPhone agent from its real calls: find what goes wrong, fix one thing on the draft, check it and d…"
+          },
+          {
+            "name": "migrate-from-bland",
+            "description": "Move Bland agents to ThunderPhone without sharing a Bland key in chat. Use when someone asks to migrate or import from…"
+          },
+          {
+            "name": "migrate-from-elevenlabs",
+            "description": "Move ElevenLabs agents to ThunderPhone without sharing an ElevenLabs key in chat. Use when someone asks to migrate or i…"
+          },
+          {
+            "name": "migrate-from-retell",
+            "description": "Move Retell agents to ThunderPhone without sharing a Retell key in chat. Use when someone asks to migrate or import fro…"
+          },
+          {
+            "name": "migrate-from-vapi",
+            "description": "Move Vapi assistants to ThunderPhone without sharing a Vapi key in chat. Use when someone asks to migrate or import fro…"
+          },
+          {
+            "name": "run-campaign",
+            "description": "Run a consent-based ThunderPhone outbound campaign to people who agreed to be called (appointment reminders, callbacks,…"
+          },
+          {
+            "name": "test-agent",
+            "description": "Test a ThunderPhone agent and decide whether it is ready to deploy. Use when someone asks to test a ThunderPhone agent,…"
+          },
+          {
+            "name": "troubleshoot",
+            "description": "Find out why something in ThunderPhone is not working, from evidence: a number that does not ring through, a campaign t…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
