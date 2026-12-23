@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "livedatalink",
+      "description": "LiveDataLink public-data MCP server. Look up source-linked public records across 82 domains, including FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data and CVEs.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blackboxfoundry/livedatalink.git",
+        "sha": "ebec110c0b256afae520565dcdecce47a9861237",
+        "path": "plugins/livedatalink"
+      },
+      "homepage": "https://livedatalink.ai",
+      "keywords": ["livedatalink", "livedatalink public data", "livedatalink mcp"],
+      "domains": ["livedatalink.ai"],
+      "author": {
+        "name": "Blackbox Foundry LLC",
+        "url": "https://livedatalink.ai"
+      }
     }
   ]
 }
