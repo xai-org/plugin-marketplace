@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "memwyre",
+      "description": "Persistent autonomous memory, direct prompt recall, remote Streamable HTTP MCP tools, and redacted incremental session capture across Grok Build sessions.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/memwyre-labs/grok-plugin.git",
+        "sha": "222f9588f7294c0c3ede995bfe519c24c9e0b31a"
+      },
+      "homepage": "https://memwyre.tech",
+      "keywords": ["memwyre", "memwyre vault", "memwyre memory", "memwyre mcp"],
+      "domains": ["memwyre.tech", "app.memwyre.tech", "api.memwyre.tech"],
+      "author": {
+        "name": "Memwyre",
+        "url": "https://memwyre.tech"
+      }
     }
   ]
 }
