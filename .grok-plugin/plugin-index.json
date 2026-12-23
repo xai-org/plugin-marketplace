@@ -344,6 +344,36 @@
         ]
       }
     },
+    "computesdk": {
+      "sha": "8577efd407a6627fbfa5bcc8078d2f4f3a98e46c",
+      "version": "0.2.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "computesdk",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "actions",
+            "description": "Work with the org's ComputeSDK Actions CI runs — list connected repos and workflows, dispatch workflow runs, watch runs…"
+          },
+          {
+            "name": "benchmarks",
+            "description": "Read ComputeSDK benchmark results — list benchmarks, runs and per-provider results, reliability and uptime, per-iterati…"
+          },
+          {
+            "name": "providers",
+            "description": "Check and manage the org's own provider (BYOK) keys and custom reporting rates in ComputeSDK — see which providers have…"
+          },
+          {
+            "name": "sandboxes",
+            "description": "Run real code in ComputeSDK cloud sandboxes — create environments, write and read files, execute commands, run long-liv…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
