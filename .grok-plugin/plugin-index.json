@@ -1824,6 +1824,24 @@
         ]
       }
     },
+    "wellness-project": {
+      "sha": "4ca0723c523f27f458a88a093824e4278180b32d",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "wellness-project",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "setup",
+            "description": "Connect the Wellness Project MCP server. Use when the plugin has just been installed, when the user asks how to connect…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
       "version": "1.44.0",
