@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "onstay",
+      "description": "Manage OnStay vacation-rental homes, calendars, blocked dates, guest questions, concierge knowledge, and stay door codes.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/onstay"
+      },
+      "homepage": "https://onstay.ai/mcp",
+      "keywords": ["onstay", "onstay concierge", "onstay mcp", "onstay host"],
+      "domains": ["onstay.ai"],
+      "version": "1.0.0",
+      "author": {
+        "name": "OnStay, Inc.",
+        "email": "support@onstay.ai",
+        "url": "https://onstay.ai"
+      }
     }
   ]
 }
