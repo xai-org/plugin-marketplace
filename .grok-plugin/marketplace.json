@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "freesign",
+      "description": "Official FreeSign plugin: sign PDFs with a free advanced electronic signature without uploading them, and verify FreeSign receipts, timestamps and audit chains through the hosted FreeSign MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/free-sign/freesign-claude-plugin.git",
+        "sha": "7aed85d3a129862a8309673fa1992f54d21387ee"
+      },
+      "homepage": "https://free-sign.com/",
+      "keywords": ["freesign", "free-sign", "freesign signature", "freesign envelope", "freesign receipt"],
+      "domains": ["free-sign.com", "www.free-sign.com"],
+      "author": {
+        "name": "FreeSign",
+        "email": "support@coderai.dev",
+        "url": "https://free-sign.com/"
+      }
     }
   ]
 }
