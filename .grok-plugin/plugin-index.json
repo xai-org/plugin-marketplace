@@ -920,6 +920,132 @@
         ]
       }
     },
+    "outreach2day": {
+      "sha": "45191afb4a484681961f8886d30f0fdc23e9b46c",
+      "version": "1.2.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "outreach2day",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "bounce-triage",
+            "description": "Triages email bounces (NDRs) from cold email campaigns. Reads SMTP reply codes and enhanced status codes, sorts each bo…"
+          },
+          {
+            "name": "burned-domain-detector",
+            "description": "Detects burned or wearing-out cold email sending domains from campaign data. Compares each domain with its own baseline…"
+          },
+          {
+            "name": "campaign-metrics-reader",
+            "description": "Reads cold email campaign results without the usual mistakes - uses emails sent as the denominator, reads step-1 reply…"
+          },
+          {
+            "name": "cold-email-capacity-planner",
+            "description": "Turns a cold email volume target into an infrastructure plan - how many mailboxes and domains, how many spare mailboxes…"
+          },
+          {
+            "name": "cold-email-copy-reviewer",
+            "description": "Reviews cold email copy against hard rules for length, structure, call to action, spam-trigger wording and formatting,…"
+          },
+          {
+            "name": "cold-email-link-checker",
+            "description": "Checks cold email copy for links, bare domains, images, tracking and anything a mail client will turn into a clickable…"
+          },
+          {
+            "name": "cold-email-opener-writer",
+            "description": "Writes the first email of a cold sequence in an ask-fit (reverse-qualify) shape - instead of pitching, the sender asks…"
+          },
+          {
+            "name": "cold-email-spintax-linter",
+            "description": "Lints cold email spintax and merge variables before a campaign goes live. Catches options that mash words together when…"
+          },
+          {
+            "name": "cold-reply-classifier",
+            "description": "Classifies replies to cold email into labels (interested, meeting request, referral, not now, not interested, unsubscri…"
+          },
+          {
+            "name": "complaint-rate-guard",
+            "description": "Audits a cold email setup for the things that drive spam complaints and returns a pass/fail checklist with fixes. Cover…"
+          },
+          {
+            "name": "copy-fatigue-rotation",
+            "description": "Plans rotation of cold email templates so no single template is sent until it wears out. Groups templates into structur…"
+          },
+          {
+            "name": "email-blacklist-check",
+            "description": "Checks sending IPs and domains against the DNS blocklists that matter for email (Spamhaus ZEN and DBL, SURBL, URIBL and…"
+          },
+          {
+            "name": "email-dns-audit",
+            "description": "Audits the email DNS of cold email sending domains - SPF, DKIM, DMARC, MX and the custom tracking domain - and returns…"
+          },
+          {
+            "name": "follow-up-sequence-planner",
+            "description": "Plans a cold email follow-up sequence - number of steps, the day each step goes out, what each step says, subject handl…"
+          },
+          {
+            "name": "inbox-placement-reader",
+            "description": "Reads inbox placement (seed test) results for cold email correctly. Splits results by recipient provider (Google Worksp…"
+          },
+          {
+            "name": "lead-list-cleaner",
+            "description": "Cleans a cold email lead list before import - takes the company domain from the email address, dedupes by email and dom…"
+          },
+          {
+            "name": "merge-variable-render-check",
+            "description": "Checks that every merge variable in a cold email (subject, body, signature) matches a column in the lead file with the…"
+          },
+          {
+            "name": "outbound-cohort-capacity",
+            "description": "Calculate how many new leads can enter one email sequence today without crowding out follow-ups on later send dates. Us…"
+          },
+          {
+            "name": "outreach2day-campaign-comparison",
+            "description": "Compare two Outreach2day campaigns over the same reporting window. Use to review replies and bounces with visible denom…"
+          },
+          {
+            "name": "outreach2day-campaign-preflight",
+            "description": "Check whether an existing Outreach2day campaign can launch. Use for a blocked draft or a final go/no-go decision before…"
+          },
+          {
+            "name": "outreach2day-copy-recheck",
+            "description": "Compare two email drafts with Outreach2day’s trigger word checker. Use for a before-and-after check when editing a subj…"
+          },
+          {
+            "name": "outreach2day-domain-activation",
+            "description": "Check an owned domain already added to Outreach2day for DNS activation and redirect status. Use after nameserver change…"
+          },
+          {
+            "name": "outreach2day-sender-readiness",
+            "description": "Group selected Outreach2day mailboxes by warmup readiness and expected date before a planned launch. Use for a sender r…"
+          },
+          {
+            "name": "outreach2day-sequencer-handoff",
+            "description": "Prepare a read-only handoff for exporting Outreach2day mailboxes to a connected sequencer such as Instantly or Smartlea…"
+          },
+          {
+            "name": "seed-test-planner",
+            "description": "Designs inbox placement (seed) test plans for cold email so the results can answer a real question. Builds a copy by do…"
+          },
+          {
+            "name": "sending-domain-planner",
+            "description": "Plans secondary sending domains for cold email - how many to buy, what to name them, how to set them up, when to buy an…"
+          },
+          {
+            "name": "subject-line-spintax-generator",
+            "description": "Writes cold email subject lines as spintax that produces many distinct, natural renders from a small number of structur…"
+          },
+          {
+            "name": "warmup-metrics-reader",
+            "description": "Reads email warmup dashboards and tells the user what the numbers do and do not say about cold email placement. Explain…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
