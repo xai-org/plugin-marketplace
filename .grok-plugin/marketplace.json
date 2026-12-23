@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "auditmatic",
+      "description": "Auditmatic: audit websites, research keywords and competitors, check rankings, backlinks and AI visibility, and read Search Console data through the hosted Auditmatic MCP server. Includes 13 SEO skills. Requires an Auditmatic account; some data lookups use paid credits.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/auditmatic-app/auditmatic-plugin.git",
+        "sha": "68513d406b5b0be55ea6692923f322b6efe97eef",
+        "path": "plugins/auditmatic"
+      },
+      "homepage": "https://auditmatic.app",
+      "keywords": [
+        "auditmatic"
+      ],
+      "domains": [
+        "auditmatic.app"
+      ],
+      "author": {
+        "name": "Auditmatic",
+        "url": "https://auditmatic.app"
+      }
     }
   ]
 }
