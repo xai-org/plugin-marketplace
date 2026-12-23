@@ -97,6 +97,24 @@
         ]
       }
     },
+    "burs-ia": {
+      "sha": "e2ffa7107ee7cdb982ab1063c85403d17cefed95",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "burs-ia",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "burs-ia-preflight",
+            "description": "Before connecting to a public MCP server, check with Burs-IA whether it works today, whether it needs a login, and whet…"
+          }
+        ]
+      }
+    },
     "calcom": {
       "version": "1.0.0",
       "components": {
