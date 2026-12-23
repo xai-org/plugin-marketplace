@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "callplenty",
+      "description": "An AI receptionist for your business number, set up and managed by chat: it answers calls to your own Twilio number, answers questions from its knowledge base, takes messages and logs every call with a summary and transcript.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Parallel-AI-Labs/callplenty-plugin.git",
+        "sha": "710d301af596af66bf84785fca025cb653b408fb"
+      },
+      "homepage": "https://callplenty.com",
+      "keywords": ["callplenty", "call plenty"],
+      "domains": ["callplenty.com", "app.callplenty.com"],
+      "author": {
+        "name": "CallPlenty",
+        "url": "https://callplenty.com"
+      }
     }
   ]
 }
