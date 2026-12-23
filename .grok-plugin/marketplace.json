@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "opensouk-search",
+      "description": "Official OpenSouk plugin: find paid APIs and other products for AI agents, and compare them on reviews backed by proof of purchase. Search only: it cannot pay.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/OpenSoukAI/skills.git",
+        "sha": "9b117f398e1b5d52d03ca394219ab14f5d9b67a6",
+        "path": "plugins/opensouk-search"
+      },
+      "homepage": "https://opensouk.ai",
+      "keywords": ["opensouk", "opensouk search", "opensouk reviews"],
+      "domains": ["opensouk.ai", "app.opensouk.ai", "docs.opensouk.ai"],
+      "author": {
+        "name": "OpenSouk",
+        "url": "https://opensouk.ai"
+      }
     }
   ]
 }
