@@ -582,6 +582,24 @@
         ]
       }
     },
+    "findenergyrates": {
+      "sha": "63f7b727440ab03cc3b7c90a5414bdc46b9610f1",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "findenergyrates",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-started",
+            "description": "How to answer US home electricity plan and rate questions with the FindEnergyRates tools."
+          }
+        ]
+      }
+    },
     "firecrawl": {
       "sha": "628da0cf0dafe0ea7c849c44584061e8efb1e667",
       "version": "1.4.0",

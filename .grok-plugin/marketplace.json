@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "findenergyrates",
+      "description": "Current US home electricity plans and rates from FindEnergyRates: find the utility for a ZIP, compare plans at your usage, check a rate you pay now, and see the utility's price to compare. Read-only, no sign-in.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bfabian69/findenergyrates-plugin.git",
+        "sha": "63f7b727440ab03cc3b7c90a5414bdc46b9610f1"
+      },
+      "homepage": "https://findenergyrates.com/developers/mcp",
+      "keywords": ["findenergyrates", "find energy rates", "findenergyrates electricity rates"],
+      "domains": ["findenergyrates.com"]
     }
   ]
 }
