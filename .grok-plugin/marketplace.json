@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cyberstory-ai",
+      "description": "Interactive storytelling integration via the hosted CyberStory AI MCP server. Search stories, draft interactive story scenes, choose art styles, and submit stories for review. Sign in with a CyberStory AI account over OAuth.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/cyberstory-ai"
+      },
+      "homepage": "https://cyberstory.ai",
+      "keywords": [
+        "cyberstory",
+        "cyberstory ai",
+        "cyberstory-ai",
+        "cyberstory mcp"
+      ],
+      "domains": [
+        "cyberstory.ai"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Peacekeeper Enterprises, LLC",
+        "email": "mcp@peacekeeper.com",
+        "url": "https://www.peacekeeper.com/"
+      }
     }
   ]
 }
