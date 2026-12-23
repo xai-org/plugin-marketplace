@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "leadplan",
+      "description": "LeadPlan website widgets and lead capture: list sites and widgets, read leads, visitors, conversion stats and A/B test results, enable or disable widgets and manage lead webhooks through the hosted LeadPlan MCP server (OAuth 2.1).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DashaMail/leadplan-mcp.git",
+        "sha": "70c1df762845946d7466de27cd4d463b9b6b8538"
+      },
+      "homepage": "https://leadplan.ru/api/mcp/",
+      "keywords": [
+        "leadplan",
+        "leadplan widgets",
+        "leadplan leads"
+      ],
+      "domains": [
+        "leadplan.ru",
+        "lk.leadplan.ru",
+        "mcp.leadplan.ru"
+      ],
+      "author": {
+        "name": "LeadPlan",
+        "url": "https://leadplan.ru"
+      }
     }
   ]
 }
