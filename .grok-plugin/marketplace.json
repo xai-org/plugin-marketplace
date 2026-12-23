@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "surfacedby-ai-visibility",
+      "description": "Check how AI assistants can read and describe a business. Inspect the facts on public pages, see which AI crawlers a site lets in, check whether an AI answer names or links the business, and see which sources each AI platform cites. Free, with no account or API key.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/surfacedby/ai-visibility-mcp.git",
+        "sha": "6bad84ddf61df0bc02969ccfba4aaca132c0b3cc"
+      },
+      "homepage": "https://surfacedby.com/tools/free-ai-visibility-mcp",
+      "keywords": ["surfacedby", "surfacedby ai visibility", "surfacedby audit"],
+      "domains": ["surfacedby.com", "api.surfacedby.com"],
+      "author": {
+        "name": "SurfacedBy",
+        "url": "https://surfacedby.com"
+      }
     }
   ]
 }
