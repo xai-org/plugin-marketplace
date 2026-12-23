@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "maps-agent",
+      "description": "Google Business Profile and local SEO guides, research, categories and public profile audits (MCP server + skill). No sign-in.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/maps-agent/mcp.git",
+        "sha": "f7c0b61f559707549f7ffce37ada4bcd54d72976",
+        "path": "plugins/maps-agent"
+      },
+      "homepage": "https://maps-agent.com",
+      "keywords": ["maps agent", "maps-agent"],
+      "domains": ["maps-agent.com"],
+      "author": {
+        "name": "Maps Agent",
+        "url": "https://maps-agent.com"
+      }
     }
   ]
 }
