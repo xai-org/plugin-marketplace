@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "playdrop",
+      "description": "Make a browser game, test it privately on a phone or computer, and publish or share a PlayDrop link that survives updates.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin.git",
+        "sha": "1f70b3be1b3c4bc28f7bc7583effe8af1544a72f",
+        "path": "variants/grok/playdrop"
+      },
+      "homepage": "https://www.playdrop.ai/create/connectors/grok-build",
+      "keywords": [
+        "playdrop",
+        "playdrop game",
+        "publish to playdrop",
+        "playdrop.ai"
+      ],
+      "domains": [
+        "playdrop.ai",
+        "www.playdrop.ai",
+        "mcp.playdrop.ai"
+      ]
     }
   ]
 }
