@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
-    }
-  ]
+  
 }
+,
+    {
+      "name": "myjoyu",
+      "description": "Japanese adult video database with price history (18+). Free remote MCP server (Streamable HTTP, no authentication) at https://myjoyu.com/mcp exposing aggregate statistics from our own database only; it does not return third-party titles, images, or profiles. Adults only (18+).",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hamaguti0000/myjoyu-mcp.git",
+        "sha": "15859c3944ff1fa8721cb968846bfe861e9627be"
+      },
+      "homepage": "https://myjoyu.com",
+      "keywords": ["database", "japan", "price-history", "entertainment", "adult", "18+"],
+      "domains": ["myjoyu.com"]
+    }  ]}
