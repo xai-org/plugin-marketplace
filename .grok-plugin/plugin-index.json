@@ -920,6 +920,28 @@
         ]
       }
     },
+    "paubox": {
+      "sha": "b0b45eb18e297868d28a362cc715f7eaa43ae084",
+      "version": "0.4.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "paubox",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "hipaa-email",
+            "description": "Use when building, writing, or reviewing any email that a healthcare organization sends or receives, such as appointmen…"
+          },
+          {
+            "name": "paubox",
+            "description": "Use when working with Paubox, the HIPAA compliant and HITRUST r2 certified email API for healthcare. Covers setup (send…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
