@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "daytona",
+      "description": "Run code in isolated Daytona cloud sandboxes from Grok Build: the hosted Daytona MCP server for sandbox lifecycle, commands, processes, files, and preview links, plus a skill for building with the Daytona SDKs, CLI, and API.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/daytona/skills.git",
+        "sha": "c838b7fd6fe61b555aa60b0b561bab2ed951a6f0"
+      },
+      "homepage": "https://www.daytona.com/docs/mcp",
+      "keywords": ["daytona", "daytona sandbox", "daytona mcp"],
+      "domains": ["daytona.com", "daytona.io"],
+      "author": {
+        "name": "Daytona",
+        "url": "https://www.daytona.com"
+      }
     }
   ]
 }
