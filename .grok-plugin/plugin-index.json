@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "alwayson-memory": {
+      "sha": "37196c6d273c41c6a9bf5cd9640a2104b7f77656",
+      "version": "3.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "alwayson",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "alwayson-memory",
+            "description": "Connect and use AlwaysOn Memory over Streamable HTTP MCP to save and retrieve project memory pages, session handoffs, a…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
