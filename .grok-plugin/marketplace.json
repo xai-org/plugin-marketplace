@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "stadiq",
+      "description": "Check roadworks, transit detours and air quality in Flanders, plus Antwerp parking and low-emission zone coverage.",
+      "homepage": "https://stadiq.app/developers/mcp",
+      "keywords": [
+        "stadiq"
+      ],
+      "license": "MIT",
+      "category": "data",
+      "domains": [
+        "stadiq.app"
+      ],
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/stadiq"
+      }
     }
   ]
 }
