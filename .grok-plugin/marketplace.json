@@ -505,6 +505,39 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mailveri",
+      "description": "Verify email deliverability, scrub B2B prospect lists, and block disposable signups via the hosted MailVeri MCP server at mcp.mailveri.com.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mailveri/mailveri-mcp.git",
+        "sha": "9921176649b52c4ea6d166b6d05d3b0091ed8c5e",
+        "path": "plugins/grok"
+      },
+      "homepage": "https://mailveri.com/docs/mcp",
+      "keywords": [
+        "mailveri",
+        "mailveri mcp",
+        "mailveri email verification"
+      ],
+      "domains": [
+        "mailveri.com",
+        "mcp.mailveri.com",
+        "app.mailveri.com"
+      ],
+      "version": "2.1.1",
+      "author": {
+        "name": "MailVeri",
+        "url": "https://mailveri.com"
+      },
+      "tags": [
+        "email",
+        "verification",
+        "deliverability",
+        "mcp"
+      ]
     }
   ]
 }
