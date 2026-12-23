@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "bowmark",
+      "description": "Live web data and actions for your agent through Bowmark's hosted MCP server and the bowmark skill. Search flights across aggregators, price a part across retailers, and read sites like LinkedIn, YouTube and Amazon as typed functions your agent calls from short scripts. Connect a Bowmark account; new accounts start with a free $10.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bowmark-ai/plugin.git",
+        "sha": "becb5f464934d2e54cc963fbc5bc2e676814c5c8"
+      },
+      "homepage": "https://bowmark.ai",
+      "keywords": ["bowmark", "bowmark ai", "bowmark mcp"],
+      "domains": ["bowmark.ai", "api.bowmark.ai"]
     }
   ]
 }
