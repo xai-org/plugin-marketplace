@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sulihuli",
+      "description": "Find and compare electric vehicles by range, charging, price and incentives, with a source and date per figure (MCP server + skill). No sign-in.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sulihuli/mcp.git",
+        "sha": "d68145c5e737cfc659f5feb48a9d6d016560ff07",
+        "path": "plugins/sulihuli"
+      },
+      "homepage": "https://sulihuli.com",
+      "keywords": ["sulihuli"],
+      "domains": ["sulihuli.com"],
+      "author": {
+        "name": "SuliHuli",
+        "url": "https://sulihuli.com"
+      }
     }
   ]
 }
