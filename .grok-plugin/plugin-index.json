@@ -1482,6 +1482,84 @@
         ]
       }
     },
+    "taskade": {
+      "sha": "bbf26a86dd4fd220d8da6805d98a8e2d59e29899",
+      "version": "0.9.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "taskade",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "taskade",
+            "description": "Connect the Taskade MCP server and run a workspace (projects, tasks, agents, automations). Use when the user mentions T…"
+          },
+          {
+            "name": "taskade-build-agent",
+            "description": "Create, tune, test, share or delete a custom AI agent in Taskade. Load it before an agent goes public. Use when the use…"
+          },
+          {
+            "name": "taskade-build-app",
+            "description": "Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build. Use when the user says \"bu…"
+          },
+          {
+            "name": "taskade-check-app",
+            "description": "Check the health of Taskade Genesis apps and get one table of pages, lists and automations, with the most urgent fix fi…"
+          },
+          {
+            "name": "taskade-clone-kit",
+            "description": "Copy a Taskade app kit into the user's workspace and make it theirs (name and look, data, automations on), and check ea…"
+          },
+          {
+            "name": "taskade-fix-app",
+            "description": "Find and fix a problem in a Taskade Genesis app, one checked change at a time, and prove the fix in the files and in th…"
+          },
+          {
+            "name": "taskade-fix-first-screen",
+            "description": "Make the first screen of a Taskade Genesis app show its result on a phone, and prove it with screenshots. Use when the…"
+          },
+          {
+            "name": "taskade-fix-flows",
+            "description": "Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. Load it before any chang…"
+          },
+          {
+            "name": "taskade-know-my-business",
+            "description": "Write the user's business profile once as a Taskade project (offers, prices, customers, voice) from approved facts, so…"
+          },
+          {
+            "name": "taskade-launch-app",
+            "description": "Launch a Taskade Genesis app from one sentence and give its live link in one go. Copies a fitting kit, else Taskade EVE…"
+          },
+          {
+            "name": "taskade-markdown",
+            "description": "Write a Markdown or CSV file that Taskade reads as a clean project. It needs no account. Use when the user asks for a c…"
+          },
+          {
+            "name": "taskade-publish-app",
+            "description": "Release a Taskade Genesis app or a new kit version safely, with a backup first and a named way back. Use when the user…"
+          },
+          {
+            "name": "taskade-repo-to-project",
+            "description": "Turn the plan of a repo (PRD, roadmap, TODO comments, GitHub issues) into a Taskade project, and update it with no dupl…"
+          },
+          {
+            "name": "taskade-report",
+            "description": "Write a one-screen status report of Taskade projects (leads, invoices, tasks) and automations, with counts, what is ove…"
+          },
+          {
+            "name": "taskade-secure-app",
+            "description": "Make a Taskade Genesis app safe to share, so that private lists stay private and only the right people can sign up. Use…"
+          },
+          {
+            "name": "taskade-spreadsheet-to-app",
+            "description": "Import a CSV or Excel file into a Taskade project or app, with sample rows first and no duplicate rows. Use when the us…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
       "version": "2.4.3",
