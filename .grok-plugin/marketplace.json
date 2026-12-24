@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dns-doctor",
+      "description": "Official DNS Doctor plugin: check and fix a domain's SPF, DKIM, DMARC and DNS, confirm a change is live, and watch the domain through the hosted DNS Doctor MCP server.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dnsdoctor/claude-plugin.git",
+        "sha": "74d1e87228ce1178f8b45ef4abc200efbd7ad110"
+      },
+      "homepage": "https://dnsdoctor.dev",
+      "keywords": ["dns doctor", "dnsdoctor", "dns doctor mcp", "dns doctor dmarc", "dns doctor spf"],
+      "domains": ["dnsdoctor.dev"],
+      "author": {
+        "name": "DNS Doctor",
+        "email": "hello@dnsdoctor.dev",
+        "url": "https://dnsdoctor.dev"
+      }
     }
   ]
 }
