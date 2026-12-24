@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "designprint",
+      "description": "Design and print business cards in the chat. Pick from 6,000+ business card templates with your details already on them, ask for any change, then edit, download or order printed cards for yourself or your team.",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thedesignprint/designprint.git",
+        "sha": "be45db427cea9992c9ee3b0f5b6103e10417ccdf",
+        "path": "claude"
+      },
+      "homepage": "https://thedesignprint.com",
+      "keywords": ["designprint", "thedesignprint", "designprint business cards"],
+      "domains": ["thedesignprint.com"],
+      "author": {
+        "name": "Designprint",
+        "email": "team@thedesignprint.com",
+        "url": "https://thedesignprint.com"
+      }
     }
   ]
 }
