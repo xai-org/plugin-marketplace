@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fivesocket",
+      "description": "Official FiveSocket plugin: read a MetaTrader 5 account's balance, positions, trade history, candles and prop-firm loss limits, and run simple backtests, through the hosted read-only FiveSocket MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fivesocket/mt5-mcp-server.git",
+        "sha": "6fd846b0b190bea5ca3519829707802443054153"
+      },
+      "homepage": "https://fivesocket.com/mcp",
+      "keywords": [
+        "fivesocket",
+        "fivesocket mt5"
+      ],
+      "domains": [
+        "fivesocket.com"
+      ],
+      "author": {
+        "name": "FiveSocket",
+        "url": "https://fivesocket.com"
+      }
     }
   ]
 }
