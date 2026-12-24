@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "postsyncer",
+      "description": "PostSyncer social media scheduling and analytics. Create, schedule, draft, approve and repeat posts across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Pinterest, Telegram, Google Business Profile, Slack and Discord; write in your brand voice; manage media, campaigns, labels, comments, Google reviews, webhooks, the team and performance analytics through the PostSyncer MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/PostSyncer/claude-plugin.git",
+        "sha": "34a989168f6b2efe34a1eb42174277e69338f3e6"
+      },
+      "homepage": "https://postsyncer.com/mcp-social-media",
+      "keywords": ["postsyncer", "postsyncer api", "postsyncer mcp"],
+      "domains": ["postsyncer.com"]
     }
   ]
 }
