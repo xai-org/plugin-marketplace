@@ -662,6 +662,28 @@
         ]
       }
     },
+    "hookkeep": {
+      "sha": "7b0875101f1dec879e8adce4522e371c53123b8d",
+      "version": "0.1.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "hookkeep",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capture-webhooks",
+            "description": "Set up a permanent HookKeep endpoint to capture webhooks from Stripe, GitHub or any other sender, and confirm that requ…"
+          },
+          {
+            "name": "debug-webhooks",
+            "description": "Debug a webhook that already arrived, using HookKeep's captured history. Use when the user says a Stripe, GitHub, Shopi…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
