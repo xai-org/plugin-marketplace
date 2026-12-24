@@ -1447,8 +1447,8 @@
       }
     },
     "synter": {
-      "sha": "4e00451481883e27510a246db9923f505e7841d2",
-      "version": "2.1.0",
+      "sha": "e585fad0afd924c96d62718122d0aecf53c6de36",
+      "version": "2.3.0",
       "components": {
         "agents": [
           {
@@ -1550,6 +1550,10 @@
             "description": "Analyze B2B account-based marketing (ABM) engagement and pipeline influence by combining LinkedIn company engagement, D…"
           },
           {
+            "name": "ad-copy-briefs",
+            "description": "Draft brand-grounded, policy-clean ad copy variants tailored to Google Search, Meta, LinkedIn, Reddit, X, Microsoft, an…"
+          },
+          {
             "name": "ad-creative",
             "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary…"
           },
@@ -1576,10 +1580,6 @@
           {
             "name": "agency-portfolio-sweep",
             "description": "Run a multi-workspace and multi-account agency portfolio triage covering spend pacing, wasted spend, guardrails, and tr…"
-          },
-          {
-            "name": "agent-log-sentinel",
-            "description": "Audits hourly agent tool execution logs, heals stalled or deprecated skill schedules, and resets recovered circuit brea…"
           },
           {
             "name": "ai-marketing-agent",
@@ -1630,6 +1630,10 @@
             "description": "Catch spend spikes, CTR or conversion-rate drops, budget runaway, and metric outliers across campaigns, and set sane al…"
           },
           {
+            "name": "apple-ads-mcp",
+            "description": "Audit Apple Search Ads accounts, campaigns, ad groups, keyword bids, and performance via Synter MCP (read-only)."
+          },
+          {
             "name": "applovin-ads-mcp",
             "description": "Lists authorized AppLovin Axon and AppDiscovery advertiser campaigns and pulls 45-day daily or cohort performance repor…"
           },
@@ -1638,8 +1642,12 @@
             "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screens…"
           },
           {
+            "name": "attio-crm-mcp",
+            "description": "Inspect Attio CRM companies and deals and tie paid media spend to qualified B2B pipeline via Synter MCP (read-only)."
+          },
+          {
             "name": "attribution",
-            "description": "Measure which platforms and touches actually drive conversions across channels, compare attribution views, and read ass…"
+            "description": "Measure which platforms and touches actually drive conversions and revenue across channels, compare attribution models,…"
           },
           {
             "name": "audience-expansion-strategy",
@@ -1660,6 +1668,14 @@
           {
             "name": "bid-optimization",
             "description": "Analyze conversion data to recommend Google Ads CPC, device, daypart, and audience bid modifiers plus Meta and DV360 le…"
+          },
+          {
+            "name": "brand-agency-os",
+            "description": "Run the 4-phase Art. Heart. Math. brand and growth strategy workflow (Strategy 360 Audit, 5+3 Peer Benchmark, 3 Persona…"
+          },
+          {
+            "name": "brand-guidelines",
+            "description": "Load stored workspace brand colors, typography, official logo assets, voice tokens, and house-brand isolation rules via…"
           },
           {
             "name": "budget-pacing",
@@ -1724,22 +1740,6 @@
           {
             "name": "competitor-ad-spy",
             "description": "Inspect live competitor ads, creative angles, messaging hooks, and AI ad-market benchmarks using the public ad library…"
-          },
-          {
-            "name": "competitor-analysis",
-            "description": "Research competitors' advertising: the creative they run, their angles and offers, and where they compete for the same…"
-          },
-          {
-            "name": "competitor-profiling",
-            "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or…"
-          },
-          {
-            "name": "competitors",
-            "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternative…"
-          },
-          {
-            "name": "connect",
-            "description": "Connect ad accounts and GA4 through the Synter browser flow and verify the selected workspace."
           }
         ]
       }
