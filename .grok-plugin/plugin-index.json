@@ -1270,6 +1270,86 @@
         ]
       }
     },
+    "socialneuron": {
+      "sha": "e4d9b69cac1654046ae4058aacc18a2fefccaa8a",
+      "version": "4.0.1",
+      "components": {
+        "agents": [
+          {
+            "name": "sn-analyst",
+            "description": "Summarise supplied Social Neuron evidence for one confirmed brand and propose one measurable organic content test."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "socialneuron",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "sn-approve-publish",
+            "description": "Social Neuron review and scheduling. Use when the user wants to see exactly what will post, approve a draft or saved pl…"
+          },
+          {
+            "name": "sn-brands",
+            "description": "Social Neuron brand setup. Use when the user wants to build a brand from a website, check which brand is active, edit v…"
+          },
+          {
+            "name": "sn-campaign",
+            "description": "Social Neuron campaign in one command. Use when the user gives a brand URL and wants a set of organic posts researched,…"
+          },
+          {
+            "name": "sn-instagram",
+            "description": "Social Neuron Instagram lane. Use when the user wants Social Neuron to plan, make or schedule one brand's Instagram pos…"
+          },
+          {
+            "name": "sn-plan",
+            "description": "Social Neuron content plan. Use when the user wants a week of posts, a launch sequence or a campaign calendar drafted a…"
+          },
+          {
+            "name": "sn-research",
+            "description": "Social Neuron research brief. Use before drafting when the user wants trends, what worked for their brand, or evidence…"
+          },
+          {
+            "name": "sn-review-learn",
+            "description": "Social Neuron results review. Use when the user wants Social Neuron to review one brand's published results and decide…"
+          },
+          {
+            "name": "sn-routines",
+            "description": "Social Neuron routines. Use when the user wants Social Neuron to prepare recurring draft plans for one brand on a sched…"
+          },
+          {
+            "name": "sn-setup",
+            "description": "Connect Social Neuron with browser OAuth, choose or switch an authorised brand in chat, check platform capabilities and…"
+          },
+          {
+            "name": "sn-studio",
+            "description": "Social Neuron studio. Use when the user wants Social Neuron to make or repurpose a caption, script, image or carousel f…"
+          },
+          {
+            "name": "sn-tiktok",
+            "description": "Social Neuron TikTok lane. Use when the user wants Social Neuron to run one brand's TikTok week - trends, a script or c…"
+          },
+          {
+            "name": "sn-troubleshoot",
+            "description": "Diagnose Social Neuron sign-in, scope, project, analytics, trend output, credit policy, approval and stalled media erro…"
+          },
+          {
+            "name": "sn-x",
+            "description": "Social Neuron X lane. Use when the user wants Social Neuron to write, check and schedule one brand's daily X (Twitter)…"
+          },
+          {
+            "name": "sn-youtube",
+            "description": "Social Neuron YouTube lane. Use when the user wants Social Neuron to script, check and schedule one brand's YouTube Sho…"
+          },
+          {
+            "name": "socialneuron",
+            "description": "Start Social Neuron with a zero-credit brand and performance First-Look, draft three organic posts in chat or route a s…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
       "version": "0.15.7",
