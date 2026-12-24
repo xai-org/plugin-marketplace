@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "layerz",
+      "description": "Layerz financial models for your agent: build, edit and audit a business plan, budget, forecast or monthly close as a structured model (items, formulas, dependencies, scenario branches), then export it to Excel with live formulas. Hosted MCP server (OAuth) plus five skills: first session, business plan, monthly close, scenarios and cash, review and fix.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/layerzlabs/layerz-mcp.git",
+        "sha": "ad11ee1455d07e890f9779dbb8845f29e78f0e2a"
+      },
+      "homepage": "https://layerz.cc/for-agents",
+      "keywords": ["layerz", "layerz model", "layerz financial model"],
+      "domains": ["layerz.cc", "app.layerz.cc"],
+      "version": "1.5.0",
+      "author": {
+        "name": "Layerz",
+        "email": "contact@layerz.cc",
+        "url": "https://github.com/layerzlabs"
+      }
     }
   ]
 }
