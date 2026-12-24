@@ -5,6 +5,8 @@ certificate of insurance (COI) tracker. Check My COI is a COI document collector
 and relay. It does not provide coverage advice, policy-sufficiency opinions, or
 work-clearance judgments, and it does not collect tax forms or tax ID numbers.
 
+Hiring companies, property managers, and general contractors use it to keep vendor and subcontractor certificates of insurance organized and to see which ones expire soon.
+
 ## Installation
 
 Once accepted into the xAI marketplace, open `/plugin` in Grok Build, search
