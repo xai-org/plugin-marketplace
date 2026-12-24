@@ -1206,6 +1206,24 @@
         ]
       }
     },
+    "runlater": {
+      "sha": "d7fca7a3361cb3bc330984103def16d4f56b0284",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "runlater",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "runlater",
+            "description": "Schedule HTTP requests with RunLater. Use when someone wants a URL or webhook called at an exact time or on a cron sche…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
