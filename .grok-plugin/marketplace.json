@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "synapsea-ads",
+      "description": "Read campaign performance, website and search analytics from connected Synapsea Ads accounts. Connect with Synapsea ID.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ShyDamn/synapsea-ads-cursor.git",
+        "sha": "aceba9471d4eb21afb1124c1f16e588ea01d5014"
+      },
+      "homepage": "https://ads.synapsea.agency/docs",
+      "keywords": [
+        "synapsea ads",
+        "synapsea advertising",
+        "synapsea analytics"
+      ],
+      "domains": [
+        "ads.synapsea.agency",
+        "mcp.ads.synapsea.agency"
+      ],
+      "author": {
+        "name": "Synapsea",
+        "url": "https://synapsea.agency/"
+      }
     }
   ]
 }
