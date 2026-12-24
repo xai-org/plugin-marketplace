@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "multi-agent-voice-bridge",
+      "description": "Deterministic, offline reference model of a multi-agent voice conference layer: one human and N agents share one session, simultaneous agent cue intents are arbitrated by priority, relevance, and anti-monopoly fairness, human speech hard-barges in on agent turns, and a $0.00 default spend gate fails closed on unapproved paid voice backends.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BenFrohman/multi-agent-voice-bridge.git",
+        "sha": "69c48943e1694c89475da103b760a6004dad6aea"
+      },
+      "homepage": "https://github.com/BenFrohman/multi-agent-voice-bridge",
+      "keywords": [
+        "multi-agent-voice-bridge",
+        "multi-agent voice conference",
+        "voice bridge floor control"
+      ],
+      "author": {
+        "name": "Benjamin Stanley Frohman",
+        "url": "https://github.com/BenFrohman"
+      }
     }
   ]
 }
