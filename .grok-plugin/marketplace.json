@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "browser-test-live-view",
+      "description": "See what the agent is actually doing in browser tests. When Grok tests a page with Playwright CLI, a window opens with the live page, every click and every failure, and you can take control and hand it back. Runs locally; no account or API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/itsdsd/browser-test-live-view.git",
+        "sha": "4beccb205fe70d36391cd417426a66217acc22fe"
+      },
+      "homepage": "https://github.com/itsdsd/browser-test-live-view",
+      "keywords": ["browser test live view", "browser-test-live-view"]
     }
   ]
 }
