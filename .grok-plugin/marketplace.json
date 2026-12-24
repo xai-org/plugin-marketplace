@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "shabash",
+      "description": "Free plugin that writes your daily standup and brag doc from your Claude Code and Codex sessions and your git commits. Search old sessions by a word you remember and get the command to resume one, export a session as markdown, and stop Claude Code deleting sessions after 30 days.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shabash-dev/shabash-plugins.git",
+        "sha": "d8648b959d2b1d15cd28beff079444278e2bbbf0",
+        "path": "plugins/shabash"
+      },
+      "homepage": "https://shabash.tech",
+      "keywords": ["shabash", "shabash standup", "shabash brag doc", "shabash session search"],
+      "domains": ["shabash.tech", "shaba.sh", "shabash.dev"]
     }
   ]
 }

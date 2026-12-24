@@ -1252,6 +1252,48 @@
         ]
       }
     },
+    "shabash": {
+      "sha": "d8648b959d2b1d15cd28beff079444278e2bbbf0",
+      "version": "0.4.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "shabash-board",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "brag",
+            "description": "Write the user's brag document from their Claude Code or Codex sessions and their own git commits over the last month (…"
+          },
+          {
+            "name": "export",
+            "description": "Export a Claude Code session as a clean, shareable document (markdown) — the conversation, decisions and outcome, witho…"
+          },
+          {
+            "name": "keep",
+            "description": "Stop Claude Code deleting old sessions. Claude Code deletes session transcripts after 30 days by default (the cleanupPe…"
+          },
+          {
+            "name": "overview",
+            "description": "Use for Shabash, what's going on, unfinished work, checking a request, Git or PR health, workflow setup and recaps. Wor…"
+          },
+          {
+            "name": "search",
+            "description": "Find an old Claude Code or Codex session from what the user remembers about it (a word, a feature, a file, an error), a…"
+          },
+          {
+            "name": "standup",
+            "description": "Write the user's standup update from their Claude Code or Codex sessions and their own git commits since the start of t…"
+          },
+          {
+            "name": "threads",
+            "description": "Show what the user worked on across their Claude Code or Codex sessions, grouped by project, with what's still open and…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
