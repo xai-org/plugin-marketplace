@@ -1,6 +1,17 @@
 {
   "version": 1,
   "plugins": {
+    "askmyev": {
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "askmyev",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
