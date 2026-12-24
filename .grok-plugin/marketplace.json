@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "award-travel-finder",
+      "description": "Award Travel Finder plugin for Grok. Search award flight availability across dozens of airlines, award-chart pricing for 20+ loyalty programs, and award nights at Marriott, Hilton, IHG and Hyatt. 100+ first-party tools, OAuth sign-in, no API key.",
+      "category": "travel",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AwardTravelFinder/mcp.git",
+        "sha": "c4adab3f8c9d15e97a572efa0753bd0a314a6dd1"
+      },
+      "homepage": "https://awardtravelfinder.com/mcp",
+      "keywords": [
+        "award travel finder",
+        "awardtravelfinder",
+        "award flight availability",
+        "award seat search"
+      ],
+      "domains": [
+        "awardtravelfinder.com"
+      ],
+      "version": "1.3.1"
     }
   ]
 }
