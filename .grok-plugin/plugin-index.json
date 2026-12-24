@@ -114,6 +114,24 @@
         ]
       }
     },
+    "capturebatch": {
+      "sha": "8a43b52d0cb02d43e54091c5101de2bf7e551e1d",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "capturebatch",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capturebatch",
+            "description": "Take screenshots of many web pages at once and repeat them on a schedule through the CaptureBatch MCP server. Use when…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
