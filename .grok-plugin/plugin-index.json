@@ -390,6 +390,24 @@
         ]
       }
     },
+    "expiryregister": {
+      "sha": "6134567b29e11a48b2b3fac099c1e9494e3e2e97",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "expiryregister",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "expiryregister",
+            "description": "Track subcontractor certificates of insurance and licenses, import spreadsheet rows and escalate unanswered reminders t…"
+          }
+        ]
+      }
+    },
     "expo": {
       "sha": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
       "version": "1.17.11",
