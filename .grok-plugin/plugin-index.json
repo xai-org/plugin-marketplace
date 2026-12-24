@@ -650,6 +650,52 @@
         ]
       }
     },
+    "getshellway": {
+      "sha": "df9bf4072803832ab374a39558c05ca4f2835139",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "getshellway",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "backup-check",
+            "description": "Check whether backups on the user's own computers and servers are really running through the getshellway connector: whe…"
+          },
+          {
+            "name": "find-and-tidy-files",
+            "description": "Find, sort and tidy files on the user's own computer through the getshellway connector: find a lost document, list the…"
+          },
+          {
+            "name": "getshellway",
+            "description": "Work on the user's own computers and servers through the getshellway connector: run commands, read, write and search fi…"
+          },
+          {
+            "name": "home-lab",
+            "description": "Help with the user's own home lab through the getshellway connector: a Raspberry Pi, a NAS, a mini PC or containers run…"
+          },
+          {
+            "name": "mac-help",
+            "description": "Help with the user's own Mac through the getshellway connector: a slow Mac, a full disk, apps that start at login, an a…"
+          },
+          {
+            "name": "server-health-check",
+            "description": "Check the health of the user's own Linux server through the getshellway connector: a service that is down, a website th…"
+          },
+          {
+            "name": "website-check",
+            "description": "Find out why the user's own website or web app is down or slow, from the server that runs it, through the getshellway c…"
+          },
+          {
+            "name": "windows-pc-help",
+            "description": "Help with the user's own Windows PC through the getshellway connector: a slow PC, a full disk, Windows updates, program…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
