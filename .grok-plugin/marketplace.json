@@ -508,12 +508,12 @@
     },
     {
       "name": "livedatalink",
-      "description": "LiveDataLink public-data MCP server. Look up source-linked public records across 82 domains, including FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data and CVEs.",
+      "description": "LiveDataLink public-data MCP server (393 tools across 84 domains, 9 vertical bundles, OAuth 2.1). Look up source-linked public records including FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data and CVEs.",
       "category": "data",
       "source": {
         "source": "url",
         "url": "https://github.com/blackboxfoundry/livedatalink.git",
-        "sha": "ebec110c0b256afae520565dcdecce47a9861237",
+        "sha": "cf562d15a544aea5474fc0d0e601b835efb9ad38",
         "path": "plugins/livedatalink"
       },
       "homepage": "https://livedatalink.ai",
