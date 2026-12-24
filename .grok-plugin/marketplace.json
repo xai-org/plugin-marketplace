@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "realcryptocap",
+      "description": "RealCryptoCap live crypto market data: live prices with HTX as the primary source, real market cap rankings of native crypto, coin comparisons, an AI market brief and headlines, plus RealCryptoCap Pro datasets (Fear & Greed, derivatives, ETF flows, signals).",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jamesparser/realcryptocap-mcp.git",
+        "sha": "0db615db80756aad311e8f72512e1e08fcee5050"
+      },
+      "homepage": "https://realcryptocap.com/api",
+      "keywords": ["realcryptocap", "real crypto cap"],
+      "domains": ["realcryptocap.com"],
+      "author": {
+        "name": "RealCryptoCap",
+        "url": "https://realcryptocap.com"
+      }
     }
   ]
 }
