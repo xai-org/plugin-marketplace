@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "ambar": {
+      "sha": "a82cce8d91a098875ac64243e475a6e9047396c2",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ambar",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ambar-upper-air",
+            "description": "Query Ambar Mesh's live global 10–35 km upper-air observatory via MCP — active solar pico balloons, operational weather…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
