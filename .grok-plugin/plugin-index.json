@@ -366,6 +366,38 @@
         ]
       }
     },
+    "devguides": {
+      "sha": "40793ba84aa1fce11f4cbefea7132b47c4fed4bd",
+      "version": "1.0.1",
+      "components": {
+        "commands": [
+          {
+            "name": "draft-guide",
+            "description": "Create a private GitHub Flavored Markdown field guide draft in DevGuides Studio and return its review link."
+          },
+          {
+            "name": "search-guides",
+            "description": "Search published engineering field guides on DevGuides and summarize canonical Markdown code examples."
+          },
+          {
+            "name": "studio-analytics",
+            "description": "Summarize DevGuides Studio readership analytics, top-performing guides, completion depth, and reader comments."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "devguides",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "devguides",
+            "description": "Search technical field guides, draft and revise private Studio guides, upload media, check analytics, and publish."
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
