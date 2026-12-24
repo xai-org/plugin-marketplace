@@ -958,6 +958,40 @@
         ]
       }
     },
+    "postspan": {
+      "sha": "a7ca15e708e1a708a4b8dc014d71f6f050a922a9",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "postspan",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "answer-comments",
+            "description": "Go through new comments on published posts, draft replies in the account's voice, and send the ones the user approves t…"
+          },
+          {
+            "name": "changelog-to-social",
+            "description": "Turn a changelog, release notes or a list of merged pull requests into one LinkedIn post and one X post, saved in PostS…"
+          },
+          {
+            "name": "plan-the-week",
+            "description": "Plan and draft a week of social posts from what has worked before, then put them on the PostSpan calendar for approval.…"
+          },
+          {
+            "name": "review-queue",
+            "description": "Go through posts waiting for approval in PostSpan, check each one, and approve or reject the ones the user picks. Use w…"
+          },
+          {
+            "name": "weekly-social-report",
+            "description": "Write a short social media report from real PostSpan numbers, with what worked, what didn't and what to do next. Use wh…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
