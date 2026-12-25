@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "postfast-social",
+      "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/go-brand/postfast-plugin.git",
+        "sha": "d2e0d4d1b017212ce6b4372b472d5adb823cc36d",
+        "path": "post-fast"
+      },
+      "homepage": "https://post.fast/agents/grok",
+      "keywords": ["postfast", "postfast social"],
+      "domains": ["post.fast"],
+      "author": {
+        "name": "Go Brand LLC",
+        "url": "https://post.fast"
+      }
     }
   ]
 }
