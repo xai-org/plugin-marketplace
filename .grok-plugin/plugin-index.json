@@ -650,6 +650,24 @@
         ]
       }
     },
+    "fivesocket": {
+      "sha": "6fd846b0b190bea5ca3519829707802443054153",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fivesocket",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fivesocket",
+            "description": "Read and, when the user allows it, trade MetaTrader 5 (MT5) accounts through the FiveSocket hosted MCP server, with no…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
