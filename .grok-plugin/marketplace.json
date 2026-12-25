@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "resto-mojo",
+      "description": "Find restaurants, check calendars, and manage reservation watches and bookings with Resto Mojo. Sign in with your Resto Mojo account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Resto-Mojo/resto-mojo-mcp.git",
+        "sha": "bcc24e9184e57c521cdac20fd90f7faf415e90c0"
+      },
+      "homepage": "https://restomojo.com/connect",
+      "keywords": ["resto mojo", "restomojo"],
+      "domains": ["restomojo.com"],
+      "author": {
+        "name": "Mazzanfar Labs LLC",
+        "url": "https://restomojo.com"
+      }
     }
   ]
 }
