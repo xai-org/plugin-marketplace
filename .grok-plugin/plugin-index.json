@@ -692,6 +692,52 @@
         ]
       }
     },
+    "khudi": {
+      "sha": "09f792bb8378979d24d4eb581c9f9cb62e5408c1",
+      "version": "0.7.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "khudi",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "distil",
+            "description": "Use after khudi import, or when reading back over past conversations: find what the user corrected, loved, and settled,…"
+          },
+          {
+            "name": "dream",
+            "description": "Use for a separate reflection session, nightly, on Sundays, the same day as a sharp correction, after khudi import, whe…"
+          },
+          {
+            "name": "improve",
+            "description": "Use when the user asks whether a skill really helps, says \"test my skill\", wants a skill changed or made better, or has…"
+          },
+          {
+            "name": "make-layer",
+            "description": "Use when the user wants to turn a repeated workflow, skill, or script into something they can reuse on every computer o…"
+          },
+          {
+            "name": "migrate",
+            "description": "Use when the user already has rules, prompts, skills, MCP servers, hooks, or scripts in Claude Code, Cursor, Codex, Ant…"
+          },
+          {
+            "name": "recall",
+            "description": "Use before planning, drafting, or advising, and whenever the topic changes: load the user's principles with their limit…"
+          },
+          {
+            "name": "remember",
+            "description": "Use the moment the user corrects you, states a lasting preference, settles a choice, or says \"remember this\", \"from now…"
+          },
+          {
+            "name": "setup",
+            "description": "Use when someone is new to Khudi, says \"set up Khudi\", or a [khudi] setup notice appears: create their brain, ask three…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
