@@ -79,6 +79,24 @@
         ]
       }
     },
+    "bitpont-networks": {
+      "sha": "88eb97dfb69a1efce2d946e308fc035bfcd788e0",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "bitpont",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "token-identity",
+            "description": "Look up a token on a named network through Bitpont MCP. Compare exact contract or mint identifiers, native flags and de…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
