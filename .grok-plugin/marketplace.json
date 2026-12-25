@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "strokes",
+      "description": "Strokes writing model (hosted MCP server). Write, edit and review texts that people read: release notes, READMEs, docs, emails, posts. Sign in with your Strokes account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/strokes"
+      },
+      "homepage": "https://docs.strokes.ink/get-started/ai-agents",
+      "keywords": [
+        "strokes",
+        "strokes.ink",
+        "strokes mcp",
+        "strokes writing model"
+      ],
+      "domains": [
+        "strokes.ink",
+        "api.strokes.ink",
+        "docs.strokes.ink"
+      ]
     }
   ]
 }
