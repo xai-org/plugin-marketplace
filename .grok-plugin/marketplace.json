@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-analytics",
+      "description": "agentanalytics.sh: MCP-only hosted server at https://mcp.agentanalytics.sh/mcp plus 3 skills. Run a growth audit and read traffic, funnels, retention, and session paths. One-click Try with demo data needs no account or API key; all 39 tools are safely callable with non-persisted synthetic writes. Or sign in with Google or GitHub.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Agent-Analytics/skills.git",
+        "sha": "6a5494e2254335aa55699e35753908e894608bdf"
+      },
+      "homepage": "https://agentanalytics.sh/?utm_source=grok-marketplace&utm_medium=listing",
+      "keywords": ["agentanalytics.sh", "agent analytics", "agent analytics mcp", "agent analytics growth audit"],
+      "domains": ["agentanalytics.sh", "mcp.agentanalytics.sh", "docs.agentanalytics.sh", "app.agentanalytics.sh"]
     }
   ]
 }
