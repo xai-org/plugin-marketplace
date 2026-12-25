@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "contrast",
+      "description": "Contrast connects data to Lakeserve and queries it with SQL from Grok Build. Connect sources, sync tables, search the catalog, and run read-only SQL; Contrast provisions the warehouse automatically.",
+      "category": "database",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/contrastdata/contrast-plugins.git",
+        "sha": "2453dc3ccdf096ca4942ffcf27aa737315eb75ca"
+      },
+      "homepage": "https://contrastdb.com",
+      "keywords": ["contrast", "contrast lakeserve", "lakeserve", "contrastdb"],
+      "domains": ["contrastdb.com"]
     }
   ]
 }
