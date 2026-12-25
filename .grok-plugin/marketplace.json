@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "capturebatch",
+      "description": "Official CaptureBatch plugin: take desktop and mobile screenshots of many public web pages at once, repeat them on a schedule and look back through a dated 12-month history, through the hosted CaptureBatch MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/capturebatch/website-screenshot-mcp-server.git",
+        "sha": "8a43b52d0cb02d43e54091c5101de2bf7e551e1d"
+      },
+      "homepage": "https://capturebatch.com",
+      "keywords": [
+        "capturebatch",
+        "capturebatch screenshots",
+        "capturebatch collection"
+      ],
+      "domains": [
+        "capturebatch.com",
+        "app.capturebatch.com"
+      ],
+      "author": {
+        "name": "CaptureBatch",
+        "url": "https://capturebatch.com"
+      }
     }
   ]
 }
