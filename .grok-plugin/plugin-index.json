@@ -958,6 +958,32 @@
         ]
       }
     },
+    "proofscene": {
+      "sha": "e61bb1e015a45419f5d7bf38d7f233be6433edc1",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "proofscene",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "3d-logo-animation",
+            "description": "Turns a company logo into 3D with Proofscene, from its website, an uploaded logo file or a typed name: a 3D logo animat…"
+          },
+          {
+            "name": "company-logo-finder",
+            "description": "Finds a company's official logo from its website and adds it to a project as SVG or transparent PNG, from the vector lo…"
+          },
+          {
+            "name": "print-proof-to-3d",
+            "description": "Turns a print proof PDF into an interactive 3D proof link the client turns, zooms and approves in any browser, through…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
