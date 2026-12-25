@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "domains-fun-research",
+      "description": "Estimate a domain name in USD, compare sale prices, explore potential buyers and search public listings on domains.fun. No account or API key required.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/markeljan/domains-fun-research.git",
+        "sha": "81151b1b442197d4722bad19a192296a03937540"
+      },
+      "homepage": "https://domains.fun/agents#public",
+      "keywords": ["domains.fun", "domains.fun research"],
+      "domains": ["domains.fun", "public.domains.fun"],
+      "author": {
+        "name": "domains.fun",
+        "url": "https://domains.fun"
+      }
     }
   ]
 }
