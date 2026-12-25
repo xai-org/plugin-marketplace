@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "n0brains",
+      "description": "Crypto market data for AI agents through the hosted n0brains MCP server: a check of a planned trade, signals with a public record that shows the failures too, trader positioning, levels and macro. Places no orders. Analytical content, not financial advice.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sbynode-ux/n0brains-mcp.git",
+        "sha": "09f725ac48f609110292bbb62b5d415b911f3442"
+      },
+      "homepage": "https://n0brains.com/agents/",
+      "keywords": ["n0brains", "n0brains mcp", "n0brains signals", "n0brains trade check"],
+      "domains": ["n0brains.com", "api.n0brains.com"],
+      "author": {
+        "name": "n0brains",
+        "url": "https://n0brains.com"
+      }
     }
   ]
 }
