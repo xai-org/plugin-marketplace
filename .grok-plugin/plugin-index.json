@@ -920,6 +920,40 @@
         ]
       }
     },
+    "orla": {
+      "sha": "cc8afc80c7ad9e3f2580ec568dd6a03414417584",
+      "version": "0.5.13",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "orla",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "orla",
+            "description": "Orla books from a terminal or over MCP with the orla CLI: read accounts, transactions, reports and supplier bills, add…"
+          },
+          {
+            "name": "orla-categorize",
+            "description": "Sort uncategorized transactions in an Orla space into categories, in reviewed batches. Use when someone asks to categor…"
+          },
+          {
+            "name": "orla-month-close",
+            "description": "Close a month in an Orla space: what was spent, what is still unsorted, which budgets broke, which supplier bills are d…"
+          },
+          {
+            "name": "orla-settle-up",
+            "description": "Work out who owes whom in a shared Orla space, what a space owes and is owed, and record shared expenses from a person'…"
+          },
+          {
+            "name": "orla-statement-import",
+            "description": "Book a bank statement into an Orla account through the personal MCP connection, after the person has seen the rows. Use…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",

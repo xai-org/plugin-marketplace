@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "orla",
+      "description": "Orla is a back-office and payments automation platform. This plugin connects Grok to your company's books over a personal MCP connection: it reads and records on your behalf after you sign in with OAuth, and has no payment tool. It also ships bookkeeping skills for categorizing transactions, closing a month, settling up a shared space and importing a bank statement.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cheetah-trade/orla-cli.git",
+        "sha": "cc8afc80c7ad9e3f2580ec568dd6a03414417584"
+      },
+      "homepage": "https://orla.finance/en/mcp",
+      "keywords": ["orla", "bookkeeping", "accounting", "invoices"],
+      "domains": ["orla.finance"]
     }
   ]
 }
