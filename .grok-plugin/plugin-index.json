@@ -1252,6 +1252,66 @@
         ]
       }
     },
+    "skarbitra": {
+      "sha": "e7b66722c42e88f644d6ab5707b05125fff71d7a",
+      "version": "1.2.2",
+      "components": {
+        "commands": [
+          {
+            "name": "negrisk-arb",
+            "description": "Scan live closed-set Polymarket NegRisk multi-outcome events for net-of-taker-fee Dutch-book arbitrage"
+          },
+          {
+            "name": "poly-doctor",
+            "description": "Diagnose a Polygon wallet's Polymarket CLOB V2 pUSD balance, 11 exchange approvals, and 1-click /sign cross-chain fundi…"
+          },
+          {
+            "name": "pumpfun-guard",
+            "description": "Audit a Solana Pump.fun or SPL Token-2022 mint for PermanentDelegate & FreezeAuthority traps and output a safe /sign li…"
+          },
+          {
+            "name": "safe-swap",
+            "description": "Build an allowlist-verified unsigned swap or cross-chain Relay bridge across Solana, Base, Arbitrum, Polygon & Ethereum…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "skarbitra",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "skarbitra-evm-velora-kyberswap-relay-bridge",
+            "description": "Build allowlist-verified unsigned EVM swaps (Velora Augustus v6.2 & KyberSwap v2, 8 bps) and cross-chain Relay bridges…"
+          },
+          {
+            "name": "skarbitra-polymarket-clob-v2-pusd",
+            "description": "Discover live Polymarket markets, diagnose Polygon CLOB V2 pUSD collateral and all 11 ERC-20/ERC-1155 exchange approval…"
+          },
+          {
+            "name": "skarbitra-polymarket-kalshi-quant",
+            "description": "100% free ($0.00, zero API key) Polymarket vs CFTC-regulated Kalshi cross-venue arbitrage scanner, $500/$2,500 Polymark…"
+          },
+          {
+            "name": "skarbitra-polymarket-negrisk-and-5m-arb",
+            "description": "Scan closed-set Polymarket NegRisk multi-outcome events for net-of-taker-fee Dutch-book arbitrage (sumFeeAdjustedCost <…"
+          },
+          {
+            "name": "skarbitra-pumpfun-pumpswap-anti-rug",
+            "description": "Audit Solana Pump.fun bonding-curve and graduated PumpSwap tokens for SPL Token-2022 PermanentDelegate wallet-drain hoo…"
+          },
+          {
+            "name": "skarbitra-solana-jupiter-v2-swap",
+            "description": "Build allowlist-verified unsigned Solana DEX swaps via Jupiter Swap V2 (/swap/v2/build) with live Token-2022 anti-rug p…"
+          },
+          {
+            "name": "skarbitra-zero-custody-trading",
+            "description": "Trade Polymarket CLOB V2 (pUSD), scan fee-adjusted NegRisk & 5m/15m crypto arbitrage, block Pump.fun Token-2022 rugs, a…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
