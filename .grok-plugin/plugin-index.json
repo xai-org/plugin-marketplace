@@ -344,6 +344,24 @@
         ]
       }
     },
+    "coreforge-cf10": {
+      "sha": "5b1d4111a44b5e823f092521eda906aa32bfbd69",
+      "version": "0.4.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "coreforge-cf10",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "coreforge-cf10",
+            "description": "Call local CoreForge 10 v3.1.3 through stdio MCP cf10-agent (2 tools) when the batch is at or above the routing baselin…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
