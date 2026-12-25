@@ -2,8 +2,8 @@
   "version": 1,
   "plugins": {
     "axiom": {
-      "sha": "f938ce72a33d08832c8ff41804b2f56a3ecf8ae1",
-      "version": "1.4.0",
+      "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
+      "version": "1.5.1",
       "components": {
         "mcpServers": [
           {
@@ -115,8 +115,8 @@
       }
     },
     "chrome-devtools": {
-      "sha": "0193452ff4dbc8c8334c2d18e58bb4d3464b467f",
-      "version": "1.16.0",
+      "sha": "9d8807965bf75af31355836283684672de97c3c8",
+      "version": "1.17.0",
       "components": {
         "mcpServers": [
           {
@@ -497,8 +497,8 @@
       }
     },
     "figma": {
-      "sha": "32148902b8b40873145127839ed5bd8df8d48e4f",
-      "version": "2.2.257",
+      "sha": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e",
+      "version": "2.2.272",
       "components": {
         "mcpServers": [
           {
@@ -512,12 +512,16 @@
             "description": "Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotat…"
           },
           {
+            "name": "figma-add-prototyping",
+            "description": "Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring…"
+          },
+          {
             "name": "figma-code-connect",
             "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user m…"
           },
           {
             "name": "figma-code-workflows",
-            "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers,…"
+            "description": "Import existing local projects, HTML files, or GitHub/GitLab/Azure DevOps repos into Figma as editable Design layers, r…"
           },
           {
             "name": "figma-create-new-file",
@@ -574,17 +578,13 @@
           {
             "name": "figma-use-slides",
             "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…"
-          },
-          {
-            "name": "figma-weave-workflows",
-            "description": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carri…"
           }
         ]
       }
     },
     "firecrawl": {
-      "sha": "a6af1882b1839d57d46ef20f5d3c54a10f3ec448",
-      "version": "1.3.2",
+      "sha": "628da0cf0dafe0ea7c849c44584061e8efb1e667",
+      "version": "1.4.0",
       "components": {
         "commands": [
           {
@@ -1189,15 +1189,9 @@
       }
     },
     "railway": {
-      "sha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
-      "version": "1.8.1",
+      "sha": "a4064f24f16d856f74d4183abacb876533776c82",
+      "version": "1.9.0",
       "components": {
-        "hooks": [
-          {
-            "name": "PreToolUse",
-            "description": "Bash"
-          }
-        ],
         "mcpServers": [
           {
             "name": "railway",
@@ -1277,8 +1271,8 @@
       }
     },
     "stripe": {
-      "sha": "43ac9d1a33de484379ccd7fd9700fc38060667b4",
-      "version": "0.14.9",
+      "sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
+      "version": "0.15.7",
       "components": {
         "agents": [
           {
@@ -1623,9 +1617,15 @@
       }
     },
     "unity": {
-      "sha": "c944ec9e9cdb94e4ae7495a009d2ea0998f8e9af",
-      "version": "0.1.10-beta",
+      "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
+      "version": "0.1.12-beta",
       "components": {
+        "hooks": [
+          {
+            "name": "SessionStart",
+            "description": "startup|clear|compact"
+          }
+        ],
         "skills": [
           {
             "name": "using-unity",
@@ -1879,8 +1879,8 @@
       }
     },
     "wix": {
-      "sha": "c53e4d488c5d038d7987a20bbc7d2a7da40652a5",
-      "version": "1.44.0",
+      "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
+      "version": "1.44.1",
       "components": {
         "mcpServers": [
           {
@@ -1927,7 +1927,7 @@
           },
           {
             "name": "wix-headless-templates",
-            "description": "The shipped, verified code behind Wix Headless sites, one folder per Wix Business Solution: an online store, bookings,…"
+            "description": "The shipped, verified code behind Wix Headless sites, one folder per Wix Business Solution: an online store, a catalog…"
           },
           {
             "name": "wix-manage",
