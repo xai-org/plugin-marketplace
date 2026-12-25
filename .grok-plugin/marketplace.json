@@ -505,6 +505,32 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "qrsteward",
+      "description": "Official QRSteward plugin: make dynamic QR codes for print, change where they point after printing, and read scan reports through the hosted QRSteward MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/qrsteward/qr-code-mcp-server.git",
+        "sha": "6460b9f66f024b7a81117634a61553f75c89f776"
+      },
+      "homepage": "https://qrsteward.com",
+      "keywords": [
+        "qrsteward",
+        "qrsteward code",
+        "qrsteward campaign"
+      ],
+      "domains": [
+        "qrsteward.com",
+        "app.qrsteward.com",
+        "go.qrsteward.com",
+        "q.qrsteward.com"
+      ],
+      "author": {
+        "name": "QRSteward",
+        "url": "https://qrsteward.com"
+      }
     }
   ]
 }

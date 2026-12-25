@@ -1176,6 +1176,24 @@
         ]
       }
     },
+    "qrsteward": {
+      "sha": "6460b9f66f024b7a81117634a61553f75c89f776",
+      "version": "1.0.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "qrsteward",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "qrsteward",
+            "description": "Create and manage printed dynamic QR codes through the QRSteward MCP server. Use when the user wants to make QR codes (…"
+          }
+        ]
+      }
+    },
     "quo": {
       "sha": "04abd6ef9cd98ffba2105bb7437c13623c26a675",
       "version": "1.0.0",
