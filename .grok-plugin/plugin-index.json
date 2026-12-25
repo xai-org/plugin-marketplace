@@ -1252,6 +1252,46 @@
         ]
       }
     },
+    "skdatalabs-b2b": {
+      "sha": "4e8b1c62660a2fef047d6524193346025c29a852",
+      "version": "2.6.0",
+      "components": {
+        "commands": [
+          {
+            "name": "b2b-leads",
+            "description": "Query verified B2B companies and public filing records across 46 official US, UK, EU, CA & AU registries"
+          },
+          {
+            "name": "kyb-firewall",
+            "description": "Run read-only supplier KYB (EU VIES VAT, ISO-13616 IBAN, OFAC sanctions) or 9-chain USDT/USDC freeze preflight"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "skdatalabs-b2b",
+            "description": "http"
+          },
+          {
+            "name": "skverity-kyb",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "b2b-regulatory-registries",
+            "description": "Query 46 official US, UK, EU, Canadian, and Australian government and statutory B2B registries including SEC EDGAR Form…"
+          },
+          {
+            "name": "geo-llms-txt-visibility-audit",
+            "description": "Audit public domain AI discoverability, llms.txt specification compliance, robots.txt AI crawler directives, and JSON-L…"
+          },
+          {
+            "name": "kyb-sanctions-and-iban-preflight",
+            "description": "Verify supplier EU VIES VAT registrations, ISO-13616 IBAN MOD-97 checksums, GLEIF LEI records, OFAC/EU/UK/UN sanctions…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
