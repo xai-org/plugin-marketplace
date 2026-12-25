@@ -1824,6 +1824,48 @@
         ]
       }
     },
+    "viral-app": {
+      "sha": "b1e598183f5c32f26bdc9666e2bab4f090c427ee",
+      "version": "0.5.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "viral_app",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "creator-briefs",
+            "description": "Write a viral.app creator brief the way viral.app's Copilot does. Settle the product, find proven sample videos in the…"
+          },
+          {
+            "name": "creator-campaigns",
+            "description": "Run viral.app Creator Hub workflows end to end. Link briefs to campaigns (writing one is creator-briefs), create, chang…"
+          },
+          {
+            "name": "creator-management",
+            "description": "Run a viral.app creator roster day to day. Add creators one by one or from a CSV (track their accounts, link them, crea…"
+          },
+          {
+            "name": "ugc-automations",
+            "description": "Set up \"watch for X and do Y\" automations on viral.app events such as new job applications, creator chat messages, payo…"
+          },
+          {
+            "name": "ugc-reporting",
+            "description": "Build UGC performance reports from viral.app data, such as weekly or monthly recaps, KPI summaries with period-over-per…"
+          },
+          {
+            "name": "viral-app-mcp",
+            "description": "Core guide to the viral.app MCP server (UGC and creator-marketing analytics for TikTok, Instagram, YouTube, Facebook an…"
+          },
+          {
+            "name": "viral-research",
+            "description": "Research what works in short-form UGC with viral.app. Search the curated viral video library by niche, format, hook, pr…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
       "version": "1.44.1",
