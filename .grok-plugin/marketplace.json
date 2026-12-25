@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "glitchless",
+      "description": "Official Glitchless plugin (hosted MCP server + skills). Let your agent understand your players: where they quit and whether they come back, crashes and stutters, playtests, store reviews and revenue, for games made with Unity, Godot, Unreal, Three.js and other engines. Skills add Glitchless to a game, design its dashboard and fix what players hit.",
+      "category": "observability",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/glitchless-gg/glitchless.git",
+        "sha": "e5d3301fd8da546c3789119ba24fe71d8ba41c62",
+        "path": "plugins/glitchless"
+      },
+      "homepage": "https://www.glitchless.gg",
+      "keywords": ["glitchless", "glitchless.gg", "glitchless mcp", "glitchless dashboard", "glitchless sdk"],
+      "domains": ["glitchless.gg", "www.glitchless.gg", "app.glitchless.gg", "api.glitchless.gg"],
+      "author": {
+        "name": "Glitchless",
+        "url": "https://www.glitchless.gg"
+      }
     }
   ]
 }
