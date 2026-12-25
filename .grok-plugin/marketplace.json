@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "expiryregister",
+      "description": "Official ExpiryRegister plugin: track subcontractor insurance certificates, licenses and other renewal dates, with email reminders that move to a backup when nobody acknowledges, through the hosted ExpiryRegister MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/expiryregister/expiryregister-mcp-server.git",
+        "sha": "6134567b29e11a48b2b3fac099c1e9494e3e2e97"
+      },
+      "homepage": "https://expiryregister.com",
+      "keywords": [
+        "expiryregister",
+        "expiryregister reminders",
+        "expiryregister coi"
+      ],
+      "domains": [
+        "expiryregister.com"
+      ],
+      "author": {
+        "name": "ExpiryRegister",
+        "url": "https://expiryregister.com"
+      }
     }
   ]
 }
