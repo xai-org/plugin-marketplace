@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pitstop-brief",
+      "description": "Check the current Pitstop assignment or review the latest checkpoint of a paused Claude Code task. Reads one local handoff without opening the transcript or advancing the queue. Requires pitstop-queue on macOS or Linux.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jackpas23/pitstop.git",
+        "sha": "d8bc737b2e35c386d55121dfb595e18363938693"
+      },
+      "homepage": "https://jackpas23.github.io/pitstop/",
+      "keywords": ["pitstop", "pitstop-brief", "pitstop-queue"],
+      "author": {
+        "name": "jackpas23",
+        "url": "https://github.com/jackpas23"
+      }
     }
   ]
 }
