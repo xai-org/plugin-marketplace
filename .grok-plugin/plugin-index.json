@@ -891,6 +891,56 @@
         ]
       }
     },
+    "neuroscience-design": {
+      "sha": "fdb97b09234c5a69aba29819a2a9b2f48feb834f",
+      "version": "3.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "audit",
+            "description": "Trace one task, rank findings by consequence and leave the code unchanged"
+          },
+          {
+            "name": "compare",
+            "description": "Compare two designs for the same task on errors, completion and recovery before speed"
+          },
+          {
+            "name": "design",
+            "description": "Specify a flow with its interruptions, failure states, accessible alternatives and acceptance checks"
+          },
+          {
+            "name": "ethics",
+            "description": "Review a flow for deceptive or manipulative patterns and propose fairer alternatives"
+          },
+          {
+            "name": "explain",
+            "description": "Connect a design decision to a mechanism, a counterexample and a measurable prediction"
+          },
+          {
+            "name": "implement",
+            "description": "Make the smallest useful UX change, then rerun the failing path and a normal path"
+          },
+          {
+            "name": "instrument",
+            "description": "Turn a finding or hypothesis into events, denominators and guardrail metrics"
+          },
+          {
+            "name": "research",
+            "description": "Assess supplied research and standards behind a design claim, with limits"
+          },
+          {
+            "name": "test",
+            "description": "Reproduce a scenario on an isolated fixture, or give concrete manual steps"
+          }
+        ],
+        "skills": [
+          {
+            "name": "neuroscience-design",
+            "description": "Design, audit, compare or test product interfaces for cognitive load, screen density, progressive disclosure, attention…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
