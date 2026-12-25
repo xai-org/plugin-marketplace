@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hey-shoppa",
+      "description": "Search and compare Checkers Sixty60, Woolworths, and Pick n Pay asap! groceries in South Africa, manage baskets with dietary preferences, review checkout quotes, and view order status via Hey Shoppa's hosted OAuth 2.1 MCP server.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/hey-shoppa"
+      },
+      "homepage": "https://heyshoppa.co.za",
+      "keywords": ["hey shoppa", "heyshoppa", "checkers sixty60", "woolworths", "pick n pay", "south africa groceries"],
+      "domains": ["heyshoppa.co.za", "accounts.heyshoppa.co.za"],
+      "version": "0.5.0",
+      "author": {
+        "name": "GoSeamless",
+        "email": "support@goseamless.co.za",
+        "url": "https://heyshoppa.co.za"
+      }
     }
   ]
 }
