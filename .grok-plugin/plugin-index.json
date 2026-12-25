@@ -1562,6 +1562,60 @@
         ]
       }
     },
+    "trackbuddy-parcel-tracker": {
+      "sha": "f3081e5efe19eca38f9ea7591fe70bd4ca89fc23",
+      "version": "1.3.5",
+      "components": {
+        "agents": [
+          {
+            "name": "tracking-auditor",
+            "description": "Runs a list of tracking numbers through the parcel trackers and writes an exceptions-first audit report. Use for daily…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "track",
+            "description": "Track one or more packages by tracking number (DHL, FedEx, UPS, USPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani cou…"
+          },
+          {
+            "name": "track-report",
+            "description": "Track a whole list or CSV of tracking numbers and write a status report with exceptions first"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "package-tracking",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "bulk-tracking-report",
+            "description": "Track many packages at once and produce a status report. Use when the user pastes a list of tracking numbers, attaches…"
+          },
+          {
+            "name": "delivery-exceptions",
+            "description": "Triage delivery problems and draft customer or carrier messages. Use when a package is delayed, late, stuck in transit,…"
+          },
+          {
+            "name": "find-shipping-location",
+            "description": "Find USPS, UPS and FedEx locations near a US ZIP code, with address, distance, hours and the carrier's own page, throug…"
+          },
+          {
+            "name": "track-container",
+            "description": "Track Maersk ocean freight by container number, bill of lading or booking number and report status, vessel, next planne…"
+          },
+          {
+            "name": "track-package",
+            "description": "Track a package, parcel, shipment or order by tracking number and report its delivery status. Use when the user says \"t…"
+          },
+          {
+            "name": "tracking-cost-estimate",
+            "description": "Estimate how much a package-tracking batch will cost on Apify before running it. Use when the user asks \"how much will…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
