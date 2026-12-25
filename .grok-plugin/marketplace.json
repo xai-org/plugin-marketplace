@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "asterwise",
+      "description": "Asterwise astrology calculations through Asterwise's hosted MCP server: Vedic and Western birth charts, dashas, kundli matching, panchanga and muhurta, numerology and tarot, from the user's birth details. Every tool is read-only; sign in with an Asterwise account (free plan available).",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/asterwise/asterwise-mcp.git",
+        "sha": "0df943a57944c690d3cf6607e39cbfb585d191bd"
+      },
+      "homepage": "https://asterwise.com/mcp/",
+      "keywords": ["asterwise", "asterwise astrology", "asterwise kundli", "asterwise panchanga"],
+      "domains": ["asterwise.com", "docs.asterwise.com"],
+      "author": {
+        "name": "Asterwise Labs",
+        "url": "https://asterwise.com"
+      }
     }
   ]
 }
