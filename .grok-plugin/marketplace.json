@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "atlas-tasker",
+      "description": "Atlas Tasker: a local-first, git-backed ticket board for humans and agents. The plugin launches your installed `tracker` binary as a stdio MCP server (`tracker mcp serve`) to read board status and create, update, claim and complete tickets stored as Markdown in your own repo. No hosted service, account or API key.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/myrrazor/atlas-tasker.git",
+        "sha": "30ded3c8c4fa23dab1b63c9c7d4f28e965532721"
+      },
+      "homepage": "https://github.com/myrrazor/atlas-tasker",
+      "keywords": [
+        "atlas tasker",
+        "atlas-tasker",
+        "atlas tasker board",
+        "atlas tasker tickets",
+        "atlas tasker mcp"
+      ],
+      "version": "1.18.5",
+      "author": {
+        "name": "myrrazor",
+        "url": "https://github.com/myrrazor"
+      }
     }
   ]
 }

@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "atlas-tasker": {
+      "sha": "30ded3c8c4fa23dab1b63c9c7d4f28e965532721",
+      "version": "1.18.5",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "atlas-tasker",
+            "description": "stdio"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
