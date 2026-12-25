@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "carbium",
+      "description": "Official Carbium plugin (MCP server + skills). Get live Solana quotes, prices and basic RPC reads with no key, and use the full guide for RPC, DAS, WebSocket, Carbon Stream (Yellowstone gRPC) and webhooks. The MCP server never signs or sends a transaction.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/carbium-sh/skills.git",
+        "sha": "6babca9b1d8028bc898b182ee8ba80df2a8fdd28",
+        "path": "plugins/carbium"
+      },
+      "homepage": "https://carbium.sh",
+      "keywords": ["carbium", "carbium mcp", "carbium rpc", "carbium quote api", "carbium router"],
+      "domains": ["carbium.sh", "services.carbium.sh"]
     }
   ]
 }

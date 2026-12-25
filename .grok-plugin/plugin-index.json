@@ -114,6 +114,28 @@
         ]
       }
     },
+    "carbium": {
+      "sha": "6babca9b1d8028bc898b182ee8ba80df2a8fdd28",
+      "version": "0.1.18",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "carbium",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "carbium-dca",
+            "description": "Run Carbium DCAs from your own app or agent: open, read, pause and close orders that buy a token on a schedule on Solan…"
+          },
+          {
+            "name": "carbium-solana-api",
+            "description": "Carbium's Solana mainnet API at services.carbium.sh: JSON-RPC, DAS, WebSocket subscriptions, a Yellowstone gRPC stream,…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
