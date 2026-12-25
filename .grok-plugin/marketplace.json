@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xsi-ai",
+      "description": "XSI-Ai pay-per-call x402 APIs for agents. Read-only MCP discovery and price estimation at https://api.xsi-ai.com/mcp. Paid calls settle in USDC on Base. Live quotes: invoice-to-pay-dossier-eu $0.09, product-feed-validator $0.029, supplier-payment-screen-eu $0.009, supplier-payment-preflight $0.006, einvoice-diagnostic $0.009. Site: https://xsi-ai.com.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xsi-hq/xsi-agent-tools.git",
+        "sha": "ec83ef3b1fece90ebe838fbfb135f04770327667",
+        "path": "plugins/xsi-ai"
+      },
+      "homepage": "https://xsi-ai.com",
+      "keywords": [
+        "xsi-ai",
+        "xsi-ai x402",
+        "xsi invoice"
+      ],
+      "domains": [
+        "xsi-ai.com",
+        "api.xsi-ai.com"
+      ]
     }
   ]
 }
