@@ -1206,6 +1206,24 @@
         ]
       }
     },
+    "roam": {
+      "sha": "6471367f35d76f96b811e2a9720aed123ad5271c",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "roam",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "roam-hq",
+            "description": "Integrate with Roam HQ, an all-in-one virtual office with Slack-like chat, Zoom-like video meetings, Loom-like recordin…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",

@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "roam",
+      "description": "Official Roam plugin for Grok Build (hosted MCP server + skill). Search and read meeting transcripts and summaries, read and post chat messages, look up people and groups, and check calendars in your Roam virtual office. Sign in with your Roam account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/WonderInventions/roam-plugins.git",
+        "sha": "6471367f35d76f96b811e2a9720aed123ad5271c"
+      },
+      "homepage": "https://developer.ro.am/docs/integrations/mcp",
+      "keywords": ["roam", "roam virtual office", "roam hq", "roamhq", "ro.am"],
+      "domains": ["ro.am", "api.ro.am", "developer.ro.am"]
     }
   ]
 }
