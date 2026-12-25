@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "windsock",
+      "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number, via Windsock's hosted MCP server (OAuth sign-in, free account). Includes skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence. Estimates only; not tax, legal or financial advice.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/team-windsock/windsock-mcp.git",
+        "sha": "7a2aca40f8201ef09cc8884a8c1ff365002581df",
+        "path": "plugins/windsock"
+      },
+      "homepage": "https://windsock.ai/mcp",
+      "keywords": ["windsock", "windsock aircraft value", "windsock valuation"],
+      "domains": ["windsock.ai"],
+      "author": {
+        "name": "Windsock",
+        "url": "https://windsock.ai"
+      }
     }
   ]
 }
