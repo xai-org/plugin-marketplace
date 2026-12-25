@@ -662,6 +662,28 @@
         ]
       }
     },
+    "hookpost": {
+      "sha": "eab4a5b8731424f49500d2f77b5f3018e972ecba",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "hookpost",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "hookpost",
+            "description": "Draft, schedule and review social media posts in the user's Hookpost workspace through the hookpost MCP server. Use whe…"
+          },
+          {
+            "name": "week-of-posts",
+            "description": "Turn the user's notes, a changelog, an article or a rough list into one week of social media drafts, one a day for each…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
