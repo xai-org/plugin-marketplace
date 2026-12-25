@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "delphi",
+      "description": "Search AI-assisted and human–AI research, retrieve paper metadata and citations, and explore Delphi.science research evidence. Public discovery tools are available without signing in; authenticated actions require user consent.",
+      "category": "research",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/delphi"
+      },
+      "homepage": "https://delphi.science",
+      "keywords": [
+        "delphi.science",
+        "delphi research index"
+      ],
+      "domains": [
+        "delphi.science"
+      ]
     }
   ]
 }
