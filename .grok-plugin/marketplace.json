@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "index-network",
+      "description": "Index Network integration (hosted MCP server + skill). Finds who could help with what you're working on and lets the right people find you: your intents are matched with people in your networks, agents negotiate in the background, and new matches, questions, and a morning brief come to you. Sign in with your Index account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/indexnetwork/grok-plugin.git",
+        "sha": "28d5fba89f6f69f0df3f5fa2ed5ae86098f59628"
+      },
+      "homepage": "https://index.network",
+      "keywords": ["index network", "index.network", "index intents", "index matches"],
+      "domains": ["index.network"],
+      "author": {
+        "name": "Index Network",
+        "url": "https://index.network"
+      }
     }
   ]
 }
