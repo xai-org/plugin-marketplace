@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dronebundle",
+      "description": "DroneBundle drone operations (hosted MCP server). Run your drone operation from chat: projects, jobs, flights, pilots and certificates, equipment, maintenance and safety. Sign in with your DroneBundle account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DroneBundle/dronebundle-mcp.git",
+        "sha": "0fedadcd973aa386da869e0823f3df36a028fc89"
+      },
+      "homepage": "https://dronebundle.com/ai-connectors",
+      "keywords": ["dronebundle", "drone bundle", "dronebundle mcp", "dronebundle jobs", "dronebundle flights"],
+      "domains": ["dronebundle.com", "app.dronebundle.com"],
+      "author": {
+        "name": "DroneBundle",
+        "url": "https://dronebundle.com"
+      }
     }
   ]
 }
