@@ -114,6 +114,181 @@
         ]
       }
     },
+    "ccl-skills": {
+      "sha": "33527992da7b0c06701a95e2f82235bd238e72a3",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostCompact"
+          },
+          {
+            "name": "PostToolUse",
+            "description": "Bash, Bash, AskUserQuestion|request_user_input"
+          },
+          {
+            "name": "PostToolUseFailure",
+            "description": "Bash"
+          },
+          {
+            "name": "PreCompact"
+          },
+          {
+            "name": "PreToolUse",
+            "description": "Edit|Write|MultiEdit|NotebookEdit, Edit|Write|MultiEdit|NotebookEdit|Bash, Bash, Bash, Bash, Bash, Bash, Task|Agent, As…"
+          },
+          {
+            "name": "SessionStart",
+            "description": "startup|clear|compact|resume|fork"
+          },
+          {
+            "name": "Stop"
+          },
+          {
+            "name": "SubagentStart"
+          },
+          {
+            "name": "SubagentStop"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agents-file-coverage-gate",
+            "description": "Find source directories missing an AGENTS.md and scaffold them. Triggers: AGENTS.md coverage, 查/补 AGENTS.md, 一键补 stub,…"
+          },
+          {
+            "name": "app-cross-platform-dev",
+            "description": "Build, fix or refactor mobile app screens and ship to the stores. Triggers: Flutter, React Native, RN, iOS, Android, 移动…"
+          },
+          {
+            "name": "code-review",
+            "description": "Have another AI model review your diff after code or test changes. Triggers: second opinion, challenge, 第二意见, 找茬, 唱反调,…"
+          },
+          {
+            "name": "defect-diagnosis",
+            "description": "Find a bug's root cause, fix it and add a regression test. Triggers: debug, 报错, 测试挂了, CI 失败, 线上问题, 接口变慢, CPU 飙高, 白屏, 复现…"
+          },
+          {
+            "name": "feature-risk-router",
+            "description": "Rate how risky a change is and list the gates it needs. Triggers: security audit, threat model, pentest review, OWASP,…"
+          },
+          {
+            "name": "go-microservice-dev",
+            "description": "Write or refactor Go services, APIs and CLIs. Triggers: Kitex, Hertz, protobuf, Wire, GORM, MQ, errgroup, 用 Go 写接口, 用 G…"
+          },
+          {
+            "name": "grill-me",
+            "description": "Stress-test a plan before you build it, one question at a time. Triggers: grill me, 一问一答拷问方案, 一次问一个, 压力测试方案. A question…"
+          },
+          {
+            "name": "llm-inference-integration",
+            "description": "Build and debug LLM features: prompts, RAG, agents, evals, cost. Triggers: 接 LLM, 大模型怎么调, 提示词, 智能体, 工具调用 schema, 流式输出,…"
+          },
+          {
+            "name": "miniapp-product-dev",
+            "description": "Build, debug and ship WeChat, Alipay and Douyin mini-programs. Triggers: Taro, 小程序开发, 微信小程序, 登录授权, 真机调试, 小程序审核, 重构这个小程序…"
+          },
+          {
+            "name": "multi-agent-delegation",
+            "description": "Split a settled plan across AI agents and check the results. Triggers: delegate, fan out, 并行 agent, 子 agent, 分发任务, 委托出去…"
+          },
+          {
+            "name": "multi-perspective-research",
+            "description": "Research a topic from several angles and write a sourced brief. Triggers: deep research, 深度调研, 调研一个主题, 调研某个产品/公司/赛道, 写作…"
+          },
+          {
+            "name": "nodejs-service-dev",
+            "description": "Write or refactor Node.js backends, workers and CLIs. Triggers: Fastify, Express, NestJS, event loop, node:test, 用 Node…"
+          },
+          {
+            "name": "platform-observability",
+            "description": "Add logs, metrics, tracing, dashboards and alerts. Triggers: oncall 值班, 告警, 线上开关或配置是否已启用, 可观测性, 结构化日志, 指标, 链路追踪, trace…"
+          },
+          {
+            "name": "platform-release-engineering",
+            "description": "Plan safe rollouts and rollbacks. Triggers: 灰度, 回滚, 发布值班 SOP, 环境泳道, canary, rollback, promotion gate, 密钥与部署配置. Release…"
+          },
+          {
+            "name": "platform-service-connectivity",
+            "description": "Make calls between services reliable. Triggers: timeout, retry, circuit breaker, mTLS, service mesh, 服务间调用, 超时, 重试, 熔断,…"
+          },
+          {
+            "name": "product-rd-workflow",
+            "description": "Plan and deliver a feature end to end. Triggers: 技术方案, 选型, 跨端统筹排期, 继续之前的重构或开发, spec/PRD 内容写错要改对, 值不值得做, 可行性与工作量评估, 加新功能…"
+          },
+          {
+            "name": "product-ui-ux-design",
+            "description": "Design or review a UI: layout, interaction, states. Triggers: UI polish, redesign the UX, 页面怎么设计, 交互怎么做, 设计走查, 设计验收, 页面…"
+          },
+          {
+            "name": "python-service-dev",
+            "description": "Write or refactor Python services, APIs and CLIs. Triggers: FastAPI, Django, Celery, 迁移, 队列, pytest 命令, 用 Python 写接口, 用…"
+          },
+          {
+            "name": "release-coordination",
+            "description": "Run a production release: scope, merge, tag, build. Triggers: 发版, 生产发布, 确认上线范围, 提示要回归哪些面, 合并 main, 打 tag, 发布后 reset, pr…"
+          },
+          {
+            "name": "release-doc-writer",
+            "description": "Write release notes, test handoffs and launch notes. Triggers: 提测文档, 上线文档, 发布文档, 补上线范围, 发布证据."
+          },
+          {
+            "name": "requirement-baseline",
+            "description": "Document how something works today: facts, sources, gaps. Triggers: as-is audit, 现状盘点, 当前能力梳理, 现在到底怎么工作的, 某状态怎么产生和消费, 现…"
+          },
+          {
+            "name": "requirement-doc-writer",
+            "description": "Write the PRD once requirements are settled. Triggers: 写 PRD, 产品需求文档, 需求说明. Unsettled → requirement-intent; wrong conte…"
+          },
+          {
+            "name": "requirement-intent",
+            "description": "Clarify what a feature is for: goal, users, acceptance. Triggers: 需求到底要什么, 需求澄清, 需求不清楚, 需求对齐会后整理, 用户故事, 验收标准, 拷问问题池."
+          },
+          {
+            "name": "requirement-scope",
+            "description": "Decide what this version changes and what it leaves out. Triggers: appetite, timebox, 改动范围, 影响范围, MVP 边界, 版本切片, 哪些先不做,…"
+          },
+          {
+            "name": "skill-extraction-workflow",
+            "description": "Turn lessons from past work into reusable agent skills. Triggers: 复盘, 沉淀, 审计技能仓库, ccl-skills 仓的 OpenCode 配置与命令, 旧技能是否遮蔽…"
+          },
+          {
+            "name": "software-architecture",
+            "description": "Design backend architecture and service boundaries. Triggers: 后端架构怎么设计, 分层与模块, Kafka 消费与重试, Go/Python/Node.js/TypeScrip…"
+          },
+          {
+            "name": "terminal-cli-dev",
+            "description": "Design terminal UIs and CLI commands, flags and help. Triggers: TUI, 终端界面怎么做, 子命令, flag, help 文案, 退出码, 进度, 快捷键, 命令面板. C…"
+          },
+          {
+            "name": "test-artifact-management",
+            "description": "Manage test-case documents and HTML test reports. Triggers: TC, 写测试用例文档, 结构化测试用例, 根据需求或代码生成用例, 测试报告. Executable tests →…"
+          },
+          {
+            "name": "testing-strategy",
+            "description": "Decide what to test at which level, then write the tests. Triggers: 补测试用例, 写测试, 怎么测, 先写测试用例, 单元测试, 集成测试, 契约测试, 回归, 覆盖率,…"
+          },
+          {
+            "name": "tighten-doc",
+            "description": "Polish a finished doc or diagram without changing facts. Triggers: 更新 wiki, 整理 wiki, 图不对劲, 要不要配图, 写份给同事的分享, 该画时序图还是状态机,…"
+          },
+          {
+            "name": "typescript-dev",
+            "description": "Get TypeScript types, tsconfig and declaration files right. Triggers: narrowing, 类型怎么写, tsconfig 怎么配, moduleResolution…"
+          },
+          {
+            "name": "web-react-dev",
+            "description": "Build, fix or refactor React pages and components. Triggers: Next.js, Vite, Tailwind, 用 React 写前端, 表单, 前端路由, 前端状态, 数据请求…"
+          },
+          {
+            "name": "worktree-isolation",
+            "description": "Give every change its own git worktree, never edit main. Triggers: git worktree, 改代码前先建 worktree, 并行做两个版本, 改共享仓库, 被隔离闸拒…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
