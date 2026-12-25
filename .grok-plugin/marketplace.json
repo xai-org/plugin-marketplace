@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "organify",
+      "description": "Official Organify integration (MCP server + skill). Manage workspaces, projects, tasks and sprints. Connects over HTTP and authorizes with OAuth in the browser — nothing to install, no API key to paste.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/organifystudio/organify-grok-plugin.git",
+        "sha": "1d636d9007936bfb487d51854a894c9e092f7d47"
+      },
+      "homepage": "https://organify.studio",
+      "keywords": ["organify", "organify mcp", "organify projects", "organify tasks", "organify workspaces"],
+      "domains": ["organify.studio", "mcp.organify.studio", "board.organify.studio", "app.organify.studio"]
     }
   ]
 }

@@ -920,6 +920,38 @@
         ]
       }
     },
+    "organify": {
+      "sha": "1d636d9007936bfb487d51854a894c9e092f7d47",
+      "version": "1.0.0",
+      "components": {
+        "commands": [
+          {
+            "name": "organify-inbox",
+            "description": "Unread Organify notifications and who's online"
+          },
+          {
+            "name": "organify-status",
+            "description": "Project status brief for an Organify project (tasks, blockers, members)"
+          },
+          {
+            "name": "organify-triage",
+            "description": "Triage an Organify task with project context and activity trail"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "organify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "organify",
+            "description": "Work with Organify workspaces, projects, tasks, sprints and notifications. Use when the user mentions Organify, their p…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
