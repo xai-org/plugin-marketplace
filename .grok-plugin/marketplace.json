@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "allotr",
+      "description": "Allotr payments for AI agents (hosted MCP server + skill). Pay x402 APIs per request in USDC on Base within limits you set: start a task with a budget, split it among sub-agents, find paid services and pay them. Money stays in your wallet; on-chain daily and total limits. Sign in with an email code or a wallet; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/allotr"
+      },
+      "homepage": "https://allotr.xyz/docs/agents/",
+      "keywords": ["allotr", "allotr mcp", "allotr x402", "allotr payments"],
+      "domains": ["allotr.xyz", "app.allotr.xyz"]
     }
   ]
 }

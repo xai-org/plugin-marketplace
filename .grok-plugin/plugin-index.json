@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "allotr": {
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "allotr",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "allotr",
+            "description": "Pay x402 APIs per request in USDC on Base through the Allotr MCP server, within the limits the user set: start a task w…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
