@@ -1562,6 +1562,24 @@
         ]
       }
     },
+    "torx-replay": {
+      "sha": "d6071e74125c2dde2d73c7aef7b0ef81d8843c73",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "torx-replay",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "torx-replay",
+            "description": "Replay synthetic TORX agent permission decisions, compare explicit grants and vetoes, or inspect the 30-seed HyperNEAT…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",

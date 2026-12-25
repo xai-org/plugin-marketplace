@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "torx-replay",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/igor-holt/mcp-servers.git",
+        "sha": "d6071e74125c2dde2d73c7aef7b0ef81d8843c73",
+        "path": "torx-replay"
+      },
+      "description": "Replay synthetic agent permissions, compare policy outcomes and inspect a paired HyperNEAT benchmark. Read-only. No live execution.",
+      "author": {
+        "name": "Igor Holt"
+      },
+      "homepage": "https://torx-replay.igorholt.chatgpt.site/",
+      "keywords": [
+        "torx-replay",
+        "torx-policy-replay",
+        "hyperneat-benchmark"
+      ],
+      "license": "MIT",
+      "category": "development",
+      "domains": [
+        "torx-replay.igorholt.chatgpt.site"
+      ]
     }
   ]
 }
