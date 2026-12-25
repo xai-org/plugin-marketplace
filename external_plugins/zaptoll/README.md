@@ -65,6 +65,6 @@ access. It reads `ZAPTOLL_API_KEY` only to fill in the Authorization header for 
 
 ## Ownership and license
 
-Maintained by Northwest Enterprises Inc. Source: https://github.com/agrandrey-sys/zaptoll.
+Maintained by Northwest Enterprises Inc. Docs: https://zaptoll.com/docs.
 The files in this plugin are MIT licensed (see LICENSE). Use of the ZapToll service is governed by
 the [ZapToll terms](https://zaptoll.com/terms) and [privacy policy](https://zaptoll.com/privacy).
