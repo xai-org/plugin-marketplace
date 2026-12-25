@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vendorreach-local",
+      "description": "VendorReach Local read-only MCP server. Check home repair service coverage by US ZIP code, get booking details such as the booking fee and warranty, list covered markets, and search appliance troubleshooting and repair cost guides.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/IFXRI/vendorreach-mcp-plugin.git",
+        "sha": "2bd04986114e52a21c67629680a2a9bb81396304"
+      },
+      "homepage": "https://local.getvendorreach.com",
+      "keywords": ["vendorreach", "vendorreach local", "vendorreach mcp"],
+      "domains": ["local.getvendorreach.com", "getvendorreach.com"]
     }
   ]
 }
