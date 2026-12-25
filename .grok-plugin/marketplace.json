@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "octopost",
+      "description": "Official Octopost integration (remote MCP server and skill). Social media MCP server and posting API for agents.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/octopost-ink/octopost.git",
+        "sha": "392fa34122c6649f580d606e813e95a8c536b60c"
+      },
+      "homepage": "https://octopost.ink",
+      "keywords": ["octopost", "octopost mcp", "octopost letters", "octopost mail"],
+      "domains": ["octopost.ink"]
     }
   ]
 }
