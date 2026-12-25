@@ -958,6 +958,44 @@
         ]
       }
     },
+    "postkey": {
+      "sha": "63c36c2b0e5f76c734c000575758ae6ca94984c3",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "postkey",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "postkey-comment-to-dm",
+            "description": "Sets up an Instagram comment-to-DM automation in Postkey, where someone comments a keyword on a post and gets a link by…"
+          },
+          {
+            "name": "postkey-edit-video",
+            "description": "Edits a video in Postkey's editor from its transcript, cutting retakes, filler and long pauses, fixing caption words, s…"
+          },
+          {
+            "name": "postkey-get-started",
+            "description": "Shows what is set up in the person's Postkey profile and what to do next. Reads the connected social accounts, DM autom…"
+          },
+          {
+            "name": "postkey-inbox-replies",
+            "description": "Goes through the person's Instagram DM inbox in Postkey, finds conversations nobody has answered, sums up what each per…"
+          },
+          {
+            "name": "postkey-results-report",
+            "description": "Reports how the person's social accounts and Instagram DM automations did in Postkey over the last 7, 30 or 90 days, co…"
+          },
+          {
+            "name": "postkey-schedule-posts",
+            "description": "Drafts and schedules social posts in Postkey from the person's own files, to Instagram, TikTok, Facebook, YouTube, Link…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
