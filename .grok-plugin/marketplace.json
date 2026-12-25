@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "telebee",
+      "description": "Official Telebee plugin for Grok Build (hosted MCP server + skill). Place real phone calls to US and Canadian numbers, work phone menus and hold queues, bring the user into a live call, and get outcomes, transcripts, recordings, and call history through Telebee's hosted OAuth MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/telebee-ai/telebee.git",
+        "sha": "5ca62bec88cae4df0185f77cae69f1d9f3183054",
+        "path": "grok"
+      },
+      "homepage": "https://telebee.ai",
+      "keywords": ["telebee", "telebee phone", "telebee mcp"],
+      "domains": ["telebee.ai", "api.telebee.ai"]
     }
   ]
 }
