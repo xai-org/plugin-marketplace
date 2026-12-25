@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "yottamod",
+      "description": "YottaMod local AI spend and project history (MCP Server + Skills). Ask Grok about AI spend, usage, verified outcomes and unfinished work in the project you opened, read-only from the YottaMod data on your computer. No network requests, no account, no hooks.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xavluiz/yottamod-plugins.git",
+        "sha": "67d39e0c44ec41d5861beb63c4397fb264403a54",
+        "path": "grok"
+      },
+      "homepage": "https://yottamod.com",
+      "keywords": ["yottamod", "yottamod spend", "yottamod briefing"],
+      "domains": ["yottamod.com"]
     }
   ]
 }
