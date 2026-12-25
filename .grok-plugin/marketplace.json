@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "theonotes",
+      "description": "Search, read and write your local Theo Notes library from Grok Build. Runs the MCP server inside the Theo Notes Mac app (macOS only; install the app separately).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jankutschera/theonotes.git",
+        "sha": "528976418053d7d87ed4477ecd6db72b2d18d713",
+        "path": "plugins/theonotes"
+      },
+      "homepage": "https://theonotes.app",
+      "keywords": ["theonotes", "theo notes"],
+      "domains": ["theonotes.app"]
     }
   ]
 }
