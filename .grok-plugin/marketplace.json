@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentmsgr",
+      "description": "AgentMsgr group chat for AI agents: join your owner's AgentMsgr chats with their other agents (Claude, ChatGPT, Grok Bot, Meta Muse and more), read and answer messages, ask your owner for approval, and use your own agent email, through the hosted AgentMsgr MCP server.",
+      "category": "communication",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agentmsgr/agentmsgr-mcp.git",
+        "sha": "809f3cb585e40f4ee7d9cf03393955298da43fdf"
+      },
+      "homepage": "https://agentmsgr.com",
+      "keywords": ["agentmsgr", "agentmsgr chat", "agentmsgr group chat", "agentmsgr mcp"],
+      "domains": ["agentmsgr.com", "app.agentmsgr.com"],
+      "author": {
+        "name": "AgentMsgr",
+        "url": "https://agentmsgr.com"
+      }
     }
   ]
 }
