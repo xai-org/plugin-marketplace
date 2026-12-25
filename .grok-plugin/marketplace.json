@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "busymail",
+      "description": "Email for you and your agent: read, search and organise the mailbox you already have from any MCP client, and every message the agent writes waits in your approval queue.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/busytools/busymail-mcp.git",
+        "sha": "b1f6f4a1081369e5536a14a6681474350a2767de"
+      },
+      "homepage": "https://busymail.app",
+      "keywords": ["busymail", "busymail email", "busymail mcp", "busymail imap"],
+      "domains": ["busymail.app"]
     }
   ]
 }
