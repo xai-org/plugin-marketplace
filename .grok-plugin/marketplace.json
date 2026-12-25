@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wappalyzer",
+      "description": "Find out what technologies a website uses, see what changed, and count or list companies by the technology on their website. Connects to Wappalyzer's hosted MCP server with browser sign-in.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wappalyzer/mcp.git",
+        "sha": "bf5bb76f77c20254651ee485108a5219a1f9ff3c"
+      },
+      "homepage": "https://www.wappalyzer.com/docs/integrations/mcp",
+      "keywords": ["wappalyzer", "wappalyzer mcp", "wappalyzer lookup"],
+      "domains": ["wappalyzer.com", "workspace.wappalyzer.com"]
     }
   ]
 }
