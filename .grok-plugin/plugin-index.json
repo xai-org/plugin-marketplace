@@ -920,6 +920,24 @@
         ]
       }
     },
+    "osmo-ai-receptionist": {
+      "sha": "6d5788e2af15ffed7e4ae68df2bb27fbcc7ebca3",
+      "version": "1.0.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "osmo-ai-receptionist",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "osmo-ai-receptionist",
+            "description": "AI receptionist, AI phone receptionist and AI answering service for your phone number. Use when the user wants an AI ph…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
