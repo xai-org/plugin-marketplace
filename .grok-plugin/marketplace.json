@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "set-to-send",
+      "description": "Schedule Bluesky and Pinterest posts through the hosted Set to Send MCP server. You approve each post on settosend.com before it is scheduled.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SamWylde/settosend-mcp.git",
+        "sha": "8b856ebed7fa4b4b59b1b14622347276a7fb0863"
+      },
+      "homepage": "https://settosend.com/developers/mcp",
+      "keywords": ["set to send", "settosend"],
+      "domains": ["settosend.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Set to Send",
+        "email": "support@settosend.com",
+        "url": "https://settosend.com"
+      }
     }
   ]
 }
