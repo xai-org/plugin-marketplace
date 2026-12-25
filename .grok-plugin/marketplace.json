@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "loftwind",
+      "description": "Loftwind weekly growth plan (hosted MCP server). See this week's tasks, mark them done, run a site check, and connect Search Console. Sign in with your Loftwind account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/loftwind"
+      },
+      "homepage": "https://loftwind.com/assistants",
+      "keywords": ["loftwind", "loftwind plan", "loftwind mcp"],
+      "domains": ["loftwind.com", "api.loftwind.com"]
     }
   ]
 }
