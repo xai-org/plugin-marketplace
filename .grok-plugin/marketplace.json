@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "contextqa",
+      "description": "Official ContextQA plugin: author, run and debug ContextQA tests from Grok Build, test the app you are building end to end, and run the AI Software Factory (spec, tests, build, run, PR impact, bug fixes, scorecard). Twenty three skills plus the hosted ContextQA MCP server; sign in with your ContextQA account.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/indivatools/contextqa-skills.git",
+        "sha": "5762b986432fe23ab252e997261338a866850d84"
+      },
+      "homepage": "https://contextqa.com",
+      "keywords": ["contextqa", "contextqa ship", "contextqa mcp", "contextqa test"],
+      "domains": ["contextqa.com", "mcp.contextqa.com"],
+      "author": {
+        "name": "ContextQA",
+        "url": "https://contextqa.com"
+      }
     }
   ]
 }
