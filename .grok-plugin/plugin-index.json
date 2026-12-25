@@ -1252,6 +1252,24 @@
         ]
       }
     },
+    "set-to-send": {
+      "sha": "8b856ebed7fa4b4b59b1b14622347276a7fb0863",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "set-to-send",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "set-to-send",
+            "description": "Schedules Bluesky and Pinterest posts with Set to Send (settosend.com), after the user has approved each one there. Use…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
