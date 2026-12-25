@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "evidence-review",
+      "description": "Check evaluation coverage and pass rate bounds, prepare a brief, and find a Diagnosis or Engineering scope with the read-only Hermes Labs Evidence Review MCP.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/evidence-review"
+      },
+      "homepage": "https://hermes-labs.ai/services#evidence-review-mcp",
+      "keywords": [
+        "hermes evidence review",
+        "hermes labs evidence review",
+        "evidence-review",
+        "hermes evidence review pass rate",
+        "hermes pass rate bounds"
+      ],
+      "domains": [
+        "hermes-labs.ai"
+      ],
+      "version": "1.2.0",
+      "author": {
+        "name": "Hermes Labs",
+        "url": "https://hermes-labs.ai"
+      }
     }
   ]
 }
