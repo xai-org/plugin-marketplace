@@ -958,6 +958,64 @@
         ]
       }
     },
+    "posteahora": {
+      "sha": "d423f6f29e4e76e90ac18ad7908dadfef8082dd4",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "posteahora",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "analytics-report",
+            "description": "Summarize how the user's published posts performed across networks with PosteAhora analytics, show the best posts and s…"
+          },
+          {
+            "name": "auto-replies",
+            "description": "Set up, check and fix PosteAhora auto-replies on Instagram, Facebook Pages, Threads, Bluesky and Mastodon, such as a DM…"
+          },
+          {
+            "name": "collect-post-ideas",
+            "description": "Brainstorm social media post ideas for the user's niche and save them to the PosteAhora Ideas board without publishing…"
+          },
+          {
+            "name": "create-post-media",
+            "description": "Get images and videos into PosteAhora so they can be attached to a post or idea, from a public link, a Google Drive or…"
+          },
+          {
+            "name": "get-started",
+            "description": "Show a PosteAhora user what the plugin can do and which workspace and social accounts it is connected to, and point the…"
+          },
+          {
+            "name": "import-and-feeds",
+            "description": "Create many PosteAhora posts at once from a CSV or a table, undo an import, and turn an RSS or blog feed into posts aut…"
+          },
+          {
+            "name": "inbox-replies",
+            "description": "Read and answer the direct messages and comments people sent to the user's connected social accounts, through the Poste…"
+          },
+          {
+            "name": "link-in-bio",
+            "description": "Create, edit, publish and measure a PosteAhora link-in-bio page (posteahora.com/@handle) with links, social icons, text…"
+          },
+          {
+            "name": "manage-scheduled-posts",
+            "description": "Review a user's PosteAhora posts (scheduled, drafts, published and failed) and change, reschedule, publish or delete th…"
+          },
+          {
+            "name": "schedule-content",
+            "description": "Create a draft, scheduled or immediate social media post with PosteAhora, including X and Threads threads, Instagram an…"
+          },
+          {
+            "name": "team-access",
+            "description": "See who has access to a PosteAhora workspace, invite a teammate or client, change a role, cancel an invitation or remov…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",

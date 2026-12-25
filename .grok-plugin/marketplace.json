@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "posteahora",
+      "description": "Official PosteAhora plugin: write, schedule and publish posts to 16 social networks (Instagram, TikTok, YouTube, X, LinkedIn, Threads, Facebook, Bluesky, Pinterest, Google Business and more), answer messages and comments, set up auto-replies, and manage link-in-bio pages, RSS feeds, analytics and team access through the hosted PosteAhora MCP server. OAuth sign-in, no API key.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/posteahora/plugin.git",
+        "sha": "d423f6f29e4e76e90ac18ad7908dadfef8082dd4",
+        "path": "plugin"
+      },
+      "homepage": "https://posteahora.com/docs/mcp/grok",
+      "keywords": [
+        "posteahora",
+        "posteahora mcp",
+        "posteahora schedule post"
+      ],
+      "domains": [
+        "posteahora.com"
+      ],
+      "author": {
+        "name": "PosteAhora",
+        "url": "https://posteahora.com"
+      }
     }
   ]
 }
