@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "stencilsheet",
+      "description": "Official StencilSheet plugin: work out sheet counts and overlap for large tattoo stencils, get stencil printer settings, and open a ready-set StencilSheet converter link through the hosted StencilSheet MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stencilsheet/stencilsheet-mcp.git",
+        "sha": "f321520c3c9a73ad835373180894a7ad9219ab9c"
+      },
+      "homepage": "https://stencilsheet.com",
+      "keywords": [
+        "stencilsheet",
+        "stencilsheet converter",
+        "stencilsheet tattoo stencil"
+      ],
+      "domains": [
+        "stencilsheet.com"
+      ],
+      "author": {
+        "name": "StencilSheet",
+        "url": "https://stencilsheet.com"
+      }
     }
   ]
 }
