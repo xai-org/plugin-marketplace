@@ -650,6 +650,28 @@
         ]
       }
     },
+    "genseo": {
+      "sha": "5ddcedd0145681c9b1c38f15e7b72f4d0ae21d6c",
+      "version": "1.2.9",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "genseo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "genseo",
+            "description": "Use Genseo through its remote MCP server to inspect AI visibility, tracked prompts, cited sources, competitors, project…"
+          },
+          {
+            "name": "genseo-setup",
+            "description": "Configure or troubleshoot the Genseo remote MCP connection for ChatGPT, Codex, Claude, Cursor, or Grok. Use when Genseo…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
