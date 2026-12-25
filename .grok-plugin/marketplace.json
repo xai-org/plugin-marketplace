@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hookkeep",
+      "description": "Official HookKeep plugin: capture webhooks from Stripe, GitHub or any sender at a permanent endpoint, then search, compare and replay them through the hosted HookKeep MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hookkeep/webhook-mcp-server.git",
+        "sha": "7b0875101f1dec879e8adce4522e371c53123b8d",
+        "path": "plugin"
+      },
+      "homepage": "https://hookkeep.com",
+      "keywords": [
+        "hookkeep",
+        "hookkeep webhook",
+        "hookkeep endpoint"
+      ],
+      "domains": [
+        "hookkeep.com",
+        "in.hookkeep.com"
+      ],
+      "author": {
+        "name": "HookKeep",
+        "url": "https://hookkeep.com"
+      }
     }
   ]
 }
