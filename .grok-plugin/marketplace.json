@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "panoner",
+      "description": "Official Panoner plugin: manage your Panoner website, business details, pages, blog posts and customers through the hosted Panoner MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/panoner/panoner-plugin.git",
+        "sha": "eb26479f29185ad5ec506e7388cc333bfb5de9d9"
+      },
+      "homepage": "https://panoner.com",
+      "keywords": ["panoner", "panoner website", "panoner mcp"],
+      "domains": ["panoner.com", "mypanoner.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "MGZR LLC",
+        "email": "support@panoner.com",
+        "url": "https://panoner.com"
+      }
     }
   ]
 }
