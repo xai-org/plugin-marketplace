@@ -1807,6 +1807,96 @@
         ]
       }
     },
+    "vibepay": {
+      "sha": "ee9894737314132d923e662f96b328ac1722bfb6",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibepay",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vibepay",
+            "description": "Set up, integrate and test VibePay (payment.vibetool.org), the service that confirms bKash, Nagad, Rocket and Upay paym…"
+          }
+        ]
+      }
+    },
+    "vibetool-api": {
+      "sha": "8440c74302006991db7f3badff4b510fadc100f8",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibetool-api",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vibetool-api",
+            "description": "Build and operate the backend of a mobile app or website on VibeTool API (api.vibetool.org), a hosted backend with a pe…"
+          }
+        ]
+      }
+    },
+    "vibetool-audio-api": {
+      "sha": "04961c5bad86a4a501147a6eaed532544c190f07",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibetool-audio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vibetool-audio-api",
+            "description": "Turn text into speech (MP3) with the VibeTool AI Audio Generator API (app.vibetool.org) through its MCP server or REST…"
+          }
+        ]
+      }
+    },
+    "vibetool-image-api": {
+      "sha": "b0b47d851f1548d600dc7ea7e6e317786de7cdca",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibetool-image",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vibetool-image-api",
+            "description": "Make AI images with the VibeTool AI Image Generator API (app.vibetool.org) through its MCP server or REST API, using th…"
+          }
+        ]
+      }
+    },
+    "vibetool-sfx-api": {
+      "sha": "2756782e1a3e096387d57a0f743fe7cb2fc61190",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vibetool-sfx",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "vibetool-sfx-api",
+            "description": "Make sound effects (MP3) from a text description with the VibeTool AI SFX Generator API (app.vibetool.org) through its…"
+          }
+        ]
+      }
+    },
     "videogen": {
       "version": "1.0.0",
       "components": {
