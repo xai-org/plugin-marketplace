@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "trustline-sign",
+      "description": "Trustline Sign e-signature integration (hosted MCP server + skill). Send a contract from Grok, the signer signs on their phone or computer, then check status, send reminders, and download the signed PDF and audit certificate. Built to meet ESIGN Act and UETA requirements. Sign in with your Trustline account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Versatly/trustline-mcp.git",
+        "sha": "14bef845c692aec1be56ce6ecf9b7641ab4b3ffe"
+      },
+      "homepage": "https://trustline.app/docs/grok",
+      "keywords": ["trustline", "trustline sign", "trustline.app", "trustline mcp"],
+      "domains": ["trustline.app"]
     }
   ]
 }

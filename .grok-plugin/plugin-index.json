@@ -1562,6 +1562,24 @@
         ]
       }
     },
+    "trustline-sign": {
+      "sha": "14bef845c692aec1be56ce6ecf9b7641ab4b3ffe",
+      "version": "0.1.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "trustline",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "trustline-sign",
+            "description": "Send contracts for e-signature (optionally linking the signer to the sender's own invoice afterwards) and get back a si…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
