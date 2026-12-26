@@ -692,6 +692,58 @@
         ]
       }
     },
+    "imzala-musavir": {
+      "sha": "f1b8729bfa3b1da1660dac8f47ba293158a5cf72",
+      "version": "1.2.0",
+      "components": {
+        "agents": [
+          {
+            "name": "fatura-mutabakat-denetcisi",
+            "description": "SMMM ve YMM iş akışlarında fiş/fatura listelerini, KDV tevkifatını, 191-391 ve 120-320 mutabakatını, 100/131 adat ve KK…"
+          },
+          {
+            "name": "ozelge-vergi-arastirmacisi",
+            "description": "18 binin üzerinde GİB özelgesi, Danıştay vergi dava daireleri kararları, yürürlükteki vergi kanunları ve VUK 370 izaha…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "imzala-musavir",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "bordro-sgk-tesvik",
+            "description": "Bordro, işveren maliyeti, prime esas kazanç, SGK prim oranı ya da teşvik kodu sorulduğunda veya SGK'dan idari para ceza…"
+          },
+          {
+            "name": "fis-fatura-mutabakat-anomali",
+            "description": "Fiş, fatura, e-Fatura ya da e-Arşiv listesi, BA/BS tablosu, banka ekstresi veya mizan paylaşıldığında KDV ve tevkifat o…"
+          },
+          {
+            "name": "get-started",
+            "description": "imzala Mali Müşavir & Vergi eklentisine ilk kez bağlanan SMMM, YMM ve muhasebe bürosuna bağlantı adımını, beceri tablos…"
+          },
+          {
+            "name": "ozelge-denetim-izaha-davet",
+            "description": "GİB özelgesi, Danıştay vergi kararı ya da vergi kanunu maddesi arandığında; izaha davet, vergi ve ceza ihbarnamesi, öde…"
+          },
+          {
+            "name": "portal-ve-e-donusum-akislari",
+            "description": "Dijital Vergi Dairesi, e-Beyanname, Defter-Beyan, e-Fatura, e-Arşiv, e-Defter, SGK e-Bildirge, MERSİS, KEP ya da bir mu…"
+          },
+          {
+            "name": "vergi-mevzuati-ve-resmi-gazete-takibi",
+            "description": "Vergi, sosyal güvenlik ya da ticaret mevzuatında değişiklik, yeni tebliğ, sirküler, had ve oran sorulduğunda veya mükel…"
+          },
+          {
+            "name": "vergi-takvimi-nakit-akisi",
+            "description": "Beyanname ya da ödeme son günü, vergi takvimi, ay içinde ödenecek vergi ve prim yükü, tecil ya da gecikme maliyeti veya…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
