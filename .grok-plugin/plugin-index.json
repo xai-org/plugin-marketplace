@@ -1344,6 +1344,161 @@
         ]
       }
     },
+    "studiomeyer-crm": {
+      "sha": "d1769e5b5a3a585a0e42768cbf12918185679453",
+      "version": "1.2.0",
+      "components": {
+        "agents": [
+          {
+            "name": "lead-qualifier",
+            "description": "Use this subagent when the user drops unstructured input (email body, form submission, LinkedIn message, Slack thread,…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "crm-contact",
+            "description": "Add, update, or look up a contact in StudioMeyer CRM"
+          },
+          {
+            "name": "crm-dashboard",
+            "description": "Show the StudioMeyer CRM dashboard (pipeline, MRR, health, follow-ups, alerts)"
+          },
+          {
+            "name": "crm-deal",
+            "description": "Create or update a deal in StudioMeyer CRM"
+          },
+          {
+            "name": "crm-followups",
+            "description": "Show pending and overdue follow-ups from StudioMeyer CRM"
+          },
+          {
+            "name": "crm-pipeline",
+            "description": "Show the deal pipeline with stage breakdown, forecast, and MRR/ARR"
+          },
+          {
+            "name": "crm-search",
+            "description": "Full-text search across companies, contacts, deals, notes, interactions, leads"
+          }
+        ],
+        "hooks": [
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "studiomeyer-crm",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "crm-workflow",
+            "description": "Use when the user is working with StudioMeyer CRM and you need to pick the right tool. Covers the Lead → Contact → Deal…"
+          }
+        ]
+      }
+    },
+    "studiomeyer-memory": {
+      "sha": "d1769e5b5a3a585a0e42768cbf12918185679453",
+      "version": "1.2.2",
+      "components": {
+        "agents": [
+          {
+            "name": "memory-curator",
+            "description": "Use this subagent after a long conversation or work session to scan what happened and propose curated entries for Studi…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "memory-import",
+            "description": "Import a conversation export from ChatGPT, Claude, Gemini, Copilot, or Perplexity"
+          },
+          {
+            "name": "memory-learn",
+            "description": "Save a learning, insight, pattern, mistake, or decision to StudioMeyer Memory"
+          },
+          {
+            "name": "memory-recall-timeline",
+            "description": "Vertical chronological timeline of recent learnings, decisions and sessions from StudioMeyer Memory"
+          },
+          {
+            "name": "memory-search",
+            "description": "Search StudioMeyer Memory across learnings, decisions, sessions, entities, and skills"
+          },
+          {
+            "name": "memory-session-end",
+            "description": "Summarize and close the current StudioMeyer Memory session"
+          },
+          {
+            "name": "memory-session-replay",
+            "description": "Step-by-step replay of one StudioMeyer Memory session (default: most recent)"
+          },
+          {
+            "name": "memory-session-start",
+            "description": "Load the previous session context and proactive suggestions from StudioMeyer Memory"
+          },
+          {
+            "name": "memory-setup",
+            "description": "Walk through StudioMeyer Memory autopilot setup for the current AI client"
+          },
+          {
+            "name": "memory-show-graph",
+            "description": "Render the StudioMeyer Memory knowledge graph as an interactive 3D view (MCP Apps)"
+          },
+          {
+            "name": "memory-sprint",
+            "description": "Show current sprint state from StudioMeyer Memory"
+          },
+          {
+            "name": "memory-stats",
+            "description": "Health overview of StudioMeyer Memory (counts, sprint state, action items)"
+          }
+        ],
+        "hooks": [
+          {
+            "name": "SessionEnd"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "studiomeyer-memory",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "memory-import-guide",
+            "description": "Preview and import a user-supplied conversation export from ChatGPT, Claude, Gemini, Copilot, or Perplexity into Studio…"
+          },
+          {
+            "name": "memory-workflow",
+            "description": "Choose StudioMeyer Memory tools for requested recall, recording, or corrections during coding work. Apply an agreed Mem…"
+          }
+        ]
+      }
+    },
+    "studiomeyer-rag": {
+      "sha": "d1769e5b5a3a585a0e42768cbf12918185679453",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "studiomeyer-rag",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "rag-workflow",
+            "description": "Use when searching documents, verifying exact quotes or PDF page citations, comparing document versions, or uploading r…"
+          }
+        ]
+      }
+    },
     "supabase": {
       "sha": "016bf5b36670f7ad189ca90223513bd10406392d",
       "version": "0.1.17",
