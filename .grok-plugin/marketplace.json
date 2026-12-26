@@ -508,17 +508,17 @@
     },
     {
       "name": "adaptorch",
-      "description": "Hand multi-step coding tasks to the hosted AdaptOrch service from Grok Build, then check status, artifacts and the run record by ID. Needs an AdaptOrch account and API key. Model-backed runs also use your own provider key.",
+      "description": "Hosted review records and run evidence for AI coding agent changes through the AdaptOrch MCP service.",
       "category": "development",
       "source": {
         "source": "url",
         "url": "https://github.com/dmae97/Adaptorch-MCP.git",
-        "sha": "156d7b80010314b88b2c066a084ee692b18e30a3",
+        "sha": "fc4e540675cc133fefbab1a4abe1fd1a27b04825",
         "path": "plugins/adaptorch-grok"
       },
       "homepage": "https://adaptorch.com",
-      "keywords": ["adaptorch", "adaptorch mcp", "adaptorch run"],
-      "domains": ["adaptorch.com"]
+      "keywords": ["adaptorch"],
+      "domains": ["adaptorch.com"],      "author": {        "name": "ClassicMate",        "url": "https://adaptorch.com"      }
     }
   ]
 }
