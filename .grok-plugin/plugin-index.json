@@ -1270,6 +1270,24 @@
         ]
       }
     },
+    "strata-solana-tools": {
+      "sha": "5ebcb81685afac15a51bf0d5964c3e57408b3c47",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "strata",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "solana-token-safety",
+            "description": "Check a Solana token before trading or recommending it - mint and freeze authority, holder concentration, a 0-100 rug-p…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
