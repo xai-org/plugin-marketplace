@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "compatify",
+      "description": "Checks whether an accessory, part or refill works with a device or appliance: chargers, cases, ink, filters, coffee pods, mounts and more. If it can't confirm a match, it says so.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CompatifyIO/compatify-plugin.git",
+        "path": "claude",
+        "sha": "8260a92806ca1d81c4766980fcc67b91e4c21173"
+      },
+      "homepage": "https://compatify.io/docs",
+      "keywords": [
+        "compatify",
+        "compatify mcp",
+        "compatify api"
+      ],
+      "domains": [
+        "compatify.io",
+        "api.compatify.io",
+        "mcp.compatify.io"
+      ]
     }
   ]
 }
