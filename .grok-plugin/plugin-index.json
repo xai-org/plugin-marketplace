@@ -1580,6 +1580,24 @@
         ]
       }
     },
+    "vekha": {
+      "sha": "1904e0002526ea4443d0ccfd56f790c34025ff59",
+      "version": "0.12.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "vekha",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "travel-plans",
+            "description": "Read and edit connected Vekha travel plans, checklists, allowed documents, budgets and participants through MCP."
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",

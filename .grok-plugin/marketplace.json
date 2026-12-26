@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vekha",
+      "description": "Plan selected Vekha trips, read only owner-permitted existing documents, and preview scoped changes before saving. Use a Vekha key for the service that receives trip data.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ShyDamn/vekha-agents.git",
+        "sha": "1904e0002526ea4443d0ccfd56f790c34025ff59",
+        "path": "grok"
+      },
+      "homepage": "https://vekha.synapsea.agency/api/ai",
+      "keywords": [
+        "vekha",
+        "vekha itinerary",
+        "vekha trips"
+      ],
+      "domains": [
+        "vekha.synapsea.agency"
+      ],
+      "author": {
+        "name": "Synapsea",
+        "url": "https://vekha.synapsea.agency/"
+      }
     }
   ]
 }
