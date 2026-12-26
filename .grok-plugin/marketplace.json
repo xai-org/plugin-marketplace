@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sendora",
+      "description": "Build and debug your Sendora email integration with a skill for each SDK and Sendora's MCP server: read the docs, send test mail, follow each message and check your domains' DNS records.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sendora-se/sendora-plugin.git",
+        "sha": "f516c762e4cc8b97753f88dc40432620ed2dca18"
+      },
+      "homepage": "https://sendora.se/docs/mcp",
+      "keywords": ["sendora"],
+      "domains": ["sendora.se", "sendorahq.com"]
     }
   ]
 }
