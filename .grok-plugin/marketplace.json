@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "adaptorch",
+      "description": "Hosted review records and run evidence for AI coding agent changes through the AdaptOrch MCP service.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dmae97/Adaptorch-MCP.git",
+        "sha": "fc4e540675cc133fefbab1a4abe1fd1a27b04825",
+        "path": "plugins/adaptorch-grok"
+      },
+      "homepage": "https://adaptorch.com",
+      "keywords": ["adaptorch"],
+      "domains": ["adaptorch.com"],      "author": {        "name": "ClassicMate",        "url": "https://adaptorch.com"      }
     }
   ]
 }
