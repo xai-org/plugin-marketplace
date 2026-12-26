@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "messagebox-live",
+      "description": "Email inboxes for AI agents (hosted MCP server + skill). Buy a receive-only inbox for a year from the agent's own wallet with x402 or MPP, from $5, then read its mail: sign-up confirmations, one-time codes, receipts and replies. Mail is screened for prompt injection, and owners can email verified instructions. Owners of a .asi name get an inbox free. No account or card.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RWA-ID/messagebox.git",
+        "sha": "22d1b9725e07780a9c18c4353147b353b5f5e3e1",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://messagebox.live",
+      "keywords": ["messagebox.live", "messagebox inbox", "messagebox mcp", "asi.messagebox.live"],
+      "domains": ["messagebox.live"],
+      "author": {
+        "name": "messagebox.live",
+        "url": "https://messagebox.live"
+      }
     }
   ]
 }
