@@ -366,6 +366,24 @@
         ]
       }
     },
+    "deepsieve": {
+      "sha": "3a01f0483cb82c3ccabee08f003d9a302d590be9",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "deepsieve",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "deepsieve",
+            "description": "Run cited deep research and read the resulting dataset through the DeepSieve API. Use when the user asks to research co…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",

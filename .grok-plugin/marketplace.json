@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "deepsieve",
+      "description": "Connect your agent to DeepSieve: cited deep research through its remote MCP server, plus the DeepSieve skill.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/honeynudger/deepsieve-plugin.git",
+        "sha": "3a01f0483cb82c3ccabee08f003d9a302d590be9"
+      },
+      "homepage": "https://deepsieve.ai",
+      "keywords": ["deepsieve", "deepsieve research", "deepsieve mcp"],
+      "domains": ["deepsieve.ai"]
     }
   ]
 }
