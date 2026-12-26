@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "strata-solana-tools",
+      "description": "Solana token due diligence for AI agents: mint and freeze authority, Token-2022 extensions, top-10 holder share, a 0-100 risk score, DEX market data, a sell simulator and wallet portfolios. Read-only, no API key.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/qhuanwrites/strata-mcp.git",
+        "sha": "5ebcb81685afac15a51bf0d5964c3e57408b3c47"
+      },
+      "homepage": "https://strataagent.pythonanywhere.com/mcp-servers",
+      "keywords": ["strata", "strata solana tools", "solana token safety", "solana rug pull"],
+      "domains": ["strataagent.pythonanywhere.com"],
+      "author": {
+        "name": "Strata",
+        "url": "https://strataagent.pythonanywhere.com"
+      }
     }
   ]
 }
