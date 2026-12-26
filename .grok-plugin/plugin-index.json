@@ -1206,6 +1206,44 @@
         ]
       }
     },
+    "sendora": {
+      "sha": "f516c762e4cc8b97753f88dc40432620ed2dca18",
+      "version": "3.1.15",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "sendora",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "sendora-dotnet",
+            "description": "Send email through Sendora with the NuGet packages Sendora, Sendora.AspNetCore, Sendora.FluentEmail and Sendora.Testing…"
+          },
+          {
+            "name": "sendora-go",
+            "description": "Send email through Sendora with the Go module sendora.se/go/sendora, read the message log, manage streams, suppressions…"
+          },
+          {
+            "name": "sendora-java",
+            "description": "Send email through Sendora with the se.sendora:sendora-java package, read the message log, manage streams, suppressions…"
+          },
+          {
+            "name": "sendora-php",
+            "description": "Send email through Sendora with the sendora/sendora-php package, read the message log, manage streams, suppressions, ke…"
+          },
+          {
+            "name": "sendora-python",
+            "description": "Send email through Sendora with the sendora Python package, read the message log, manage streams, suppressions, keys, w…"
+          },
+          {
+            "name": "sendora-typescript",
+            "description": "Send email through Sendora with @sendora/sdk, read the message log, manage streams, suppressions, keys, webhooks, serve…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
