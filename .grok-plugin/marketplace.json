@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tesla-fleet",
+      "description": "Tesla Fleet API plugin and zero-dependency Python CLI for the user's own Tesla: generate the prime256v1 virtual-key pair, host and pair the key, register the partner domain, list vehicles, and read battery, climate, lock, and software status. Vehicle control commands (wake, climate, lock, unlock, charging, honk, flash) preview as a dry run and send only with --execute after the user's explicit confirmation. Tokens are read from environment variables.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BenFrohman/tesla-fleet-grok-plugin.git",
+        "sha": "2e353ffd5605ffdf68f2eac09d28a43289a41e0e"
+      },
+      "homepage": "https://github.com/BenFrohman/tesla-fleet-grok-plugin",
+      "keywords": [
+        "tesla-fleet",
+        "tesla fleet api",
+        "tesla virtual key"
+      ],
+      "author": {
+        "name": "Benjamin Stanley Frohman",
+        "url": "https://github.com/BenFrohman"
+      }
     }
   ]
 }
