@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xalen-ephemeris",
+      "description": "Offline planet positions, birth charts, panchang, dasha, divisional charts and matching from the XALEN Ephemeris library, through a local MCP server. No API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vedika-io/xalen-ephemeris.git",
+        "sha": "fad8890ce7eeff32ab1a060bca8bf8ee89d3f1dd",
+        "path": "plugins/xalen-ephemeris"
+      },
+      "homepage": "https://github.com/vedika-io/xalen-ephemeris",
+      "keywords": [
+        "xalen",
+        "xalen ephemeris"
+      ]
     }
   ]
 }
