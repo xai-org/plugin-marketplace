@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "sortviral",
+      "description": "TikTok, Instagram and YouTube MCP: sort any creator's posts by views and find the viral outliers. Requires the free SortViral Chrome extension (sortviral.com). Runs in your own Chrome, signed in as you. Read-only.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/postoncehq/sortviral-skills.git",
+        "sha": "6546876bf9f7ebb69154e6874b18dc5a48d7f55c"
+      },
+      "homepage": "https://sortviral.com/ai/",
+      "keywords": ["sortviral", "sortviral.com", "sortviral mcp"],
+      "domains": ["sortviral.com"]
     }
   ]
 }
