@@ -508,12 +508,12 @@
     },
     {
       "name": "vekha",
-      "description": "Plan selected Vekha trips, read scoped itineraries and tasks, and preview permitted changes before saving.",
+      "description": "Plan selected Vekha trips, read only owner-permitted existing documents, and preview scoped changes before saving. Use a Vekha key for the service that receives trip data.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/ShyDamn/vekha-agents.git",
-        "sha": "98f26b03c0217d09a785ca7ce4d34b03bdd6f898",
+        "sha": "1904e0002526ea4443d0ccfd56f790c34025ff59",
         "path": "grok"
       },
       "homepage": "https://vekha.synapsea.agency/api/ai",
