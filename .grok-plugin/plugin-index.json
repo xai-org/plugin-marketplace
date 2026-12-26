@@ -692,6 +692,122 @@
         ]
       }
     },
+    "imzala": {
+      "sha": "8bed70f6469aaf12996ef8ff781af7efc8161a57",
+      "version": "1.4.0",
+      "components": {
+        "agents": [
+          {
+            "name": "bulten-ve-marka-denetcisi",
+            "description": "6769 sayılı Sınai Mülkiyet Kanunu (SMK) kapsamında TÜRKPATENT Resmî Marka/Tasarım/Patent/Coğrafi İşaret Bülteni taramas…"
+          },
+          {
+            "name": "hesap-ve-sure-denetcisi",
+            "description": "Dilekçe, arabuluculuk tutanağı, icra takibi veya mütalaa teslim edilmeden önce metindeki tüm usul/icra sürelerini, faiz…"
+          },
+          {
+            "name": "ictihat-arastirmacisi",
+            "description": "Ana sohbet bağlamını şişirmeden imzala.net arşivinde kelime ve anlam araması, tam karar/madde okuması ve çift yönlü atı…"
+          },
+          {
+            "name": "karsi-taraf-vekili",
+            "description": "Hazırlanan dava dilekçesi, cevap layihası, istinaf/temyiz başvurusu veya ihtarname mahkemeye sunulmadan önce metne karş…"
+          },
+          {
+            "name": "kunye-denetcisi",
+            "description": "Dilekçe, karşı yan layihası, bilirkişi raporu, mütalaa ve sözleşme taslaklarındaki yargı kararı künyelerini, kanun madd…"
+          },
+          {
+            "name": "kvkk-ve-kurul-denetcisi",
+            "description": "6698 sayılı KVKK (güncel m. 6 özel nitelikli veri ve m. 9 yurt dışına veri/yapay zekâ aktarımı dahil), aydınlatma ve aç…"
+          },
+          {
+            "name": "sirket-ve-veri-odasi-denetcisi",
+            "description": "6102 sayılı TTK kapsamında A.Ş. ve Ltd. Şti. genel kurul ve yönetim kurulu kararlarını, esas sözleşme tadillerini, pay…"
+          },
+          {
+            "name": "sozlesme-denetcisi",
+            "description": "Uzun sözleşmeleri, eklerini ve birleşme/devralma (M&A) veri odası belgelerini ana sohbet bağlamını şişirmeden imzala.ne…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "imzala",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aile-ve-miras",
+            "description": "4721 sayılı Türk Medeni Kanunu (TMK) kapsamında çekişmeli ve anlaşmalı boşanma protokolü, velayet, nafaka, maddi/manevi…"
+          },
+          {
+            "name": "arabuluculuk-iscilik",
+            "description": "İş, ticaret, tüketici ve kira uyuşmazlıklarında dava şartı arabuluculuk kontrolü, duran zamanaşımı ve hak düşürücü süre…"
+          },
+          {
+            "name": "atif-denetimi",
+            "description": "Dilekçe, karşı taraf layihası, bilirkişi raporu, mütalaa veya herhangi bir hukuki metindeki Yargıtay/Danıştay/AYM karar…"
+          },
+          {
+            "name": "buro-profili",
+            "description": "Hukuk bürosunun veya şirket hukuk müşavirliğinin çalışma tarafını, sözleşme kırmızı çizgilerini (playbook), risk eşiğin…"
+          },
+          {
+            "name": "ceza-ve-infaz",
+            "description": "5237 sayılı TCK, 5271 sayılı CMK ve 5275 sayılı Ceza İnfaz Kanunu kapsamında suç unsurları analizi, tutukluluğa ve adli…"
+          },
+          {
+            "name": "dilekce-yazimi",
+            "description": "Dava dilekçesi, cevap ve beyan layihası, istinaf ve temyiz dilekçesi, icra itiraz dilekçesi, dava kronolojisi, hukuki m…"
+          },
+          {
+            "name": "get-started",
+            "description": "imzala.net içtihat ve mevzuat arşivine ilk kez bağlanan kullanıcıya 15 Türk hukuku uzmanlık alanını, bağlantı adımını v…"
+          },
+          {
+            "name": "icra-ve-iflas",
+            "description": "2004 sayılı İcra ve İflas Kanunu (İİK) kapsamında ilamsız, kambiyo, kira tahliye, ilamlı ve rehnin/ipoteğin paraya çevr…"
+          },
+          {
+            "name": "ictihat-arastirma",
+            "description": "Türk hukukunda Yargıtay, Danıştay, HGK, İBK, AYM, AİHM, BAM, yerel mahkeme veya düzenleyici kurul kararı (KVKK, Rekabet…"
+          },
+          {
+            "name": "idare-ve-vergi-davasi",
+            "description": "2577 sayılı İYUK kapsamında idari işlemin iptali ve tam yargı davaları, İYUK m.10-11-13 üst makam başvuru ve süre durma…"
+          },
+          {
+            "name": "kvkk-uyum",
+            "description": "6698 sayılı KVKK, Kişisel Verileri Koruma Kurulu kararları ve düzenleyici kurul kararları (Rekabet, BDDK, SPK, BTK, Rek…"
+          },
+          {
+            "name": "marka-patent-fshhm",
+            "description": "6769 sayılı Sınai Mülkiyet Kanunu (SMK) kapsamında TÜRKPATENT Resmî Marka/Tasarım/Patent/Coğrafi İşaret Bülten taraması…"
+          },
+          {
+            "name": "sirketler-ve-birlesme",
+            "description": "6102 sayılı TTK kapsamında A.Ş. ve Ltd. Şti. yönetim kurulu ve genel kurul kararları, esas sözleşme tadili, pay devri,…"
+          },
+          {
+            "name": "sozlesme-inceleme",
+            "description": "Ticari sözleşme, hizmet/SaaS, gizlilik (NDA), kira, iş, eser/inşaat, bayilik veya tedarik sözleşmelerini imzala arşiviy…"
+          },
+          {
+            "name": "sure-ve-hesaplama",
+            "description": "Türk hukukunda UETS ve adli tatil dahil usul ve icra süreleri (istinaf, temyiz, ödeme emrine itiraz, haciz/satış isteme…"
+          },
+          {
+            "name": "tuketici-ve-sigorta",
+            "description": "6502 sayılı TKHK tüketici uyuşmazlıkları (ayıplı mal/hizmet, hakem heyeti parasal sınırları, mesafeli sözleşme, konut,…"
+          },
+          {
+            "name": "turk-hukuku-once-imzala",
+            "description": "Türk hukukuyla ilgili HER soruda kullanılır: yargı yolu, görevli/yetkili mahkeme, dava ve itiraz süresi, zamanaşımı, Ya…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
