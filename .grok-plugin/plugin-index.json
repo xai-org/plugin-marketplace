@@ -1824,6 +1824,40 @@
         ]
       }
     },
+    "windsock": {
+      "sha": "7a2aca40f8201ef09cc8884a8c1ff365002581df",
+      "version": "1.0.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "windsock",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "aircraft-prebuy",
+            "description": "Evaluate a specific aircraft (US N-number or international registration) the way a careful buyer, broker or lender woul…"
+          },
+          {
+            "name": "aircraft-tax-evidence",
+            "description": "Help an aircraft owner or their manager prepare the records a state or county tax office asks for (property tax, regist…"
+          },
+          {
+            "name": "cost-of-ownership",
+            "description": "Estimate what an aircraft costs to own and fly per year and per hour with Windsock (fuel, engine reserve, maintenance,…"
+          },
+          {
+            "name": "registry-ownership",
+            "description": "Look up who an aircraft is registered to, its ownership history, lien status and registration details with Windsock, an…"
+          },
+          {
+            "name": "value-aircraft",
+            "description": "Estimate what a specific aircraft is worth from its registration (US N-number or one of 17 international registers) usi…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
       "version": "1.44.1",
