@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "phm-physics-guard": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "phm_lite_check.mcp_server"],
+      "env": {}
+    }
+  }
+}

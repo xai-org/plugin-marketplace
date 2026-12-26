@@ -920,6 +920,23 @@
         ]
       }
     },
+    "phm-physics-guard": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "phm-physics-guard",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "physics-consistency-guard",
+            "description": "Deterministic physics consistency checking for generated content and agent actions. Use when output contains physical q…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
