@@ -344,6 +344,28 @@
         ]
       }
     },
+    "compatify": {
+      "sha": "8260a92806ca1d81c4766980fcc67b91e4c21173",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "compatify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "build-compatibility-check",
+            "description": "Adds a product compatibility check to an app, store or chatbot with the Compatify API. Use when building anything that…"
+          },
+          {
+            "name": "check-compatibility",
+            "description": "Checks whether an accessory, part or refill works with a device or appliance: chargers, cases, ink, filters, coffee pod…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
