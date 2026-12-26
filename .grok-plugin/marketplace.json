@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "busabase",
+      "description": "Read and update the records, docs and skills your team and agents share in Busabase, with auditable permission-aware changes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/busabase/skills.git",
+        "sha": "138ec518cde80e7af2e2d8717439e57e7d58b509",
+        "path": "grok"
+      },
+      "homepage": "https://busabase.com",
+      "keywords": ["busabase", "busabase workspace"],
+      "domains": ["busabase.com"],
+      "version": "1.0.8",
+      "author": {
+        "name": "Busabase",
+        "url": "https://busabase.com"
+      }
     }
   ]
 }
