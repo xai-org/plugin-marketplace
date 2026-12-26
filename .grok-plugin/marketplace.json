@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "traderwai",
+      "description": "TraderWAI (hosted MCP server + skill). Live market charts and OHLC data for forex, gold, indices, oil, futures and crypto, market structure, strategy backtests on 1-minute history, and orders with stop loss and take profit on the user's own broker account (MetaTrader 4/5, cTrader, TradeLocker, Binance, Bybit and more). Sign in with Google or Microsoft (OAuth); no API key needed. Free plan available.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/trader-wai/traderwai-mcp.git",
+        "sha": "49cd5d7dd931d25f48c7aadfbd10c0960d5436e8"
+      },
+      "homepage": "https://traderwai.com",
+      "keywords": ["traderwai", "traderwai mcp", "traderwai charts", "traderwai backtest", "trader wai"],
+      "domains": ["traderwai.com", "mcp.traderwai.com"],
+      "author": {
+        "name": "TraderWAI (FLEXIN AGILE LTD)",
+        "url": "https://traderwai.com"
+      }
     }
   ]
 }
