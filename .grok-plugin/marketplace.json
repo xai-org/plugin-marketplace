@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "apollo-run",
+      "description": "Give your coding agent a phone. MCP server and skills to open your Android or iOS app on an emulator, simulator or device, tap through it, read logs and network traffic, check fixes and save the steps as YAML tests.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vvinogra/apollo-run.git",
+        "sha": "e223aee1f494d34c07515688e1570b58e7e219b9",
+        "path": "plugins/apollo-run"
+      },
+      "homepage": "https://github.com/vvinogra/apollo-run",
+      "keywords": ["apollo-run", "apollo run"]
     }
   ]
 }
