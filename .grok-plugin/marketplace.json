@@ -489,6 +489,31 @@
       "domains": ["expo.dev", "docs.expo.dev", "expo.io"]
     },
     {
+      "name": "thumblifyai",
+      "description": "Create and edit YouTube thumbnails from prompts, sketches and reference images. Match a visual style, use an existing face model, or find thumbnail inspiration. Requires an eligible ThumblifyAI subscription and credits for generation.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyalizaid/thumblifyai-plugin.git",
+        "sha": "066ed67edfbcac9d8fee65dcb4b61877ccf038ae"
+      },
+      "homepage": "https://thumblifyai.com/agents/mcp-server",
+      "keywords": [
+        "youtube",
+        "thumbnails",
+        "image-generation",
+        "image-editing"
+      ],
+      "domains": [
+        "thumblifyai.com",
+        "api.thumblifyai.com"
+      ],
+      "author": {
+        "name": "ThumblifyAI",
+        "url": "https://thumblifyai.com"
+      }
+    },
+    {
       "name": "tableau",
       "description": "Official Tableau plugin: explore Tableau content and create or edit Tableau workbooks and data apps through the hosted Tableau MCP server.",
       "category": "data",
