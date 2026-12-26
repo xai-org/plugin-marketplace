@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "arcops": {
+      "sha": "2d22cb2c8e174c9bf9f7dd84add79be4110273ef",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "arcops",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "arcops",
+            "description": "Operate software products through Arcops: inspect portfolio traffic, multi-engine search and AI Search (GEO) health, gr…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
