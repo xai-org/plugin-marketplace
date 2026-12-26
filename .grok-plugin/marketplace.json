@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "trelden-plant",
+      "description": "Check PCF piping exports, compare line lists with P&ID registers, draft process flows and estimate piping quantities using ten hosted Trelden Plant tools.",
+      "homepage": "https://trelden.com/plugins",
+      "keywords": [
+        "trelden",
+        "trelden plant",
+        "trelden plant checks",
+        "trelden plant design"
+      ],
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/trelden-plant"
+      },
+      "domains": [
+        "trelden.com"
+      ]
     }
   ]
 }
