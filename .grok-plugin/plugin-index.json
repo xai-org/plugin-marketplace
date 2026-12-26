@@ -1366,6 +1366,60 @@
         ]
       }
     },
+    "supermacaw": {
+      "sha": "241e5b764762d7d5995a46ded689abd8ebce2d1d",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "supermacaw",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "supermacaw-applications",
+            "description": "Assess pending SuperMacaw partner applications against the user’s criteria or submit an authorized approval or rejectio…"
+          },
+          {
+            "name": "supermacaw-commissions",
+            "description": "Inspect SuperMacaw commissions, rewards, hold periods, renewals and reversals. Use to explain an award or submit a spec…"
+          },
+          {
+            "name": "supermacaw-migration",
+            "description": "Inspect a SuperMacaw program migration and identify outstanding verification, reconciliation or activation steps before…"
+          },
+          {
+            "name": "supermacaw-mobile",
+            "description": "Integrate SuperMacaw mobile partner tracking or diagnose missing first opens, leads, RevenueCat and Superwall sales, re…"
+          },
+          {
+            "name": "supermacaw-payouts",
+            "description": "Reconcile SuperMacaw partner balances with payout history or record an external transfer the owner confirms already hap…"
+          },
+          {
+            "name": "supermacaw-performance",
+            "description": "Analyze SuperMacaw visits, tracked conversions, revenue and partner performance over a defined period. Use for program…"
+          },
+          {
+            "name": "supermacaw-programs",
+            "description": "Inspect a SuperMacaw brand’s live program, enrollment rules, published terms, reward defaults or referral settings. Use…"
+          },
+          {
+            "name": "supermacaw-recruitment",
+            "description": "Prepare or send partner invitations for a specific SuperMacaw brand. Use when a brand owner supplies prospective partne…"
+          },
+          {
+            "name": "supermacaw-risk",
+            "description": "Review SuperMacaw risk signals for a brand and summarize suspicious applications or orders for owner review. Use for re…"
+          },
+          {
+            "name": "supermacaw-tracking",
+            "description": "Help a SuperMacaw brand verify referral tracking, diagnose a missing conversion or plan checkout integration without ha…"
+          }
+        ]
+      }
+    },
     "superpowers": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "version": "7.1.0",
