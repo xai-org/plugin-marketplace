@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "waveform",
+      "description": "Create landing pages and websites from a brief, revise them in chat, then publish them to the web or download the code. Connects to your Waveform workspace with OAuth through Waveform's remote MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AdwaveInc/waveform-plugins.git",
+        "sha": "7bcd3b94de4f19e1ed85ce1993e0add8622c8a3d",
+        "path": "cursor"
+      },
+      "homepage": "https://getwaveform.com/docs/agent-clients#cursor",
+      "keywords": ["waveform", "waveform landing page", "waveform site", "getwaveform"],
+      "domains": ["getwaveform.com"],
+      "author": {
+        "name": "Waveform",
+        "url": "https://getwaveform.com"
+      }
     }
   ]
 }
