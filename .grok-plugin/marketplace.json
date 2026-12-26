@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "phone-cli",
+      "description": "Control real iPhones (iOS 27+ with no Xcode) and Android phones (Wi-Fi ADB, USB ADB, emulators) locally over stdio MCP using `phone mcp`, or add `--cloud` for Lusor Cloud Phones.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lusor-ai/phone-cli.git",
+        "sha": "244c80c446db5490a0c7bcb2cdd7f8c4c2e4e500",
+        "path": "integrations/claude-code"
+      },
+      "homepage": "https://github.com/lusor-ai/phone-cli",
+      "keywords": ["phone-cli", "iphone", "android", "ios-27", "adb", "mobile-automation", "mcp"],
+      "domains": ["phone-cli.dev", "docs.phone-cli.dev", "lusor.ai"],
+      "version": "0.1.0",
+      "author": {
+        "name": "Lusor",
+        "email": "support@lusor.ai",
+        "url": "https://github.com/lusor-ai"
+      }
     }
   ]
 }
