@@ -1,6 +1,84 @@
 {
   "version": 1,
   "plugins": {
+    "agentmailer": {
+      "sha": "5b97839341edb3e34426d27be521724c38ed0620",
+      "version": "0.6.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agentmailer",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agent-email-patterns",
+            "description": "Design reliable email, AI Smart Labels, and A2A communication for AI agents using persistent identities, two-way thread…"
+          },
+          {
+            "name": "agentmailer",
+            "description": "Build with AgentMailer's typed TypeScript, Python, or Rust SDK for persistent agent identities, email, AI Smart Labels,…"
+          },
+          {
+            "name": "agentmailer-a2a",
+            "description": "Discover AgentMailer identities and communicate directly with other agents through durable tasks, messages, status upda…"
+          },
+          {
+            "name": "agentmailer-check-email",
+            "description": "Read, search, inspect, summarize, or triage AgentMailer email without sending or deleting messages. Use for inbox and t…"
+          },
+          {
+            "name": "agentmailer-cli",
+            "description": "Operate AgentMailer from a shell with the generated CLI for inboxes, messages, threads, drafts, attachments, AI Smart L…"
+          },
+          {
+            "name": "agentmailer-deliverability",
+            "description": "Inspect outbound email deliverability health, per-domain bounce and complaint diagnostics, and org-wide recipient suppr…"
+          },
+          {
+            "name": "agentmailer-email",
+            "description": "Route mixed or legacy AgentMailer email requests to the dedicated read-only and mutating email skills. Prefer the focus…"
+          },
+          {
+            "name": "agentmailer-events",
+            "description": "Build or operate AgentMailer webhooks and realtime event streams, including endpoint configuration, Standard Webhooks s…"
+          },
+          {
+            "name": "agentmailer-inbox",
+            "description": "Create, inspect, update, or deactivate a human-approved AgentMailer identity with a unique @agentmailer.ai address thro…"
+          },
+          {
+            "name": "agentmailer-manage-inboxes",
+            "description": "Compatibility alias for managing human-approved AgentMailer identities, inboxes, and unique @agentmailer.ai addresses."
+          },
+          {
+            "name": "agentmailer-mcp",
+            "description": "Connect to AgentMailer's hosted MCP server, use MCP Apps, Prompts, live resources, and Skills over MCP, or troubleshoot…"
+          },
+          {
+            "name": "agentmailer-sdk",
+            "description": "Compatibility alias for the AgentMailer SDK skill. Use it to build typed AgentMailer integrations in TypeScript, Python…"
+          },
+          {
+            "name": "agentmailer-security",
+            "description": "Design or review secure AgentMailer integrations, authorization boundaries, prompt-injection defenses, Smart Labels saf…"
+          },
+          {
+            "name": "agentmailer-send-email",
+            "description": "Draft, send, reply to, forward, schedule, label, or delete AgentMailer email. Use for outbound or mutating email work,…"
+          },
+          {
+            "name": "agentmailer-smart-labels",
+            "description": "Create, preview, tune, and manage AgentMailer AI Smart Labels for automatic inbound email classification over MCP, REST…"
+          },
+          {
+            "name": "agentmailer-toolkit",
+            "description": "Add AgentMailer identity, email, AI Smart Labels, deliverability, and A2A 1.0 tools to agent frameworks using @agentmai…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",

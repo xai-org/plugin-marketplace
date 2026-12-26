@@ -505,6 +505,21 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentmailer",
+      "description": "Give AI agents a human-approved identity with a unique @agentmailer.ai address for email and direct communication with other agents.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aadi-labs/agentmailer-plugins.git",
+        "sha": "5b97839341edb3e34426d27be521724c38ed0620"
+      },
+      "homepage": "https://agentmailer.ai",
+      "keywords": ["agentmailer", "agentmailer email", "agentmailer agent identity"],
+      "domains": ["agentmailer.ai", "api.agentmailer.ai"],
+      "version": "0.6.0",
+      "author": "Aadi Labs"
     }
   ]
 }
