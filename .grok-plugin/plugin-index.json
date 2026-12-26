@@ -692,6 +692,78 @@
         ]
       }
     },
+    "iprwise": {
+      "sha": "b0489381ea5f016a4b83be2ba2b9da2ecee8981f",
+      "version": "1.6.0",
+      "components": {
+        "agents": [
+          {
+            "name": "filing-planner",
+            "description": "Prepares a complete international filing plan for a trademark, patent or design with the IPRwise tools and returns one…"
+          },
+          {
+            "name": "foreign-associate-scout",
+            "description": "Specialist IP subagent that shortlists KYC-verified local IP lawyers, trademark attorneys, and patent attorneys abroad…"
+          },
+          {
+            "name": "patent-and-uspto-examiner",
+            "description": "Specialist IP subagent that inspects worldwide EPO Open Patent Services (OPS) publications, INPADOC patent families and…"
+          },
+          {
+            "name": "portfolio-watch-auditor",
+            "description": "Specialist IP subagent that audits a company's or competitor's international Madrid, Hague, PCT, EPO OPS, and USPTO tra…"
+          },
+          {
+            "name": "pre-filing-auditor",
+            "description": "Specialist IP subagent that audits a planned trademark application or WIPO Madrid designation before filing fees are pa…"
+          },
+          {
+            "name": "refusal-auditor",
+            "description": "Triages one WIPO Madrid provisional refusal or national office action from start to finish with the IPRwise tools and r…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "iprwise",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "filing-strategy",
+            "description": "Use when a user wants international brand protection or to protect a trademark, patent or industrial design in several…"
+          },
+          {
+            "name": "foreign-associate",
+            "description": "Use when a user needs to find an IP lawyer, trademark attorney or patent attorney abroad (local counsel, foreign associ…"
+          },
+          {
+            "name": "get-started",
+            "description": "Use when a user has just connected IPRwise or asks what IPRwise can do, which skill fits a task, or what to ask first.…"
+          },
+          {
+            "name": "invoice-audit",
+            "description": "Use when a user shares a foreign associate's trademark invoice or fee quote and asks whether the official government fe…"
+          },
+          {
+            "name": "ip-watch-and-leads",
+            "description": "Use when monitoring brands or auditing a company's or competitor's international IP filings and Madrid, PCT or worldwid…"
+          },
+          {
+            "name": "patent-dossier",
+            "description": "Use when a user asks about a published patent or application: who owns it, which countries its family covers, whether i…"
+          },
+          {
+            "name": "pre-filing-check",
+            "description": "Use before trademark filing fees are paid, when a user asks what could go wrong with a planned trademark application or…"
+          },
+          {
+            "name": "refusal-triage",
+            "description": "Use when a user receives a WIPO Madrid provisional refusal or a national IP office action - inspecting the registration…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
