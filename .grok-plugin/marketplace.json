@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "initdesk",
+      "description": "Work with initdesk tickets, customers, companies, forms, and help-center content through OAuth-protected remote MCP tools and shared workflow skills.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/initdesk/initdesk-plugin.git",
+        "sha": "761fd014949ffedac1ca41f2662c691d28b10102"
+      },
+      "homepage": "https://initdesk.com",
+      "keywords": [
+        "initdesk",
+        "initdesk ticket"
+      ],
+      "domains": [
+        "initdesk.com",
+        "app.initdesk.com"
+      ]
     }
   ]
 }

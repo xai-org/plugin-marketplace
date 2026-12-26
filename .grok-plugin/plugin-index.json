@@ -692,6 +692,40 @@
         ]
       }
     },
+    "initdesk": {
+      "sha": "761fd014949ffedac1ca41f2662c691d28b10102",
+      "version": "0.1.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "initdesk",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "find-customer",
+            "description": "Find initdesk companies or customer contacts and inspect their support context."
+          },
+          {
+            "name": "maintain-help-center",
+            "description": "Search, draft, update, or publish initdesk help-center articles and organize their collections."
+          },
+          {
+            "name": "manage-forms",
+            "description": "List, draft, edit, publish, unpublish, archive, or restore initdesk forms using the connected MCP server."
+          },
+          {
+            "name": "select-organization",
+            "description": "Resolve the organization for initdesk work when starting a task or switching organizations."
+          },
+          {
+            "name": "triage-ticket",
+            "description": "Triage initdesk tickets, draft or send replies, edit internal notes, change subjects or tags, and move or merge tickets…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
