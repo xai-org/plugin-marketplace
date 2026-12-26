@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "soupraven-rbks",
+      "description": "Tested install runbooks for self-hosted software. Before Grok installs or sets up a tool on Linux, it pulls steps that were run on a fresh machine and re-run daily, with checks that prove the install works.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/soupraven/soupraven-rbks.git",
+        "sha": "58a8bbdbadbdbc512647da65c63c8a020f430290"
+      },
+      "homepage": "https://soupraven.com/rbks/",
+      "keywords": ["soupraven", "soupraven runbooks", "soupraven-rbks"],
+      "domains": ["soupraven.com"],
+      "author": {
+        "name": "MinakiLabs LLC",
+        "url": "https://soupraven.com"
+      }
     }
   ]
 }

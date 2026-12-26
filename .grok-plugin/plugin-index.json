@@ -1270,6 +1270,24 @@
         ]
       }
     },
+    "soupraven-rbks": {
+      "sha": "58a8bbdbadbdbc512647da65c63c8a020f430290",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "soupraven",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "soupraven-runbooks",
+            "description": "Use before installing, setting up or configuring self-hosted or server software on Linux (apt, Docker, systemd services…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
