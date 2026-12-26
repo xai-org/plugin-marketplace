@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "nowistay",
+      "description": "Official Nowistay plugin (hosted MCP server + skills) for vacation rental hosts. Check bookings, availability and prices, answer guest messages and reviews, plan cleaning missions, edit welcome guides and the AI co-host knowledge base, then apply the changes you approve. Sign in with your Nowistay account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Nowistay/grok.git",
+        "sha": "31117ec6b90ddc2d29da906ffe622259ec723329"
+      },
+      "homepage": "https://www.nowistay.com",
+      "keywords": ["nowistay", "nowistay mcp", "nowistay pms", "nowistay ai co-host"],
+      "domains": ["nowistay.com", "www.nowistay.com", "app.nowistay.com", "api.nowistay.com"]
     }
   ]
 }
