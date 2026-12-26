@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "account-executive-jobs",
+      "description": "Account Executive Jobs integration. Search account executive and sales jobs and apply after confirmation, or manage your company's job posts and review applicants on AccountExecutiveJobs.com.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/854Labs/account-executive-jobs.git",
+        "sha": "f3b90005b2829820e6880da05732ed14324df12c"
+      },
+      "homepage": "https://accountexecutivejobs.com",
+      "keywords": ["account executive jobs", "accountexecutivejobs", "aejobs"],
+      "domains": ["accountexecutivejobs.com", "mcp.accountexecutivejobs.com"]
     }
   ]
 }
