@@ -1562,6 +1562,21 @@
         ]
       }
     },
+    "trelden-plant": {
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "trelden-plant-checks",
+            "description": "http"
+          },
+          {
+            "name": "trelden-plant-design",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
