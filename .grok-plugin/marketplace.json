@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "grok-bridge",
+      "description": "Import local Grok CLI sessions into Grok Build Desktop on macOS and continue them with the same session ID and repository history. Independent community skill requiring the Grok Bridge companion CLI.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/raywang5800/grok-bridge.git",
+        "sha": "095eeb717e4d05c93e1abfc7b31ba8c1a37154ad"
+      },
+      "homepage": "https://github.com/raywang5800/grok-bridge",
+      "keywords": ["grok-bridge", "grok bridge"]
     }
   ]
 }
