@@ -1897,6 +1897,24 @@
           }
         ]
       }
+    },
+    "wolfsms": {
+      "sha": "d2dca260d946626d1b746122464aca1d079d70fe",
+      "version": "1.1.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "wolfsms",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "wolfsms",
+            "description": "Read and send the text messages on the user's phone through the WolfSMS MCP server, such as delivery codes, order updat…"
+          }
+        ]
+      }
     }
   }
 }
