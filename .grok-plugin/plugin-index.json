@@ -1,6 +1,40 @@
 {
   "version": 1,
   "plugins": {
+    "apollo-run": {
+      "sha": "e223aee1f494d34c07515688e1570b58e7e219b9",
+      "version": "0.2.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "apollo",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "apollo-fix-app",
+            "description": "Fix a mobile app bug and prove the fix on a device through the apollo MCP server's host-mode tools - change the code, r…"
+          },
+          {
+            "name": "apollo-generate-test",
+            "description": "Plan and write apollo-run mobile UI tests in its YAML format (tests, reusable flows, suites, env files with variables a…"
+          },
+          {
+            "name": "apollo-reproduce-bug",
+            "description": "Reproduce a mobile app bug yourself on a real device, emulator or simulator through the apollo MCP server's host-mode t…"
+          },
+          {
+            "name": "apollo-test-and-fix",
+            "description": "Drive the full apollo-run loop for a feature, generate or update tests, run them, diagnose failures from the run's verd…"
+          },
+          {
+            "name": "apollo-use-cli",
+            "description": "Run apollo-run mobile UI tests and read their results, with the `apollo-run` CLI or the apollo MCP server's tools (list…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
