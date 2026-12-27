@@ -1176,6 +1176,40 @@
         ]
       }
     },
+    "qa-army": {
+      "sha": "609b79c00130bec8956c2b58a0ad63717fbf6fc7",
+      "version": "1.0.0",
+      "components": {
+        "agents": [
+          {
+            "name": "qa-army-bot",
+            "description": "QA.army agent that discovers a project's app URL, connects via MCP or auth.md, creates plain-language Tests, runs them…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "setup-qa-army",
+            "description": "Set up QA.army for this project, author one plain-language Test for the most important user flow, and run it once with…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "qa-army",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "qa-army-cli",
+            "description": "Use the QA.army CLI to create or reuse Projects and durable plain-language Tests, run them in QA.army cloud, configure…"
+          },
+          {
+            "name": "qa-army-test-writing",
+            "description": "Choose and write one meaningful plain-language QA.army Test for the most important user journey. Use during project set…"
+          }
+        ]
+      }
+    },
     "quo": {
       "sha": "04abd6ef9cd98ffba2105bb7437c13623c26a675",
       "version": "1.0.0",
