@@ -692,6 +692,24 @@
         ]
       }
     },
+    "mixpeek": {
+      "sha": "188b8229640ee017909e1954c8534b794722234a",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mixpeek",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "mixpeek-search",
+            "description": "Search the video, images, audio and documents a user has indexed in Mixpeek, and return matching moments with timestamp…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

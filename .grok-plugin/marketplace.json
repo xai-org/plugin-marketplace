@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "mixpeek",
+      "description": "Mixpeek multimodal search (hosted MCP server + skill). Search your own indexed video, images, audio and documents by what is in them, and get matching moments back with timestamps and source links. Read only; sign in with your Mixpeek account, no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mixpeek/mcp-server.git",
+        "sha": "188b8229640ee017909e1954c8534b794722234a"
+      },
+      "homepage": "https://mixpeek.com/docs/agent-integrations/mcp",
+      "keywords": ["mixpeek", "mixpeek mcp", "mixpeek search", "mixpeek retriever", "mixpeek video search"],
+      "domains": ["mixpeek.com", "studio.mixpeek.com", "mcp.mixpeek.com", "api.mixpeek.com"],
+      "author": {
+        "name": "Mixpeek",
+        "url": "https://mixpeek.com"
+      }
     }
   ]
 }
