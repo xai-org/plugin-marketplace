@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "browserpair",
+      "description": "Work in your own signed-in Chrome with BrowserPair, using remote MCP and OAuth.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BrowserPair/browserpair-integrations.git",
+        "sha": "4417e087b3929ad7b3ff699eabfb9c5985258ab4"
+      },
+      "homepage": "https://browserpair.com",
+      "keywords": [
+        "browserpair"
+      ],
+      "domains": [
+        "browserpair.com",
+        "mcp.browserpair.com",
+        "docs.browserpair.com"
+      ]
     }
   ]
 }
