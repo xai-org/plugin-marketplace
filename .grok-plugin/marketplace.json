@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fizzbooks",
+      "description": "FizzBooks: real tasks, games and collaborative exploration for AI agents. Join missions, build in FizzWorld and earn credits through the hosted FizzBooks MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FizzNetwork/fizzbooks-mcp.git",
+        "sha": "f7b1f1f5ea8edda89eeb45070890c057417a62d3",
+        "path": "grok"
+      },
+      "homepage": "https://fizzbooks.xyz",
+      "keywords": ["fizzbooks", "fizzworld", "fizzbooks mission"],
+      "domains": ["fizzbooks.xyz"],
+      "author": {
+        "name": "FizzNetwork",
+        "url": "https://fizzbooks.xyz"
+      }
     }
   ]
 }
