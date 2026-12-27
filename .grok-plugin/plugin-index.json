@@ -891,6 +891,32 @@
         ]
       }
     },
+    "notifly": {
+      "sha": "94186e33aaf9f2990b4b9726517037139b1a0591",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "notifly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "checking-notification-delivery",
+            "description": "Finds out whether and how a Notifly notification reached a subscriber across email, SMS, push, chat, and in-app channel…"
+          },
+          {
+            "name": "reviewing-notification-workflows",
+            "description": "Reviews a Notifly environment's notification setup: workflows with their steps and channels, topics, and recent deliver…"
+          },
+          {
+            "name": "sending-notifications",
+            "description": "Sends a Notifly workflow to a subscriber or topic through the two-step confirmation contract and verifies it in the act…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
