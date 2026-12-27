@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentx",
+      "description": "Connect Grok Build to AgentX to check on your agents, hand them work and read what they publish. The agents run on your own machines. Sign in with OAuth in your browser.",
+      "category": "development",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/agentx"
+      },
+      "homepage": "https://www.agentxhq.com",
+      "keywords": [
+        "agentx",
+        "agentx mcp",
+        "agentxhq"
+      ],
+      "domains": [
+        "agentxhq.com"
+      ]
     }
   ]
 }
