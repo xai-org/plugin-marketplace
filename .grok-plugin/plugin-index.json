@@ -1270,6 +1270,24 @@
         ]
       }
     },
+    "soundcheck-event-directory": {
+      "sha": "39713881a7d0d9fd814ddc3744c4f9ebb2de01e8",
+      "version": "0.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "soundcheck-instant-quotes",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "quote-an-event",
+            "description": "Use when the user asks what a live event would cost, what to budget, or what crew/production it needs. Calls Soundcheck…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
