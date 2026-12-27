@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "boxfor",
+      "description": "Official boxfor.ai deployment platform integration (hosted Remote MCP server + skill). Provision isolated Ubuntu 24.04 Linux VMs and deploy Python, Node.js 22, SQLite, Docker, or GitHub apps to live public HTTPS/WSS URLs with persistent /data storage — zero signup, zero API key required to start, zero CAPTCHA, and zero PoW.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/boxforai/boxfor.git",
+        "sha": "54daa48992894199a013f6409e8b2cd3ff921491"
+      },
+      "homepage": "https://boxfor.ai",
+      "keywords": ["boxfor", "boxfor.ai", "boxfor mcp", "boxfor deploy", "deploy to boxfor"],
+      "domains": ["boxfor.ai"],
+      "author": {
+        "name": "boxfor.ai",
+        "email": "ops@boxfor.ai",
+        "url": "https://boxfor.ai"
+      }
     }
   ]
 }
