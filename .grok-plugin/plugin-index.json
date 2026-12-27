@@ -1562,6 +1562,24 @@
         ]
       }
     },
+    "transcribeavideo": {
+      "sha": "027a7f42a9e358570743dcc33b34b84473674b45",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "transcribeavideo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "transcribeavideo",
+            "description": "Use when someone shares a link to a public Instagram Reel, TikTok, Facebook, X, Vimeo or YouTube video and wants a brea…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
