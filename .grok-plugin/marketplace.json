@@ -505,6 +505,32 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rilafish-b2b-data",
+      "description": "Official RilaFish B2B Data MCP Suite (Hosted MCP Server + Skill). Query seven read-only pay-per-event datasets: US federal contracts & grants (SAM.gov/Grants.gov), SEC Form D startup funding, UK Companies House KYB, Google Patents prior art, Apple Podcasts host emails, Shopify App Store leads, and deduplicated academic papers.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RilaFish/rilafish-b2b-data-mcp-plugin.git",
+        "sha": "885d2397e4454e8ddb337e32fdd9e0c1b3c80340"
+      },
+      "homepage": "https://rilafish.github.io/",
+      "keywords": [
+        "rilafish",
+        "rilafish mcp",
+        "rilafish b2b data",
+        "rilafish federal contracts",
+        "rilafish sec form d",
+        "rilafish companies house",
+        "rilafish patents"
+      ],
+      "domains": ["rilafish.github.io"],
+      "author": {
+        "name": "RilaFish",
+        "email": "rilafishdata@proton.me",
+        "url": "https://rilafish.github.io/"
+      }
     }
   ]
 }
