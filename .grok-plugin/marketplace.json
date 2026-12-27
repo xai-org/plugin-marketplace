@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "riptide",
+      "description": "Report on ad delivery and revenue, find out why a line item isn't delivering, and manage line items in Riptide. Connects to your Riptide workspace with OAuth through Riptide's remote MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/riptide-ads/riptide-connector.git",
+        "sha": "d4ad8d4dd47f60d44d355813d48487750fce4127"
+      },
+      "homepage": "https://riptideads.com/docs/connector",
+      "keywords": ["riptide ads", "riptide ad server", "riptide line items", "riptideads"],
+      "domains": ["riptideads.com"],
+      "author": {
+        "name": "Riptide",
+        "url": "https://riptideads.com"
+      }
     }
   ]
 }
