@@ -650,6 +650,24 @@
         ]
       }
     },
+    "fixlane-security": {
+      "sha": "4bca232a1a9149ca9628cedc483bd2d6fb93936e",
+      "version": "1.0.4",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fixlane-security",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "security-check",
+            "description": "Use when the user asks whether their computer, phone or a program is safe, asks to check their software for known secur…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
@@ -688,6 +706,23 @@
           {
             "name": "hcti-website-recordings",
             "description": "Record scrolling website walkthroughs and visually review public pages with HCTI video recordings and screenshots. Use…"
+          }
+        ]
+      }
+    },
+    "jobrona": {
+      "sha": "0528f9d06d109293804276775c6d2c495406cd25",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "jobrona",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "jobrona",
+            "description": "Find live jobs (8,000,000+, including direct company ATS boards with optional direct=true filtering), match a resume, b…"
           }
         ]
       }
@@ -1894,6 +1929,23 @@
           {
             "name": "wix-vibe-headless",
             "description": "Connect an existing front end to a live Wix site using client-only REST and its public WIX_CLIENT_ID, without an SDK or…"
+          }
+        ]
+      }
+    },
+    "ygift": {
+      "sha": "8b1dbf7e9551c54c2af4cfc90c6cbdfb51005517",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ygift",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ygift-telegram-gifts",
+            "description": "Check Telegram collectible gift prices (Stars, TON, USD), rarity, floor history, recent sales, market movers, and cheap…"
           }
         ]
       }
