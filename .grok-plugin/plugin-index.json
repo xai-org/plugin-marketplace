@@ -1206,6 +1206,40 @@
         ]
       }
     },
+    "raisekit-find-investors": {
+      "sha": "74f57ca8457d84417f3392d2142543a6a06dd9ea",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "raisekit",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "raisekit-after-the-meeting",
+            "description": "Wraps up an investor meeting in RaiseKit right after it ends. Logs the meeting and what was agreed, moves the deal to t…"
+          },
+          {
+            "name": "raisekit-first-meeting-prep",
+            "description": "Prepares a founder for a first meeting with an investor using RaiseKit. Finds the meeting (from the founder or upcoming…"
+          },
+          {
+            "name": "raisekit-follow-up-sweep",
+            "description": "Sweeps the founder's RaiseKit pipeline for investors who are overdue or have gone quiet, checks the last touch and emai…"
+          },
+          {
+            "name": "raisekit-investor-fit",
+            "description": "Checks how well one investor or fund fits the founder's company before any outreach, using RaiseKit's directory profile…"
+          },
+          {
+            "name": "raisekit-weekly-standup",
+            "description": "Runs a weekly fundraising standup from the founder's RaiseKit pipeline. Summarizes what moved, committed versus target,…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",

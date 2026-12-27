@@ -240,6 +240,24 @@
       "domains": ["railway.com", "railway.app"]
     },
     {
+      "name": "raisekit-find-investors",
+      "description": "Fundraising CRM for founders: find investors, track your pipeline, draft follow-ups you approve.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pareen/raisekit-claude-plugin.git",
+        "sha": "74f57ca8457d84417f3392d2142543a6a06dd9ea"
+      },
+      "homepage": "https://raisekit.co",
+      "keywords": [
+        "raisekit",
+        "raisekit find investors"
+      ],
+      "domains": [
+        "raisekit.co"
+      ]
+    },
+    {
       "name": "stripe",
       "description": "Stripe development plugin for Grok Build: best practices, API/SDK upgrade guidance, and the Stripe MCP server.",
       "category": "development",
