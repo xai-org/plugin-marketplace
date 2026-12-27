@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "datafortok",
+      "description": "Public TikTok profile and video data for AI agents via the hosted DataForTok MCP server (OAuth sign-in), plus skills for creator analysis, video stats tracking, creator comparison and campaign reports. No TikTok login, pay per result.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DataForTok/datafortok-skills.git",
+        "sha": "9ce6eb3b1a559a7d954fc237727d88f0ae25bed6"
+      },
+      "homepage": "https://datafortok.com",
+      "keywords": ["datafortok", "data for tok", "datafortok api"],
+      "domains": ["datafortok.com", "api.datafortok.com"],
+      "author": {
+        "name": "DataForTok",
+        "url": "https://datafortok.com"
+      }
     }
   ]
 }
