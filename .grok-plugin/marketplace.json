@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "empiriolabs",
+      "description": "Official EmpirioLabs AI integration. Run AI models as tools through the EmpirioLabs AI remote MCP server: chat, image, video, speech, music and 3D generation, transcription and document reading, web search with citations, batches and async jobs, GPU Cloud and hosted agents.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EmpirioLabs-AI/mcp.git",
+        "sha": "f5a918cd40c86e9960b7054bbfd94a298e793006"
+      },
+      "homepage": "https://docs.empiriolabs.ai/mcp",
+      "keywords": ["empiriolabs", "empiriolabs ai", "empiriolabs models", "empiriolabs image generation", "empiriolabs video generation", "empiriolabs gpu cloud", "empiriolabs agents", "empiriolabs mcp"],
+      "domains": ["empiriolabs.ai", "mcp.empiriolabs.ai", "api.empiriolabs.ai", "docs.empiriolabs.ai", "platform.empiriolabs.ai"]
     }
   ]
 }
