@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "supacrm",
+      "description": "The open-source CRM your agent reads and writes over MCP. Ask who somebody is before you talk to them, say what happened after, and it is kept. It never sends a message.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alexandre-sarfati/supacrm.git",
+        "sha": "5610ac67969e263b4301878cda3167461d82dca0",
+        "path": "plugin"
+      },
+      "homepage": "https://supacrm.ai",
+      "keywords": ["supacrm", "supacrm crm"],
+      "domains": ["supacrm.ai"]
     }
   ]
 }

@@ -1366,6 +1366,28 @@
         ]
       }
     },
+    "supacrm": {
+      "sha": "5610ac67969e263b4301878cda3167461d82dca0",
+      "version": "0.2.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "supacrm",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "brief",
+            "description": "Brief the user on one person before they talk to them. Use when the user names somebody they are about to call, meet or…"
+          },
+          {
+            "name": "remember",
+            "description": "Remember what just happened with a person. Use when the user says they called, met, wrote to or heard from somebody, or…"
+          }
+        ]
+      }
+    },
     "superpowers": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "version": "7.1.0",
