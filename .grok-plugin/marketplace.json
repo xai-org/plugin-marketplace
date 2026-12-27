@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "prox",
+      "description": "Prox shows what's live near you right now: local shops, live shop posts, community events, and open houses near any place, through the free read-only hosted Prox MCP server (no login).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/proxadvertising-collab/prox-grok-plugin.git",
+        "sha": "0a0571394b19e443a539f9b759dab3f70ed03188"
+      },
+      "homepage": "https://proxgetlocal.app",
+      "keywords": ["prox", "proxgetlocal", "prox get local", "prox mcp"],
+      "domains": ["proxgetlocal.app"],
+      "author": {
+        "name": "PLOT TWIST LLC",
+        "url": "https://proxgetlocal.app"
+      }
     }
   ]
 }
