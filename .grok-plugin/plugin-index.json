@@ -1580,6 +1580,32 @@
         ]
       }
     },
+    "valorbrain": {
+      "sha": "4c10a596ab6154209675c08045061c3abaf9cc21",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "valorbrain",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "handoff",
+            "description": "Pass unfinished work to a teammate, another agent or your next session, with everything needed to continue. Use when a…"
+          },
+          {
+            "name": "recall",
+            "description": "Find what the team already knows, with who said it, when, and the source. Use when starting work that may have history,…"
+          },
+          {
+            "name": "record",
+            "description": "Save a decision, a dated fact or a lesson so that the next person or agent finds it. Use when the user decides somethin…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",
