@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xpay",
+      "description": "XPay x402 developer toolkit: discover Base and BNB capabilities, read facilitator status and Base transaction records, review unsigned payment requirements, estimate API spending and plan merchant integrations. Six read-only MCP tools; no credentials or payment execution.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/x-pay-lab-limited/xpay-grok-plugin.git",
+        "sha": "ce9a0d3594bf5a65efed59274388e06c3a255fad"
+      },
+      "homepage": "https://github.com/x-pay-lab-limited/xpay-grok-plugin",
+      "keywords": [
+        "xpay",
+        "xpay x402",
+        "xpay payments",
+        "xpay facilitator"
+      ],
+      "domains": [
+        "x-pay.llc",
+        "facilitator-xpay.llc",
+        "app-x-pay.llc",
+        "api-xpay.com",
+        "app-xpay.com"
+      ]
     }
   ]
 }
