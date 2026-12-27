@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wearableevents",
+      "description": "Official WearableEvents plugin: price custom NFC event wristbands for any guest count and match brand colors to bead materials through the hosted WearableEvents MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wearableevents/skills.git",
+        "sha": "d143a76077419b125bfc5d8c7644968ae0303901"
+      },
+      "homepage": "https://wearableevents.com/apps",
+      "keywords": ["wearableevents", "wearable events", "wearableevents wristbands"],
+      "domains": ["wearableevents.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "WearableEvents",
+        "url": "https://wearableevents.com"
+      }
     }
   ]
 }
