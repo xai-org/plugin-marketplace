@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <rect width="512" height="512" fill="#FFFFFF" />
+  <g transform="translate(64 64) scale(6)">
+    <defs>
+      <linearGradient id="efs-logo-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#2B77FF" />
+        <stop offset="0.52" stop-color="#1463FF" />
+        <stop offset="1" stop-color="#004BE5" />
+      </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="18" fill="url(#efs-logo-bg)" />
+    <rect x="1.2" y="1.2" width="61.6" height="61.6" rx="16.8" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.4" />
+    <path d="M17 19C17 17.3431 18.3431 16 20 16H45.6C47.7 16 48.96 18.32 47.82 20.08L44.7 24.92C44.14 25.78 43.2 26.3 42.18 26.3H20C18.3431 26.3 17 24.9569 17 23.3V19Z" fill="#FFFFFF" />
+    <path d="M17 31.7C17 30.0431 18.3431 28.7 20 28.7H38.8C40.9 28.7 42.16 31.02 41.02 32.78L38.1 37.32C37.54 38.18 36.6 38.7 35.58 38.7H20C18.3431 38.7 17 37.3569 17 35.7V31.7Z" fill="#FFFFFF" fill-opacity="0.92" />
+    <rect x="17" y="41.2" width="11.6" height="8.8" rx="3.2" fill="#21DDFF" />
+  </g>
+</svg>
