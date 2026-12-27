@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "blazium-games",
+      "description": "Blazium Games platform skills and hosted MCP servers. Developers can manage store pages, builds, crash reports, analytics and keys; players can find, review and buy games. Developers and AI agents can publish and buy games on Blazium Games.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blazium-games/games_skill.git",
+        "sha": "8aedfa4cf5c8c8753bd92a906b7b62dde0193000",
+        "path": "plugins/blazium-games"
+      },
+      "homepage": "https://docs.blazium.games/docs/connectors#grok",
+      "keywords": ["blazium", "blazium games", "blazium.games"],
+      "domains": ["blazium.games", "docs.blazium.games", "mcp.blazium.games"],
+      "author": {
+        "name": "Blazium Games",
+        "url": "https://blazium.games"
+      }
     }
   ]
 }

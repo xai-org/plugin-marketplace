@@ -79,6 +79,104 @@
         ]
       }
     },
+    "blazium-games": {
+      "sha": "8aedfa4cf5c8c8753bd92a906b7b62dde0193000",
+      "version": "0.1.57",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "blazium-games",
+            "description": "http"
+          },
+          {
+            "name": "blazium-games-player",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "blazium-games-analytics",
+            "description": "Read and summarize Blazium Games visitor analytics for a game page, including views, unique visitors, countries, and tr…"
+          },
+          {
+            "name": "blazium-games-crash-reporting",
+            "description": "Send crash reports, standard launch events, and custom events from a game to Blazium Games. Configures the Blazium Engi…"
+          },
+          {
+            "name": "blazium-games-debug-crash",
+            "description": "Investigate Blazium Games crash reports. Lists recent crashes, reads the stack excerpt and metadata, downloads dumps, l…"
+          },
+          {
+            "name": "blazium-games-deploy",
+            "description": "Ship game builds to Blazium Games from CI or the command line. Issues rotated deploy keys, registers a build and upload…"
+          },
+          {
+            "name": "blazium-games-get-started",
+            "description": "Connect an MCP client to Blazium Games and choose a publishing or player skill. Blazium Games is a game publishing plat…"
+          },
+          {
+            "name": "blazium-games-keys",
+            "description": "Inspect and rotate Blazium Games credentials, including MCP API keys and per-game deploy keys, with warnings before des…"
+          },
+          {
+            "name": "blazium-games-launcher",
+            "description": "Download BlaziumLauncher for Windows and Linux, and hand over blazium:// links. This is the player app, not chauffeur a…"
+          },
+          {
+            "name": "blazium-games-lobby-pack",
+            "description": "Publish a Luau lobby pack with chauffeur and check it on the Scripted lobby tab."
+          },
+          {
+            "name": "blazium-games-module",
+            "description": "Blazium engine games call the games module for login, scripted lobbies, and ICE."
+          },
+          {
+            "name": "blazium-games-payments-402",
+            "description": "Pay over HTTP 402 using Machine Payments Protocol (MPP) and x402 V2, manage Solana Payment Channels (session/upto), con…"
+          },
+          {
+            "name": "blazium-games-phaser",
+            "description": "Publish a Phaser 3 or 4 game to the Blazium web player. It plays in the browser and is not downloaded. The pack may nam…"
+          },
+          {
+            "name": "blazium-games-player",
+            "description": "Connect an agent to a Blazium Games account as a player through the player MCP server at mcp.blazium.games/player. Chec…"
+          },
+          {
+            "name": "blazium-games-plugin",
+            "description": "Godot addon for Blazium Games login, lobby, ICE, bugs, ownership, progress, and item transfer."
+          },
+          {
+            "name": "blazium-games-purchases",
+            "description": "Buy games and donate on Blazium Games from the account's stored balance. Quotes the price and tax, confirms with the hu…"
+          },
+          {
+            "name": "blazium-games-sapi",
+            "description": "Write, test, publish, and run Scripted API Luau logic for a game at sapi.blazium.online, with stored data, leaderboards…"
+          },
+          {
+            "name": "blazium-games-sdk",
+            "description": "Native Blazium Games library for a Windows or Linux game. Default mode talks to BlaziumLauncher. Standalone mode has no…"
+          },
+          {
+            "name": "blazium-games-store-page",
+            "description": "Create or update a Blazium Games store page. Drafts the name, tagline, and description from a pitch, creates the page a…"
+          },
+          {
+            "name": "blazium-games-unity",
+            "description": "Unity package com.blazium.games for Blazium Games login, lobby, bugs, progress, and the dedicated server."
+          },
+          {
+            "name": "blazium-games-unreal",
+            "description": "Unreal plugin BlaziumGames for Blazium Games login, lobby, bugs, progress, and the dedicated server."
+          },
+          {
+            "name": "blazium-games-web-sdk",
+            "description": "window.Blazium on the Blazium play origin. A browser game does not use the launcher or ship blazium-sdk.js. A web or ph…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
