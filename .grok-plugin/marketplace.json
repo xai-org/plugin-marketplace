@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "zopdev",
+      "description": "Official ZopDev MCP for Grok Build. Find cloud cost savings, rightsizing and idle resources, track spend and budgets, and review inventory and schedules across AWS, Azure and GCP through ZopDev's hosted OAuth MCP server. Read-only by default.",
+      "category": "infrastructure",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/zopdev/mcp.git",
+        "sha": "dfa6abd8ece319cddc451e5a7e568f4844014e49"
+      },
+      "homepage": "https://zop.dev/learn/mcp-server",
+      "keywords": ["zopdev", "zopnight", "zopday", "zopdev mcp", "zopnight mcp"],
+      "domains": ["zop.dev", "api.zop.dev"],
+      "tags": ["cloud", "cost-optimization", "savings", "finops", "infrastructure"],
+      "author": {
+        "name": "ZopDev",
+        "url": "https://zop.dev"
+      }
     }
   ]
 }
