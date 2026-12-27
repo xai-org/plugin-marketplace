@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "transcribe-so",
+      "description": "Find who said what and exactly when in an X video post, YouTube video, podcast or recording. Get the transcript with speaker labels, chapters and key takeaways, translate what is said into another language, or check a quote with its timestamp.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/transcribe-so/transcribe-grok-plugin.git",
+        "sha": "04662bd8aa800fde45e8b2a2af87750750fc2c83"
+      },
+      "homepage": "https://transcribe.so/agent",
+      "keywords": ["transcribe.so", "transcribe so"],
+      "domains": ["transcribe.so"]
     }
   ]
 }
