@@ -692,6 +692,24 @@
         ]
       }
     },
+    "index-network": {
+      "sha": "c0e48d2ba1c5489de9950d8c72e08f6b59cf3b74",
+      "version": "0.5.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "index",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "index-brief",
+            "description": "Bring the owner real-time Index matches, agent questions, introduction news, and a morning brief in Grok Bot. A webhook…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
