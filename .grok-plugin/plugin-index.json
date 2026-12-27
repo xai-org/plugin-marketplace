@@ -958,6 +958,42 @@
         ]
       }
     },
+    "prosly": {
+      "sha": "3cb39401be574f5ef7651f77a39172b7adfaacd2",
+      "version": "1.3.1",
+      "components": {
+        "commands": [
+          {
+            "name": "build-course",
+            "description": "Build a private multi-section course curriculum with nested lesson guides in Pros.ly Studio."
+          },
+          {
+            "name": "draft-guide",
+            "description": "Create a private GitHub Flavored Markdown guide draft in Pros.ly Studio and return its review link."
+          },
+          {
+            "name": "search-guides",
+            "description": "Search published guides on Pros.ly and summarize canonical GitHub Flavored Markdown examples."
+          },
+          {
+            "name": "studio-analytics",
+            "description": "Summarize Pros.ly Studio readership, engagement, top guides, reader comments, and payout metrics."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "prosly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "prosly",
+            "description": "Search and publish Markdown guides, build courses and communities, upload media, and query Studio analytics on Pros.ly."
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
