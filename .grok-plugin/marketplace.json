@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "signal-lab",
+      "description": "Signal Lab free data catalog (hosted MCP server + skill). Search a growing catalog of free finance, economics and research data sources, updated daily, with each source's licence, key requirement and latest reachability check. No account or API key needed.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/signal-lab"
+      },
+      "homepage": "https://signal-lab.qdt.ai",
+      "keywords": [
+        "signal lab",
+        "signal-lab",
+        "signal lab mcp",
+        "signal lab catalog"
+      ],
+      "domains": [
+        "signal-lab.qdt.ai"
+      ],
+      "author": {
+        "name": "Quantum Data Technologies Ltd.",
+        "url": "https://signal-lab.qdt.ai"
+      }
     }
   ]
 }
