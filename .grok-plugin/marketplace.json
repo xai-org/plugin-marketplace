@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "podgagement",
+      "description": "See how your podcast is doing and what to do next, with your Podgagement reviews, downloads, chart and search rankings, and listener feedback.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Podgagement/podgagement-plugins.git",
+        "sha": "d0156b6a3e3c7127e1450701a27c07716e351422",
+        "path": "plugins/podgagement"
+      },
+      "homepage": "https://podgagement.com",
+      "keywords": ["podgagement", "lovethepodcast", "followthepodcast", "podcastfeedback"],
+      "domains": ["podgagement.com", "lovethepodcast.com", "followthepodcast.com", "podcastfeedback.com", "sponsorthepodcast.com"]
     }
   ]
 }
