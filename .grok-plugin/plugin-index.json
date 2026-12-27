@@ -891,6 +891,104 @@
         ]
       }
     },
+    "notra": {
+      "sha": "c7ef2d7d03af88f186201ebd37a65faafeb24df0",
+      "version": "1.1.0",
+      "components": {
+        "agents": [
+          {
+            "name": "notra-content",
+            "description": "Operates a Notra workspace. Checks AI visibility, closes content gaps, drafts posts from GitHub activity in the brand v…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "check-visibility",
+            "description": "Show what AI assistants say about your brand, who they name instead, and what to fix first. Optional argument is a proj…"
+          },
+          {
+            "name": "generate-blog",
+            "description": "Generate a Notra blog post draft about a shipped feature or release. Pass the topic or lookback in the argument."
+          },
+          {
+            "name": "generate-changelog",
+            "description": "Generate a Notra changelog draft from recent GitHub activity. Optional argument is the lookback window."
+          },
+          {
+            "name": "generate-social",
+            "description": "Generate Notra LinkedIn and Twitter draft posts from recent shipped work. Optional argument is platform (linkedin, twit…"
+          },
+          {
+            "name": "manage-skills",
+            "description": "List, create, or update reusable writing skills in the Notra workspace (for example humanizer)."
+          },
+          {
+            "name": "review-drafts",
+            "description": "List Notra draft posts, show markdown, and apply requested edits without publishing unless asked."
+          },
+          {
+            "name": "setup-notra",
+            "description": "Connect Notra, check AI visibility, GitHub and brand voice, then generate a test changelog draft."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "notra",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "generate-blog",
+            "description": "Generate a Notra blog post draft about a shipped feature or release. Use when the user runs /generate-blog or asks for…"
+          },
+          {
+            "name": "generate-changelog",
+            "description": "Generate a Notra changelog draft from recent GitHub activity. Use when the user runs /generate-changelog or asks for re…"
+          },
+          {
+            "name": "generate-social",
+            "description": "Generate Notra LinkedIn and Twitter draft posts from recent shipped work. Use when the user runs /generate-social or as…"
+          },
+          {
+            "name": "manage-skills",
+            "description": "List, create, or update reusable writing skills in the Notra workspace (for example humanizer). Use when the user runs…"
+          },
+          {
+            "name": "notra",
+            "description": "Routes Notra work to the right skill and MCP tools. Use when the user mentions Notra, usenotra, AI visibility, GEO, wha…"
+          },
+          {
+            "name": "notra-brand-voice",
+            "description": "Create and refine Notra brand identities (tone, audience, custom instructions, website scrape). Use when the user menti…"
+          },
+          {
+            "name": "notra-generate-content",
+            "description": "Generate, list, edit, and publish Notra posts (changelogs, blog posts, LinkedIn, Twitter) from GitHub and Linear activi…"
+          },
+          {
+            "name": "notra-geo",
+            "description": "Track and improve AI visibility (GEO) in Notra: what ChatGPT, Claude, Gemini and other engines say about a brand, track…"
+          },
+          {
+            "name": "notra-workspace",
+            "description": "Set up and check a Notra workspace: sign-in, GitHub and Linear integrations, schedules, and Autopilot. Use for first-ti…"
+          },
+          {
+            "name": "notra-writing-skills",
+            "description": "Manage Notra workspace writing skills (list, get, create, update, delete), including the humanizer skill used during co…"
+          },
+          {
+            "name": "review-drafts",
+            "description": "List Notra draft posts, show markdown, and apply requested edits without publishing unless asked. Use when the user run…"
+          },
+          {
+            "name": "setup-notra",
+            "description": "Connect Notra, check AI visibility, GitHub and brand voice, then generate a test changelog draft. Use when the user run…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
