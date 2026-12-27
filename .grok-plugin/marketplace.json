@@ -508,15 +508,15 @@
     },
     {
       "name": "bitpont-networks",
-      "description": "Check a token’s address, native status and decimal precision on a named network using Bitpont’s hosted MCP server before building a wallet or bridge integration.",
+      "description": "Check token addresses, native status and decimal precision on a named network using public Bitpont data. Compare results with a local token list.",
       "category": "data",
       "source": {
         "source": "url",
         "url": "https://github.com/bitpont/agent-skills.git",
-        "sha": "88eb97dfb69a1efce2d946e308fc035bfcd788e0",
+        "sha": "991ba27aad046701ddf17cb131362a0f6305b635",
         "path": "plugins/bitpont-networks"
       },
-      "homepage": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "homepage": "https://www.bitpont.com/developers/quickstart/",
       "keywords": ["bitpont", "bitpont networks"],
       "domains": ["bitpont.com", "www.bitpont.com"],
       "author": {

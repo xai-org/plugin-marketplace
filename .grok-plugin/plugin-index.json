@@ -80,19 +80,13 @@
       }
     },
     "bitpont-networks": {
-      "sha": "88eb97dfb69a1efce2d946e308fc035bfcd788e0",
+      "sha": "991ba27aad046701ddf17cb131362a0f6305b635",
       "version": "1.0.0",
       "components": {
-        "mcpServers": [
-          {
-            "name": "bitpont",
-            "description": "http"
-          }
-        ],
         "skills": [
           {
             "name": "token-identity",
-            "description": "Look up a token on a named network through Bitpont MCP. Compare exact contract or mint identifiers, native flags and de…"
+            "description": "Compare token addresses, native balances and decimal precision on a named network using Bitpont public data. Check a lo…"
           }
         ]
       }
