@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "qencode",
+      "description": "Video pipeline for AI agents: analyze, transcode, edit, protect, store, deliver and stream live. Hosted Qencode MCP server plus a skill; sign in with your Qencode account, no API key needed.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/qencode"
+      },
+      "homepage": "https://docs.qencode.com/tutorials/mcp/set-up-guide/",
+      "keywords": ["qencode", "qencode transcoding", "qencode mcp", "qencode media storage", "qencode live streaming"],
+      "domains": ["qencode.com", "mcp.qencode.com", "auth.qencode.com", "portal.qencode.com", "docs.qencode.com"]
     }
   ]
 }
