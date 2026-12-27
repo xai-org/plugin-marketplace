@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "3ta": {
+      "sha": "9fe03d2ff9693983c591b856e7a02c4269daa9fe",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "3ta",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "3ta-luxury-hotels-and-jets",
+            "description": "Search and book 2,393 curated global ultra-luxury hotels with 3TA Privileges, live Sabre GDS rates, loyalty stacking +…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
