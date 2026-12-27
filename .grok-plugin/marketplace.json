@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "postrippl",
+      "description": "Schedule and publish social media posts to Instagram, TikTok, X, YouTube, LinkedIn, Facebook, Threads, Pinterest, Bluesky and Discord. Connects the hosted Postrippl MCP server (browser sign-in, no API key) and adds skills for writing posts per platform and planning a week.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/postrippl/plugin.git",
+        "sha": "88d4951a0499118a9db891e58e612c359d94a23e"
+      },
+      "homepage": "https://postrippl.com/guides/grok-build",
+      "keywords": ["postrippl"],
+      "domains": ["postrippl.com"]
     }
   ]
 }
