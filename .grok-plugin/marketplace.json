@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "runlater",
+      "description": "Official RunLater integration (remote MCP server and skill). Hosted cron for HTTP requests and webhooks.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/runlater-app/runlater-plugin.git",
+        "sha": "d7fca7a3361cb3bc330984103def16d4f56b0284"
+      },
+      "homepage": "https://runlater.app",
+      "keywords": ["runlater", "runlater mcp", "runlater letters", "runlater mail"],
+      "domains": ["runlater.app"]
     }
   ]
 }
