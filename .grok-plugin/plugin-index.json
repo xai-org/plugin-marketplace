@@ -366,6 +366,72 @@
         ]
       }
     },
+    "evermatter": {
+      "sha": "60dde69ed79baa9813fd005f86d9bb24c9582a09",
+      "version": "0.262.0",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostToolUse",
+            "description": "evermatter__.*"
+          },
+          {
+            "name": "Stop"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "evermatter",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "evermatter",
+            "description": "The user's memory and knowledge (Evermatter). Use it when a turn touches the user's own life or work: people they know,…"
+          },
+          {
+            "name": "evermatter-capture",
+            "description": "Save what a conversation settled into Evermatter: a conclusion, a decision, a fact about a person or thing, a recurring…"
+          },
+          {
+            "name": "evermatter-continue",
+            "description": "Resume earlier work from Evermatter: what was being done, what was decided and what comes next. Use when the user says…"
+          },
+          {
+            "name": "evermatter-curate",
+            "description": "Improve how Evermatter is organised: links, topics, titles, structure, and moving or splitting pages, through previewed…"
+          },
+          {
+            "name": "evermatter-ingest",
+            "description": "Add an external article, PDF, pasted text, dataset, image, audio, video or a whole folder to Evermatter: keep the origi…"
+          },
+          {
+            "name": "evermatter-media",
+            "description": "Find, view, cite and keep media in Evermatter: PDFs, images, audio and video, with their transcripts, pages and frames.…"
+          },
+          {
+            "name": "evermatter-merge",
+            "description": "Merge duplicate, stale or conflicting notes in Evermatter while keeping history: fold together, supersede or leave alon…"
+          },
+          {
+            "name": "evermatter-reflect",
+            "description": "Turn a session or project episode into reusable knowledge: decisions, failures, patterns, open questions and next actio…"
+          },
+          {
+            "name": "evermatter-research",
+            "description": "Research a focused question with Evermatter: check what is already known, gather and keep sources, and save attributed…"
+          },
+          {
+            "name": "evermatter-review",
+            "description": "Work through what Evermatter flags for review: due items, stale or contradictory notes, unprocessed sources, relation s…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",

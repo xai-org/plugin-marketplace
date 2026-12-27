@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "evermatter",
+      "description": "Living memory and knowledge for your AI assistants, grounded in the sources you saved. Connects Grok Build to your own Evermatter account with an MCP server, skills and local hooks that can ask for a missing save at the maximal level.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/substrate-systems/evermatter.git",
+        "sha": "60dde69ed79baa9813fd005f86d9bb24c9582a09",
+        "path": "plugins/cloud/generated/grok"
+      },
+      "homepage": "https://evermatter.ai",
+      "keywords": ["evermatter"],
+      "domains": ["evermatter.ai"]
     }
   ]
 }
