@@ -650,6 +650,22 @@
         ]
       }
     },
+    "grokbot-playbook": {
+      "sha": "bda82ab2f4c80dccebee896f0309b5a36aa9aa96",
+      "version": "0.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "research-script-analyzer",
+            "description": "Research a GitHub org or repo (history and code), build a fact table, and write a script, timeline or deck outline from…"
+          },
+          {
+            "name": "youtube-shorts-elevenlabs",
+            "description": "Turn an approved script into a vertical 9:16 YouTube Short with an ElevenLabs voiceover, optional music and sound, burn…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
