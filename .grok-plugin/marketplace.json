@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wirl",
+      "description": "Deploy and share the internal tools your team builds with a coding agent, with company sign-in, a database, an LLM gateway, schedules and app connections built in.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Brycce/wirl-plugin.git",
+        "sha": "fa1abfadc0c1cce44aee749c05160008f844e107"
+      },
+      "homepage": "https://docs.wirl.dev",
+      "keywords": ["wirl", "wirl.dev", "deploy to wirl"],
+      "domains": ["wirl.dev"]
     }
   ]
 }
