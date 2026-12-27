@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "roxyapi",
+      "description": "RoxyAPI integration: Western and Vedic astrology, tarot, numerology, human design and 18+ insight domains on one API key. Installs a skill and the keyless RoxyAPI Docs MCP, so Grok builds RoxyAPI integrations against real endpoints, fields and SDK methods.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RoxyAPI/agent-plugin.git",
+        "sha": "55218fa8a077f2aa30e44e17342ce9b1a0e86fd5"
+      },
+      "homepage": "https://roxyapi.com",
+      "keywords": ["roxyapi", "roxy api", "roxyapi astrology"],
+      "domains": ["roxyapi.com"],
+      "author": {
+        "name": "RoxyAPI",
+        "url": "https://roxyapi.com"
+      }
     }
   ]
 }
