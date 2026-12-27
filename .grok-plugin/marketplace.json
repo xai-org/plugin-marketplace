@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "molecularrag",
+      "description": "Search your MolecularRAG PDF and EPUB library, compare passages across books, and trace answers to printed pages, sections and figures. Requires a MolecularRAG account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/molecularrag/molecularrag-claude-plugin.git",
+        "sha": "060ef9bc0cfda55e47dd96de8f925d43dc4b05d1"
+      },
+      "homepage": "https://molecularrag.com",
+      "keywords": ["molecularrag", "molecularrag books"],
+      "domains": ["molecularrag.com"]
     }
   ]
 }

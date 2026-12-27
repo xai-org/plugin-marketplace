@@ -708,6 +708,24 @@
         ]
       }
     },
+    "molecularrag": {
+      "sha": "060ef9bc0cfda55e47dd96de8f925d43dc4b05d1",
+      "version": "1.5.26",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "molecularrag",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "study-from-books",
+            "description": "Use when asked to read or upload a book, textbook, paper, libro, capitolo, PDF, EPUB, chapter, page, figure, or exam —…"
+          }
+        ]
+      }
+    },
     "mongodb": {
       "sha": "47cc46148f53145eb9b880d2bf1aa89bc9097818",
       "version": "1.2.1",
