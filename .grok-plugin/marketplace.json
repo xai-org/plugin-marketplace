@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kokonutui",
+      "description": "Official Kokonut UI plugin: find open-source React components for AI chat, buttons, cards, inputs and text effects, read their props, and install them in your project with the shadcn CLI. Hosted MCP server and skill, no account or key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kokonut-labs/kokonutui.git",
+        "sha": "1eb6418765b30d5610eacf234d5db8c47937fce8",
+        "path": "plugins/kokonutui"
+      },
+      "homepage": "https://kokonutui.com/docs/agents",
+      "keywords": ["kokonutui", "kokonut ui", "kokonut"],
+      "domains": ["kokonutui.com"],
+      "author": {
+        "name": "Kokonut UI",
+        "url": "https://kokonutui.com"
+      }
     }
   ]
 }
