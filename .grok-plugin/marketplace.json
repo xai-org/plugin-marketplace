@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vibe-patent",
+      "description": "Turn your code into a U.S. provisional patent application, and request review and filing by a registered patent attorney. Sign in with a free Vibe Patent account on first connect.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/vibe-patent"
+      },
+      "homepage": "https://vibepatent.ai",
+      "keywords": ["vibe patent", "vibepatent", "vibe patent disclosure"],
+      "domains": ["vibepatent.ai", "api.vibepatent.ai"]
     }
   ]
 }
