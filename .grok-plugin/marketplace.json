@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "transcribeavideo",
+      "description": "Break down how a Reel, TikTok or other public video is made (hook, structure, shots) and write instructions to rebuild it in code, with timed transcripts, summaries, translations and subtitle conversion, through TranscribeAVideo's hosted MCP server.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/udohsolomon/transcribeavideo-mcp.git",
+        "sha": "027a7f42a9e358570743dcc33b34b84473674b45",
+        "path": "plugins/transcribeavideo"
+      },
+      "homepage": "https://transcribeavideo.com/developers",
+      "keywords": ["transcribeavideo", "transcribe a video", "transcribeavideo mcp"],
+      "domains": ["transcribeavideo.com"],
+      "author": {
+        "name": "TranscribeAVideo",
+        "url": "https://transcribeavideo.com"
+      }
     }
   ]
 }
