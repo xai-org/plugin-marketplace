@@ -344,6 +344,23 @@
         ]
       }
     },
+    "darkradar": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "darkradar",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "darkradar",
+            "description": "Work with Dark Radar threat intelligence through the Dark Radar MCP server: infostealer malware families, threat actors…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",

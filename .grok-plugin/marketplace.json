@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "darkradar",
+      "description": "Dark Radar threat intelligence (hosted MCP server + skill). Look up infostealer families, threat actors, CVEs with CISA KEV and EPSS data and the threat intelligence glossary, and review your organization's leak events, reports and scans. Sign in with your Dark Radar account; no API key needed.",
+      "category": "security",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/darkradar"
+      },
+      "homepage": "https://docs.darkradar.com/docs/mcp/",
+      "keywords": ["dark radar", "darkradar", "dark radar mcp", "dark radar threat intelligence"],
+      "domains": ["darkradar.com", "mcp.darkradar.com", "api.darkradar.com", "docs.darkradar.com"]
     }
   ]
 }
