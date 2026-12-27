@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pubfly",
+      "description": "Check release status, edit store listings (previewed, sent only once you confirm), see TestFlight and watch App Review on Google Play, App Store Connect and Microsoft Store, with Pubfly.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "573b5a192f7bfc66e0299e0f1546a9745b5a8cb5",
+        "path": "pubfly"
+      },
+      "homepage": "https://pubfly.io/docs/mcp",
+      "keywords": ["pubfly", "pubfly mcp"],
+      "domains": ["pubfly.io", "app.pubfly.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }
