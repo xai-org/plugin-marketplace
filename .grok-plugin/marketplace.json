@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "koywe",
+      "description": "Official Koywe plugin (hosted MCP server). Manage your Koywe treasury from Grok: check balances and orders, quote payouts and currency conversions, and create payment links. Sensitive operations, like payouts or new destination accounts, wait for your passkey signature in Koywe and any approvals your policy requires.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/koyweforest/koywe-marketplace.git",
+        "sha": "0282b6d2f72e6601a73ddf7c4d986b7250fbc327",
+        "path": "plugins/koywe"
+      },
+      "homepage": "https://docs.koywe.com/en/ai-assistants",
+      "keywords": ["koywe", "koywe payouts", "koywe payins", "koywe payment links", "koywe stablecoins", "koywe balances", "koywe mcp"],
+      "domains": ["koywe.com", "docs.koywe.com"],
+      "author": {
+        "name": "Koywe",
+        "url": "https://www.koywe.com"
+      }
     }
   ]
 }
