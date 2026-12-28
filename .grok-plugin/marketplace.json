@@ -505,6 +505,30 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "force-field",
+      "description": "Checks an agent's tool calls against the rules in a project's field-manifest.yaml (denied commands, protected files, kill switch), and adds the FORCE working protocol as skills. A tripwire, not a sandbox.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SpinStateLabs/force-field-plugins.git",
+        "sha": "34aafdf1810bc3e782b7b015836423d00a1076b2",
+        "path": "plugins/grok-build"
+      },
+      "homepage": "https://force-field.ai/plugins",
+      "keywords": [
+        "force-field gate",
+        "field manifest",
+        "spin state labs"
+      ],
+      "domains": [
+        "force-field.ai"
+      ],
+      "author": {
+        "name": "Spin State Labs",
+        "url": "https://github.com/SpinStateLabs"
+      }
     }
   ]
 }
