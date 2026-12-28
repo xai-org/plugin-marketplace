@@ -920,6 +920,24 @@
         ]
       }
     },
+    "opennisar": {
+      "sha": "fd664019adcdaeb911a741397420a0c54ab9c9cc",
+      "version": "0.1.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "opennisar",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "opennisar-radar",
+            "description": "Use only when the user explicitly asks for OpenNISAR, opennisar.org, or NASA-ISRO NISAR radar data via the OpenNISAR MC…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
