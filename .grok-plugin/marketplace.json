@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "qnsqy-cbom",
+      "description": "Finds where classical cryptography is used in files, servers, container images and source code with the open-source, offline program qnsqy-cbom. Explains each finding with its place and what to use instead, writes a Cryptography Bill of Materials (CBOM) in CycloneDX, and makes a post-quantum migration plan.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/quantumsequrity/qnsqy-cbom-plugin.git",
+        "sha": "9046e804beff2975d4e75ebf1211e9cb98a97357"
+      },
+      "homepage": "https://github.com/quantumsequrity/qnsqy-cbom",
+      "keywords": ["qnsqy-cbom", "qnsqy", "qnsqy cbom", "quantum sequrity"],
+      "domains": ["quantumsequrity.com"]
     }
   ]
 }
