@@ -508,13 +508,15 @@
     },
     {
       "name": "opennisar",
+      "description": "Live NASA-ISRO NISAR dual-band L+S orbital radar observatory operated by Maplore: Any-Place Beta neighbourhood ground-motion checks, 103 monitored Himalayan Watch and global corridors, STAC 1.0.0 GeoTIFFs, and NASA ASF granule provenance.",
+      "category": "research",
       "source": {
-        "source": "github",
-        "repo": "maplore/opennisar-mcp",
-        "sha": "71e768942b162b0eb117570c414c0ef85dc98296"
+        "source": "url",
+        "url": "https://github.com/maplore/opennisar-mcp.git",
+        "sha": "fd664019adcdaeb911a741397420a0c54ab9c9cc"
       },
       "homepage": "https://opennisar.org/mcp/",
-      "keywords": ["opennisar", "nisar", "sar", "radar", "himalayan watch"],
+      "keywords": ["opennisar", "opennisar.org", "opennisar mcp", "opennisar nisar", "opennisar himalayan watch"],
       "domains": ["opennisar.org", "api.opennisar.org"]
     }
   ]
