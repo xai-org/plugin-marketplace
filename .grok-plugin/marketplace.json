@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "synergieloc",
+      "description": "Buildings and French real-estate tools via the hosted Synergieloc MCP server. Describe a building in JSON and get a checked scene, dimensioned DXF, IFC 4 model, BIM rule checks, clash detection, quantities, cost estimates, building-permit drafts and a 4K walkthrough; plus French rental management (IRL rent review, service-charge settlement, receipts). PAID plugin: requires a Synergieloc API key from an Agent or Plateforme plan (https://synergieloc.fr/en/api-ia).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/assoujojo82-coder/synergieloc-mcp.git",
+        "sha": "95726fc4280e0749c8d01885cd0227e57c2fba3c",
+        "path": "grok-plugin"
+      },
+      "homepage": "https://synergieloc.fr/en/api-ia",
+      "keywords": ["synergieloc", "synergieloc cao", "synergieloc bim", "synergieloc mcp"],
+      "domains": ["synergieloc.fr"],
+      "author": {
+        "name": "Synergieloc",
+        "email": "contact@synergieloc.fr",
+        "url": "https://synergieloc.fr"
+      }
     }
   ]
 }
