@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "traceroot",
+      "description": "Official traceroot skills for AI agent observability and evals. Add tracing to a Python or TypeScript app, send a first trace, read traces and detector findings with the traceroot CLI, and write and run offline evaluations.",
+      "category": "observability",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/traceroot-ai/traceroot-skills.git",
+        "sha": "8e585e538ea6b41afe21bc9f37b4fa93424894e2"
+      },
+      "homepage": "https://github.com/traceroot-ai/traceroot-skills",
+      "keywords": ["traceroot", "traceroot cli", "traceroot sdk"],
+      "domains": ["traceroot.ai", "app.traceroot.ai"],
+      "author": {
+        "name": "traceroot",
+        "url": "https://traceroot.ai"
+      }
     }
   ]
 }

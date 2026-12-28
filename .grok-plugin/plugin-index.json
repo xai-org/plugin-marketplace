@@ -1562,6 +1562,30 @@
         ]
       }
     },
+    "traceroot": {
+      "sha": "8e585e538ea6b41afe21bc9f37b4fa93424894e2",
+      "version": "0.2.0",
+      "components": {
+        "skills": [
+          {
+            "name": "traceroot-cli",
+            "description": "Read what traceroot has already recorded, from the terminal, with the `traceroot` CLI. Use when the user asks what happ…"
+          },
+          {
+            "name": "traceroot-eval",
+            "description": "Write and run offline evaluations with the traceroot SDK. Use when the user wants to evaluate an LLM app or agent, add…"
+          },
+          {
+            "name": "traceroot-instrument-repo",
+            "description": "Add traceroot tracing/observability to an existing codebase. Use when the user wants to instrument their app, add traci…"
+          },
+          {
+            "name": "traceroot-quickstart",
+            "description": "Produce a first traceroot trace in minutes. Use when the user wants to verify their traceroot setup, send a test/first…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
