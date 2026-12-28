@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "eventtia",
+      "description": "Official Eventtia plugin (hosted MCP server). Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia: 51 tools (26 read, 22 write, 3 delete). Sign in with your Eventtia account over OAuth; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Eventtia/connect-mcp-cursor-plugin.git",
+        "sha": "39447a7a6af2600c71d45fc4b82fd13f4bd34896"
+      },
+      "homepage": "https://www.eventtia.com/mcp-server/",
+      "keywords": ["eventtia", "eventtia mcp", "eventtia events", "eventtia attendees", "eventtia check-in"],
+      "domains": ["eventtia.com", "connect.eventtia.com", "connect-mcp.eventtia.com"],
+      "author": {
+        "name": "Eventtia",
+        "email": "info@eventtia.com",
+        "url": "https://www.eventtia.com"
+      }
     }
   ]
 }
