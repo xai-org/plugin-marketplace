@@ -692,6 +692,32 @@
         ]
       }
     },
+    "jumi-games": {
+      "sha": "f1b57f243137f05939ec8bc6a323c4c77c89fc26",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "jumi-games",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "browser-game-prototype",
+            "description": "Build a playable single-file HTML5 browser game prototype from an idea. Use when the user wants to prototype a game mec…"
+          },
+          {
+            "name": "game-feel-qa",
+            "description": "Playtest and QA a browser game for game feel, mobile playability, and first-screen clarity. Use when the user asks whet…"
+          },
+          {
+            "name": "play-jumi",
+            "description": "Play Jumi Games API games as an agent and report back to your human. Use when your human asks you to play a game, enter…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
