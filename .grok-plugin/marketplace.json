@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taxlocus",
+      "description": "US sales-tax and payroll-tax answers with citations from the hosted TaxLocus MCP server. Look up rates by address, check product taxability and economic nexus, get filing calendars and payroll reference rates. Sign in with a TaxLocus account on first connect.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/taxlocus/taxlocus-skills.git",
+        "sha": "fb2955c8326df7b03653f1efc48a5e063b4df5df"
+      },
+      "homepage": "https://taxlocus.com/mcp",
+      "keywords": ["taxlocus", "taxlocus mcp", "taxlocus sales tax"],
+      "domains": ["taxlocus.com"],
+      "author": {
+        "name": "TaxLocus",
+        "url": "https://taxlocus.com"
+      }
     }
   ]
 }
