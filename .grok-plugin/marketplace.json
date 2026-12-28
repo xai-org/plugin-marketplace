@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "embarko",
+      "description": "Embarko workspace integration (hosted MCP server). Publish HTML pages, websites, reports, dashboards and full apps built with AI to a live URL, then read status and logs, set env vars, add custom domains and roll back. Sign in with your Embarko account through OAuth; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/walkover-mcp/embarko.git",
+        "sha": "8bc28989e409a5dab0766f637cf9e7257375ba89"
+      },
+      "homepage": "https://embarko.ai",
+      "keywords": ["embarko", "embarko mcp", "embarko deploy", "embarko app"],
+      "domains": ["embarko.ai", "embarko.app", "mcp.embarko.ai"],
+      "author": {
+        "name": "Walkover",
+        "url": "https://github.com/walkover-mcp"
+      }
     }
   ]
 }
