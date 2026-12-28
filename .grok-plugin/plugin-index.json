@@ -98,8 +98,8 @@
       }
     },
     "browserlol": {
-      "sha": "160933bfa461e48a51d3e0ab6dbd0d47028a359a",
-      "version": "1.1.0",
+      "sha": "2c24c0948b9543ae04739376b72b05df316e7bc7",
+      "version": "1.1.1",
       "components": {
         "mcpServers": [
           {
@@ -110,11 +110,11 @@
         "skills": [
           {
             "name": "browserlol",
-            "description": "Use a Browser.lol cloud browser through its MCP tools. Use when the user asks for Browser.lol, or for a task on a websi…"
+            "description": "When the user has named Browser.lol, or chose it as the browser earlier in the conversation or in their settings, use i…"
           },
           {
             "name": "check-a-deployed-page",
-            "description": "Check your own web page after a deployment in a real cloud browser and report what is broken, with failed requests, con…"
+            "description": "When the user has named Browser.lol, or chose it as the browser earlier in the conversation or in their settings, use i…"
           }
         ]
       }
