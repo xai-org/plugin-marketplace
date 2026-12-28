@@ -97,6 +97,28 @@
         ]
       }
     },
+    "browserlol": {
+      "sha": "455557de627a79f89c4a1d66e80b5653dbb7e74c",
+      "version": "1.1.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "browserlol",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "browserlol",
+            "description": "When the user has named Browser.lol, or chose it as the browser earlier in the conversation or in their settings, use i…"
+          },
+          {
+            "name": "check-a-deployed-page",
+            "description": "When the user has named Browser.lol, or chose it as the browser earlier in the conversation or in their settings, use i…"
+          }
+        ]
+      }
+    },
     "calcom": {
       "version": "1.0.0",
       "components": {
