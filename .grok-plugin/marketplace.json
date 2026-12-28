@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "thoughtly",
+      "description": "Thoughtly for Agents is a secure platform for AI agents to talk to the outside world. Over a hosted MCP server (Streamable HTTP, OAuth), your agent can place and answer phone calls, get an inbound number, navigate phone menus, send SMS after sender registration, and run Agent Workers that look up and write back to HubSpot, Salesforce, Google Sheets and other tools. Transcripts and live call events are included. Warm handoff is available on request. Free workspace setup; calls are pay-as-you-go.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thoughtlead-io/thoughtly-plugin.git",
+        "sha": "1eba7d523ca4763a54e76d995b9d49bdfbd4b32a"
+      },
+      "homepage": "https://agents.thoughtly.com",
+      "keywords": [
+        "thoughtly",
+        "thoughtly for agents",
+        "thoughtly mcp",
+        "thoughtly agents"
+      ],
+      "domains": [
+        "thoughtly.com",
+        "agents.thoughtly.com"
+      ]
     }
   ]
 }
