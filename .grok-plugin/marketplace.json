@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "viasocket",
+      "description": "viaSocket integration (hosted MCP server). Infrastructure for building apps and AI agents: discover viaSocket capabilities, search its docs and APIs, manage plugins, connections and embedded integrations, and run authenticated actions across 2,300+ apps. Sign in with your viaSocket account through OAuth; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/walkover-mcp/viasocket.git",
+        "sha": "c59c3aaa39d7101bc64a4a8761a814480d351076"
+      },
+      "homepage": "https://viasocket.com",
+      "keywords": ["viasocket", "viasocket mcp", "viasocket integrations", "viasocket automation"],
+      "domains": ["viasocket.com", "connect.viasocket.com"],
+      "author": {
+        "name": "Walkover",
+        "url": "https://github.com/walkover-mcp"
+      }
     }
   ]
 }
