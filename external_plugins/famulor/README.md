@@ -38,6 +38,6 @@ environment variables.
 ## Ownership and license
 
 Famulor is operated by BEK Service GmbH (https://www.famulor.io, support@famulor.io).
-The upstream multi-client source is https://github.com/bekservice/Famulor-Skill
+The upstream multi-client source is https://github.com/Famulor-SI/Famulor-Skill
 (BEK Service GmbH). Plugin files are MIT licensed; the hosted service is governed by
 Famulor's [terms](https://www.famulor.io/terms) and [privacy policy](https://www.famulor.io/privacy).

@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Famulor
   version: "2.1.6"
-  homepage: https://github.com/bekservice/Famulor-Skill
+  homepage: https://github.com/Famulor-SI/Famulor-Skill
 ---
 
 # Famulor
