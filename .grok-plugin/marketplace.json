@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fish-audio",
+      "description": "Official Fish Audio plugin (MCP server + skills). Generate speech, clone and design voices, transcribe audio, create images and video, produce audiobooks and podcasts, and write code against the Fish Audio API.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fishaudio/fish-audio-plugin.git",
+        "sha": "b19ba64e41ae67879318078bb75e583a4d4f88ed",
+        "path": "plugins/fish-audio"
+      },
+      "homepage": "https://docs.fish.audio/overview/mcp",
+      "keywords": [
+        "fish audio",
+        "fish audio tts",
+        "fish audio voice"
+      ],
+      "domains": [
+        "fish.audio"
+      ]
     }
   ]
 }
