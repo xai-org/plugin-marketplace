@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "plinda",
+      "description": "Check if ChatGPT, Claude, Perplexity, or Gemini recommend your brand, compare visibility against competitors, and see which sources AI cites. Connects to Plinda's remote MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/plindacom/plinda-mcp.git",
+        "sha": "9ab83d86d6a0440cd689bddae2698fb2a8739412"
+      },
+      "homepage": "https://plinda.com/en/mcp/",
+      "keywords": ["plinda", "plinda mcp", "plinda ai visibility"],
+      "domains": ["plinda.com", "app.plinda.com"]
     }
   ]
 }
