@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "lighthouse-memory",
+      "description": "Save selected project decisions and preferences in Lighthouse Memory and recall them by topic or tag across coding sessions.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/lighthouse-memory"
+      },
+      "homepage": "https://memory.lighthouse.storage/",
+      "keywords": [
+        "lighthouse memory",
+        "lighthouse-memory"
+      ],
+      "domains": [
+        "memory.lighthouse.storage",
+        "memory-api.lighthouse.storage"
+      ]
     }
   ]
 }
