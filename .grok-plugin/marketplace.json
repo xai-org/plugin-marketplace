@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "blaidtrades",
+      "description": "Turn Grok into a trading bot with the BlaidTrades toolkit across stocks, ETFs, crypto, futures, and options. Save strategies, size positions, enforce risk limits, run and audit backtests, and review trading activity. Sign in with your BlaidTrades account; no API key needed.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ryanluriea/blaidtrades-plugin.git",
+        "sha": "f451b32b64025c8d08e868786e30aebcc08c3a37"
+      },
+      "homepage": "https://blaidtrades.com",
+      "keywords": ["blaidtrades", "blaid trades", "blaidtrades mcp", "blaidtrades desk"],
+      "domains": ["blaidtrades.com", "www.blaidtrades.com"],
+      "author": {
+        "name": "BlaidTrades",
+        "url": "https://blaidtrades.com"
+      }
     }
   ]
 }

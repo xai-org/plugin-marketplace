@@ -79,6 +79,36 @@
         ]
       }
     },
+    "blaidtrades": {
+      "sha": "f451b32b64025c8d08e868786e30aebcc08c3a37",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "blaidtrades",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "blaidtrades-backtest-audit",
+            "description": "Run BlaidTrades backtests on your own candles and audit backtest results from other engines."
+          },
+          {
+            "name": "blaidtrades-desk-workflow",
+            "description": "Run a BlaidTrades desk: save strategies, preview and record orders, and review positions and activity."
+          },
+          {
+            "name": "blaidtrades-market-research",
+            "description": "Use BlaidTrades for market context, candle checks, indicators, options data, and saved research notes."
+          },
+          {
+            "name": "blaidtrades-risk-guardrails",
+            "description": "Set BlaidTrades risk limits, size positions, check orders against guardrails, and pause or stop the desk."
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
