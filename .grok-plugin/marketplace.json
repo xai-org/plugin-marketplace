@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "olsig",
+      "description": "Olsig public prediction-market intelligence MCP server. Query live Polymarket and Kalshi signals, cross-venue spreads, Brier calibration benchmarks, and 1-hop macro impact analysis with zero auth.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jjongguet-org/olsig-mcp.git",
+        "sha": "828c7cf66204bf8783dfb296e3911265ce01be50"
+      },
+      "homepage": "https://olsig.io",
+      "keywords": ["olsig", "olsig prediction markets", "olsig mcp", "olsig calibration"],
+      "domains": ["olsig.io"]
     }
   ]
 }
