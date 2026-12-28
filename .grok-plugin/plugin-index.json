@@ -958,6 +958,36 @@
         ]
       }
     },
+    "ping-network": {
+      "sha": "9984deea14d17e8dca1296dfafcc602f70d16353",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ping-scraper",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "compare-page-by-country",
+            "description": "Opens the same public web page from several countries and shows what differs, for example price, currency, language, st…"
+          },
+          {
+            "name": "residential-proxy-setup",
+            "description": "Connects a script, crawler or browser to Ping Network residential proxies and sets the country, network operator and se…"
+          },
+          {
+            "name": "scrape-web-page",
+            "description": "Reads a public web page and returns its full text as Markdown, including pages that need JavaScript and pages that chan…"
+          },
+          {
+            "name": "web-pages-to-csv",
+            "description": "Collects the same fields from a list of public web pages and saves them as CSV or JSON, one row per page, with the sour…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
