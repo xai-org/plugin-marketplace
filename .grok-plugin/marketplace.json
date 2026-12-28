@@ -308,6 +308,19 @@
       "domains": ["browser-use.com", "cloud.browser-use.com"]
     },
     {
+      "name": "cryptyx",
+      "description": "Signal or noise, measured before your agent trades. Institutional-grade quant intelligence for digital assets. Scan the market on hundreds of metrics, study every prior instance of a move, and test the rules your agent runs on years of history.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cryptyx-ai/cryptyx-agents.git",
+        "sha": "21dd9cfb16e1a8c0f5012aec1cdd069391e29e5b"
+      },
+      "homepage": "https://github.com/cryptyx-ai/cryptyx-agents",
+      "keywords": ["cryptyx", "cryptyx mcp", "cryptyx study", "the study cryptyx"],
+      "domains": ["cryptyx.ai", "mcp.cryptyx.ai"]
+    },
+    {
       "name": "datadog",
       "description": "Datadog observability integration. Query logs, metrics, traces, and profiles, search and manage monitors, dashboards, and incidents, and investigate issues directly from Grok.",
       "category": "observability",
