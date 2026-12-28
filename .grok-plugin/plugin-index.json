@@ -344,6 +344,40 @@
         ]
       }
     },
+    "cost-optimizer": {
+      "sha": "123a49f84aa45424d8981da41e42f0620aaa1ce4",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "cost-optimizer",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "advise",
+            "description": "Pre-flight model advice - which model and route is cheapest that still meets the quality floor for the task about to ru…"
+          },
+          {
+            "name": "cost",
+            "description": "Show what the person's AI agent sessions cost, from usage stored in cost-optimizer, by model, day or seat for today, 7…"
+          },
+          {
+            "name": "prompt-check",
+            "description": "Check a prompt before running it - local size facts, local suggestions for a tighter prompt, and one model-advice call…"
+          },
+          {
+            "name": "providers",
+            "description": "Tell cost-optimizer which AI providers (OpenAI, Hugging Face, Google Gemini) this seat has keys for, so model advice al…"
+          },
+          {
+            "name": "setup",
+            "description": "Sign in to cost-optimizer and check that the plugin is connected (account, plan, limits, what is used). Use right after…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
