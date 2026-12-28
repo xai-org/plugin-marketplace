@@ -1562,6 +1562,47 @@
         ]
       }
     },
+    "traxy": {
+      "version": "1.6.29",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "traxy",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "traxy-account",
+            "description": "Run a weekly account audit on Traxy. Read the ideal customer and tune which criteria are Required or Preferred, and set…"
+          },
+          {
+            "name": "traxy-client-report",
+            "description": "Build a white-label, agency-branded client report from traxy data (qualified leads and who they are, ICP engagement, na…"
+          },
+          {
+            "name": "traxy-creators",
+            "description": "Each week, find creators to track so Traxy can find more leads, and prune tracked people who produce none. Use it when…"
+          },
+          {
+            "name": "traxy-lead-flow",
+            "description": "Each day, check that today's lead volume is on pace for the day's target. Read the status, say whether the workspace is…"
+          },
+          {
+            "name": "traxy-leads",
+            "description": "Keep a Traxy lead list tidy. Find likely duplicates and bad fits, and manage lists and tags. Apply a change only after…"
+          },
+          {
+            "name": "traxy-outbound",
+            "description": "Run outbound on Traxy through the traxy MCP server, from start to finish. Build a campaign, show sample messages, launc…"
+          },
+          {
+            "name": "traxy-workspace",
+            "description": "Team, billing and integrations for a Traxy workspace. Read who is on the team, the plan and what is connected, and chan…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
