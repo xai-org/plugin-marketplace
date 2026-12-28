@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cost-optimizer",
+      "description": "Cost figures, model advice and a local prompt check from a Spin State Labs cost-optimizer account. The skills only propose: they do not change a model, a budget or a plan.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SpinStateLabs/cost-optimizer-plugins.git",
+        "sha": "123a49f84aa45424d8981da41e42f0620aaa1ce4"
+      },
+      "homepage": "https://cost-optimizer.force-field.ai",
+      "keywords": [
+        "spin state cost-optimizer",
+        "spin state labs"
+      ],
+      "domains": [
+        "cost-optimizer.force-field.ai"
+      ],
+      "author": {
+        "name": "Spin State Labs",
+        "url": "https://github.com/SpinStateLabs"
+      }
     }
   ]
 }
