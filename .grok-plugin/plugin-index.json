@@ -344,6 +344,118 @@
         ]
       }
     },
+    "contextqa": {
+      "sha": "5762b986432fe23ab252e997261338a866850d84",
+      "version": "2.1.3",
+      "components": {
+        "agents": [
+          {
+            "name": "cqa-reviewer",
+            "description": "Read-only reviewer for one ContextQA factory item. Give it the item's spec file and its branch name; it reviews the dif…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "contextqa",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "contextqa",
+            "description": "Drive ContextQA from any coding agent: author test cases that actually run, manage environments and test data, group ca…"
+          },
+          {
+            "name": "cqa-author",
+            "description": "Use when the goal is to author new ContextQA test cases from a source — a Linear/Jira/GitHub ticket, a Swagger/OpenAPI…"
+          },
+          {
+            "name": "cqa-bug-hunter",
+            "description": "Use when the goal is to find as many bugs as possible in a deployed UI by generating adversarial, negative and edge-cas…"
+          },
+          {
+            "name": "cqa-bug-loop",
+            "description": "Take one bug from report to verified fix with ContextQA - reproduce it on the real app before touching code, fix it fro…"
+          },
+          {
+            "name": "cqa-bug-repro",
+            "description": "Use when a bug ticket should become a running reproduction — either on demand from a pasted or fetched ticket, or autom…"
+          },
+          {
+            "name": "cqa-build",
+            "description": "Build one factory item - make the smallest code change that meets its spec on a new branch, run the repo's own checks,…"
+          },
+          {
+            "name": "cqa-debug",
+            "description": "Use when a ContextQA test case or execution has failed and needs diagnosing and fixing. Inputs can be a `result_id`, a…"
+          },
+          {
+            "name": "cqa-environments",
+            "description": "Use when setting up or fixing ContextQA environments, base URLs, secrets, global variables or test-data profiles — or w…"
+          },
+          {
+            "name": "cqa-factory",
+            "description": "Run the ContextQA software factory on a backlog - for each feature or bug, write the spec, get ContextQA tests from it,…"
+          },
+          {
+            "name": "cqa-factory-setup",
+            "description": "Connect this repo to ContextQA for the software factory and record the customer's choices - which steps run, where to s…"
+          },
+          {
+            "name": "cqa-impact",
+            "description": "Use when given a ticket, a PR, or a branch and the goal is to find which existing ContextQA test cases the change affec…"
+          },
+          {
+            "name": "cqa-init",
+            "description": "Use FIRST in any ContextQA session — confirms the MCP is connected and authenticated, names the org, user and active wo…"
+          },
+          {
+            "name": "cqa-integrations",
+            "description": "Use when connecting ContextQA to GitHub, GitLab, Slack, Linear or Jira, diagnosing a connection that says \"connected\" b…"
+          },
+          {
+            "name": "cqa-locators",
+            "description": "Use when authoring or repairing ContextQA test steps against a UI whose locators are known or discoverable — an existin…"
+          },
+          {
+            "name": "cqa-pr-impact-loop",
+            "description": "For a pull request, have ContextQA find the existing tests the change could break, run them on the PR's own build, brin…"
+          },
+          {
+            "name": "cqa-regression",
+            "description": "Use when the goal is to run a ContextQA test plan as a regression, wait for it, and triage the failures in parallel. In…"
+          },
+          {
+            "name": "cqa-release-scorecard",
+            "description": "Finish a factory run - re-run every finished item's ContextQA tests once on the base branch or release environment, the…"
+          },
+          {
+            "name": "cqa-run-and-verify",
+            "description": "Run an item's ContextQA tests on the real build, wait for the result, read the evidence for every failure, decide wheth…"
+          },
+          {
+            "name": "cqa-ship-bug",
+            "description": "Use when one bug ticket should go all the way from report to verified fix — reproduce it with ContextQA, fix the code,…"
+          },
+          {
+            "name": "cqa-spec-to-tests",
+            "description": "Turn a feature request or ticket into numbered acceptance criteria, then have ContextQA generate test cases from them b…"
+          },
+          {
+            "name": "cqa-suites-and-plans",
+            "description": "Use when organising ContextQA test cases into suites and building the test plans that actually run them — picking brows…"
+          },
+          {
+            "name": "cqa-tunnel",
+            "description": "Use when the app under test is not reachable from the internet — it runs on localhost, a build agent, a VM or inside a…"
+          },
+          {
+            "name": "cqa-verify-fix",
+            "description": "Use when a bug that ContextQA reproduced has been fixed, merged and deployed, and the ticket should get a FIXED / NOT_F…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
