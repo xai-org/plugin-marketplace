@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "jevlin",
+      "description": "Jevlin SuperSearch: one web search that asks several search engines at once and returns a single merged, source-labelled list, plus fetch for page text. Hosted MCP server, nothing to install; sign in with a Jevlin account on first use.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jevlinai/supersearch-plugin.git",
+        "sha": "de1c446d49e1c23414ad4d4d20a119e7160cdd71",
+        "path": "plugins/jevlin-supersearch"
+      },
+      "homepage": "https://github.com/jevlinai/supersearch-plugin",
+      "keywords": ["jevlin", "jevlin supersearch", "supersearch"],
+      "domains": ["jevlin.ai"],
+      "version": "0.1.0",
+      "author": {
+        "name": "Jevlin",
+        "url": "https://jevlin.ai"
+      }
     }
   ]
 }
