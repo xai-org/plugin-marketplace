@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kylrix",
+      "description": "Kylrix plugin for secret management and persistent workspace memory: connect to the hosted Kylrix MCP server to store secrets, manage goals and ideas, and keep project context for AI agents.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Kylrix/kylrix.git",
+        "sha": "1dfe3d4143bf60ef2e1371a7fb97be882bfdbcb9"
+      },
+      "homepage": "https://kylrix.tech",
+      "keywords": ["kylrix", "kylrix vault", "kylrix secrets", "kylrix memory"],
+      "domains": ["kylrix.tech"],
+      "author": {
+        "name": "Kylrix",
+        "url": "https://kylrix.tech"
+      }
     }
   ]
 }
