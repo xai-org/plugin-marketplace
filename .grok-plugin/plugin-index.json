@@ -1580,6 +1580,24 @@
         ]
       }
     },
+    "uplans": {
+      "sha": "b4b4c364e37139eeb5febfb6241e515f8d3518ad",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "uplans",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "uplans-engineering-intelligence",
+            "description": "Use when answering a question about Swiss road and infrastructure norms released by Uplans through the Uplans Engineeri…"
+          }
+        ]
+      }
+    },
     "vercel": {
       "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "version": "0.58.3",
