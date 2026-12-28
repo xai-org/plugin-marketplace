@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "screeningpass",
+      "description": "Search internships, apprenticeships and jobs read on employers' own career sites in the United States and Europe, through the hosted Screeningpass MCP server. With a Screeningpass account, find the recruiter contact behind an offer.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Screeningpass/screeningpass-mcp.git",
+        "sha": "0f32750ee5d6b8f8b7b547c4fccfdc3fb0bb4fb4"
+      },
+      "homepage": "https://github.com/Screeningpass/screeningpass-mcp",
+      "keywords": ["screeningpass", "screeningpass mcp", "screeningpass jobs"],
+      "domains": ["screeningpass.ai"],
+      "author": {
+        "name": "Screeningpass",
+        "url": "https://www.screeningpass.ai"
+      }
     }
   ]
 }
