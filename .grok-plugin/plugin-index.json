@@ -1563,8 +1563,8 @@
       }
     },
     "trackbuddy-parcel-tracker": {
-      "sha": "f3081e5efe19eca38f9ea7591fe70bd4ca89fc23",
-      "version": "1.3.5",
+      "sha": "7217ee2f4ae296110f1978c15c1b805de6a3e27f",
+      "version": "1.3.7",
       "components": {
         "agents": [
           {
@@ -1575,7 +1575,7 @@
         "commands": [
           {
             "name": "track",
-            "description": "Track one or more packages by tracking number (DHL, FedEx, UPS, USPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani cou…"
+            "description": "Track one or more packages by tracking number (DHL, FedEx, UPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani couriers,…"
           },
           {
             "name": "track-report",
