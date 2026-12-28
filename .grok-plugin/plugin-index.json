@@ -650,6 +650,32 @@
         ]
       }
     },
+    "fish-audio": {
+      "sha": "b19ba64e41ae67879318078bb75e583a4d4f88ed",
+      "version": "0.1.24",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fish-audio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fish-audio",
+            "description": "Use the Fish Audio connector to turn text into lifelike speech, find or clone voices, transcribe recordings, produce mu…"
+          },
+          {
+            "name": "fish-audio-api",
+            "description": "Call the Fish Audio HTTP and WebSocket API directly, without an SDK, for text to speech, realtime streaming speech, spe…"
+          },
+          {
+            "name": "fish-audio-sdk",
+            "description": "Write Python, JavaScript/TypeScript (Node.js) or Go code with the official Fish Audio SDKs for text to speech, streamin…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
