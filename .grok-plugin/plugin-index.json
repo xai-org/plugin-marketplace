@@ -958,6 +958,32 @@
         ]
       }
     },
+    "plinda": {
+      "sha": "9ab83d86d6a0440cd689bddae2698fb2a8739412",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "plinda",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ai-visibility-check",
+            "description": "Check whether AI assistants recommend a business or brand, who they name instead, and which sites they cite. Use when s…"
+          },
+          {
+            "name": "keyword-research",
+            "description": "Find the questions and topics a brand should track or write about to appear in AI answers. Use when someone asks for ke…"
+          },
+          {
+            "name": "seo-geo-audit",
+            "description": "Audit how ready a website is for AI answers (GEO/AEO): crawler access, llms.txt, AI visibility, cited sites and wrong c…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
