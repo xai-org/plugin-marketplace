@@ -1824,6 +1824,24 @@
         ]
       }
     },
+    "walletlink": {
+      "sha": "d0f4ef491eefb40f7de7f97bc15f7be50d70f463",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "walletlink",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "walletlink",
+            "description": "Resolve Ethereum wallet addresses to the social accounts their owners published (X, Farcaster, ENS, Lens, GitHub), and…"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
       "version": "1.44.1",

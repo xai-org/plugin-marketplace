@@ -334,6 +334,19 @@
       "domains": ["quo.com", "mcp.quo.com", "support.quo.com", "my.quo.com"]
     },
     {
+      "name": "walletlink",
+      "description": "Resolve Ethereum wallets to the X and Farcaster accounts their owners attested, and find the wallets behind a handle (hosted MCP server + skill). Sign in with OAuth or a walletlink.social API key; agents can buy access with USDC, no account needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/starl3xx/walletlink-grok-plugin.git",
+        "sha": "d0f4ef491eefb40f7de7f97bc15f7be50d70f463"
+      },
+      "homepage": "https://walletlink.social",
+      "keywords": ["walletlink", "walletlink social", "walletlink mcp"],
+      "domains": ["walletlink.social", "docs.walletlink.social"]
+    },
+    {
       "name": "omneky",
       "description": "Omneky ads, analytics, product catalogue, and creative generation. Sign in with an Omneky account to launch and manage campaigns from Grok.",
       "category": "development",
