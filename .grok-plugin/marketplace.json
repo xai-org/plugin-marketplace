@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "traxy",
+      "description": "traxy is the AI GTM engine for B2B teams. Find B2B leads, run ICP prospecting, and manage LinkedIn and email outbound through the hosted traxy MCP server with OAuth.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/traxy"
+      },
+      "homepage": "https://traxy.ai",
+      "keywords": ["traxy", "traxy mcp", "traxy leads", "traxy outbound"],
+      "domains": ["traxy.ai", "api.traxy.ai"],
+      "author": {
+        "name": "traxy",
+        "url": "https://traxy.ai"
+      }
     }
   ]
 }

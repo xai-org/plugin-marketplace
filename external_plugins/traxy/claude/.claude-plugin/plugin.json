@@ -1,0 +1,30 @@
+{
+  "name": "traxy",
+  "displayName": "traxy",
+  "version": "0.2.1",
+  "description": "Close your next deal",
+  "author": {
+    "name": "traxy",
+    "email": "support@traxy.ai",
+    "url": "https://traxy.ai"
+  },
+  "homepage": "https://traxy.ai",
+  "repository": "https://github.com/traxy-ai/traxy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "traxy",
+    "leads",
+    "campaigns",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.traxy.ai",
+  "privacyPolicyUrl": "https://traxy.ai/privacy-policy",
+  "termsOfServiceUrl": "https://traxy.ai/terms-of-service",
+  "mcpServers": {
+    "traxy": {
+      "type": "http",
+      "url": "https://api.traxy.ai/api/v1/mcp/claude"
+    }
+  }
+}

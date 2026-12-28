@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "traxy": {
+      "type": "streamable-http",
+      "url": "https://api.traxy.ai/api/v1/mcp/chatgpt",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://api.traxy.ai/api/v1/mcp/oauth/authorize",
+            "tokenUrl": "https://api.traxy.ai/api/v1/mcp/oauth/token",
+            "registrationUrl": "https://api.traxy.ai/api/v1/mcp/oauth/register",
+            "resource": "https://api.traxy.ai/api/v1/mcp/chatgpt",
+            "defaultScopes": [
+              "leads:read",
+              "leads:contact_read",
+              "leads:contact_enrich",
+              "leads:manage",
+              "analytics:read",
+              "icp:read",
+              "icp:manage",
+              "watchlist:read",
+              "watchlist:manage",
+              "content:read",
+              "integrations:read",
+              "integrations:manage",
+              "integrations:deliver",
+              "sync:read",
+              "agent:read",
+              "agent:run",
+              "campaigns:write",
+              "campaigns:send",
+              "workspace:read",
+              "audience_analytics:read",
+              "audience_analytics:request",
+              "post_qualification:manage"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

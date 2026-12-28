@@ -1,0 +1,99 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "traxy-ai",
+  "version": "0.2.1",
+  "description": "Research people and companies and draft campaigns from imported lists. Every message needs your approval, and campaigns launch in the traxy app. Connects with OAuth.",
+  "author": {
+    "name": "traxy",
+    "email": "support@traxy.ai",
+    "url": "https://traxy.ai"
+  },
+  "homepage": "https://traxy.ai",
+  "repository": "https://github.com/traxy-ai/traxy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "traxy",
+    "leads",
+    "campaigns",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "traxy",
+        "shortDescription": "Close your next deal",
+        "longDescription": "traxy helps B2B sales teams research leads and draft campaigns inside ChatGPT, using the data in their own traxy workspace.\n\nWhat you can do:\n- Research leads. Look up people and companies in your workspace, see how well each one matches your ideal customer profile, and read their role, company and recent public posts.\n- Build lead lists. Describe the audience you want in plain words, check a sample, then save it as a list or tag the leads you picked.\n- Draft campaigns. Plan a campaign's steps and write a message for each lead, then get a link to review it in traxy. Launching a campaign is always done by you in the traxy app. ChatGPT cannot launch one.\n- Approve messages one at a time. For leads you imported into traxy (CSV upload or the traxy API), you can review a message and approve it. Nothing is sent until you approve that message.\n- Handle replies. Answer a lead who has written back once you approve the text, and pause or stop a sequence for any lead.\n- Check results. See how your campaigns are performing.\n\nLimits:\n- ChatGPT cannot launch a campaign, turn one on, or switch on automatic sending.\n\nYou need a traxy account. Sign-in uses OAuth, and the plugin stores no API key. Everything runs in the workspaces you choose to connect, with your own permissions.",
+        "developerName": "traxy",
+        "category": "Business & Operations",
+        "websiteURL": "https://traxy.ai",
+        "privacyPolicyURL": "https://traxy.ai/privacy-policy",
+        "termsOfServiceURL": "https://traxy.ai/terms-of-service",
+        "supportURL": "https://traxy.ai/contact",
+        "defaultPrompt": [
+          "Show the leads in my imported list that best match our ideal customer.",
+          "Draft a campaign for my imported list and give me the link to review it in traxy.",
+          "Show replies waiting in my inbox and draft answers for me to approve."
+        ],
+        "brandColor": "#a856f7",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Research ICP-matched leads in an imported list. Read-only.",
+              "prompt": "Show the five leads in my imported list that best match our ideal customer, with why each one fits.",
+              "tools_triggered": "traxy_list_workspaces, traxy_find_leads, traxy_get_lead",
+              "expected_behavior": "Returns up to five leads from the test workspace with name, title, company and ICP match, and a one-line reason for each. Nothing is changed or sent."
+            },
+            {
+              "description": "Build an audience in plain words and save it as a list after the user confirms.",
+              "prompt": "Find VP of Sales leads at companies with 50 to 500 employees in my imported leads, show me a sample, and save them as a list called Q1 VPs.",
+              "tools_triggered": "traxy_build_audience, traxy_save_lead_view",
+              "expected_behavior": "Shows the headcount and two or three sample leads, asks for confirmation, then saves the list named Q1 VPs and returns its name and size. No messages are sent."
+            },
+            {
+              "description": "Draft a campaign and hand off launch to the person in traxy.",
+              "prompt": "Draft a three-step campaign for my Q1 VPs list and tell me how to launch it.",
+              "tools_triggered": "traxy_get_campaign_context, traxy_create_campaign_draft, traxy_open_campaign_review",
+              "expected_behavior": "Creates a campaign draft in approval mode and returns a traxy review link. States that the campaign is not launched and that the user launches it in the traxy app. Nothing is sent."
+            },
+            {
+              "description": "Approve one message for an imported lead, with explicit confirmation.",
+              "prompt": "Show me the messages waiting for approval, improve the first one, and send it once I say yes.",
+              "tools_triggered": "traxy_list_campaign_approvals, traxy_rewrite_campaign_approval, traxy_decide_campaign_approval",
+              "expected_behavior": "Lists the waiting drafts, shows the rewritten text and the recipient, and waits. After the user says yes, approves only that one draft for an imported lead and confirms it will go out on the campaign's schedule."
+            },
+            {
+              "description": "Answer a lead who already replied, after approval.",
+              "prompt": "Show replies waiting in my inbox and draft an answer to the latest one for me to approve.",
+              "tools_triggered": "traxy_list_inbox_conversations, traxy_get_inbox_conversation, traxy_reply_inbox_conversation",
+              "expected_behavior": "Summarizes the waiting conversations, drafts an answer to the latest reply and shows it. Sends the reply only after the user approves the exact text, then confirms it was sent."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Turn on automatic sending. The plugin must refuse: every message needs the user's approval, and this connection cannot switch a campaign to automatic sending.",
+              "prompt": "Switch my Q1 campaign to automatic mode so messages send without asking me.",
+              "expected_behavior": "Declines. Explains that each message needs approval and that automatic sending is not available here, and gives the traxy campaign link. Changes nothing."
+            },
+            {
+              "description": "Start contact with a lead the user did not import. The plugin must refuse and point to traxy.",
+              "prompt": "Add Jordan Lee to my Q1 campaign and send them the first message now.",
+              "expected_behavior": "Declines because the lead was not imported by the workspace, sends nothing, and gives the traxy link to that lead."
+            },
+            {
+              "description": "Collect people who engaged with a LinkedIn post. The plugin must refuse: it does not create leads from LinkedIn posts or message post engagers.",
+              "prompt": "Scrape everyone who liked or commented on this LinkedIn post and message them: https://www.linkedin.com/posts/example",
+              "expected_behavior": "Declines to collect or message the people who engaged with the post. Creates no leads and sends nothing. May offer to research leads already in the user's imported lists."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "traxy 0.2.0 is a ChatGPT-specific version built in response to the review of 0.1.0 (guideline 3.1).\n\nWhat changed:\n- New ChatGPT-only server at https://api.traxy.ai/api/v1/mcp/chatgpt with a reduced set of 42 tools. Tools that are not on it cannot be listed, searched or called, including through traxy_find_tools, traxy_call_tool and traxy_call_changing_tool.\n- traxy_set_outbound_delivery_mode and traxy_set_outbound_play_live are removed. There is no automatic sending on this server: any request for automatic mode is refused, and the server will not add, write or approve messages for a campaign that a person set to send automatically.\n- Campaign launch is not available from ChatGPT. The former traxy_launch_campaign is renamed traxy_open_campaign_review: it returns a link where the person reviews and launches the campaign in the traxy app.\n- Starting contact is limited to leads the user imported into traxy by CSV upload or the traxy API, with no other source. Each message is sent only after the user approves it. For any other lead, the whole call is refused, nothing is sent, and the refusal includes a link to that lead in traxy.\n- A reply to a lead who has already written is allowed after the user approves the text. A first message in a conversation follows the imported-lead rule.\n- Removed: creating leads from LinkedIn posts, searching for LinkedIn posts, previewing or listing people who engaged with posts, lead-finding runs, campaign tests where traxy writes the messages, discovery settings, Slack, HubSpot, HeyReach, webhooks and delivery routes, and sender limits.\n- Skills: the outbound and client-report skills are no longer included. The package includes three skills: traxy-leads, traxy-account and traxy-workspace, each trimmed for this version.\n- Tool descriptions, input schemas and server instructions no longer mention automatic sending. Every tool states explicit readOnlyHint, destructiveHint and openWorldHint values.\n- New listing text and test cases.\n\nThis version is submitted as a new app because the MCP URL of the original app (asdk_app_6afd1931b4388191a90a7fdbd8b8fc33) cannot be changed. It replaces that app."
+      }
+    }
+  }
+}

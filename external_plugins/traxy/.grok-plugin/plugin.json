@@ -1,0 +1,25 @@
+{
+  "name": "traxy",
+  "version": "1.6.29",
+  "description": "traxy is the AI GTM engine for B2B teams. Find B2B leads, run ICP prospecting, and manage LinkedIn and email outbound through the hosted traxy MCP server with OAuth.",
+  "author": {
+    "name": "traxy",
+    "url": "https://traxy.ai"
+  },
+  "homepage": "https://traxy.ai",
+  "repository": "https://github.com/traxy-ai/traxy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "traxy",
+    "traxy mcp",
+    "traxy leads",
+    "traxy outbound"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "traxy": {
+      "url": "https://api.traxy.ai/api/v1/mcp"
+    }
+  }
+}
