@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "ambar": {
+      "sha": "cb6ea032688002cf888004822b9bf1f882e8f036",
+      "version": "0.4.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ambar",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ambar-upper-air",
+            "description": "Use only when the user explicitly asks for Ambar Mesh (ambarmesh.com) or has already selected the ambar plugin. Queries…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",

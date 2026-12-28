@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ambar",
+      "description": "Live global 10-35 km upper-air observatory by Ambar Mesh (operated by Maplore): active solar pico balloons, 24h weather radiosondes, ~1,900 volunteer HF SDR listeners, live 250 hPa ECMWF jet stream, and embedded SQLite ECMWF IFS vs. NOAA GFS wind verification history.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/maplore/ambar-mcp.git",
+        "sha": "cb6ea032688002cf888004822b9bf1f882e8f036"
+      },
+      "homepage": "https://ambarmesh.com/mcp/",
+      "keywords": ["ambar", "ambar mesh", "ambarmesh", "ambarmesh.com", "ambar mcp"],
+      "domains": ["ambarmesh.com"]
     }
   ]
 }
