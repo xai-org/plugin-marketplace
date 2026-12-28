@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "octoque",
+      "description": "Octoque social media scheduling. Schedule one video, photo or text post to Instagram, TikTok, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky, Reddit and Google Business Profile, each at its golden hour, from Grok. Ships the octoque CLI skill and the hosted Octoque MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/zenproductsai/octoque-agent.git",
+        "sha": "08f5661969c75d4b080199342a3dfd17c50e7b11"
+      },
+      "homepage": "https://octoque.com/agents",
+      "keywords": ["octoque", "octoque schedule", "schedule with octoque"],
+      "domains": ["octoque.com"],
+      "author": {
+        "name": "Octoque",
+        "url": "https://octoque.com"
+      }
     }
   ]
 }
