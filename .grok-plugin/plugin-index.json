@@ -1897,6 +1897,32 @@
           }
         ]
       }
+    },
+    "yottamod": {
+      "sha": "460bab62baa7dae76c6bd027f0cc608a33707227",
+      "version": "0.6.52",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "yottamod",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "briefing",
+            "description": "Sum up recent activity, usage, verified outcomes and unfinished work in the project you have open."
+          },
+          {
+            "name": "spend",
+            "description": "Show this month's AI spend in the project you have open, with a month-end forecast, cache hit rate, spend per commit an…"
+          },
+          {
+            "name": "weekly",
+            "description": "Review this week, Monday through now, in the project you have open. Covers what got done, what it cost and what is stil…"
+          }
+        ]
+      }
     }
   }
 }
