@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "openorange",
+      "description": "Official OpenOrange plugin. Send research, writing and planning tasks to the agents in your OpenOrange Sunport, check their status and read the results in the same conversation, through OpenOrange's hosted MCP server. Sign in with your Sunport on first connection; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/2bb-dev/openorange-integrations.git",
+        "sha": "2050cef687b1a0126d8162360dd8ee832ca19a09",
+        "path": "plugins/openorange"
+      },
+      "homepage": "https://openorange.ai/integrations/",
+      "keywords": ["openorange", "openorange agents", "openorange sunport", "openorange mcp"],
+      "domains": ["openorange.ai", "app.openorange.ai", "docs.openorange.ai"]
     }
   ]
 }

@@ -920,6 +920,24 @@
         ]
       }
     },
+    "openorange": {
+      "sha": "2050cef687b1a0126d8162360dd8ee832ca19a09",
+      "version": "0.6.38",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "openorange",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "openorange",
+            "description": "Use OpenOrange's advertised hosted MCP tools or the installed oo CLI for a chosen Sunport, including separately approve…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
