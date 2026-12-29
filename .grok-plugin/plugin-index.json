@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "apple-docs-2-0": {
+      "sha": "4c62ef66970595c6aa36ab9b6deb108289ad71ca",
+      "version": "3.2.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "docs",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "apple-docs",
+            "description": "Look up Apple's developer documentation, Human Interface Guidelines, App Store Connect Help, sample code and WWDC sessi…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
