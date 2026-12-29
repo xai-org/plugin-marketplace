@@ -1271,21 +1271,21 @@
       }
     },
     "spiral-gate": {
-      "sha": "5099095138d70a94376a67c11b374596ede79fa0",
-      "version": "0.1.0",
+      "sha": "0779be91703f02fb50773638047a27181d166afb",
+      "version": "0.2.0",
       "components": {
         "hooks": [
           {
             "name": "PostToolUse",
-            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
           },
           {
             "name": "PostToolUseFailure",
-            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
           },
           {
             "name": "PreToolUse",
-            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
           },
           {
             "name": "UserPromptSubmit"
