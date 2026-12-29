@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "dhi-bursa-malaysia",
+      "description": "Bursa Malaysia (KLSE) company data from DHI-AI (hosted MCP server + skill). Search listed companies, read their announcements to the exchange and the full text, and get PATAMI, audit opinions, PN17 status and director changes. Sign in with your DHI account; no API key needed. Run independently by DHI-AI; not operated by Bursa Malaysia.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DHI-AI/bursa-malaysia-mcp.git",
+        "sha": "ac9653d7169c3e6b2ee0d50025bff7f025e98c3c"
+      },
+      "homepage": "https://my-mcp.dhi-ai.com/account/docs",
+      "keywords": ["bursa malaysia", "bursa", "klse", "dhi-ai", "bursa announcements", "bursa malaysia announcements", "patami", "pn17"],
+      "domains": ["my-mcp.dhi-ai.com", "dhi-ai.com"],
+      "author": {
+        "name": "DHI-AI",
+        "url": "https://dhi-ai.com"
+      }
     }
   ]
 }
