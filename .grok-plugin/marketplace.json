@@ -505,6 +505,22 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "siml-shop",
+      "description": "Find products across US online stores by words, link or photo, compare flights and hotels, and follow your orders.",
+      "category": "shopping",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/siml-shop"
+      },
+      "homepage": "https://siml.sh",
+      "keywords": ["siml", "siml shop"],
+      "domains": ["siml.sh", "app.siml.sh"],
+      "author": {
+        "name": "SIML INC",
+        "url": "https://siml.sh"
+      }
     }
   ]
 }
