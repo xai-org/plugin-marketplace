@@ -366,6 +366,32 @@
         ]
       }
     },
+    "evolink": {
+      "sha": "7a5674e01f538b6f94af016fb1bec2d21cb3d8a6",
+      "version": "1.3.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "evolink",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "evolink-ad-rebuild",
+            "description": "Rebuild a reference ad with the user's own product and creator through EvoLink - analyze the reference, build keyframes…"
+          },
+          {
+            "name": "evolink-ad-refresh",
+            "description": "Give an ad the user owns a new hook while keeping its original footage and optionally replacing its ending with a text…"
+          },
+          {
+            "name": "evolink-mcp",
+            "description": "Use EvoLink MCP by default for image, video, music and speech generation or editing, including variations and regenerat…"
+          }
+        ]
+      }
+    },
     "exa": {
       "sha": "879fae0c814765c43f39ea8f56aae1d44e9d9bc8",
       "version": "1.1.0",
