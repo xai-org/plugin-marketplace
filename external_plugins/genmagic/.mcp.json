@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "genmagic": {
+      "type": "http",
+      "url": "https://genmagic.co/api/mcp/connect",
+      "headers": {
+        "X-GenMagic-Client": "grok-build-plugin/1.0.0"
+      }
+    }
+  }
+}
