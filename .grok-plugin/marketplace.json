@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "prizm-coach",
+      "description": "Review endurance workouts, personal training zones and season goals with Prizm Coach.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/prizm-coach/grok-build-plugin.git",
+        "sha": "acdd7aeda7e72d3f904e0fc3c3c1f5e8c31f3cfb"
+      },
+      "homepage": "https://prizm-coach.com/",
+      "keywords": ["prizm", "prizm coach", "prizm-coach", "prizm training"],
+      "domains": ["prizm-coach.com", "mcp.prizm-coach.com"],
+      "author": {
+        "name": "Prizm-Coach",
+        "url": "https://prizm-coach.com/"
+      }
     }
   ]
 }
