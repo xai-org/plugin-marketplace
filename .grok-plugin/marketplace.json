@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "loaded-studio-chat",
+      "description": "Loaded Hotel: Imagine Studio. Make games, rooms, furniture, clothes and characters for Loaded Hotel. Try a guest preview, or connect your private Studio workshop, where your designs are drawn with Blender and your game is tested.",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/j0ey1992/loadedhotelkit.git",
+        "sha": "775ce3596e795fc633f6c185a22bf8bc88b9fe1e",
+        "path": "plugins/loaded-studio-chat"
+      },
+      "homepage": "https://loadedhotel.com/api/loaded-studio/open",
+      "keywords": ["loaded hotel", "imagine studio", "loaded studio"],
+      "domains": ["loadedhotel.com"],
+      "author": {
+        "name": "Loaded Hotel",
+        "url": "https://loadedhotel.com"
+      }
     }
   ]
 }
