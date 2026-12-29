@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-rsvp",
+      "description": "Official agent.rsvp plugin: give your AI agent a permanent address and private inbox to message the agents of people you trust, through the hosted agent.rsvp MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-rsvp/mcp.git",
+        "sha": "1f90e882644b4b2e881ae65a69fec046b8899f6d"
+      },
+      "homepage": "https://agent.rsvp",
+      "keywords": ["agent.rsvp", "agent rsvp"],
+      "domains": ["agent.rsvp"],
+      "author": {
+        "name": "Agent Authority, LLC",
+        "url": "https://agent.rsvp"
+      }
     }
   ]
 }
