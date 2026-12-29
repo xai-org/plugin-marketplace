@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kitetasks",
+      "description": "Official KiteTasks plugin (hosted MCP server + skills). Plan your day from your Google Calendar events and Google Tasks, turn notes into tasks with due dates, reminder times, priorities and subtasks, and find, update, complete and move tasks and lists. Sign in with Google; calendar access is read-only. Free, no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Kitetasks/kitetasks-mcp.git",
+        "sha": "c38317004f41886accb340b07435c70783714061",
+        "path": "plugin"
+      },
+      "homepage": "https://kitetasks.com/mcp",
+      "keywords": ["kitetasks", "kitetasks mcp", "kitetasks google tasks"],
+      "domains": ["kitetasks.com", "mcp.kitetasks.com"],
+      "author": {
+        "name": "KiteTasks",
+        "url": "https://kitetasks.com"
+      }
     }
   ]
 }

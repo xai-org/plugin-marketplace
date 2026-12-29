@@ -692,6 +692,28 @@
         ]
       }
     },
+    "kitetasks": {
+      "sha": "c38317004f41886accb340b07435c70783714061",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kitetasks",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capture-tasks",
+            "description": "Turn notes, an email, a meeting summary or a project plan the user shares into KiteTasks in Google Tasks, with due date…"
+          },
+          {
+            "name": "plan-my-day",
+            "description": "Plan the user's day from their KiteTasks tasks and Google Calendar events, showing each meeting with its calendar, the…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
