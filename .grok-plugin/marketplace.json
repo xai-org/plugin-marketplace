@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "firmkit",
+      "description": "Official Firmkit plugin: start and run a company from Grok through the hosted Firmkit MCP server. Build and host its website and apps, use your own domain, read and send company email, take Stripe payments in your own account, and see analytics. Includes six skills, from a first landing page to a weekly review.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/firmkit-ai/firmkit-agent.git",
+        "sha": "5accdb25feafd2bab09cc8efbb02961c23f94462"
+      },
+      "homepage": "https://firmkit.ai",
+      "keywords": ["firmkit", "firmkit mcp"],
+      "domains": ["firmkit.ai"],
+      "author": {
+        "name": "Firmkit",
+        "url": "https://firmkit.ai"
+      }
     }
   ]
 }
