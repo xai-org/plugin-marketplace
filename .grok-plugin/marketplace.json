@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rabbitsync",
+      "description": "Create and manage RabbitSync AI-powered syncs between your apps (hosted MCP server + skills). Set up a sync, find out why one is failing, and work through conflicts. Sign in with your RabbitSync account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rabbitsyncio/rabbitsync-grok-plugin.git",
+        "sha": "a518530f046085b60ab0d2adb7afe4d7ea3342c8"
+      },
+      "homepage": "https://docs.rabbitsync.io/mcp/grok-build",
+      "keywords": [
+        "rabbitsync",
+        "rabbitsync mcp"
+      ],
+      "domains": [
+        "rabbitsync.io",
+        "app.rabbitsync.io"
+      ]
     }
   ]
 }
