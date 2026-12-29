@@ -1270,6 +1270,28 @@
         ]
       }
     },
+    "splatchat": {
+      "sha": "f821ed8d9981fd5a7146d61095bf72e8b94fb1a0",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "splatchat",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "splatchat-connect",
+            "description": "Connect your editor or coding agent to Splatchat. Use when installing the plugin, signing in, checking the connection o…"
+          },
+          {
+            "name": "splatchat-meeting-bot",
+            "description": "Send a Splatchat character into a video meeting (Google Meet, Microsoft Teams, Jitsi and others) as a talking participa…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",

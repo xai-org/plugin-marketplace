@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "splatchat",
+      "description": "Chat with your Splatchat AI characters and manage what they remember. Signs in with OAuth through Splatchat's remote MCP server. With more scopes it also runs knowledge bases, meeting bots, clips and broadcasts.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/splatchatdotcom/splatchat-cursor.git",
+        "sha": "f821ed8d9981fd5a7146d61095bf72e8b94fb1a0"
+      },
+      "homepage": "https://splatchat.com/docs/mcp",
+      "keywords": ["splatchat", "splatchat character", "splatchat meeting bot"],
+      "domains": ["splatchat.com"],
+      "author": {
+        "name": "Splatchat",
+        "url": "https://splatchat.com"
+      }
     }
   ]
 }
