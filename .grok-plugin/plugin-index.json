@@ -958,6 +958,42 @@
         ]
       }
     },
+    "postory": {
+      "sha": "4fa5a9261caac6b1ff49624898cc376234da7ed9",
+      "version": "0.2.243",
+      "components": {
+        "commands": [
+          {
+            "name": "daily-brief",
+            "description": "New posts, replies waiting and failed posts since a time you pick."
+          },
+          {
+            "name": "plan-week",
+            "description": "Draft a week of posts for X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Tel…"
+          },
+          {
+            "name": "reply-inbox",
+            "description": "Draft answers to replies people left on your X, Threads, Bluesky, Instagram or Facebook posts, then send the ones you p…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "postory",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "postory",
+            "description": "Draft, schedule and publish posts on X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Ma…"
+          },
+          {
+            "name": "postory-video",
+            "description": "Make AI pictures and videos in Postory from here, like an experienced director (avatars and characters, product shots,…"
+          }
+        ]
+      }
+    },
     "pstack": {
       "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb",
       "version": "0.15.51",
