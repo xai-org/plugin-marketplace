@@ -79,6 +79,32 @@
         ]
       }
     },
+    "bookstorez": {
+      "sha": "2326ada531eaf8d93f1b074f5233bcb99eb6d536",
+      "version": "1.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "bookstorez",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-started",
+            "description": "Set up Bookstorez after installing it. Use when someone has just connected Bookstorez, asks what it can do, or asks how…"
+          },
+          {
+            "name": "list-a-product",
+            "description": "Get a finished PDF, EPUB, template or printable ready to sell on Bookstorez, with its title, description, category, pri…"
+          },
+          {
+            "name": "make-a-book",
+            "description": "Write an ebook, guide, workbook, journal or planner with someone and have Bookstorez turn it into a designed PDF with a…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",
