@@ -693,8 +693,8 @@
       }
     },
     "loaded-studio-chat": {
-      "sha": "e9665d6dae7e1166b158382f72525e608577e173",
-      "version": "0.3.2",
+      "sha": "5f68ccb407579024d82f7bffb79be5ab4ce94071",
+      "version": "0.5.1",
       "components": {
         "mcpServers": [
           {
@@ -703,6 +703,14 @@
           }
         ],
         "skills": [
+          {
+            "name": "build-creation",
+            "description": "Build any game or room for Loaded Hotel from an idea, with its own rules, movement, models, walls and floor, and improv…"
+          },
+          {
+            "name": "build-furniture",
+            "description": "Design furniture for the Loaded Hotel shop from an idea, one piece or a whole line that belongs together, painted with…"
+          },
           {
             "name": "design-room",
             "description": "Design, revise, sync or reopen playable isometric rooms, arcade puzzles, crystal hunts and timed races with Loaded Hote…"
