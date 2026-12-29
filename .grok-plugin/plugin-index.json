@@ -114,6 +114,24 @@
         ]
       }
     },
+    "callmerlin": {
+      "sha": "f9b0eb05bbc99ebcd5a2b8250132349bb2313515",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "callmerlin",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "callmerlin",
+            "description": "Connect to CallMerlin Remote MCP for calls, cases, cash-in, SEPA, approvals and workflows under PIN rights."
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "9d8807965bf75af31355836283684672de97c3c8",
       "version": "1.17.0",
