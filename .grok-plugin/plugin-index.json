@@ -1270,6 +1270,35 @@
         ]
       }
     },
+    "spiral-gate": {
+      "sha": "5099095138d70a94376a67c11b374596ede79fa0",
+      "version": "0.1.0",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostToolUse",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+          },
+          {
+            "name": "PostToolUseFailure",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+          },
+          {
+            "name": "PreToolUse",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|run_terminal_command|Bash)$"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "skills": [
+          {
+            "name": "goal",
+            "description": "Write down or change the project goal in GOAL.md, or answer when and why the goal changed. Use when the user states a g…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
