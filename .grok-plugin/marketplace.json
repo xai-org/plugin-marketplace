@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "apple-docs-2-0",
+      "description": "Apple's developer documentation, Human Interface Guidelines, App Review Guidelines, sample code and 1,700 WWDC sessions with transcripts, so Grok looks an Apple API up before it writes it. No API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mishafyi/Apple-Docs-2.0-MCP.git",
+        "sha": "4c62ef66970595c6aa36ab9b6deb108289ad71ca",
+        "path": "agent-plugin"
+      },
+      "homepage": "https://github.com/mishafyi/Apple-Docs-2.0-MCP",
+      "keywords": ["apple docs mcp", "apple docs 2.0"],
+      "author": {
+        "name": "MishaFYI",
+        "url": "https://github.com/mishafyi"
+      }
     }
   ]
 }
