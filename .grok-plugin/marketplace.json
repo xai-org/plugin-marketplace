@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "logbrew",
+      "description": "Official LogBrew plugin. Error logging that lets your AI fix every bug. The hosted LogBrew MCP server lets Grok Build read errors, stack traces, logs, traces, and product analytics from the projects you approve, and 4 skills debug a production error, add error tracking to an app, read product analytics, and check a release. Generous free tier, no card needed.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/LogBrewCo/skills.git",
+        "sha": "3354db889541974017d2e823b7afdbc1cc8f2037",
+        "path": "plugins/logbrew"
+      },
+      "homepage": "https://logbrew.co",
+      "keywords": ["logbrew"],
+      "domains": ["logbrew.co", "docs.logbrew.co"]
     }
   ]
 }
