@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "openfigma",
+      "description": "Reads and edits the Figma files you have open in the Figma desktop app: builds code from a design, draws whole screens, and changes texts, styles, variables and components. Works on Figma's free plan, without an API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mishafyi/OpenFigma-MCP.git",
+        "sha": "7771dba8512b9c27a1557e95245937854dd04eb1",
+        "path": "agent-plugin"
+      },
+      "homepage": "https://github.com/mishafyi/OpenFigma-MCP",
+      "keywords": ["openfigma", "openfigma mcp"],
+      "author": {
+        "name": "MishaFYI",
+        "url": "https://github.com/mishafyi"
+      }
     }
   ]
 }

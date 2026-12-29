@@ -920,6 +920,24 @@
         ]
       }
     },
+    "openfigma": {
+      "sha": "7771dba8512b9c27a1557e95245937854dd04eb1",
+      "version": "0.8.3",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "openfigma",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "openfigma",
+            "description": "Read and edit Figma files with the OpenFigma MCP server and its Figma plugin, from pages, layers and components with th…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
