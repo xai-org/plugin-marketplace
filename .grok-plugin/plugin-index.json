@@ -1482,6 +1482,40 @@
         ]
       }
     },
+    "taskhold": {
+      "sha": "09a6da801f0eb139a2252945c567f99d62587463",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "taskhold",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "taskhold",
+            "description": "Work from the task list the user shares with their coding agents through the Taskhold MCP server (https://taskhold.com/…"
+          },
+          {
+            "name": "taskhold-ask-when-blocked",
+            "description": "When you need a decision, access or approval from the person, ask it on Taskhold's board as one question they can answe…"
+          },
+          {
+            "name": "taskhold-for-jira",
+            "description": "Hand Jira issues to coding agents and report their progress, using the Taskhold for Jira tools on Atlassian's MCP serve…"
+          },
+          {
+            "name": "taskhold-live-progress",
+            "description": "Report your progress on Taskhold's live board while you work, so the person can see how far along each task is without…"
+          },
+          {
+            "name": "taskhold-todos-to-tasks",
+            "description": "Turn TODO, FIXME and HACK comments in a codebase into Taskhold tasks that keep the file path and line number, so the ba…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
       "version": "2.4.3",

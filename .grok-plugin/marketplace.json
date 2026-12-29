@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taskhold",
+      "description": "Official Taskhold integration (remote MCP server and skill). Taskhold is a task list shared by you and your AI coding agents, with a live board of what each agent is doing.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/gettaskhold/taskhold-plugin.git",
+        "sha": "09a6da801f0eb139a2252945c567f99d62587463"
+      },
+      "homepage": "https://taskhold.com",
+      "keywords": ["taskhold", "taskhold mcp", "taskhold letters", "taskhold mail"],
+      "domains": ["taskhold.com"]
     }
   ]
 }
