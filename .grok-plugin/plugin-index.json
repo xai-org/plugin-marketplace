@@ -1485,8 +1485,8 @@
       }
     },
     "tabularia": {
-      "sha": "f4ab630352c93cb9961bd58b38b838d28b3d8970",
-      "version": "1.0.1",
+      "sha": "1861de72d46ace7154ae1f50ec201490a341271e",
+      "version": "1.1.0",
       "components": {
         "mcpServers": [
           {
@@ -1502,6 +1502,10 @@
           {
             "name": "article-edit",
             "description": "Edit an article, essay, blog post or newsletter in Tabularia — its headline, opening, structure, length and ending — fo…"
+          },
+          {
+            "name": "character-read",
+            "description": "Read one character, or the few who matter most, through a whole Tabularia novel, series, or script — what drives them,…"
           },
           {
             "name": "continuity-check",
@@ -1521,7 +1525,7 @@
           },
           {
             "name": "navigation",
-            "description": "Find the exact published page or working Studio source, start a new manuscript for a Writer who has none, connect an op…"
+            "description": "Find the Writer's book or the published page they mean, start a new manuscript for a Writer who has none, and read a pu…"
           },
           {
             "name": "nonfiction-read",
@@ -1532,8 +1536,12 @@
             "description": "Read the opening pages of a Tabularia Manuscript the way an agent or acquiring editor reads a submission, and say wheth…"
           },
           {
+            "name": "planning-notes",
+            "description": "Read, save, and keep up to date the planning notes beside a Tabularia book — its brief, decisions, plan, and open quest…"
+          },
+          {
             "name": "prose-read",
-            "description": "Read a Tabularia chapter's prose at the sentence level — rhythm, repetition, adverbs, dialogue balance, readability — f…"
+            "description": "Read a Tabularia chapter's prose at the sentence level — rhythm, repetition, adverbs, dialogue balance, readability, ov…"
           },
           {
             "name": "review-triage",
@@ -1558,6 +1566,10 @@
           {
             "name": "story-thread-draft",
             "description": "Build a Timeline or select filtered Outline rows, then revise the passages they cover in an inactive Draft the Writer c…"
+          },
+          {
+            "name": "storyboard",
+            "description": "Storyboard a scene, chapter, script, or whole story in Tabularia — break it into shots or moments, lay them on a Timeli…"
           },
           {
             "name": "structural-read",
