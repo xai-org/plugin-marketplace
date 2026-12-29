@@ -650,6 +650,24 @@
         ]
       }
     },
+    "ftw-offer-desk": {
+      "sha": "955fe8c04b8be8be6ff52841e7ac2694e8d69297",
+      "version": "0.2.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "ftw",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "ftw-trade",
+            "description": "Find, inspect, prepare, and accept signed offers for unique assets and tokens on FTW.AG's Sui testnet. Use when the use…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
