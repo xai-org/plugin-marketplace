@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "workstellar",
+      "description": "Work in Stellar, the property-operations platform from Workstellar.ai: read and update work orders, permits and inspections, equipment and locations, signed in with your own Workstellar account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/workstellarai/stellar-plugin.git",
+        "sha": "c1d3c61960b4716a90448fccfc518a7b25a59379"
+      },
+      "homepage": "https://workstellar.ai",
+      "keywords": ["workstellar", "workstellar.ai", "stellar work orders"],
+      "domains": ["workstellar.ai", "api.workstellar.ai"],
+      "author": {
+        "name": "Workstellar",
+        "email": "support@workstellar.ai",
+        "url": "https://workstellar.ai"
+      }
     }
   ]
 }
