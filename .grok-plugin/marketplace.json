@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "bookstorez",
+      "description": "Official Bookstorez plugin: write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting as a draft in your Bookstorez shop.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Harber-Glaves/bookstorez.git",
+        "sha": "2326ada531eaf8d93f1b074f5233bcb99eb6d536",
+        "path": "plugins/bookstorez"
+      },
+      "homepage": "https://bookstorez.io/connect-ai",
+      "keywords": ["bookstorez", "bookstorez ebook", "bookstorez shop"],
+      "domains": ["bookstorez.io"],
+      "version": "1.0.1",
+      "author": {
+        "name": "Harber Glaves Trading Ltd",
+        "email": "hello@bookstorez.io",
+        "url": "https://bookstorez.io"
+      }
     }
   ]
 }
