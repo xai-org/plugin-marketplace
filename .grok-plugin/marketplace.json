@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "wavemaker",
+      "description": "Wavemaker is a creative studio in one agent. Make and edit images, video, music, voice, sound effects, ads and HTML5 banners in your own Wavemaker workspace. Signs in with OAuth through Wavemaker's remote MCP server.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AdwaveInc/wavemaker-connectors.git",
+        "sha": "f52a2178630ce33ecb39b798537f0afe794e05f6"
+      },
+      "homepage": "https://wavemaker.io/docs/mcp",
+      "keywords": ["wavemaker", "wavemaker video", "wavemaker ad", "wavemaker banner"],
+      "domains": ["wavemaker.io"],
+      "author": {
+        "name": "Wavemaker",
+        "url": "https://wavemaker.io"
+      }
     }
   ]
 }
