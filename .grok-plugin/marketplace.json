@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "claap",
+      "description": "Work with your Claap data from Grok: search and read meeting recordings, transcripts, deals, companies, contacts and emails, prepare meetings, update deals and contacts, share recordings and invite users, through the official hosted Claap MCP server (OAuth).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/claap-app/claap-plugin.git",
+        "sha": "460ee52ea8fb810165de7146348be3b49e03fa8a"
+      },
+      "homepage": "https://docs.claap.io/mcp/setup",
+      "keywords": ["claap", "claap recording", "claap mcp"],
+      "domains": ["claap.io", "app.claap.io", "docs.claap.io"]
     }
   ]
 }
