@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-pay-plugin",
+      "description": "Clink is the Agentic Commerce Layer for AI agents: connect your Clink wallet to discover products from supported merchants, check orders, and pay within an explicit purchase authorization.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/clinkpay/agent-pay-plugin.git",
+        "sha": "40f51134c453a5ac24da0983b8bec9d807cc053b"
+      },
+      "homepage": "https://clink.ai",
+      "keywords": ["clink", "agentic commerce", "payments"],
+      "domains": ["clink.ai", "api.clink.ai"]
     }
   ]
 }
