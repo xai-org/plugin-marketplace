@@ -508,12 +508,12 @@
     },
     {
       "name": "spiral-gate",
-      "description": "Keeps a coding agent's goal from changing without you. GOAL.md changes only when you approve, and each question shows whether the change matches your messages or is the agent's own proposal.",
+      "description": "Keeps a coding agent's goal from changing without you. GOAL.md changes only when you approve, each question shows whether the change matches your messages or is the agent's own proposal, and the goal returns after the conversation is summarized.",
       "category": "development",
       "source": {
         "source": "url",
         "url": "https://github.com/dv9m59gnz8-cyber/spiral-gate.git",
-        "sha": "0779be91703f02fb50773638047a27181d166afb"
+        "sha": "5096e373ad5440c2d126199bf04c0559a3894eac"
       },
       "homepage": "https://github.com/dv9m59gnz8-cyber/spiral-gate",
       "keywords": ["spiral-gate", "spiral gate"],

@@ -1271,10 +1271,13 @@
       }
     },
     "spiral-gate": {
-      "sha": "0779be91703f02fb50773638047a27181d166afb",
-      "version": "0.2.0",
+      "sha": "5096e373ad5440c2d126199bf04c0559a3894eac",
+      "version": "0.3.0",
       "components": {
         "hooks": [
+          {
+            "name": "PostCompact"
+          },
           {
             "name": "PostToolUse",
             "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
@@ -1288,6 +1291,10 @@
             "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
           },
           {
+            "name": "SessionStart",
+            "description": "^compact$"
+          },
+          {
             "name": "UserPromptSubmit"
           }
         ],
@@ -1295,6 +1302,10 @@
           {
             "name": "goal",
             "description": "Write down or change the project goal in GOAL.md, or answer when and why the goal changed. Use when the user states a g…"
+          },
+          {
+            "name": "ledger",
+            "description": "Show when the goals of one or more projects changed, whose idea each change was, and whether the user agreed. Use when…"
           }
         ]
       }
