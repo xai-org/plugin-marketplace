@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rankbyai",
+      "description": "Rank By AI plugin: the hosted Rank By AI MCP server (OAuth sign-in) and 5 skills to measure how ChatGPT, Gemini and Perplexity answers name a local business, work the sources they cite, write pages and report the counts each month. Paid tools show their cost before they run.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/meestierolff/rankbyai-skills.git",
+        "sha": "eeb9e0b6c79a69f0872c93a345a479fdb5f6b1bb",
+        "path": "plugins/rankbyai"
+      },
+      "homepage": "https://rankbyai.live",
+      "keywords": ["rankbyai", "local-seo", "ai-visibility", "aeo"],
+      "domains": ["rankbyai.live"]
     }
   ]
 }
