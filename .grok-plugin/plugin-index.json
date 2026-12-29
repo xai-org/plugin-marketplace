@@ -2,12 +2,13 @@
   "version": 1,
   "plugins": {
     "agent-pay-plugin": {
-      "sha": "697b194e55ef004880279983a08a1fd72d81b3ee",
+      "sha": "40f51134c453a5ac24da0983b8bec9d807cc053b",
+      "version": "1.0.7",
       "components": {
         "mcpServers": [
           {
             "name": "clink",
-            "description": "http"
+            "description": "streamable-http"
           }
         ],
         "skills": [
