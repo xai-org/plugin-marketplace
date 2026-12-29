@@ -797,12 +797,12 @@
     },
     {
       "name": "studiomeyer-memory",
-      "description": "Stop re-explaining your projects, clients, and decisions every time you start a new chat. StudioMeyer Memory gives your AI a living knowledge graph that grows smarter with every conversation, remembering people, projects, and rules, connecting the dots across chats, and replacing outdated facts cleanly instead of piling up messy notes. Hosted in Germany (EU). Connect in seconds via OAuth with a generous free tier (no credit card required).",
+      "description": "A brain for your AI. Connects your projects, people and decisions and catches contradictions across ChatGPT, Claude and more.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
-        "sha": "2fbb4e1af402056ee583749e94df81e98735efcd",
+        "sha": "bcdafd5b994face27f5373adbceb72f68fc1aa7f",
         "path": "plugins/studiomeyer-memory"
       },
       "homepage": "https://studiomeyer.io/en/services/memory",
@@ -819,12 +819,12 @@
     },
     {
       "name": "studiomeyer-crm",
-      "description": "Nobody likes clicking through ten CRM tabs after a call. StudioMeyer CRM gives your AI 37 MCP tools to manage companies, contacts, deals, follow-ups, pipeline forecasts, and Stripe sync straight from chat. Drop in a note, import from HubSpot or Pipedrive, or ask who needs a follow-up today. Your AI handles the busywork while your data stays safe on dedicated PostgreSQL in Germany (EU). Connect via OAuth and start free, no credit card required.",
+      "description": "Manage companies, contacts, deals and follow-ups from your AI assistant, so you always know what to do next with each customer.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
-        "sha": "2fbb4e1af402056ee583749e94df81e98735efcd",
+        "sha": "bcdafd5b994face27f5373adbceb72f68fc1aa7f",
         "path": "plugins/studiomeyer-crm"
       },
       "homepage": "https://studiomeyer.io/en/services/crm",
@@ -841,12 +841,12 @@
     },
     {
       "name": "studiomeyer-rag",
-      "description": "Tired of AI guessing what's in your contracts, manuals, or reports? StudioMeyer RAG turns your text docs, PDFs, and images into a versioned archive with 18 MCP tools your AI uses to search accurately and quote verbatim, complete with exact PDF page numbers and version history. Ask what changed between two contract revisions or where a deadline hides, and get the real passage instead of a hallucination. Hosted in Germany (EU). Start free via OAuth in seconds, no credit card needed.",
+      "description": "Ask your AI questions about your documents. StudioMeyer RAG searches whole documents and shows the original passage behind each answer.",
       "category": "productivity",
       "source": {
         "source": "url",
         "url": "https://github.com/studiomeyer-io/studiomeyer-marketplace.git",
-        "sha": "2fbb4e1af402056ee583749e94df81e98735efcd",
+        "sha": "bcdafd5b994face27f5373adbceb72f68fc1aa7f",
         "path": "plugins/studiomeyer-rag"
       },
       "homepage": "https://studiomeyer.io/en/services/rag",
