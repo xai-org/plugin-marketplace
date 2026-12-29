@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "regline-research",
+      "description": "Research automotive regulatory documents with source links, version history and page-level provenance.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/regline-io/connectors.git",
+        "sha": "a6ad81e784466bcc7469e21fbb58e79553930c74",
+        "path": "plugins/regline-research"
+      },
+      "homepage": "https://regline.io/",
+      "keywords": ["regline", "regline research"],
+      "domains": ["regline.io", "app.regline.io", "mcp.regline.io"],
+      "author": {
+        "name": "Regline"
+      }
     }
   ]
 }
