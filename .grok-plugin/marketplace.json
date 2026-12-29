@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "gitkb",
+      "description": "Official GitKB plugin: the knowledge layer for your agents. Create, search and version tasks, specs and decisions beside your code through GitKB's local MCP server and skill. Requires git-kb on PATH; no account.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/gitkb/gitkb-grok-plugin.git",
+        "sha": "5be30f232c2db6f10a4e14008cf9b46c2ddd94a5"
+      },
+      "homepage": "https://gitkb.com",
+      "keywords": ["gitkb", "git-kb", "gitkb knowledge base", "gitkb tasks"],
+      "domains": ["gitkb.com"],
+      "author": {
+        "name": "GitKB",
+        "url": "https://gitkb.com"
+      }
     }
   ]
 }

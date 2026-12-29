@@ -650,6 +650,24 @@
         ]
       }
     },
+    "gitkb": {
+      "sha": "5be30f232c2db6f10a4e14008cf9b46c2ddd94a5",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "gitkb",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "gitkb-knowledge",
+            "description": "Use GitKB at the start of any non-trivial task, and whenever the user mentions tasks, specs, decisions, project memory,…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
