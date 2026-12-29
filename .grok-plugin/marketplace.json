@@ -508,14 +508,14 @@
     },
     {
       "name": "qnsqy-cbom",
-      "description": "Finds where classical cryptography is used in files, servers, container images and source code with the open-source, offline program qnsqy-cbom. Explains each finding with its place and what to use instead, writes a Cryptography Bill of Materials (CBOM) in CycloneDX, and makes a post-quantum migration plan.",
+      "description": "Open-source plugin (Apache 2.0 license) that finds where classical cryptography is used in your project and names the NIST standardized algorithm to move to. It makes a post-quantum migration plan, and it writes a CBOM in CycloneDX when you ask for one.",
       "category": "security",
       "source": {
         "source": "url",
         "url": "https://github.com/quantumsequrity/qnsqy-cbom-plugin.git",
-        "sha": "4a14530925613ab1c87e4a47e61d8e6c701c36a5"
+        "sha": "42f00307d00ca733a0d8014be77587267a3708ce"
       },
-      "homepage": "https://github.com/quantumsequrity/qnsqy-cbom",
+      "homepage": "https://github.com/quantumsequrity/qnsqy-cbom-plugin",
       "keywords": ["qnsqy-cbom", "qnsqy", "qnsqy cbom", "quantum sequrity"],
       "domains": ["quantumsequrity.com"]
     }
