@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "genmagic",
+      "description": "Images, video clips, voices and music for your project from 90+ media models, with each price shown before anything is made.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/genmagic"
+      },
+      "homepage": "https://genmagic.co/grok-build",
+      "keywords": ["genmagic", "genmagic video", "genmagic image", "genmagic mcp"],
+      "domains": ["genmagic.co"],
+      "version": "1.0.0",
+      "author": {
+        "name": "GenMagic",
+        "email": "hello@genmagic.co",
+        "url": "https://genmagic.co"
+      }
     }
   ]
 }
