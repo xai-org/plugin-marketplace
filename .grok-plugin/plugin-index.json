@@ -79,6 +79,56 @@
         ]
       }
     },
+    "blackbox": {
+      "sha": "4bca7551e48335cc104e16dd4d61ee51f14feb98",
+      "version": "0.1.1",
+      "components": {
+        "commands": [
+          {
+            "name": "blackbox",
+            "description": "BlackBox | Show status, or list tasks and start a new one if requested"
+          },
+          {
+            "name": "checkpoint",
+            "description": "BlackBox | Record a checkpoint with a concise progress note"
+          },
+          {
+            "name": "deadends",
+            "description": "BlackBox | Show deadends and identify repeated failed approaches"
+          },
+          {
+            "name": "drift",
+            "description": "BlackBox | Run drift and review unexpected paths"
+          },
+          {
+            "name": "handoff",
+            "description": "BlackBox | Run handoff and summarize for another developer"
+          },
+          {
+            "name": "proof",
+            "description": "BlackBox | Record proof only from observed checks, or show status if evidence is missing"
+          },
+          {
+            "name": "receipt",
+            "description": "BlackBox | Run receipt and flag stale or missing evidence"
+          },
+          {
+            "name": "recover",
+            "description": "BlackBox | Run recover and propose one safe next step without changing files"
+          },
+          {
+            "name": "why",
+            "description": "BlackBox | Show why, distinguishing the latest observed failure from conjecture"
+          }
+        ],
+        "skills": [
+          {
+            "name": "blackbox",
+            "description": "Record local Git task checkpoints, failed attempts, scope drift and test evidence. Use when asked for BlackBox, recover…"
+          }
+        ]
+      }
+    },
     "browser-use": {
       "sha": "264716fe9f4e24557e20d27ec6debef34d7387f1",
       "version": "0.1.1",

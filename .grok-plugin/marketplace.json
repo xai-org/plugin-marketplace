@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "blackbox",
+      "version": "0.1.1",
+      "description": "Record Git task checkpoints and reported test results, flag stale evidence and unexpected paths, and prepare recovery notes.",
+      "author": {
+        "name": "RAMZISS"
+      },
+      "license": "MIT",
+      "keywords": [
+        "ramziss blackbox",
+        "ramziss-blackbox"
+      ],
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ramz1ss/BlackBox.git",
+        "path": "external_plugins/blackbox",
+        "sha": "4bca7551e48335cc104e16dd4d61ee51f14feb98"
+      },
+      "homepage": "https://github.com/ramz1ss/BlackBox"
     }
   ]
 }
