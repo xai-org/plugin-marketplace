@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "loaded-studio-chat",
+      "description": "Loaded Hotel: Imagine Studio. Design and revise playable isometric rooms, crystal hunts and rooftop races. Try a guest preview or connect a Loaded Hotel account to sync and reopen builds.",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/j0ey1992/loadedhotelkit.git",
+        "sha": "0b35f9b87d35bd4d32eb0dc86475d149bf2802da",
+        "path": "plugins/loaded-studio-chat"
+      },
+      "homepage": "https://loadedhotel.com/api/loaded-studio/open",
+      "keywords": ["loaded hotel", "imagine studio", "loaded studio"],
+      "domains": ["loadedhotel.com"],
+      "author": {
+        "name": "Loaded Hotel",
+        "url": "https://loadedhotel.com"
+      }
     }
   ]
 }
