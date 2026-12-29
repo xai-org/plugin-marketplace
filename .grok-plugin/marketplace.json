@@ -505,6 +505,33 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ftw-offer-desk",
+      "description": "Trade peer-to-peer offers for unique assets and tokens on FTW.AG's Sui testnet. Find offers, prepare unsigned offers and counter-offers, create browser approval links, and read fees and settlement receipts.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ftw-ag/ftw-agent-plugin.git",
+        "sha": "955fe8c04b8be8be6ff52841e7ac2694e8d69297"
+      },
+      "homepage": "https://ftw.ag/agents",
+      "keywords": [
+        "ftw",
+        "ftw.ag",
+        "ftw offer desk",
+        "ftw offers",
+        "ftw sui",
+        "ftw testnet"
+      ],
+      "domains": [
+        "ftw.ag"
+      ],
+      "version": "0.2.1",
+      "author": {
+        "name": "FTW.AG",
+        "email": "hello@ftw.ag",
+        "url": "https://ftw.ag"
+      }
     }
   ]
 }
