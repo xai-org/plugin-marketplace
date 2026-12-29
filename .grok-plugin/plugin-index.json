@@ -1270,6 +1270,52 @@
         ]
       }
     },
+    "spiral-gate": {
+      "sha": "937777a1e3147f7c916fad8b43fc23e44b420842",
+      "version": "0.4.0",
+      "components": {
+        "hooks": [
+          {
+            "name": "PostCompact"
+          },
+          {
+            "name": "PostToolUse",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash|AskUserQuestion)$"
+          },
+          {
+            "name": "PostToolUseFailure",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash)$"
+          },
+          {
+            "name": "PreToolUse",
+            "description": "^(search_replace|write|Write|Edit|MultiEdit|apply_patch|run_terminal_command|Bash|AskUserQuestion)$"
+          },
+          {
+            "name": "SessionStart",
+            "description": "^compact$"
+          },
+          {
+            "name": "SubagentStart"
+          },
+          {
+            "name": "SubagentStop"
+          },
+          {
+            "name": "UserPromptSubmit"
+          }
+        ],
+        "skills": [
+          {
+            "name": "goal",
+            "description": "Write down or change the project goal in GOAL.md, or answer when and why the goal changed. Use when the user states a g…"
+          },
+          {
+            "name": "ledger",
+            "description": "Show when the goals of one or more projects changed, whose idea each change was, and whether the user agreed. Use when…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
