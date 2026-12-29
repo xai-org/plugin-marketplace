@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "grey",
+      "description": "Official Grey plugin for Norwegian B2B company intelligence. Search 425,000+ active Norwegian AS and ASA companies by what they sell, inspect filed NOK financials and website tech, find operating decision-makers, reveal verified work contacts, and sync records to HubSpot or Pipedrive through Grey's hosted OAuth MCP server.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/greyhq/plugins.git",
+        "sha": "e4356840b06a687901d48dd1f0bcdbfa5bb8c83c",
+        "path": "grey"
+      },
+      "homepage": "https://grey.app",
+      "keywords": ["grey", "greyhq", "grey mcp", "grey.app", "norwegian companies", "brreg"],
+      "domains": ["grey.app", "docs.grey.app"],
+      "author": {
+        "name": "Grey Intelligence AS",
+        "url": "https://grey.app"
+      }
     }
   ]
 }
