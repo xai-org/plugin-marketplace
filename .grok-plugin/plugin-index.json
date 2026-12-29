@@ -1897,6 +1897,40 @@
           }
         ]
       }
+    },
+    "workstellar": {
+      "sha": "c1d3c61960b4716a90448fccfc518a7b25a59379",
+      "version": "0.4.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "stellar",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "chase-overdue-work-orders",
+            "description": "Chase the Stellar work orders that are slipping - past their scheduled date, stuck in a lane, or with an unanswered que…"
+          },
+          {
+            "name": "log-equipment-on-work-order",
+            "description": "Add a unit (an ice machine, walk-in, HVAC unit, fryer...) to a location's equipment list in Stellar from what a work or…"
+          },
+          {
+            "name": "permit-expiry-sweep",
+            "description": "Sweep a Stellar workspace's Compliance register for permits and inspections that are expired, expiring, needed or stuck…"
+          },
+          {
+            "name": "stellar-operating-guide",
+            "description": "The operating rules for an AI working in Stellar (work orders, threads, the Compliance register, equipment, reminders,…"
+          },
+          {
+            "name": "triage-new-work-orders",
+            "description": "Triage the new work orders in Stellar - read each request, look at its photos, check what happened last time elsewhere,…"
+          }
+        ]
+      }
     }
   }
 }
