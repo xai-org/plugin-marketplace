@@ -1188,6 +1188,32 @@
         ]
       }
     },
+    "rabbitsync": {
+      "sha": "a518530f046085b60ab0d2adb7afe4d7ea3342c8",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "rabbitsync",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fix-failing-sync",
+            "description": "Find out why a RabbitSync AI-powered sync is failing, stuck, incomplete or not running, and what to do about it. Use wh…"
+          },
+          {
+            "name": "resolve-conflicts",
+            "description": "Work through the conflicts in RabbitSync AI-powered syncs, where the same field changed in both apps and a person has t…"
+          },
+          {
+            "name": "set-up-sync",
+            "description": "Create a RabbitSync AI-powered sync between two apps, with AI-suggested field mappings. Use when the person wants to co…"
+          }
+        ]
+      }
+    },
     "railway": {
       "sha": "a4064f24f16d856f74d4183abacb876533776c82",
       "version": "1.9.0",
