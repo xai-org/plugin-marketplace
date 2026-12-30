@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "aipcs": {
+      "sha": "4e2a8503ab9761b8625b76936002a67665317f68",
+      "version": "0.2.8",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "aipcs",
+            "description": "stdio"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",

@@ -505,6 +505,26 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "aipcs",
+      "description": "Keep project decisions in local SQLite, recall them across sessions and inspect what changed. Requires uv on macOS or Linux.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/randallcmark/aipcs-mcp.git",
+        "sha": "4e2a8503ab9761b8625b76936002a67665317f68",
+        "path": "integrations/aipcs"
+      },
+      "homepage": "https://www.indigo-blocks.uk/aipcs/local/",
+      "keywords": [
+        "aipcs",
+        "aipcs local",
+        "indigo blocks"
+      ],
+      "domains": [
+        "www.indigo-blocks.uk"
+      ]
     }
   ]
 }
