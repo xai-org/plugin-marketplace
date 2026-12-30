@@ -692,6 +692,28 @@
         ]
       }
     },
+    "kinocut": {
+      "sha": "def4f368d0e2949e61ee7fb1b83346ca7744966a",
+      "version": "2.6.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "kinocut",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "kinocut",
+            "description": "Use when agents edit local video safely with Kinocut. MCP, Python, and CLI flows use profiles, receipts, and eyes-free…"
+          },
+          {
+            "name": "kinocut-repurpose",
+            "description": "Use when turning one local video into a platform-ready short. Kinocut builds clip packages with manifests, review artif…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

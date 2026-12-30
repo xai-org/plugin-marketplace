@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kinocut",
+      "description": "Guardrailed local video editing for agents: Kinocut's MCP server (uvx kinocut==2.6.0 over stdio) plus editing and repurposing skills. Trim, caption, reformat for Shorts and check quality with FFmpeg on your own machine; media never leaves it. Requires uv and FFmpeg on PATH.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/KyaniteLabs/kinocut.git",
+        "sha": "def4f368d0e2949e61ee7fb1b83346ca7744966a",
+        "path": "plugins/kinocut"
+      },
+      "homepage": "https://kinocut.dev/",
+      "keywords": ["kinocut", "kino", "kyanitelabs"],
+      "domains": ["kinocut.dev"],
+      "version": "2.6.0",
+      "author": {
+        "name": "Kyanite Labs",
+        "url": "https://github.com/KyaniteLabs"
+      }
     }
   ]
 }
