@@ -692,6 +692,80 @@
         ]
       }
     },
+    "idea-ai": {
+      "sha": "9dbcd918bdff3f095a4a6baf6f5ca4e59eb0a98f",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "idea-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "idea-ai-3d",
+            "description": "Create 3D models with idea.ai and rig, animate, remesh or retexture them through the idea-ai MCP server. Use when the u…"
+          },
+          {
+            "name": "idea-ai-3d-game-ready",
+            "description": "Generate game-ready 3D models with idea.ai: optimized polycounts via remesh, style-matched textures via retexture, and…"
+          },
+          {
+            "name": "idea-ai-3d-printing",
+            "description": "Generate decorative 3D-printable models with idea.ai: figurines, miniatures, sculptures, and display pieces. Uses print…"
+          },
+          {
+            "name": "idea-ai-3d-web-ar",
+            "description": "Generate lightweight 3D models optimized for web and AR with idea.ai. Creates low-poly models via remesh, exports optim…"
+          },
+          {
+            "name": "idea-ai-ambience",
+            "description": "Generate ambient environment loops with idea.ai for layering under music: forest sounds, rain, city ambience, dungeon d…"
+          },
+          {
+            "name": "idea-ai-app-icons",
+            "description": "Generate app icons, favicons, and logos with idea.ai, then export all required sizes for web, iOS, and Android. Use whe…"
+          },
+          {
+            "name": "idea-ai-character-voices",
+            "description": "Generate NPC dialogue and character voice lines with idea.ai from a script or dialogue file. Assign distinct voices to…"
+          },
+          {
+            "name": "idea-ai-functional-3d-print",
+            "description": "Generate functional, engineering-style 3D-printable parts with idea.ai: brackets, mounts, enclosures, clips, adapters,…"
+          },
+          {
+            "name": "idea-ai-game-assets",
+            "description": "Router for game asset generation with idea.ai. Directs to specialized skills: game-sfx for sound effects, game-music fo…"
+          },
+          {
+            "name": "idea-ai-game-music",
+            "description": "Generate looping background music tracks for games with idea.ai: menu themes, level music, boss battles, victory fanfar…"
+          },
+          {
+            "name": "idea-ai-game-sfx",
+            "description": "Generate complete sound effect packs for games with idea.ai: UI sounds (clicks, hovers, confirms), player actions (jump…"
+          },
+          {
+            "name": "idea-ai-generate",
+            "description": "Generate or edit images, video, speech, music and sound effects, or extract text from media, with idea.ai through the i…"
+          },
+          {
+            "name": "idea-ai-project-assets",
+            "description": "Generate production-ready images for web projects with idea.ai and save them into the project's asset folder. Use when…"
+          },
+          {
+            "name": "idea-ai-textures",
+            "description": "Generate tileable game textures with idea.ai: grass, stone, wood, metal, fabric, and more. Uses image models at power-o…"
+          },
+          {
+            "name": "idea-ai-trailer",
+            "description": "Create short promo or demo video clips with idea.ai for games and apps. Combines create_video (from screenshots or prom…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
