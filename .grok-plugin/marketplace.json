@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "memostem",
+      "description": "Your reviewed knowledge, across AI conversations. Save selected knowledge with consent and retrieve it from MemoStem through its hosted MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/girapphe/memostem-plugins.git",
+        "sha": "0be28687eec6e180f1c616790f018d54689d494e",
+        "path": "plugins/memostem"
+      },
+      "homepage": "https://github.com/girapphe/memostem-plugins",
+      "keywords": ["memostem"],
+      "domains": ["memostem.com"]
     }
   ]
 }
