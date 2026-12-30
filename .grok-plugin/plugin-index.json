@@ -920,6 +920,34 @@
         ]
       }
     },
+    "orchledger": {
+      "sha": "66e6043dc5e939ba4cab16074c6acd7278a9cef1",
+      "version": "0.7.0",
+      "components": {
+        "skills": [
+          {
+            "name": "boost",
+            "description": "Investigate flaky tests, intermittent failures or high-risk changes that need a counterexample. Use for 偶发失败、定位根因、验证边界条…"
+          },
+          {
+            "name": "orchestrator",
+            "description": "Plan one coding change, resume work from a project handoff, check remaining work or verify a single delivery against te…"
+          },
+          {
+            "name": "route",
+            "description": "Decide whether a coding task needs a plan or can be answered directly. Use for workflow selection, triage, or choosing…"
+          },
+          {
+            "name": "swarm",
+            "description": "Partition independent coding work by file ownership and dependencies, or plan parallel workers. Use for 并行开发、拆分工作、避免修改冲…"
+          },
+          {
+            "name": "teamwork",
+            "description": "Plan a multi-stage delivery or audit a milestone against its acceptance criteria. Use for 里程碑验收、分阶段交付、跨阶段交接. For a sing…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
