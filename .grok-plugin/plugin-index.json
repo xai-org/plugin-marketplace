@@ -920,6 +920,60 @@
         ]
       }
     },
+    "openapps": {
+      "sha": "438284034ba0e7281c2bf0d783cad897d01bbe12",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "openapps",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "app-idea-research",
+            "description": "Research an app idea in the AI app stores before building it. Use when the user is planning or building an app, connect…"
+          },
+          {
+            "name": "app-rank-tracker",
+            "description": "Track your own app across the AI app stores after launch. Use when the user says \"my app\", \"our app\", \"where do we rank…"
+          },
+          {
+            "name": "app-store-charts",
+            "description": "Read AI app store charts with OpenApps. Use when the user asks which apps lead the ChatGPT, Claude, Cursor, Grok Bot, P…"
+          },
+          {
+            "name": "competitor-watch",
+            "description": "Follow apps in AI app stores with OpenApps. Use when the user asks what launched, changed or was featured in the ChatGP…"
+          },
+          {
+            "name": "featuring-history",
+            "description": "See which apps a store featured on its home page, where and for how long. Use when the user asks who got featured, what…"
+          },
+          {
+            "name": "get-started",
+            "description": "Get started with OpenApps and see what it covers and the three common jobs it does. Use when the user is new to OpenApp…"
+          },
+          {
+            "name": "launch-checklist",
+            "description": "Check a store's listing rules and the category's listings before submitting an app. Use when the user is about to submi…"
+          },
+          {
+            "name": "mcp-server-audit",
+            "description": "Study the MCP servers behind AI app store listings with OpenApps. Use when the user asks which tools an app's MCP serve…"
+          },
+          {
+            "name": "new-launches",
+            "description": "See which apps just launched in an AI app store. Use when the user asks what's new, what launched this week or month, o…"
+          },
+          {
+            "name": "weekly-store-report",
+            "description": "Write a weekly report on one AI app store. Use when the user asks for a weekly summary, digest or report of a store, su…"
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",
