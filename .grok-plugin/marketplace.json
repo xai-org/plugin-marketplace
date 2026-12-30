@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "reportei-connect",
+      "description": "Official Reportei Connect plugin: connect your customers' social, ads and analytics accounts, then read metrics, publish posts and manage ads for each of them through Reportei Connect's hosted MCP server (OAuth). Includes the skill to build Connect into your product.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/reportei/connect-skill.git",
+        "sha": "44aeac6772df664bd83e50357bbae5691a5cdae8"
+      },
+      "homepage": "https://developers.reportei.com/en/connect",
+      "keywords": [
+        "reportei",
+        "reportei connect",
+        "reportei mcp"
+      ],
+      "domains": [
+        "reportei.com",
+        "developers.reportei.com",
+        "connect.reportei.com"
+      ],
+      "author": {
+        "name": "Reportei",
+        "url": "https://reportei.com"
+      }
     }
   ]
 }
