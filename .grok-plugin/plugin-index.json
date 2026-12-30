@@ -692,6 +692,24 @@
         ]
       }
     },
+    "lrs-interactive": {
+      "sha": "908ec9200ea0d629bbc6e5909049efb677efad6b",
+      "version": "0.2.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "lrs",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "lrs-interactive",
+            "description": "Optional LRS Interactive web search, PDF, website and public blockchain research through buyer-authorized APIs."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
