@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "idea-ai",
+      "description": "idea.ai media generation (hosted MCP server + 15 skills). Generate and edit images, video, music, voice-over, sound effects and 3D with leading AI models, including game assets, 3D printing, app icons, project assets and trailers. Billed to your idea.ai coins. Sign in with your idea.ai account; no API key needed.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/idea-ai-hq/idea-ai-agent-plugins.git",
+        "sha": "9dbcd918bdff3f095a4a6baf6f5ca4e59eb0a98f"
+      },
+      "homepage": "https://www.idea.ai/mcp",
+      "keywords": ["idea.ai", "idea-ai", "idea.ai mcp"],
+      "domains": ["idea.ai", "www.idea.ai", "mcp.idea.ai"]
     }
   ]
 }
