@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tickwire-metatrader",
+      "description": "Hosted MT4/MT5 terminals for AI agents: account state, positions, quotes, candles, history and audited idempotent orders via the Tickwire MCP server. Free sandbox tier.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Desmath3/metatrader-mcp.git",
+        "sha": "583e29e6ed6ece26e4f0c5b8fa6690f31a012d9c"
+      },
+      "homepage": "https://tickwire.io/metatrader-mcp-server/",
+      "keywords": ["metatrader", "mt4", "mt5", "trading", "mcp"],
+      "domains": ["tickwire.io"],
+      "author": {
+        "name": "Tickwire Labs",
+        "url": "https://tickwire.io"
+      }
     }
   ]
 }
