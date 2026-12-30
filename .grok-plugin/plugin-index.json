@@ -692,6 +692,32 @@
         ]
       }
     },
+    "mago": {
+      "sha": "de216cedf855edd661201be6113e56b50bcbfe5e",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mago",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "follow-up-leads",
+            "description": "Find the leads in Mago that need attention and draft the follow-up for each. Use when the person asks who to follow up…"
+          },
+          {
+            "name": "prepare-for-a-gig",
+            "description": "Build a one-page brief for an upcoming booked gig from Mago, covering venue, times, contacts, show details and money st…"
+          },
+          {
+            "name": "work-with-mago",
+            "description": "How to use the Mago tools to find and change contacts, companies, events (gigs and leads), calls and to-dos in a member…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
