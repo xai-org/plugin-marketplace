@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "kylrix",
+      "description": "Zero-exposure secrets vault and persistent memory for AI agents over MCP. Save and search ideas, manage goals, checkpoint agent sessions, and resolve secrets by reference without exposing raw values in prompts.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Kylrix/kylrix-grok-plugin.git",
+        "sha": "af0cfd747ec5ff1192ea1d268fae41ccba5c017d"
+      },
+      "homepage": "https://kylrix.tech",
+      "keywords": ["kylrix", "kylrix mcp", "kylrix secrets", "kylrix vault", "kylrix agent memory"],
+      "domains": ["kylrix.tech"]
     }
   ]
 }
