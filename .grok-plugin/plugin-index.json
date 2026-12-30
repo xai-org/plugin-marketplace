@@ -650,6 +650,18 @@
         ]
       }
     },
+    "grok-bridge": {
+      "sha": "3a5e3b6652f4bb09706f9caa33c4a36c471680cc",
+      "version": "0.1.2",
+      "components": {
+        "skills": [
+          {
+            "name": "grok-bridge",
+            "description": "Use only on an explicit request to import, read or continue a local Grok conversation with the grok-bridge companion CL…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
