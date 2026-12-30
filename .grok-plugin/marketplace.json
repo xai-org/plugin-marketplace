@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "openapps",
+      "description": "Charts, launches, featuring and MCP tools across the ChatGPT, Claude, Grok Build, Grok Bot, Perplexity and Muse app stores, from OpenApps data. Ask which apps rank where, what launched or changed this week, and which tools an app's MCP server exposes. Works without an account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/theopenapps/openapps-mcp.git",
+        "sha": "438284034ba0e7281c2bf0d783cad897d01bbe12"
+      },
+      "homepage": "https://theopenapps.com",
+      "keywords": ["openapps", "open apps", "theopenapps", "openapps rank", "ai app store rankings", "chatgpt app rankings", "claude connector rankings", "grok build plugin rankings"],
+      "domains": ["theopenapps.com"],
+      "author": {
+        "name": "The Open Apps, Inc.",
+        "url": "https://theopenapps.com"
+      }
     }
   ]
 }
