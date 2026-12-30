@@ -508,14 +508,14 @@
     },
     {
       "name": "grok-bridge",
-      "description": "Import local Grok CLI sessions into Grok Build Desktop on macOS and continue them with the same session ID and repository history. Independent community skill requiring the Grok Bridge companion CLI.",
+      "description": "Ask Grok to review code from a terminal, open the review in Grok Build Desktop on macOS, and continue with the same session ID and history. Requires the separate Grok Bridge CLI.",
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/raywang5800/grok-bridge.git",
-        "sha": "095eeb717e4d05c93e1abfc7b31ba8c1a37154ad"
+        "url": "https://github.com/RayMoonCue/grok-bridge.git",
+        "sha": "3a5e3b6652f4bb09706f9caa33c4a36c471680cc"
       },
-      "homepage": "https://github.com/raywang5800/grok-bridge",
+      "homepage": "https://github.com/RayMoonCue/grok-bridge",
       "keywords": ["grok-bridge", "grok bridge"]
     }
   ]
