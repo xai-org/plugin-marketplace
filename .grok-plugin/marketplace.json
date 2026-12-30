@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "vipurscan",
+      "description": "Live crypto derivatives data from VipurScan: funding rates, open interest and liquidations for 1,000+ coins across 22 venues. Free, no API key.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vipurscan/vipurscan.git",
+        "sha": "e06f04c5cdb15be2ba3a870bff8012baa89c3a76"
+      },
+      "homepage": "https://vipurscan.xyz",
+      "keywords": ["vipurscan", "vipurscan mcp", "vipurscan funding", "vipurscan liquidations"],
+      "domains": ["vipurscan.xyz"],
+      "author": {
+        "name": "VipurScan",
+        "email": "support@vipurscan.xyz",
+        "url": "https://github.com/vipurscan"
+      }
     }
   ]
 }
