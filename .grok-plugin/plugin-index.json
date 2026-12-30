@@ -692,6 +692,48 @@
         ]
       }
     },
+    "iwas": {
+      "sha": "229957a41f6d842beb270aa64fa1446026ef77ef",
+      "version": "1.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "iwas",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "iwas-content-publisher",
+            "description": "Review IWAS news, prepare drafts and publish only after explicit approval."
+          },
+          {
+            "name": "iwas-network-diagnostics",
+            "description": "Investigate IWAS service health, router status, API errors and OAuth failures using authorized telemetry."
+          },
+          {
+            "name": "iwas-passpoint",
+            "description": "Diagnose IWAS Passpoint connectivity, venue router health and enrollment access."
+          },
+          {
+            "name": "iwas-presence",
+            "description": "Summarize IWAS Presence visits by venue and time window and check plan usage."
+          },
+          {
+            "name": "iwas-revenue-digest",
+            "description": "Produce daily or periodic revenue digests and analyze hourly revenue trends for IWAS SaaS, wallet and retained historic…"
+          },
+          {
+            "name": "iwas-session-monitor",
+            "description": "Monitor real-time active Passpoint sessions, inspect today's connection history, and query accounting usage per authori…"
+          },
+          {
+            "name": "iwas-webhooks",
+            "description": "Investigate failed IWAS Presence webhook deliveries and recent retry outcomes."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
