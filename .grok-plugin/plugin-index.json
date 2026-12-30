@@ -692,6 +692,38 @@
         ]
       }
     },
+    "mk1-prove-the-work": {
+      "sha": "d76f6c897e86dbb8810d10d887b751fe89d2fb11",
+      "version": "1.0.3",
+      "components": {
+        "skills": [
+          {
+            "name": "browsetest",
+            "description": "Browsetest (measure in the browser) - a discipline for verifying visual work (layout, color, contrast, typography, hove…"
+          },
+          {
+            "name": "failfirst",
+            "description": "Failfirst - how to write a test, guard or checker rule that will actually go red when the thing it protects is broken,…"
+          },
+          {
+            "name": "leakproof",
+            "description": "Leakproof scans what a project shows the public (git history, pages, scripts, headers) for secrets, private paths, and…"
+          },
+          {
+            "name": "ripplemap",
+            "description": "Ripplemap traces what depends on what in a repository: what uses what, how A reaches B, what a change breaks and which…"
+          },
+          {
+            "name": "statewise",
+            "description": "Statewise - draw a plain-language statechart of a flow or system (every state and path, bugs marked red, fixes green),…"
+          },
+          {
+            "name": "verifox",
+            "description": "Verifox proves work before you call it done. Use whenever asked to fix, build or change something, even a small fix, an…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
