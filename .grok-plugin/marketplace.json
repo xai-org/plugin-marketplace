@@ -505,6 +505,21 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "corsair",
+      "description": "Official Corsair plugin (hosted MCP server + skills). Search and act in Gmail, Slack, GitHub, Notion and 2,000+ more apps from one connection, and connect new ones. Sign in with your Corsair account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/corsairdev/agent-plugins.git",
+        "sha": "e04f00f86bc7d0e6b0d13aa7e1f031abe91a64c7",
+        "path": "plugins/corsair"
+      },
+      "homepage": "https://corsair.dev",
+      "keywords": ["corsair mcp", "corsair gateway", "corsair.dev"],
+      "domains": ["corsair.dev", "hub.corsair.dev", "mcp.corsair.dev"],
+      "author": { "name": "Corsair", "url": "https://corsair.dev" }
     }
   ]
 }

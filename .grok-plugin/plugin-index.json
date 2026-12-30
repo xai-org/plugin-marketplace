@@ -344,6 +344,40 @@
         ]
       }
     },
+    "corsair": {
+      "sha": "e04f00f86bc7d0e6b0d13aa7e1f031abe91a64c7",
+      "version": "0.1.24",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "corsair",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "corsair-approvals",
+            "description": "Use when a Corsair call says it needs approval, was denied, timed out waiting for approval, or is blocked by a permissi…"
+          },
+          {
+            "name": "corsair-board",
+            "description": "Use when the user works with a team in Corsair and wants to know what teammates or their agents are doing, tell or ask…"
+          },
+          {
+            "name": "corsair-connect-apps",
+            "description": "Use when the user wants to use an app through Corsair that isn't connected yet, asks which apps are connected, wants to…"
+          },
+          {
+            "name": "corsair-data",
+            "description": "Use when answering a question from the user's connected apps (find a message, summarize recent emails, check a calendar…"
+          },
+          {
+            "name": "corsair-files",
+            "description": "Use when the user wants one of their apps to work on a file through Corsair (email a PDF, post an image, save a spreads…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
