@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pdata",
+      "description": "Read-only prediction-market odds, rules and results from 14 venues, with order books and past trades of Polymarket and Kalshi, through pdata.world's hosted MCP server. No key.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/noskillcoding/pdata-client.git",
+        "sha": "dd2caf3b826d4d63d098673244a80864c0ce40c4"
+      },
+      "homepage": "https://pdata.world/agents",
+      "keywords": ["pdata", "pdata prediction markets", "pdata odds"],
+      "domains": ["pdata.world"],
+      "author": {
+        "name": "pdata.world",
+        "url": "https://pdata.world"
+      }
     }
   ]
 }
