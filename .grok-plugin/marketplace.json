@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "shiqu",
+      "description": "Shiqu (识趣) product discovery integration (hosted MCP server). Search Chinese new-tech products, read daily, weekly, and monthly rankings, and fetch product details; optional OAuth adds product drafting and submission.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/shiqu"
+      },
+      "homepage": "https://www.shiqu.net/mcp",
+      "keywords": ["shiqu", "识趣", "shiqu mcp", "识趣 mcp", "chinese tech products", "product discovery"],
+      "domains": ["shiqu.net", "www.shiqu.net"]
     }
   ]
 }
