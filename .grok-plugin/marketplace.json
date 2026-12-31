@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "botpasses",
+      "description": "Lets AI agents call APIs with your approval and keeps your API keys out of the conversation. Connects to the hosted Botpasses MCP server; sign in with your Botpasses account on first use.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/improbable-ventures/botpasses.git",
+        "sha": "44c82c74bdf32188f87a9e08afd36d39b9e01934",
+        "path": "plugins/botpasses"
+      },
+      "homepage": "https://botpasses.com",
+      "keywords": ["botpasses"],
+      "domains": ["botpasses.com"]
     }
   ]
 }
