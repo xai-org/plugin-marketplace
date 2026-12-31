@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "upstash",
+      "description": "Official Upstash plugin: the hosted Upstash MCP server plus agent skills for Upstash Redis, QStash, Workflow, Box, Blob, Ratelimit, Vector and Search. Create and inspect databases and indexes, run Redis commands, manage QStash schedules and the DLQ, and write application code with the Upstash SDKs.",
+      "category": "database",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/upstash/skills.git",
+        "sha": "f4680ce47a1cf916f28e16d1233c7d9dab47094a",
+        "path": "claude-plugin"
+      },
+      "homepage": "https://github.com/upstash/skills",
+      "keywords": ["upstash", "upstash redis", "upstash mcp", "qstash", "upstash workflow", "upstash vector", "upstash box", "upstash ratelimit"],
+      "domains": ["upstash.com", "console.upstash.com"],
+      "author": {
+        "name": "Upstash",
+        "url": "https://upstash.com"
+      }
     }
   ]
 }
