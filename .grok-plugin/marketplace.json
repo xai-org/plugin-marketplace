@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "hamitaperim",
+      "description": "Find tech meetups in Israel by date, city or topic, in Hebrew or English, via the hosted Hamitaperim MCP server at hamitaperim.com/mcp. No sign-in.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hamitaperim/hamitaperim-plugin.git",
+        "sha": "92c4cdc93fd55aa5083cf7e94085883ee2098a9e"
+      },
+      "homepage": "https://hamitaperim.com/agents",
+      "keywords": ["hamitaperim", "hamitaperim mcp", "hamitaperim meetups", "המיטאפרים"],
+      "domains": ["hamitaperim.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Hamitaperim",
+        "email": "yoan@hamitaperim.com",
+        "url": "https://hamitaperim.com"
+      }
     }
   ]
 }
