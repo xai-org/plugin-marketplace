@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "a1-lane",
+      "description": "A1 Lane social publishing. Draft, schedule and publish social posts and videos to your own connected accounts, with a delivery receipt for every destination and platform read-back verification where available.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/a1lane/a1lane-mcp.git",
+        "sha": "c51d04ad7e350eef8f48f5d377ba716704a2bc49"
+      },
+      "homepage": "https://a1lane.ai/docs/mcp",
+      "keywords": ["a1 lane", "a1lane", "a1 lane post", "a1 lane receipt"],
+      "domains": ["a1lane.ai"],
+      "version": "1.17.0",
+      "author": {
+        "name": "A1Lane LLC",
+        "email": "support@a1lane.ai",
+        "url": "https://a1lane.ai"
+      }
     }
   ]
 }
