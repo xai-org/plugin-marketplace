@@ -1,6 +1,23 @@
 {
   "version": 1,
   "plugins": {
+    "agentmemory": {
+      "sha": "5e7d62a66a2b5b34b738d6fb832f5b219b302953",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agentmemory",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "project-memory",
+            "description": "Recalls the reasoning behind a project decision and preserves verified changes for the next session. Use when the user…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
