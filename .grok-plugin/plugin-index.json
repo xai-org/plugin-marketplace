@@ -1897,6 +1897,22 @@
           }
         ]
       }
+    },
+    "xdp": {
+      "sha": "b63d8b91c9b2347b71b966af52e010e14946c1b6",
+      "version": "1.0.0",
+      "components": {
+        "skills": [
+          {
+            "name": "xdp-package",
+            "description": "Package any book manuscript (.txt, .md, or .docx) into chapters and local X Article draft JSON with the XDP CLI. No net…"
+          },
+          {
+            "name": "xdp-publish",
+            "description": "Create X Article drafts from XDP-packaged chapters on the user's signed-in X account, only when the user asks. Never po…"
+          }
+        ]
+      }
     }
   }
 }

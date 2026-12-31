@@ -505,6 +505,28 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "xdp",
+      "description": "XDP packages any book manuscript (.txt, .md, or .docx) into X Article drafts, one per chapter, so anyone can publish their book for free, with no gate and no paywall. MIT open source; standard-library Python CLI with no network calls that never posts or publishes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BenFrohman/xdp-x-article-packager.git",
+        "sha": "b63d8b91c9b2347b71b966af52e010e14946c1b6"
+      },
+      "homepage": "https://github.com/BenFrohman/xdp-x-article-packager",
+      "keywords": [
+        "xdp",
+        "xdp articles",
+        "book to x articles",
+        "x article drafts"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "Benjamin Stanley Frohman",
+        "url": "https://github.com/BenFrohman"
+      }
     }
   ]
 }
