@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-mail",
+      "description": "Inbound email inboxes for AI agents over a remote MCP server: claim mailboxes, list and read incoming mail, share mailboxes through organizations, and inspect quota plans and order status (17 tools). Inbound-only: no outbound compose, send, reply, or forward.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agenticim/agent-mail-plugin.git",
+        "sha": "4fb84506b7a828821fa35e6ddecd461645a97cb1"
+      },
+      "homepage": "https://mail.agtim.io",
+      "keywords": ["agent mail", "agent-mail", "agenticim", "agent mail inbox"],
+      "domains": ["agtim.io", "mail.agtim.io"]
     }
   ]
 }
