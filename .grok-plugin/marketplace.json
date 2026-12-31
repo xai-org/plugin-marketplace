@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "motionmedia",
+      "description": "Ad attribution and revenue for mobile apps. Set up the Relay SDK, make ad links, then ask about installs, trials, net proceeds and ad spend, or compare campaigns and forecast revenue.",
+      "category": "data",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/motionmedia"
+      },
+      "homepage": "https://motionmedia.ai/docs/ai",
+      "keywords": [
+        "motionmedia",
+        "motionmedia relay",
+        "motionmedia mcp"
+      ],
+      "domains": [
+        "motionmedia.ai"
+      ]
     }
   ]
 }

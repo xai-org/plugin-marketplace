@@ -788,6 +788,27 @@
         ]
       }
     },
+    "motionmedia": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "motionmedia",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "growth-review",
+            "description": "Answers questions about an app’s growth with its MotionMedia data. Use when someone with a MotionMedia account asks how…"
+          },
+          {
+            "name": "setup",
+            "description": "Sets up MotionMedia in a mobile app from start to finish. Use when someone wants to add MotionMedia Relay to an iPhone…"
+          }
+        ]
+      }
+    },
     "neon": {
       "version": "1.0.0",
       "components": {
