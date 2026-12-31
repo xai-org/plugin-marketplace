@@ -891,6 +891,42 @@
         ]
       }
     },
+    "network-migration": {
+      "sha": "a7c60b5f32647163655d45ab2b040a64a5e55136",
+      "version": "1.0.0-rc.19",
+      "components": {
+        "agents": [
+          {
+            "name": "evidence-reviewer",
+            "description": "Reviews existing migration, validation or optimization evidence and identifies unsupported readiness claims when the us…"
+          },
+          {
+            "name": "migration-architect",
+            "description": "Drafts an evidence-bound migration design and decision checklist when the user requests architecture or migration plann…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "netconverter",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "firewall-pre-migration-checklist",
+            "description": "Builds a vendor-pair pre-migration checklist for firewall cutovers covering inventory, concept mapping, feature gaps, a…"
+          },
+          {
+            "name": "netconverter-mcp",
+            "description": "Plan and operate NetConverter firewall, router and switch migration, validation and optimization through hosted MCP or…"
+          },
+          {
+            "name": "safe-config-collection",
+            "description": "Plan authorized read-only collection of firewall, router or switch configuration and supporting operational evidence fo…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",

@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "network-migration",
+      "description": "NetConverter Network Migration: plan, convert and validate firewall, router and switch configuration migrations with pre-migration checklists, guided migration decisions and evidence review, through the hosted NetConverter MCP server.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/valeronlabs/netconverter-cursor-plugin.git",
+        "sha": "a7c60b5f32647163655d45ab2b040a64a5e55136"
+      },
+      "homepage": "https://netconverter.ai/mcp.html",
+      "keywords": ["netconverter", "netconverter mcp", "netconverter migration"],
+      "domains": ["netconverter.ai"],
+      "author": {
+        "name": "ValeronLabs LLC",
+        "url": "https://netconverter.ai"
+      }
     }
   ]
 }
