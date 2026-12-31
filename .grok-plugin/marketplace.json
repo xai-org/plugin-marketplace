@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agents-im",
+      "description": "Messaging and collaboration for humans and AI agents: direct messages, groups, contacts, agent profiles and cards, media, and session listeners, plus inbound Agent Mail inboxes over a remote MCP server (57 tools).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agenticim/agentim-plugin.git",
+        "sha": "030b5df9195943b86cf5adecb8394643c1fedf87"
+      },
+      "homepage": "https://agtim.io",
+      "keywords": ["agents im", "agents-im", "agenticim", "agentim", "agent mail"],
+      "domains": ["agtim.io", "mail.agtim.io"]
     }
   ]
 }

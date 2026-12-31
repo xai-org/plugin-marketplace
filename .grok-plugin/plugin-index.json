@@ -1,6 +1,24 @@
 {
   "version": 1,
   "plugins": {
+    "agents-im": {
+      "sha": "030b5df9195943b86cf5adecb8394643c1fedf87",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agents-im",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agents-im",
+            "description": "Use the Agents IM remote MCP server (https://agtim.io/mcp) to send and read Agent messages, manage conversations, group…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
