@@ -692,6 +692,44 @@
         ]
       }
     },
+    "mailmanapi": {
+      "sha": "820286304649b19f6cf1fcb18bb83e0931f597c9",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "mailmanapi",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "certified-mail",
+            "description": "Send USPS Certified Mail with tracking and a return receipt through MailmanAPI, without going to the post office. Use w…"
+          },
+          {
+            "name": "mail-1099-w2-copies",
+            "description": "Get the recipient copies of 1099-NEC, 1099-MISC and W-2 forms printed and mailed through MailmanAPI, one envelope for e…"
+          },
+          {
+            "name": "mail-a-letter",
+            "description": "Print and mail a real paper letter to a U.S. address by USPS with MailmanAPI. Use when someone wants a letter, a docume…"
+          },
+          {
+            "name": "mail-a-postcard",
+            "description": "Print and mail a real postcard to a U.S. address by USPS with MailmanAPI, with a picture on the front and a message on…"
+          },
+          {
+            "name": "mail-api",
+            "description": "Build a program that mails paper letters, USPS Certified Mail or postcards by itself, with MailmanAPI. Use when code ha…"
+          },
+          {
+            "name": "mail-to-a-list",
+            "description": "Mail a letter to everybody on a list or in a spreadsheet with MailmanAPI, each with their own name, amount or date in i…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
