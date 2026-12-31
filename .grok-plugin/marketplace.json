@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "chravelapp",
+      "description": "Plan group trips in ChravelApp with a shared calendar, saved places, tasks and expense tracking via the hosted MCP server.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/chravelapp"
+      },
+      "homepage": "https://chravel.app/connect",
+      "keywords": [
+        "chravelapp",
+        "chravel",
+        "chravelapp trip"
+      ],
+      "domains": [
+        "chravel.app"
+      ]
     }
   ]
 }
