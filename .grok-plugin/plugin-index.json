@@ -692,6 +692,32 @@
         ]
       }
     },
+    "issueflow": {
+      "sha": "180c387054f66c063d1a4beb0a20bdaf38a218cf",
+      "version": "0.1.2",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "issueflow",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "board",
+            "description": "Show the user's IssueFlow board - what's running, what's stuck, and what's waiting on them. Use when the user asks abou…"
+          },
+          {
+            "name": "get-started",
+            "description": "Help the user learn, set up or configure IssueFlow - what it is, connecting GitHub, installing a worker, designing a wo…"
+          },
+          {
+            "name": "respond",
+            "description": "Answer an IssueFlow hold for the user - approve or reject a gate, answer an agent's question, retry, pause or resume an…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",

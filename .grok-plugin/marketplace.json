@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "issueflow",
+      "description": "See and act on the AI coding work IssueFlow runs for your GitHub issues (hosted MCP server + skills). Check what is running and what is waiting on you, find out why an issue is held, approve or reject gates, answer agents' questions, and set up a workflow. Sign in with your IssueFlow account; no API key needed.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xirius-ai/issueflow-plugins.git",
+        "path": "plugins/issueflow",
+        "sha": "180c387054f66c063d1a4beb0a20bdaf38a218cf"
+      },
+      "homepage": "https://www.issueflow.cloud",
+      "keywords": ["issueflow", "issueflow board", "issueflow mcp", "issueflow workflow"],
+      "domains": ["issueflow.cloud", "www.issueflow.cloud", "portal.issueflow.cloud", "api.issueflow.cloud"],
+      "author": {
+        "name": "XiriuS",
+        "url": "https://www.issueflow.cloud"
+      }
     }
   ]
 }
