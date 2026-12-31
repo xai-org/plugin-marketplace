@@ -582,6 +582,76 @@
         ]
       }
     },
+    "finance-markets-data": {
+      "sha": "070dec7d1575bafabad4aa4a2d30fcca4fb6dc35",
+      "version": "1.0.1",
+      "components": {
+        "agents": [
+          {
+            "name": "market-brief-writer",
+            "description": "Builds market briefs without supervision - quotes for a watchlist, FRED and IMF economic figures, MarketWatch headlines…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "economy",
+            "description": "Show economic figures from FRED (US series) or the IMF World Economic Outlook (by country and year) with units, date an…"
+          },
+          {
+            "name": "fund-check",
+            "description": "Look up Morningstar's star and sustainability ratings for US ETFs or mutual funds (about USD 0.23 for one fund; fees an…"
+          },
+          {
+            "name": "holdings",
+            "description": "Show what an investment manager reported in its SEC Form 13F filing, or compare two quarters"
+          },
+          {
+            "name": "market-brief",
+            "description": "Build a market brief for a watchlist (quotes, economic figures, headlines, and funds or 13F holdings when asked) and sa…"
+          },
+          {
+            "name": "market-news-brief",
+            "description": "Summarize recent market headlines, Seeking Alpha articles on a ticker, or TradingView ideas, with links"
+          },
+          {
+            "name": "quote",
+            "description": "Show the latest price or the price history of stocks, ETFs, indices or crypto, with the price time, currency and fetch…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "market-data",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "economic-data",
+            "description": "Get economic figures with their source, units and date - US GDP, CPI inflation, unemployment, federal funds rate, Treas…"
+          },
+          {
+            "name": "finance-cost-estimate",
+            "description": "Estimate what a quote lookup, price history, economic data pull, fund check, 13F holdings lookup, market news brief or…"
+          },
+          {
+            "name": "fund-research",
+            "description": "Look up US ETFs and mutual funds on Morningstar through a paid Apify Actor published by this plugin's author. At the mo…"
+          },
+          {
+            "name": "institutional-holdings",
+            "description": "Show what a large investment manager reported holding in its SEC Form 13F filing - issuer, shares, reported value, port…"
+          },
+          {
+            "name": "market-news",
+            "description": "Collect recent market headlines and published opinions with links - Seeking Alpha articles by ticker with summary point…"
+          },
+          {
+            "name": "market-quotes",
+            "description": "Look up stock, ETF, index and crypto prices - the latest price with day and 52-week range and past daily, weekly or mon…"
+          }
+        ]
+      }
+    },
     "firecrawl": {
       "sha": "628da0cf0dafe0ea7c849c44584061e8efb1e667",
       "version": "1.4.0",

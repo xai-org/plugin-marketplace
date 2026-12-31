@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "finance-markets-data",
+      "description": "Look up market and economic data from Grok Build: stock, ETF, index and crypto quotes, FRED and IMF economic figures, SEC 13F institutional holdings, Morningstar fund ratings and market news, each with its source and date. Data only: no investment advice and no trading. Runs as pay-per-result Actors on your own Apify account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/finance-markets-data.git",
+        "sha": "070dec7d1575bafabad4aa4a2d30fcca4fb6dc35"
+      },
+      "homepage": "https://github.com/FuelMyAgent/finance-markets-data",
+      "keywords": ["fuelmyagent finance markets data", "fuelmyagent finance"],
+      "version": "1.0.1",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
     }
   ]
 }
