@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agent-manager",
+      "description": "Search and read the agent-manager documentation, and look up its supported coding CLIs, MCP tools and latest release, via the hosted read-only server at agent-manager.dev/mcp. No sign-in.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wainmann/agent-manager-plugin.git",
+        "sha": "b45fe24514e450a86ead4cf17e7fec9d57f011c6"
+      },
+      "homepage": "https://agent-manager.dev",
+      "keywords": [
+        "agent-manager",
+        "agent-manager mcp",
+        "agent-manager docs"
+      ],
+      "domains": [
+        "agent-manager.dev"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "agent-manager",
+        "email": "social@agent-manager.dev",
+        "url": "https://agent-manager.dev"
+      }
     }
   ]
 }
