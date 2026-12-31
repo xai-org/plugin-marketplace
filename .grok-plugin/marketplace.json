@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "rock8cloud",
+      "description": "Official Rock8Cloud plugin (MCP server + skills) for the app hosting cloud in the EU. Deploy apps from Rock8Cloud's built-in git hosting or from GitHub, add PostgreSQL, Redis and S3 storage, set environment variables and domains, read build and runtime logs, act on AI code reviews, start apps from blueprints with a cloud coding agent and publish shareable pages, directly from Grok.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rock8-cloud/rock8cloud-plugin.git",
+        "sha": "12d403b64da2c2d4cb0508c6743a7f5e252b6a1d"
+      },
+      "homepage": "https://github.com/rock8-cloud/rock8cloud-plugin",
+      "keywords": ["rock8cloud", "rock8cloud deploy", "deploy to rock8cloud", "rock8cloud pages"],
+      "domains": ["rock8.cloud", "app.rock8.cloud", "rock8cloud.app", "rock8cloud.page"],
+      "author": {
+        "name": "Rock8Cloud",
+        "url": "https://rock8.cloud"
+      }
     }
   ]
 }

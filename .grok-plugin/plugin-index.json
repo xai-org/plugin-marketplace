@@ -1206,6 +1206,44 @@
         ]
       }
     },
+    "rock8cloud": {
+      "sha": "12d403b64da2c2d4cb0508c6743a7f5e252b6a1d",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "rock8cloud",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "rock8cloud-code-review",
+            "description": "Fetches the AI code review Rock8Cloud ran on the current branch or pull request, validates each finding against the rea…"
+          },
+          {
+            "name": "rock8cloud-deploy",
+            "description": "Deploys an app to Rock8Cloud from a Rock8Cloud-hosted repository or from GitHub, writing a Dockerfile first when the re…"
+          },
+          {
+            "name": "rock8cloud-logs",
+            "description": "Diagnoses Rock8Cloud services by reading deployment status, build logs, runtime logs, CPU and memory metrics and uptime…"
+          },
+          {
+            "name": "rock8cloud-pages",
+            "description": "Publishes a static site or an agent output such as a report, preview or summary to a shareable Rock8Cloud Pages URL at…"
+          },
+          {
+            "name": "rock8cloud-prototype",
+            "description": "Starts a new app from a Rock8Cloud blueprint (a ready-made stack that forks a template repo, or copies it into a Rock8C…"
+          },
+          {
+            "name": "rock8cloud-setup",
+            "description": "Signs in to Rock8Cloud through the rock8cloud MCP server that this plugin installs, then verifies the organization and…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
