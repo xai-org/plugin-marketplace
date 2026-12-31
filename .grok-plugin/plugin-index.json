@@ -1270,6 +1270,84 @@
         ]
       }
     },
+    "software-market-research": {
+      "sha": "b175ac866cf55b37370099a177b51245c53ee5dc",
+      "version": "1.0.1",
+      "components": {
+        "agents": [
+          {
+            "name": "software-report-writer",
+            "description": "Builds software market reports without supervision - app review themes from the App Store and Google Play, iPad App Sto…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "alternatives",
+            "description": "List alternatives to a software product with likes, licenses and platforms, filtered for open source, free or self-host…"
+          },
+          {
+            "name": "app-reviews",
+            "description": "Analyze an app's App Store and Google Play reviews into themes with counts, sample size and short anonymous quotes"
+          },
+          {
+            "name": "app-search",
+            "description": "Search the App Store for iPad apps by keyword, or compare price, rating and version of known apps by country"
+          },
+          {
+            "name": "dev-questions",
+            "description": "Find what developers ask about a technology on Stack Overflow, and what they complain about on devRant, grouped by topic"
+          },
+          {
+            "name": "find-repos",
+            "description": "Search GitHub repositories by keyword, language, topic, license and activity, with stars, license and last push"
+          },
+          {
+            "name": "software-report",
+            "description": "Build a software market report on an app, product or developer tool (reviews, alternatives, repositories, developer que…"
+          },
+          {
+            "name": "tech-news-brief",
+            "description": "Brief me on current tech news from Techmeme and Slashdot, grouped by topic with a link for every item"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "software-market-data",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "app-review-analysis",
+            "description": "Read an app's Apple App Store and Google Play reviews and report the main complaints, praise and feature requests as th…"
+          },
+          {
+            "name": "app-store-research",
+            "description": "Search the Apple App Store for iPad apps by keyword, or look up known apps by App Store ID or URL, and compare price, r…"
+          },
+          {
+            "name": "developer-questions",
+            "description": "Find what developers ask and complain about - Stack Overflow questions by words, tags, score or date with views and ans…"
+          },
+          {
+            "name": "github-repo-search",
+            "description": "Search GitHub repositories by keyword, language, topic, owner, stars, license, creation date or last push, or refresh t…"
+          },
+          {
+            "name": "software-alternatives",
+            "description": "List alternatives to a software product or app from AlternativeTo, with position, likes, cost and license labels, platf…"
+          },
+          {
+            "name": "software-research-cost-estimate",
+            "description": "Estimate what an app review analysis, App Store search, alternatives list, GitHub search, Stack Overflow or devRant loo…"
+          },
+          {
+            "name": "tech-news",
+            "description": "Brief the user on current tech news from Techmeme (front page or the River of recent headlines, with publisher and arti…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
