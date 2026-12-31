@@ -1,6 +1,66 @@
 {
   "version": 1,
   "plugins": {
+    "a1-lane": {
+      "sha": "c51d04ad7e350eef8f48f5d377ba716704a2bc49",
+      "version": "1.17.0",
+      "components": {
+        "commands": [
+          {
+            "name": "cross-post-video",
+            "description": "Draft one video post for several connected accounts, confirm it with me, publish it, and show the receipt."
+          },
+          {
+            "name": "did-it-go-live",
+            "description": "Check the newest post's delivery receipt and say, per account, whether it is live and confirmed."
+          },
+          {
+            "name": "plan-a-week",
+            "description": "Turn my ideas into a week of drafts at good times for my accounts; nothing is sent until I say so."
+          },
+          {
+            "name": "what-needs-fixing",
+            "description": "Failed posts, posts waiting on me, and accounts that need reconnecting, with the fix for each."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "a1lane",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "check-if-posts-went-live",
+            "description": "Use when the user asks whether a post went live or what happened to posts sent through A1 Lane (\"did my post go live?\",…"
+          },
+          {
+            "name": "client-approval-for-agencies",
+            "description": "Use when the user wants a social post signed off by someone else (a client, manager or teammate) before it goes out (fo…"
+          },
+          {
+            "name": "connect-social-accounts",
+            "description": "Use when A1 Lane has just been added, or when the user wants to connect or reconnect a social account (for example \"con…"
+          },
+          {
+            "name": "cross-post-videos",
+            "description": "Use when the user wants to cross-post or upload one video, Reel or Short to several of their connected social accounts…"
+          },
+          {
+            "name": "draft-and-approve-posts",
+            "description": "Use when the user wants to write and publish a social media post now to one or more of their connected accounts (for ex…"
+          },
+          {
+            "name": "post-analytics-and-failed-posts",
+            "description": "Use when the user wants social media analytics or a review of how their posting is doing (for example \"how did my posts…"
+          },
+          {
+            "name": "schedule-posts-and-content-calendar",
+            "description": "Use when the user wants social posts scheduled or queued for later, or a content calendar planned (for example \"schedul…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
