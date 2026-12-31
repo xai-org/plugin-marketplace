@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ovation",
+      "description": "Ovation: live UAE off-plan prices, per-bedroom starting prices, payment plans, launches and area guides for Dubai, Abu Dhabi and Ras Al Khaimah.",
+      "category": "real-estate",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rahulovation/ovation-mcp-plugin.git",
+        "sha": "697644c1e0f9edf4a216178638513875786642b7"
+      },
+      "homepage": "https://ovation.ae",
+      "keywords": ["ovation", "ovation mcp", "ovation uae property"],
+      "domains": ["ovation.ae", "mcp.ovation.ae"]
     }
   ]
 }
