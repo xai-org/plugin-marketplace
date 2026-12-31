@@ -692,6 +692,24 @@
         ]
       }
     },
+    "koby": {
+      "sha": "8cec7fc483c839d6769246df5abad8c232669ac5",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "koby",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "koby-tool-discovery",
+            "description": "Searches the Koby registry for verified third-party tools (MCP servers, CLIs, APIs, SDKs, agent skills) that match a ta…"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
