@@ -1270,6 +1270,32 @@
         ]
       }
     },
+    "sofala": {
+      "sha": "139231498e61bcea690675100e527d1c6b7a68ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "sofala",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "find-and-buy",
+            "description": "Find something on Sofala and help the person buy it. Use when the person is looking for an item, a property, a service…"
+          },
+          {
+            "name": "publish-digital",
+            "description": "Publish a digital good on Sofala for the person who made it (a browser game, an eBook, an album, a film or course, soft…"
+          },
+          {
+            "name": "sell-item",
+            "description": "List something for sale on Sofala from a photo or a short description. Use when the person wants to sell an item, a pro…"
+          }
+        ]
+      }
+    },
     "stripe": {
       "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "version": "0.15.8",
