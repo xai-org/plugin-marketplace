@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "easycoexistence",
+      "description": "easyCoexistence for Grok Build: a business's messaging and social channels through one hosted MCP server with OAuth sign-in. Check connection health, answer messages and comments, publish posts, manage ad campaigns, and set up automations. Requires a paid easyCoexistence account (3-day trial).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tone-lotto/easycoexistence-agent-plugin.git",
+        "sha": "d7ec8655e938a440daf60c7c658d123afc592831"
+      },
+      "homepage": "https://easycoexistence.com",
+      "keywords": [
+        "easycoexistence",
+        "easycoexistence mcp"
+      ],
+      "domains": [
+        "easycoexistence.com"
+      ]
     }
   ]
 }
