@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "b2b-prospecting",
+      "description": "Research B2B prospects from Grok Build: company facts and business profile fields from LinkedIn links you supply, agency shortlists from Clutch, themes from agency reviews, AI company data for a lead list and a throwaway email domain check. Never searches for people, guesses emails or sends messages. Runs as pay-per-result Actors on your own Apify account.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/b2b-prospecting.git",
+        "sha": "3d6838edd50a9395231edfe248e1a9f3fe6bd1a7"
+      },
+      "homepage": "https://github.com/FuelMyAgent/b2b-prospecting",
+      "keywords": ["fuelmyagent b2b prospecting", "fuelmyagent prospecting"],
+      "version": "1.0.1",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
     }
   ]
 }

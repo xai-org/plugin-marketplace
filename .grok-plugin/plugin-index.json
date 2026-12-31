@@ -51,6 +51,72 @@
         ]
       }
     },
+    "b2b-prospecting": {
+      "sha": "3d6838edd50a9395231edfe248e1a9f3fe6bd1a7",
+      "version": "1.0.1",
+      "components": {
+        "agents": [
+          {
+            "name": "prospect-list-builder",
+            "description": "Builds B2B prospect lists without supervision - a Clutch agency shortlist, LinkedIn company pages from supplied links,…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "agency-pain-points",
+            "description": "Turn agency reviews or client feedback you already hold into pain points, strengths and dealbreakers per agency"
+          },
+          {
+            "name": "check-email-domains",
+            "description": "Flag throwaway email domains in a list of emails or domains, sending only the domain part"
+          },
+          {
+            "name": "enrich-leads",
+            "description": "Add industry, size, headquarters, a fit score and opener drafts to a list of companies, with confidence and source links"
+          },
+          {
+            "name": "find-agencies",
+            "description": "Shortlist agencies on Clutch by service and city, with hourly rate, minimum project size, team size, rating and review…"
+          },
+          {
+            "name": "prospect-lookup",
+            "description": "Look up LinkedIn company pages or business profiles from links you paste, with business facts only and no LinkedIn login"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "prospecting-data",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "agency-finder",
+            "description": "Find and compare agencies and B2B service providers on Clutch by service and city, with hourly rate band, minimum proje…"
+          },
+          {
+            "name": "agency-review-analysis",
+            "description": "Turn client reviews or feedback about agencies that the user already holds and may use into ranked pain points, strengt…"
+          },
+          {
+            "name": "disposable-email-check",
+            "description": "Check email domains against the public disposable email domains list and flag throwaway mailbox services such as mailin…"
+          },
+          {
+            "name": "lead-enrichment",
+            "description": "Add company data to a B2B lead list with AI - industry, size, headquarters, founding year and a short description, a 0…"
+          },
+          {
+            "name": "linkedin-lookup",
+            "description": "Look up LinkedIn company pages and public business profiles from links the user supplies, without a LinkedIn login, and…"
+          },
+          {
+            "name": "prospecting-cost-estimate",
+            "description": "Estimate what a LinkedIn company or profile lookup, a Clutch agency shortlist, an agency review analysis, AI lead enric…"
+          }
+        ]
+      }
+    },
     "base44": {
       "sha": "0d3b72a76e91d920f4a151b68dd224510ca5dc14",
       "version": "1.0.0-beta.1",
