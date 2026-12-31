@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "koby",
+      "description": "Find the right tool for a task. Koby is a read-only registry of MCP servers, APIs, CLIs and open-source software that agents search by task, with hard constraints such as free, commercial use, local execution or operating system. Every fact links to its official source, with a quote and the date it was checked, and unknown stays unknown. Connects to the hosted Koby MCP server (no sign-in) and bundles the Koby tool-discovery skill.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kaveladevs/koby-mcp.git",
+        "sha": "8cec7fc483c839d6769246df5abad8c232669ac5"
+      },
+      "homepage": "https://koby.page",
+      "keywords": ["koby", "koby.page", "koby tool search"],
+      "domains": ["koby.page"],
+      "author": {
+        "name": "KAVELA LTD",
+        "url": "https://koby.page"
+      }
     }
   ]
 }
