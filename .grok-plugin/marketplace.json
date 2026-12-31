@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "agentmemory",
+      "description": "Save a project decision and recall its rationale in a later Grok Build session using a local AgentMemory server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rohitg00/agentmemory.git",
+        "sha": "5e7d62a66a2b5b34b738d6fb832f5b219b302953",
+        "path": "integrations/grok"
+      },
+      "homepage": "https://www.agent-memory.dev",
+      "keywords": ["agentmemory", "agentmemory mcp"],
+      "domains": ["agent-memory.dev"],
+      "author": {
+        "name": "Rohit Ghumare",
+        "url": "https://github.com/rohitg00"
+      }
     }
   ]
 }
