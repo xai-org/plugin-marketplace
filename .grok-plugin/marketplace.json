@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "alberta-trades-outlook",
+      "description": "Job Bank 2026-2028 employment outlooks for 54 Alberta apprenticeship trades across Alberta's eight economic regions, from bundled open data. Read-only, no network access, no sign-in.",
+      "category": "data",
+      "version": "1.1.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Northwestwa/alberta-trades-outlook.git",
+        "sha": "f49dec0108310e1a53bd148bd2c67991776d8d95"
+      },
+      "homepage": "https://northwestwa.com/trades/",
+      "keywords": ["alberta trades outlook", "alberta job bank outlook", "alberta apprenticeship outlook"],
+      "domains": ["northwestwa.com"],
+      "author": {
+        "name": "NorthWest Wa",
+        "url": "https://northwestwa.com"
+      }
     }
   ]
 }
