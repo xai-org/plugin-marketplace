@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "axonpush",
+      "description": "axonpush observability for AI agents (MCP server + skills). See what your agents did and why they failed: explain a failed run, search traces, logs, errors and costs, set up tracing over OpenTelemetry, and build dashboards and alerts.",
+      "category": "observability",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/axonpush/skills.git",
+        "sha": "a682d814a5a5b7430142585b2887592c78604c54"
+      },
+      "homepage": "https://github.com/axonpush/skills",
+      "keywords": ["axonpush", "axonpush mcp"],
+      "domains": ["axonpush.xyz", "app.axonpush.xyz", "docs.axonpush.xyz"]
     }
   ]
 }
