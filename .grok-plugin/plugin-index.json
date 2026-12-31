@@ -1825,8 +1825,8 @@
       }
     },
     "wix": {
-      "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
-      "version": "1.44.1",
+      "sha": "7ee8ab29d158a782549e555c10424dbc068cae9d",
+      "version": "1.44.2",
       "components": {
         "mcpServers": [
           {
@@ -1856,12 +1856,8 @@
             "description": "Edit Wix Harmony sites through an authenticated Harmony editor using Playwright over a local Chrome CDP session. Use fo…"
           },
           {
-            "name": "wix-headless",
-            "description": "Connect Wix business services (Stores, Bookings, Donations, CMS, Blog, Events, Forms, and more) to a Wix Headless front…"
-          },
-          {
             "name": "wix-headless-cold-start",
-            "description": "The fetch-and-follow entry pages for Wix Headless, addressable by URL in a prompt. headless-kit.md starts a wix-headles…"
+            "description": "The fetch-and-follow entry page for Wix Headless, addressable by URL in a prompt. headless-kit.md starts a wix-headless…"
           },
           {
             "name": "wix-headless-kit",
@@ -1889,7 +1885,7 @@
           },
           {
             "name": "wix-studio-two",
-            "description": "Create a Wix Studio Two site, including a new site the user calls Wix Studio, Studio Two or Studio 2, or build on an ex…"
+            "description": "Create or edit a Wix Studio Two (Studio 2) site, including its pages, sections, text, images, colors, layout, component…"
           },
           {
             "name": "wix-vibe-headless",
