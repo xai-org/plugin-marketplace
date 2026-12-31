@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "qnsqy-cbom",
+      "description": "Open-source plugin (Apache 2.0 license) that finds where classical cryptography is used in your project and names the NIST standardized algorithm to move to. It makes a post-quantum migration plan, and it writes a CBOM in CycloneDX when you ask for one.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/quantumsequrity/qnsqy-cbom-plugin.git",
+        "sha": "5bfd485a71dd1cdfd5be8cd41f6836b74185fc14"
+      },
+      "homepage": "https://github.com/quantumsequrity/qnsqy-cbom-plugin",
+      "keywords": ["qnsqy-cbom", "qnsqy", "qnsqy cbom", "quantum sequrity"],
+      "domains": ["quantumsequrity.com"]
     }
   ]
 }
