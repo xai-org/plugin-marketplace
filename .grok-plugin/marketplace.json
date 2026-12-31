@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fct-forgeproof",
+      "description": "Read-only receipt lookup and compact ledger integrity summary by Flying Cloud Technology.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FlyingCloudTech/fct-forgeproof-distribution.git",
+        "sha": "1cf798ee825cd415739a3583da7fdad7e4bfac15"
+      },
+      "homepage": "https://forgeproof.flyingcloudtech.com/",
+      "keywords": [
+        "forgeproof",
+        "fct-forgeproof"
+      ],
+      "domains": [
+        "forgeproof.flyingcloudtech.com"
+      ]
     }
   ]
 }
