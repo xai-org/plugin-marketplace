@@ -505,6 +505,25 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "askmyev",
+      "description": "AskMyEV for Grok Build: ask about your own Tesla's battery health, range, charging, tires, alerts and history through the hosted AskMyEV MCP server. Sign in with Tesla on first connect. Read-only by default; location and car controls stay off unless you turn them on.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/askmyev"
+      },
+      "homepage": "https://askmyev.com",
+      "keywords": [
+        "askmyev",
+        "tesla mcp",
+        "tesla battery health",
+        "tesla charging history"
+      ],
+      "domains": [
+        "askmyev.com"
+      ]
     }
   ]
 }
