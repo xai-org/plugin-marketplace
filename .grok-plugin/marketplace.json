@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "majir",
+      "description": "Shopping and savings for Grok (MCP server + skills). Majir checks live store prices, coupons, promo codes and cashback, and answers with one best pick and up to two alternatives. Signing in adds offers Majir found in your connected inbox. Majir never buys anything; its links open the store.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/majir-org/majir-claude-plugin.git",
+        "sha": "46565a42a0168b0b6d80d13c842920cfb46c1244",
+        "path": "plugin"
+      },
+      "homepage": "https://majirshop.com",
+      "keywords": ["majir", "majir shop", "majir deals", "majir coupons"],
+      "domains": ["majirshop.com", "majir.shop"]
     }
   ]
 }
