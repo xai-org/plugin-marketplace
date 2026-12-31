@@ -4,9 +4,20 @@ Connects Grok Build, formerly Cursor, to [AskMyEV](https://askmyev.com), a hoste
 
 - Remote server: `https://askmyev.com/mcp` (Streamable HTTP, OAuth 2.1 with PKCE). You sign in on Tesla's own page the first time it connects. We never see your Tesla password.
 - Read-only by default. Location and car controls stay off unless you turn them on yourself in your AskMyEV account page.
-- Start with a 7-day free trial ($0 today, card required) or buy now. After that, pick one of two one-time passes: the $49 1 Year Pass (up to 3 cars) or the $149 Lifetime Pass (per car). No auto-renew. Every pass has a 30-day money-back guarantee.
+- Pricing: either pass starts with a 7-day free trial. You can also buy now.
+
+## Pricing
+
+Try either pass free for 7 days ($0 today, card required), or buy now. Unless you cancel during the trial, your card is charged on day 7 for the pass you picked.
+
+- **1 Year Pass:** $49 per year for up to 3 cars. Renews every year at $49 until you cancel.
+- **Lifetime Pass:** $149 per car, paid once.
+
+Every pass has a 30-day money-back guarantee. Current pricing: https://askmyev.com/#pricing
 
 ## Setup
+
+Installing the AskMyEV plugin adds the remote MCP server for you. When Grok Build asks you to sign in, follow step 4 below. To set it up manually:
 
 1. Open (or create) `~/.cursor/mcp.json` in your home folder. To add AskMyEV to one project only, use `.cursor/mcp.json` in that project instead.
 2. Add this entry under `"mcpServers"` and save. No API key or headers are needed.
