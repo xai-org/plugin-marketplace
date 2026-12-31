@@ -344,6 +344,23 @@
         ]
       }
     },
+    "compartilha-ai": {
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "compartilha-ai",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "compartilha-ai",
+            "description": "Publish now or schedule image and video posts (single posts, Reels, Stories, carousels) to Instagram, TikTok, YouTube,…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",

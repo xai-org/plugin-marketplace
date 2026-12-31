@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "compartilha-ai",
+      "description": "Compartilha AI social media scheduling (hosted MCP server + skill). Publish now or schedule image and video posts to Instagram, TikTok, YouTube, Threads, Pinterest and Bluesky, check delivery status, cancel scheduled posts and read post metrics. Sign in with your Compartilha AI account (paid plan); no API key needed.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/compartilha-ai"
+      },
+      "homepage": "https://compartilha-ai.com/en/docs/grok/",
+      "keywords": ["compartilha ai", "compartilha-ai", "compartilha ai mcp"],
+      "domains": ["compartilha-ai.com", "app.compartilha-ai.com", "api.compartilha-ai.com"],
+      "version": "1.0.0",
+      "author": {
+        "name": "Compartilha AI",
+        "url": "https://compartilha-ai.com"
+      }
     }
   ]
 }
