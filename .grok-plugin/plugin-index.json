@@ -1206,6 +1206,80 @@
         ]
       }
     },
+    "scholarly-research": {
+      "sha": "26b5c1a7570383b470eb9d6c932eeec0627321d1",
+      "version": "1.0.1",
+      "components": {
+        "agents": [
+          {
+            "name": "literature-review-writer",
+            "description": "Writes literature overviews without supervision - searches OpenAlex and Semantic Scholar, and Google Scholar, NASA repo…"
+          }
+        ],
+        "commands": [
+          {
+            "name": "citation-count",
+            "description": "Get citation counts for one or more DOIs from OpenCitations, list who cites a paper, or check that references match the…"
+          },
+          {
+            "name": "find-papers",
+            "description": "Find scholarly papers on a topic, by an author or by DOI on OpenAlex, Semantic Scholar or Google Scholar, with citation…"
+          },
+          {
+            "name": "gene-targets",
+            "description": "Look up approved human gene symbols and IDs in HGNC, and target, disease, drug or variant records in Open Targets, for…"
+          },
+          {
+            "name": "lit-review",
+            "description": "Write a literature overview on a research question with numbered sources, stated inclusion rules and a search log, save…"
+          },
+          {
+            "name": "nasa-reports",
+            "description": "Search the NASA Technical Reports Server for public reports by topic, center, type, report number or date, with record…"
+          },
+          {
+            "name": "open-books",
+            "description": "Find free open access academic books on a subject in the Directory of Open Access Books, with ISBN, DOI, license and fu…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "scholarly-data",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "citation-check",
+            "description": "Check how often papers are cited and which works cite them - citation and reference counts for a DOI, PMID or list of D…"
+          },
+          {
+            "name": "gene-target-research",
+            "description": "Look up human genes, diseases, drugs and drug targets for research - approved HGNC gene symbols, old and alias symbols,…"
+          },
+          {
+            "name": "literature-review",
+            "description": "Write a structured literature overview on a research question - searches OpenAlex and Semantic Scholar, and Google Scho…"
+          },
+          {
+            "name": "nasa-report-search",
+            "description": "Search the NASA Technical Reports Server (NTRS) for public NASA reports, technical memorandums, conference papers and p…"
+          },
+          {
+            "name": "open-access-books",
+            "description": "Find free, open access academic books on a subject in the Directory of Open Access Books (DOAB) - title, authors or edi…"
+          },
+          {
+            "name": "paper-search",
+            "description": "Find scholarly papers on a topic, by an author or by DOI or arXiv ID across OpenAlex, Semantic Scholar and Google Schol…"
+          },
+          {
+            "name": "scholarly-cost-estimate",
+            "description": "Estimate what a paper search, citation check, literature review, open access book search, NASA report search or gene an…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",

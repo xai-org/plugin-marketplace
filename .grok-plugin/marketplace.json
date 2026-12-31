@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "scholarly-research",
+      "description": "Find and cite scholarly sources from Grok Build: papers from OpenAlex, Semantic Scholar and Google Scholar, citation counts by DOI, literature overviews with numbered sources, open access books, NASA reports, and gene and drug-target records. Cites only works it fetched. Runs as pay-per-result Actors on your own Apify account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/scholarly-research.git",
+        "sha": "26b5c1a7570383b470eb9d6c932eeec0627321d1"
+      },
+      "homepage": "https://github.com/FuelMyAgent/scholarly-research",
+      "keywords": ["fuelmyagent scholarly research", "fuelmyagent research papers"],
+      "version": "1.0.1",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
     }
   ]
 }
