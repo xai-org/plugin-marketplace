@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "cheapcarent",
+      "description": "Find and compare CheapCarRent rental car offers at cities and airports worldwide, with prices in EUR and links to book on CheapCarRent. Read-only and requires no account or API key.",
+      "category": "travel",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp.git",
+        "sha": "faba59252365281c142c6434109be681f95dec16"
+      },
+      "homepage": "https://cheapcarent.com",
+      "keywords": ["cheapcarent", "cheapcarent car rental", "cheapcarrent"],
+      "domains": ["cheapcarent.com"],
+      "author": {
+        "name": "CheapCarRent",
+        "url": "https://cheapcarent.com"
+      }
     }
   ]
 }
