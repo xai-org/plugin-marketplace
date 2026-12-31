@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "software-market-research",
+      "description": "Research software markets from Grok Build: App Store and Google Play reviews as counted themes, iPad App Store search, software alternatives, GitHub repositories, developer questions and tech news. Reviewer and author names are never shown. Runs as pay-per-result Actors on your own Apify account.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/software-market-research.git",
+        "sha": "b175ac866cf55b37370099a177b51245c53ee5dc"
+      },
+      "homepage": "https://github.com/FuelMyAgent/software-market-research",
+      "keywords": ["fuelmyagent software market research", "fuelmyagent software research"],
+      "version": "1.0.1",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
     }
   ]
 }
