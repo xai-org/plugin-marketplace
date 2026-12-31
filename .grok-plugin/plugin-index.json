@@ -1562,6 +1562,32 @@
         ]
       }
     },
+    "tjati": {
+      "sha": "bcfe281b690170fd17d7fee2a72b33fe7de8d4fc",
+      "version": "0.0.1",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tjati",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fix-task",
+            "description": "Fix the work a Tjati task describes. Reads the task and its attachments through the Tjati MCP server, makes the fix in…"
+          },
+          {
+            "name": "notes",
+            "description": "Create, find, read and append to the user's Tjati notes. Use when the user asks to save something as a Tjati note, look…"
+          },
+          {
+            "name": "review",
+            "description": "Review the user's day or week in Tjati and help choose what to do next. Use when the user asks what is on today, what i…"
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",

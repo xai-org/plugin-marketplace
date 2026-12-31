@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tjati",
+      "description": "Official Tjati plugin (hosted MCP server + skills). Review your day or week, keep notes, and fix a task from its description and attachments, then record the result on it. Sign in with a Tjati account on a paid plan; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/burgeoning-labs/tjati-skills.git",
+        "sha": "bcfe281b690170fd17d7fee2a72b33fe7de8d4fc",
+        "path": "plugins/tjati"
+      },
+      "homepage": "https://tjati.com/agent/",
+      "keywords": ["tjati", "tjati tasks", "tjati notes", "tjati mcp"],
+      "domains": ["tjati.com", "app.tjati.com", "api.tjati.com"]
     }
   ]
 }
