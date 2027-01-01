@@ -1897,6 +1897,30 @@
           }
         ]
       }
+    },
+    "zernio": {
+      "sha": "1faca00e0b24d2701e23609b527d1ce2b9b9fd34",
+      "version": "2.2.0",
+      "components": {
+        "commands": [
+          {
+            "name": "accounts",
+            "description": "List your connected Zernio social accounts and a quick activity summary"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "zernio",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fix-conversion-tracking",
+            "description": "Fix a website's leaking ad conversion tracking with Zernio. Scans the site with the Conversion Leak Report, installs th…"
+          }
+        ]
+      }
     }
   }
 }

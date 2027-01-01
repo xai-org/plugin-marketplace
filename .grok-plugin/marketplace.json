@@ -505,6 +505,31 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "zernio",
+      "description": "Official Zernio plugin: schedule and publish social media posts across 18 platforms, manage the unified inbox (DMs and comments), run ads, track conversions and read analytics through Zernio's hosted MCP server (OAuth).",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/zernio-dev/zernio-claude-plugin.git",
+        "sha": "1faca00e0b24d2701e23609b527d1ce2b9b9fd34"
+      },
+      "homepage": "https://zernio.com",
+      "keywords": [
+        "zernio",
+        "zernio api",
+        "zernio mcp"
+      ],
+      "domains": [
+        "zernio.com",
+        "docs.zernio.com",
+        "mcp.zernio.com"
+      ],
+      "author": {
+        "name": "Zernio",
+        "url": "https://zernio.com"
+      }
     }
   ]
 }
