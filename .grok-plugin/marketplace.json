@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "borduro",
+      "description": "Analyze your own cycling .fit files with Borduro: ride summary, power curve, critical power and W′. Local, read-only MCP server over stdio with no network access. Requires Node.js.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Flavioce1/borduro.git",
+        "sha": "69cc64e874240fbd861c17f91203bede93f890c7",
+        "path": "plugins/grok"
+      },
+      "homepage": "https://github.com/Flavioce1/borduro",
+      "keywords": ["borduro", "borduro fit", "borduro power curve", "borduro critical power"],
+      "author": {
+        "name": "Flavien Hue",
+        "url": "https://github.com/Flavioce1"
+      }
     }
   ]
 }
