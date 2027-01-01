@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "contentstudio",
+      "description": "Schedule and publish social media posts, manage approvals, reply to the social inbox, and check analytics across Facebook, Instagram, LinkedIn, X, YouTube, TikTok, Pinterest, and Google Business Profile through the hosted ContentStudio MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/contentstudioio/contentstudio-agent.git",
+        "sha": "4a7839883fbf2940bb1ee956272cbe8c1e585f05"
+      },
+      "homepage": "https://contentstudio.io",
+      "keywords": ["contentstudio", "contentstudio mcp"],
+      "domains": ["contentstudio.io"]
     }
   ]
 }
