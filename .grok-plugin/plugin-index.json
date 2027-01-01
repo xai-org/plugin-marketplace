@@ -1252,6 +1252,58 @@
         ]
       }
     },
+    "skdatalabs-b2b": {
+      "sha": "c6bafc90f36124bdde53c38d6d01cef7d04c1548",
+      "version": "2.6.0",
+      "components": {
+        "commands": [
+          {
+            "name": "b2b-leads",
+            "description": "Discover verified B2B companies and decision-maker contacts across 46 official US, UK, EU, CA & AU registries"
+          },
+          {
+            "name": "kyb-firewall",
+            "description": "Run pre-payment supplier KYB (EU VIES VAT, IBAN, OFAC sanctions) or 9-chain USDT/USDC wallet freeze & poisoning preflig…"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "skdatalabs-b2b",
+            "description": "http"
+          },
+          {
+            "name": "skverity-kyb",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "b2b-regulatory-registries",
+            "description": "Query 46 official US, UK, EU, Canadian, and Australian government and statutory B2B registries including SEC EDGAR Form…"
+          },
+          {
+            "name": "geo-llms-txt-visibility-audit",
+            "description": "Audit public domain AI discoverability, llms.txt specification compliance, robots.txt AI crawler directives, and JSON-L…"
+          },
+          {
+            "name": "kyb-sanctions-and-iban-preflight",
+            "description": "Verify supplier EU VIES VAT registrations, ISO-13616 IBAN MOD-97 checksums, GLEIF LEI records, OFAC/EU/UK/UN sanctions…"
+          },
+          {
+            "name": "skarbitra-polymarket-kalshi-quant",
+            "description": "100% free ($0.00, zero API key) Dual-Protocol Polymarket (CTF v1 + V2) vs CFTC-regulated Kalshi arbitrage scanner, $500…"
+          },
+          {
+            "name": "skdatalabs-b2b-kyb-intelligence",
+            "description": "Source verified B2B companies and decision-maker contacts across 46 official US, EU, UK, CA & AU regulatory registries…"
+          },
+          {
+            "name": "skdatalabs-safe-execution-router",
+            "description": "Non-custodial pre-trade anti-rug firewall, unsigned transaction builder, and 1-click /sign execution router for Polymar…"
+          }
+        ]
+      }
+    },
     "skyvern": {
       "sha": "6fae60f5476857b8e3796bd253854809851ebc3b",
       "version": "0.1.1",
