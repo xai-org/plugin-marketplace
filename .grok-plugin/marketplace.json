@@ -505,6 +505,20 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "slatemark",
+      "description": "Check your risk before you take the trade. Connect a supported AI client to delayed market data, technical calculations, SEC filings, and macroeconomic research. Your private journal and installed skills are optional context. Slatemark supplies factual tool results; your AI client creates the response. Available tools depend on plan and configuration. A Slatemark account is required.",
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pdassoc-io/slatemark-plugin.git",
+        "sha": "9f6aee752a214c18d5a35fe9ff9118dbb20034ce",
+        "path": "plugin"
+      },
+      "homepage": "https://slatemark.ai",
+      "keywords": ["slatemark", "slatemark-mcp", "slatemark-journal"],
+      "domains": ["slatemark.ai"]
     }
   ]
 }
