@@ -1,6 +1,66 @@
 {
   "version": 1,
   "plugins": {
+    "appner-iot": {
+      "sha": "e35ffc5f55aece1d2c66077fbb2fe5426b503f02",
+      "version": "0.5.4",
+      "components": {
+        "commands": [
+          {
+            "name": "fleet",
+            "description": "Fleet overview: totals, online, problems"
+          },
+          {
+            "name": "offline",
+            "description": "Devices that stopped reporting"
+          },
+          {
+            "name": "where",
+            "description": "Last known location of a device"
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "appner",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "appner-alert-investigation",
+            "description": "Investigate why an Appner Grafana alert fired. Use when the user asks why an alert/incident triggered, what happened ar…"
+          },
+          {
+            "name": "appner-device-commands",
+            "description": "Safely enqueue or cancel Appner poll-first device commands (reboot, config, actuator, firmware). Use only when the user…"
+          },
+          {
+            "name": "appner-device-diagnostics",
+            "description": "Diagnose why an Appner device is offline, not reporting, or showing wrong location. Use when the user asks why a tracke…"
+          },
+          {
+            "name": "appner-device-location",
+            "description": "Answer Appner current or last-known device location, movement, and freshness questions. Use when the user asks where a…"
+          },
+          {
+            "name": "appner-domain",
+            "description": "Appner IoT domain vocabulary for MCP agents — device identity, online vs GPS freshness, metric units, alert states, and…"
+          },
+          {
+            "name": "appner-fleet-overview",
+            "description": "Summarize Appner fleet health — online counts, parser errors, SIM issues, devices needing attention. Use when the user…"
+          },
+          {
+            "name": "appner-problem-devices",
+            "description": "Find Appner devices that are offline, stopped reporting, or need attention, ranked by urgency. Use for fleet problem li…"
+          },
+          {
+            "name": "appner-telemetry-analysis",
+            "description": "Interpret Appner device metrics over time — history for a bounded window, latest values, units, missing vs zero, and me…"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",

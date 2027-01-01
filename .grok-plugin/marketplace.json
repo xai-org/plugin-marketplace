@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "appner-iot",
+      "description": "Official Appner IoT plugin: ask about your Appner fleet, including device state, offline devices, telemetry history, geofences and alerts, through the hosted Appner MCP server.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Appner-IoT/ai-connect.git",
+        "sha": "e35ffc5f55aece1d2c66077fbb2fe5426b503f02"
+      },
+      "homepage": "https://appner.com",
+      "keywords": ["appner", "appner iot", "appner fleet"],
+      "domains": ["appner.com", "app.appner.com", "mcp.appner.com"],
+      "author": {
+        "name": "Appner IoT",
+        "email": "contacto@appner.com",
+        "url": "https://appner.com"
+      }
     }
   ]
 }
