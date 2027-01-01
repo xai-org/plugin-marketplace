@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "frenemy": {
+      "type": "http",
+      "url": "https://api-us.frenemy.ai/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FRENEMY_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "frenemy",
+  "version": "1.0.0",
+  "description": "Test the security of a website you own, read each issue and its fix, and retest once the fix is live. Connects to the hosted Frenemy MCP server with an API key from your account.",
+  "author": {
+    "name": "Worthwhile Adventures LLC",
+    "email": "support@frenemy.ai",
+    "url": "https://frenemy.ai"
+  },
+  "homepage": "https://frenemy.ai/developers",
+  "license": "Proprietary",
+  "keywords": ["frenemy.ai", "frenemy mcp", "frenemy scan", "frenemy security"],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FRENEMY_API_KEY": {
+        "type": "string",
+        "title": "Frenemy API key",
+        "description": "A key from https://frenemy.ai/app/integrations. It has a monthly cap in credits that you set."
+      }
+    },
+    "required": ["FRENEMY_API_KEY"]
+  }
+}
