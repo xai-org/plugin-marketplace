@@ -1,6 +1,18 @@
 {
   "version": 1,
   "plugins": {
+    "agent-manager": {
+      "sha": "91df4d233065f77584e5853169deedf53702a670",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "agent-manager-docs",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "axiom": {
       "sha": "5aba6e001b3707a7d381e415acee482479bce17c",
       "version": "1.5.1",
