@@ -1520,6 +1520,146 @@
         ]
       }
     },
+    "testchimp": {
+      "sha": "1622e9fc3d223e4a8d1ef05e5af05c9b1a92323a",
+      "version": "3.1.3",
+      "components": {
+        "commands": [
+          {
+            "name": "author-plans",
+            "description": "Author or scope out TestChimp plan markdown. Use when the user runs /testchimp:author-plans."
+          },
+          {
+            "name": "check-connectivity",
+            "description": "Retired alias of /testchimp:connect-project (kept for older setup guides). Use when the user runs /testchimp:check-conn…"
+          },
+          {
+            "name": "cleanup-tests",
+            "description": "Deduplicate and clean up the SmartTest suite. Use when the user runs /testchimp:cleanup-tests."
+          },
+          {
+            "name": "connect-project",
+            "description": "Link this repo to one of your TestChimp projects (writes .testchimp/project.json) and confirm the agent is connected. O…"
+          },
+          {
+            "name": "create-perf-tests",
+            "description": "Author k6 load/volume journeys. Use when the user runs /testchimp:create-perf-tests."
+          },
+          {
+            "name": "create-release",
+            "description": "Create a release and drive release QA posture. Use when the user runs /testchimp:create-release."
+          },
+          {
+            "name": "create-tests",
+            "description": "Author or update SmartTests for a scope. Use when the user runs /testchimp:create-tests."
+          },
+          {
+            "name": "enable-release-notes",
+            "description": "Enable release notes for create-release / test-release. Use when the user runs /testchimp:enable-release-notes."
+          },
+          {
+            "name": "execute-tests",
+            "description": "Execute SmartTests for a path, release, or named test run. Use when the user runs /testchimp:execute-tests."
+          },
+          {
+            "name": "explore",
+            "description": "ExploreChimp UX analytics on SmartTest pathways. Use when the user runs /testchimp:explore."
+          },
+          {
+            "name": "fix-test-execution",
+            "description": "Triage and fix a failing SmartTest execution. Use when the user runs /testchimp:fix-test-execution."
+          },
+          {
+            "name": "import-plans",
+            "description": "Import existing plan markdown into mapped plans/. Use when the user runs /testchimp:import-plans."
+          },
+          {
+            "name": "import-tests",
+            "description": "Import existing E2E tests into SmartTests. Use when the user runs /testchimp:import-tests."
+          },
+          {
+            "name": "init",
+            "description": "Legacy per-developer TestChimp workstation setup (MCP sign-in, runner login, local stack). New setups use /testchimp:co…"
+          },
+          {
+            "name": "instrument-truecoverage",
+            "description": "Instrument TrueCoverage / RUM in the app under test. Use when the user runs /testchimp:instrument-truecoverage."
+          },
+          {
+            "name": "invite-team",
+            "description": "Invite teammates to the TestChimp organization by email. Use when the user runs /testchimp:invite-team."
+          },
+          {
+            "name": "project-init",
+            "description": "One-time TestChimp project setup for this repo (folder mapping, test env, optional imports). Use when the user runs /te…"
+          },
+          {
+            "name": "run-perf-tests",
+            "description": "Run k6 performance tests (optional release label). Use when the user runs /testchimp:run-perf-tests."
+          },
+          {
+            "name": "run-qa",
+            "description": "Full PR QA workflow (plans, tests, smart smoke, ExploreChimp). Use when the user runs /testchimp:run-qa."
+          },
+          {
+            "name": "run-smart-smoke",
+            "description": "Run related-tests-only or budgeted smart smoke. Use when the user runs /testchimp:run-smart-smoke."
+          },
+          {
+            "name": "setup-api-schema-coverage",
+            "description": "Set up API schema coverage (OpenAPI operations, fields and response codes). Use when the user runs /testchimp:setup-api…"
+          },
+          {
+            "name": "setup-code-coverage",
+            "description": "Set up Code Coverage (changed functions per release) for this repo. Use when the user runs /testchimp:setup-code-covera…"
+          },
+          {
+            "name": "setup-feature-flag-coverage",
+            "description": "Set up Feature Flag Coverage in the app under test. Use when the user runs /testchimp:setup-feature-flag-coverage."
+          },
+          {
+            "name": "setup-mapped-folder-monitoring",
+            "description": "Wire CI to sync the mapped folders (plans, tests, OpenAPI) to TestChimp without the GitHub App. Use when the user runs…"
+          },
+          {
+            "name": "setup-testchimp-gateway",
+            "description": "Install and pair the TestChimp Gateway (enterprise) and wire traces, RUM and egress. Use when the user runs /testchimp:…"
+          },
+          {
+            "name": "setup-trace-coverage",
+            "description": "Set up Pathway coverage (trace coverage, enterprise) for the app under test. Use when the user runs /testchimp:setup-tr…"
+          },
+          {
+            "name": "test-release",
+            "description": "Test an existing release and drive release QA posture. Use when the user runs /testchimp:test-release."
+          },
+          {
+            "name": "upkeep",
+            "description": "Coverage, failing-test, and TrueCoverage maintenance. Use when the user runs /testchimp:upkeep."
+          },
+          {
+            "name": "write-release-notes",
+            "description": "Write or update release notes for a catalog release. Use when the user runs /testchimp:write-release-notes."
+          }
+        ],
+        "mcpServers": [
+          {
+            "name": "testchimp",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "testchimp",
+            "description": "Use when you need evidence that a change is safe to release for your human, or when the user asks to set up TestChimp f…"
+          },
+          {
+            "name": "testchimp",
+            "description": "Use when you need evidence that a change is safe to release for your human, or when the user asks to set up TestChimp f…"
+          }
+        ]
+      }
+    },
     "tinyfish": {
       "sha": "576b285dddc33b56fd11ce304570645735500660",
       "version": "2.0.0",
