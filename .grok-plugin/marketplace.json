@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "praxis-agent",
+      "description": "Answers to US public-law questions, with links to the sources. Not legal advice.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/gwicho38/praxis-agent-plugin.git",
+        "sha": "2b74192f458965913ff266cfa79d9ed2f593aba4"
+      },
+      "homepage": "https://praxisai.legal/a/public/connect",
+      "keywords": ["praxis agent", "praxisai.legal"],
+      "domains": ["praxisai.legal"],
+      "author": {
+        "name": "CCL Consulting LLC",
+        "url": "https://praxisai.legal"
+      }
     }
   ]
 }
