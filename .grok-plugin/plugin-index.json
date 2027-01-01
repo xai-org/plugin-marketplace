@@ -662,6 +662,96 @@
         ]
       }
     },
+    "hound-pack": {
+      "sha": "1b53a8af67f083ba7943c3ebdb8d5c3944313e32",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "contract-hound",
+            "description": "http"
+          },
+          {
+            "name": "domain-hound",
+            "description": "http"
+          },
+          {
+            "name": "grant-hound",
+            "description": "http"
+          },
+          {
+            "name": "raise-hound",
+            "description": "http"
+          },
+          {
+            "name": "rightroom",
+            "description": "http"
+          },
+          {
+            "name": "runway-hound",
+            "description": "http"
+          },
+          {
+            "name": "sales-hound",
+            "description": "http"
+          },
+          {
+            "name": "tax-hound",
+            "description": "http"
+          },
+          {
+            "name": "visa-hound",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "contract-hound",
+            "description": "Spot predatory clauses in SAFEs, term sheets, NDAs, and customer contracts before you sign, with fallback redlines. Use…"
+          },
+          {
+            "name": "domain-hound",
+            "description": "Pay less for domains you own, find a great new one, and know which spares to sell. Use when a founder wants to lower do…"
+          },
+          {
+            "name": "grant-hound",
+            "description": "Find startup grants, R&D tax credits, and cloud/GPU credits ranked by expected cash per founder hour, then draft the ap…"
+          },
+          {
+            "name": "raise-hound",
+            "description": "See what your SAFEs really cost you, match active investors, screen portfolio conflicts, and sequence your raise. Use w…"
+          },
+          {
+            "name": "rightroom",
+            "description": "Find the tech events and side events actually worth going to, see how to get past the door, and plan your week. Use whe…"
+          },
+          {
+            "name": "runway-hound",
+            "description": "Know your real cash-zero date, expose hidden SaaS/cloud burn leaks, test hiring impact, and draft honest investor updat…"
+          },
+          {
+            "name": "sales-hound",
+            "description": "Fix spam-folder DNS, cut AI fluff from cold emails and launch posts, and find live buyer threads on HN and Reddit. Use…"
+          },
+          {
+            "name": "security-hound",
+            "description": "Catch leaked keys, broken auth, prompt injection, and risky packages locally before launch. Use when a founder or engin…"
+          },
+          {
+            "name": "startup-launch-pack",
+            "description": "End-to-end startup founder playbook that chains the Hound Pack MCP suite (Domain, Tax 83(b), Contract, Grant, Raise, Ru…"
+          },
+          {
+            "name": "tax-hound",
+            "description": "Avoid costly US and Nordic-to-US startup tax traps (30-day 83(b), Form 5472, Delaware franchise tax, exit tax, 183-day…"
+          },
+          {
+            "name": "visa-hound",
+            "description": "Know which US visa fits you and your family before you fly or raise money, with 2026 ESTA rules and E-2 cap-table check…"
+          }
+        ]
+      }
+    },
     "html-css-to-image": {
       "sha": "031616b48d603559038cbe042f73351b8b063df4",
       "version": "0.3.0",
