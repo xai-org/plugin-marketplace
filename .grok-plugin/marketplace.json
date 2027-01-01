@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "taskfly",
+      "description": "See, create and update your TaskFly tasks, projects and comments. Sign in once and choose the workspace Grok may use, read only or with changes.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/taskfly-work/taskfly-plugin.git",
+        "sha": "8d1b932bbe723a412ba4ba8246ab41a8c2690232"
+      },
+      "homepage": "https://github.com/taskfly-work/taskfly-plugin",
+      "keywords": ["taskfly", "taskfly tasks", "taskfly.work"],
+      "domains": ["taskfly.work"]
     }
   ]
 }
