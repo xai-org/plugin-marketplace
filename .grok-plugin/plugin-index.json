@@ -1521,8 +1521,8 @@
       }
     },
     "testchimp": {
-      "sha": "1ac11583e6a8801bde84ce414e6f539a01a20942",
-      "version": "3.1.1",
+      "sha": "1622e9fc3d223e4a8d1ef05e5af05c9b1a92323a",
+      "version": "3.1.3",
       "components": {
         "commands": [
           {
@@ -1622,6 +1622,10 @@
             "description": "Wire CI to sync the mapped folders (plans, tests, OpenAPI) to TestChimp without the GitHub App. Use when the user runs…"
           },
           {
+            "name": "setup-testchimp-gateway",
+            "description": "Install and pair the TestChimp Gateway (enterprise) and wire traces, RUM and egress. Use when the user runs /testchimp:…"
+          },
+          {
             "name": "setup-trace-coverage",
             "description": "Set up Pathway coverage (trace coverage, enterprise) for the app under test. Use when the user runs /testchimp:setup-tr…"
           },
@@ -1645,6 +1649,10 @@
           }
         ],
         "skills": [
+          {
+            "name": "testchimp",
+            "description": "Use when you need evidence that a change is safe to release for your human, or when the user asks to set up TestChimp f…"
+          },
           {
             "name": "testchimp",
             "description": "Use when you need evidence that a change is safe to release for your human, or when the user asks to set up TestChimp f…"
