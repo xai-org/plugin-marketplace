@@ -1,6 +1,6 @@
 # BrandPulse plugin
 
-Ask your AI assistant what to fix first on a website. BrandPulse runs live checks and returns three clear jobs.
+Ask your AI assistant what to fix first on a website. BrandPulse runs live checks and returns the three things to fix first.
 
 | Tool | What it answers |
 |---|---|
@@ -10,6 +10,9 @@ Ask your AI assistant what to fix first on a website. BrandPulse runs live check
 | `find_keywords` | Which buyer searches can this business win? |
 | `check_links` | Who links to this site, and which links are broken? |
 | `check_site_health` | Can Google and AI tools read this site? |
+| `check_google_profile` | How does my Google Business Profile compare with the top 3 nearby? |
+| `check_search_positions` | Where am I on Google for these 1 to 10 searches? |
+| `check_all_pages` | Which pages of my site do not open or have no title? (two calls: start, then result) |
 
 - **Network:** the plugin calls one address, `https://brandpulse.ai/mcp`.
 - **Permissions:** none. There is no sign-in, no key, no hook and no local code. Every tool only reads public data.
