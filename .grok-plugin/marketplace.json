@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "frenemy",
+      "description": "Test the security of a website you own, read each issue and its fix, and retest once the fix is live. Needs a Frenemy account and an API key.",
+      "category": "security",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/frenemy"
+      },
+      "homepage": "https://frenemy.ai/developers",
+      "keywords": ["frenemy.ai", "frenemy mcp", "frenemy scan", "frenemy security"],
+      "domains": ["frenemy.ai", "api-us.frenemy.ai"]
     }
   ]
 }
