@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "testchimp",
+      "description": "TestChimp gives your coding agent release evidence for its human: approved scenarios in your repo, which ones a change covers, verified tests and recorded runs, and a clear go or no-go per release. Includes the TestChimp skill and hosted MCP server.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/testchimphq/testchimp-skills.git",
+        "sha": "1ac11583e6a8801bde84ce414e6f539a01a20942"
+      },
+      "homepage": "https://testchimp.io",
+      "keywords": ["testchimp", "testchimp qa", "testchimp mcp"],
+      "domains": ["testchimp.io"]
     }
   ]
 }
