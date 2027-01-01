@@ -496,6 +496,60 @@
         ]
       }
     },
+    "fablo": {
+      "sha": "3173b0d69035c6f263c778c4486f30cf929dfef1",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "fablo",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "fablo-ai-presenter",
+            "description": "Make an AI presenter video: a presenter explains the product or offer to camera, with script, voiceover and captions. U…"
+          },
+          {
+            "name": "fablo-animated-ad",
+            "description": "Make an animated video ad in a style the user picks (3D, claymation, anime, felt, papercraft, toy bricks, stop motion,…"
+          },
+          {
+            "name": "fablo-competitor-ad-remake",
+            "description": "Remake an ad from the Meta Ad Library for the user's own product: Fablo pulls the ad's video and images from the link,…"
+          },
+          {
+            "name": "fablo-edit-ad",
+            "description": "Change an ad Fablo already made: a new line, a different scene, other captions, another aspect ratio or length. Use whe…"
+          },
+          {
+            "name": "fablo-hook-variations",
+            "description": "Make hook variations of an ad: new opening seconds (visual and line) on the same body and call to action, so the user c…"
+          },
+          {
+            "name": "fablo-product-video",
+            "description": "Make a product video ad from the user's product photos or footage: product shots in scenes, with copy, voiceover or mus…"
+          },
+          {
+            "name": "fablo-setup",
+            "description": "First run for Fablo: check the connection, show what Fablo makes, find the user's brand, and start their first ad. Use…"
+          },
+          {
+            "name": "fablo-static-ads",
+            "description": "Make a set of static image ads (feed and story sizes) for Facebook and Instagram from the user's product and angle. Use…"
+          },
+          {
+            "name": "fablo-ugc-ad",
+            "description": "Make a UGC-style (creator-style) vertical video ad with an AI creator talking about the user's product: testimonial, de…"
+          },
+          {
+            "name": "fablo-vsl",
+            "description": "Turn a long script into a video sales letter (VSL): a multi-minute sales video with consistent characters and scenes, v…"
+          }
+        ]
+      }
+    },
     "figma": {
       "sha": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e",
       "version": "2.2.272",

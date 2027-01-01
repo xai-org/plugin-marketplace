@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "fablo",
+      "description": "Make video and image ads with Fablo, follow production, download the result and request edits in the same chat. Requires Fablo OAuth sign-in. Production uses paid credits.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Fablo-Ads/fablo-marketplace.git",
+        "sha": "3173b0d69035c6f263c778c4486f30cf929dfef1",
+        "path": "plugins/fablo"
+      },
+      "homepage": "https://fabloads.com/how-to-connect/",
+      "keywords": ["fablo", "fabloads", "fablo ads"],
+      "domains": ["fabloads.com"],
+      "author": {
+        "name": "Fablo",
+        "url": "https://fabloads.com"
+      }
     }
   ]
 }
