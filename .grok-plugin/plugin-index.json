@@ -891,6 +891,32 @@
         ]
       }
     },
+    "oci": {
+      "sha": "fe96b71a5b0c0e9104329a421f6ee4570e90d59f",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "oci-api",
+            "description": "stdio"
+          },
+          {
+            "name": "oci-pricing",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "oci-cloud",
+            "description": "Work with Oracle Cloud Infrastructure (OCI) through the oci-api and oci-pricing MCP servers of this plugin. Use when th…"
+          },
+          {
+            "name": "oci-genai-models",
+            "description": "Add Oracle Cloud Infrastructure (OCI) Generative AI models to Grok Build's model picker, change their region, remove th…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",

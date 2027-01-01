@@ -505,6 +505,27 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "oci",
+      "description": "Oracle Cloud Infrastructure for Grok Build. Run OCI CLI commands with your own OCI profile and look up OCI list prices through Oracle's MCP servers, with skills for working safely in a tenancy and for running Grok Build on OCI Generative AI models.",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/OCI-Solutions-Hub/guild-ai-grok-build.git",
+        "sha": "fe96b71a5b0c0e9104329a421f6ee4570e90d59f"
+      },
+      "homepage": "https://github.com/OCI-Solutions-Hub/guild-ai-grok-build",
+      "keywords": [
+        "oracle cloud",
+        "oracle cloud infrastructure",
+        "oci cli",
+        "oci generative ai"
+      ],
+      "domains": [
+        "cloud.oracle.com",
+        "oraclecloud.com"
+      ]
     }
   ]
 }
