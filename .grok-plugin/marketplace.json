@@ -505,6 +505,19 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "tradingcalendars",
+      "description": "Market holidays, business days and settlement dates from TradingCalendars. Check if an exchange is open, find settlement and value dates, and count business days over several calendars. Read-only, no sign-in needed.",
+      "category": "data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tradingcalendars/tradingcalendars-plugin.git",
+        "sha": "5885518b0675a7d5dd07aaa645606fba7eac3b7b"
+      },
+      "homepage": "https://tradingcalendars.com/mcp",
+      "keywords": ["tradingcalendars", "tradingcalendars mcp", "tradingcalendars api"],
+      "domains": ["tradingcalendars.com", "api.tradingcalendars.com"]
     }
   ]
 }

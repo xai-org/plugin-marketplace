@@ -1562,6 +1562,24 @@
         ]
       }
     },
+    "tradingcalendars": {
+      "sha": "5885518b0675a7d5dd07aaa645606fba7eac3b7b",
+      "version": "1.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "tradingcalendars",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "get-started",
+            "description": "How to answer business-day, settlement-date, holiday and market-hours questions with the TradingCalendars tools."
+          }
+        ]
+      }
+    },
     "unity": {
       "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710",
       "version": "0.1.12-beta",
