@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "openclips",
+      "description": "Multi-model AI video, image, audio, and ad creative production via the hosted OAuth OpenClips MCP server with upfront credit quotes.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/openclips"
+      },
+      "homepage": "https://openclips.ai/mcp",
+      "keywords": ["openclips", "openclips mcp", "openclips video", "openclips skills"],
+      "domains": ["openclips.ai", "mcp.openclips.ai"],
+      "version": "1.0.0",
+      "author": {
+        "name": "OpenClips",
+        "email": "support@openclips.ai",
+        "url": "https://github.com/openclips"
+      }
     }
   ]
 }
