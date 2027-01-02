@@ -505,6 +505,29 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "ping-network",
+      "description": "Read public web pages as Markdown via Ping Network's hosted MCP server, with JavaScript rendering and a choice of country. Includes skills for single pages, lists of pages to CSV, comparison by country, and residential proxy setup. Up to 25 pages a day without an account or API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ping-network/web-scraping-skills.git",
+        "sha": "3affc177cd30db0a928ce36b94a18dfd48361a81"
+      },
+      "homepage": "https://docs.pingnetwork.io/scraping/mcp",
+      "keywords": [
+        "ping network",
+        "pingnetwork",
+        "ping scraper",
+        "ping network proxies"
+      ],
+      "domains": [
+        "pingnetwork.io",
+        "docs.pingnetwork.io",
+        "dashboard.pingnetwork.io",
+        "scraper.pingnetwork.io"
+      ]
     }
   ]
 }
