@@ -959,8 +959,8 @@
       }
     },
     "ping-network": {
-      "sha": "61ea034deea061dd4fb00c5cdfe0f26ea0845466",
-      "version": "1.0.1",
+      "sha": "c3d449f72df636afd47f50ef4173dc81a0526b0f",
+      "version": "1.0.2",
       "components": {
         "mcpServers": [
           {
@@ -971,7 +971,7 @@
         "skills": [
           {
             "name": "compare-page-by-country",
-            "description": "Opens the same public web page from several countries and shows what differs, for example price, currency, language, st…"
+            "description": "Opens the same public web page from several countries through Ping Network and shows what differs, for example price, c…"
           },
           {
             "name": "residential-proxy-setup",
@@ -979,11 +979,11 @@
           },
           {
             "name": "scrape-web-page",
-            "description": "Reads a public web page and returns its full text as Markdown, including pages that need JavaScript and pages that chan…"
+            "description": "Reads a public web page through Ping Network and returns its full text as Markdown, including pages that need JavaScrip…"
           },
           {
             "name": "web-pages-to-csv",
-            "description": "Collects the same fields from a list of public web pages and saves them as CSV or JSON, one row per page, with the sour…"
+            "description": "Collects the same fields from a list of public web pages through Ping Network and saves them as CSV or JSON, one row pe…"
           }
         ]
       }
