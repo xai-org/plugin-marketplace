@@ -1482,6 +1482,24 @@
         ]
       }
     },
+    "taskfly": {
+      "sha": "8d1b932bbe723a412ba4ba8246ab41a8c2690232",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "taskfly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "taskfly",
+            "description": "Work with TaskFly tasks, projects and comments. Use when the person mentions TaskFly, asks what is assigned to them or…"
+          }
+        ]
+      }
+    },
     "tavily": {
       "sha": "7805c202e844e1542d54a2458dbcec8e08245eef",
       "version": "2.4.3",
