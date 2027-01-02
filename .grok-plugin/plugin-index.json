@@ -692,6 +692,28 @@
         ]
       }
     },
+    "lumara-code-surgeon": {
+      "sha": "d3d80760dddd644f0421ac7c4f54b30c5a7a6d97",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "surgeon",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "blast-radius",
+            "description": "Compute AST blast-radius impact slice for a symbol, function, or file before editing."
+          },
+          {
+            "name": "lumara-code-surgeon",
+            "description": "Content-hash editing, AST blast-radius slicing, and prompt-cache/token-budget auditing via local stdio MCP."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
