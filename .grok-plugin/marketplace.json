@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "drivestock",
+      "description": "Official DriveStock plugin: look up industrial drive and automation parts by manufacturer part number, compare net prices by condition, find similar parts and send a quote request through the hosted DriveStock MCP server.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/clemensschmid1/drivestock-mcp.git",
+        "sha": "c3db8601160c1c3f5a96d54c30dcae0fa9a4e38f"
+      },
+      "homepage": "https://drivestock.eu/en/mcp/",
+      "keywords": [
+        "drivestock",
+        "drivestock mcp"
+      ],
+      "domains": [
+        "drivestock.eu"
+      ]
     }
   ]
 }
