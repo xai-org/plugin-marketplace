@@ -920,6 +920,24 @@
         ]
       }
     },
+    "paperedit": {
+      "sha": "e84dc43f584ba2eb26abffdd098b5e74d9941eb7",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "paperedit",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "paperedit",
+            "description": "Use for a user's PaperEdit workspace, including finding recorded speech, comparing clips and saving new video drafts."
+          }
+        ]
+      }
+    },
     "pi-security": {
       "sha": "dcf8dc9fcc2b54866866d2d07b1e85a3bda05d85",
       "version": "0.2.1",

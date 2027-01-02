@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "paperedit",
+      "description": "Find quotes and timestamps in your PaperEdit recordings, compare clips and save captioned edits as new drafts.",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pranav-more/paperedit-connectors.git",
+        "sha": "e84dc43f584ba2eb26abffdd098b5e74d9941eb7",
+        "path": "plugins/paperedit"
+      },
+      "homepage": "https://paperedit.ai/connectors",
+      "keywords": ["paperedit", "paperedit.ai"],
+      "domains": ["paperedit.ai"],
+      "author": {
+        "name": "PaperEdit",
+        "url": "https://paperedit.ai"
+      }
     }
   ]
 }
