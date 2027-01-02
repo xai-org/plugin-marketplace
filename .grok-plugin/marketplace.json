@@ -505,6 +505,23 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "drexhunt",
+      "description": "Code search by Drex, Nace's decision model: ask where something happens in a repository, in words, and get the few places that answer, each with the lines to read. Needs the drexhunt command (uv tool install drexhunt) and a Nace API key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nace-ai/drexhunt.git",
+        "sha": "4c4d9abcbd9029a3a0738b7ecc4572eb11e3c09b"
+      },
+      "homepage": "https://github.com/nace-ai/drexhunt",
+      "keywords": ["drexhunt", "drex", "nace", "drex code search", "nace code search"],
+      "domains": ["nace.ai", "console.nace.ai"],
+      "author": {
+        "name": "Nace AI",
+        "url": "https://nace.ai"
+      }
     }
   ]
 }
