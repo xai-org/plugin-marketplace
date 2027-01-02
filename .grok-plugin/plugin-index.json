@@ -692,6 +692,32 @@
         ]
       }
     },
+    "lumara-crucible": {
+      "sha": "f65f7a60315064e870b46cb0ad682ad165076097",
+      "version": "0.2.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "crucible",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "duel",
+            "description": "Race multiple harnesses in isolated worktrees and score passing patches by AST drift and diff size."
+          },
+          {
+            "name": "falsify",
+            "description": "Run execution-proved differential falsification against current git changes using a rival coding harness."
+          },
+          {
+            "name": "teleport",
+            "description": "Compile a bounded execution capsule from local session logs and hand it off cleanly to another harness."
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
