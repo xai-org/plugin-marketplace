@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "pestopost",
+      "description": "Official Pestopost plugin (hosted MCP server + skill). Draft, check and schedule social media posts for your own channels, then approve the whole batch on one page. Sign in with your Pestopost account; no API key needed.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/PestoPost/mcp.git",
+        "sha": "b00913cfb64ad467c58a0436e4695ac272f9e247"
+      },
+      "homepage": "https://pestopost.com/social-media-mcp",
+      "keywords": ["pestopost", "pestopost mcp", "pestopost scheduler"],
+      "domains": ["pestopost.com", "app.pestopost.com"],
+      "author": {
+        "name": "Pestopost",
+        "email": "support@pestopost.com",
+        "url": "https://github.com/PestoPost"
+      }
     }
   ]
 }
